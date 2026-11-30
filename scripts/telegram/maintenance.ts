@@ -1,11 +1,48 @@
 /**
  * Hourly maintenance for the video bot (.github/workflows/bot-maintenance.yml):
  *  - watchdog: jobs without progress for 120 min -> FAILED (timeout); the user gets a Retry button
- *  - retention (--retention): stored videos older than RETENTION_DAYS (default 30) without an open publication are deleted
+ *  - retention (--retention): stored videos older than RETENTION_DAYS (default 30) without an open publication are deleted;
+ *    Meta hosting copies (bucket meta-publishing, uploaded only so Instagram/Facebook can fetch them) older than
+ *    META_RETENTION_DAYS (default 2) are deleted — Meta finishes within minutes and a retry re-uploads the file.
  */
 import { editMessage, sendKeyboard } from "./telegram";
 
 const DAYS = Number(process.env.RETENTION_DAYS || 30);
+const META_DAYS = Number(process.env.META_RETENTION_DAYS || 2);
+const META_BUCKET = process.env.SUPABASE_BUCKET ?? "meta-publishing";
+
+export interface StoredObject { name: string; created_at?: string | null; id?: string | null }
+
+/** Pure: which listed objects are old enough to delete. Folders (no id) and objects without a date are never touched. */
+export function expiredMetaObjects(items: StoredObject[], prefix: string, now: number, days: number): string[] {
+  const cutoff = now - days * 86_400_000;
+  return items
+    .filter((o) => o.id && o.created_at && Date.parse(o.created_at) < cutoff)
+    .map((o) => `${prefix}/${o.name}`);
+}
+
+async function listFolder(url: string, key: string, prefix: string): Promise<StoredObject[]> {
+  const all: StoredObject[] = [];
+  for (let offset = 0; ; offset += 100) {
+    const res = await fetch(`${url}/storage/v1/object/list/${META_BUCKET}`, { method: "POST", headers: { apikey: key, authorization: `Bearer ${key}`, "content-type": "application/json" }, body: JSON.stringify({ prefix, limit: 100, offset }) });
+    if (!res.ok) throw new Error(`storage list ${prefix}: ${res.status} ${(await res.text()).slice(0, 200)}`);
+    const page = (await res.json()) as StoredObject[];
+    all.push(...page);
+    if (page.length < 100) return all;
+  }
+}
+
+async function metaRetention() {
+  const url = process.env.SUPABASE_URL!.replace(/\/$/, ""), key = process.env.SUPABASE_SERVICE_ROLE_KEY!;
+  const channels = (await listFolder(url, key, "remotion")).filter((o) => !o.id).map((o) => o.name);
+  const doomed: string[] = [];
+  for (const ch of channels) doomed.push(...expiredMetaObjects(await listFolder(url, key, `remotion/${ch}`), `remotion/${ch}`, Date.now(), META_DAYS));
+  for (let i = 0; i < doomed.length; i += 100) {
+    const res = await fetch(`${url}/storage/v1/object/${META_BUCKET}`, { method: "DELETE", headers: { apikey: key, authorization: `Bearer ${key}`, "content-type": "application/json" }, body: JSON.stringify({ prefixes: doomed.slice(i, i + 100) }) });
+    if (!res.ok) throw new Error(`meta storage delete: ${res.status} ${(await res.text()).slice(0, 200)}`);
+  }
+  console.log(`[retention] ${doomed.length} Meta hosting file(s) older than ${META_DAYS} days deleted from ${META_BUCKET}`);
+}
 
 async function rpc<T>(fn: string, args: Record<string, unknown>): Promise<T> {
   const url = process.env.SUPABASE_URL?.replace(/\/$/, ""), key = process.env.SUPABASE_SERVICE_ROLE_KEY;
@@ -43,6 +80,7 @@ async function retention() {
     await rpc<number>("videobot_mark_files_deleted", { p_codes: expired.map((e) => e.code) });
   }
   console.log(`[retention] ${files.length} file(s) from ${expired.length} job(s) older than ${DAYS} days deleted`);
+  await metaRetention();
 }
 
 if (require.main === module) {

@@ -7,3 +7,18 @@ describe("bot maintenance retention", () => {
     expect(filesOf({ code: "JOB-3", file: "a.mp4", thumb: "a.jpg", shorts: [] })).toEqual(["a.mp4", "a.jpg"]);
   });
 });
+
+import { expiredMetaObjects } from "../scripts/telegram/maintenance";
+
+describe("expiredMetaObjects", () => {
+  const now = Date.parse("2026-11-30T12:00:00Z");
+  const items = [
+    { name: "old.mp4", id: "1", created_at: "2026-11-20T00:00:00Z" },
+    { name: "fresh.mp4", id: "2", created_at: "2026-11-30T04:00:00Z" },
+    { name: "folder", id: null, created_at: null },
+    { name: "nodate.mp4", id: "3", created_at: null }
+  ];
+  it("deletes only dated files older than the window; never folders or undated files", () => {
+    expect(expiredMetaObjects(items, "remotion/x", now, 2)).toEqual(["remotion/x/old.mp4"]);
+  });
+});
