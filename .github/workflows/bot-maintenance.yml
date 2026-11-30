@@ -22,6 +22,7 @@ jobs:
       SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       RETENTION_DAYS: ${{ vars.RETENTION_DAYS || '30' }}
+      META_RETENTION_DAYS: ${{ vars.META_RETENTION_DAYS || '2' }}
     steps:
       - id: cfg
         run: echo "ok=${{ secrets.SUPABASE_URL != '' && secrets.SUPABASE_SERVICE_ROLE_KEY != '' }}" >> "$GITHUB_OUTPUT"
