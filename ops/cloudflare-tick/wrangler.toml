@@ -1,0 +1,7 @@
+name = "winplaybox-tick"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+[triggers]
+# Offset from Supabase (:07) so the two backups do not fire together.
+crons = ["37 * * * *"]
