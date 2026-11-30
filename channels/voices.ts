@@ -66,6 +66,10 @@ const UNPAPER_EXPLAINER: VoiceProfile = {
   engines: ["edge"], kokoro: "hm_psi", kokoroSpeed: 1.0, gemini: "Fenrir",
   geminiStyle: "Say this in Hindi like a clear, confident explainer", edge: "hi-IN-MadhurNeural", edgeRate: "+6%"
 };
+const AI_TOOL_HOST: VoiceProfile = {
+  engines: CHAIN, kokoro: "hf_alpha", kokoroSpeed: 1.05, gemini: "Kore",
+  geminiStyle: "Say this in Hindi like a friendly, clear tech-explainer — upbeat, quick, helpful", edge: "hi-IN-SwaraNeural", edgeRate: "+5%"
+};
 const bedtime = (language: string, kokoro: string, gemini: string, edge: string, engines: TtsEngine[] = CHAIN): VoiceProfile => ({
   engines, kokoro, kokoroSpeed: 0.92, gemini,
   geminiStyle: `Say this in ${language} like a warm, gentle bedtime storyteller for small children — clear, smiling, unhurried`, edge, edgeRate: "-6%"
@@ -76,6 +80,7 @@ const NO_KOKORO: TtsEngine[] = ["gemini", "edge"];
 /** Chosen per channel and format. Long videos use their Shorts channel's narrator (same brand). */
 export const VOICES: Partial<Record<ChannelId, VoiceProfile>> = {
   "chakra-puzzle": QUIZ_HOST,
+  "ai-free-hindi": AI_TOOL_HOST,
   "chakra-marathon": QUIZ_HOST,
   "kaali-peeli-chase": CHASE_COMMENTATOR,
   "kpc-championship": CHASE_COMMENTATOR,

@@ -54,6 +54,8 @@ import { BreakingDeskSchema, breakingDeskDuration, breakingDeskForDay, type Brea
 import { BreakingDeskComposition } from "../../../../engines/breaking-desk/src/BreakingDeskComposition";
 import { VersusSplitSchema, versusSplitDuration, versusSplitForDay, type VersusSplit } from "../../../../engines/versus-split/src/model";
 import { VersusSplitComposition } from "../../../../engines/versus-split/src/VersusSplitComposition";
+import { AiToolShortSchema, aiToolShortDuration, aiToolShortForDay, type AiToolShort } from "../../../../engines/ai-tool-short/src/model";
+import { AiToolShortComposition } from "../../../../engines/ai-tool-short/src/AiToolShortComposition";
 // @engine-builder:imports
 
 const orbitPuzzle = OrbitPuzzleSchema.parse(ORBIT_PUZZLE_DEMO);
@@ -112,6 +114,10 @@ export const Root: React.FC = () => (
     <Folder name="VersusSplit">
       <Composition id="VersusSplit" component={VersusSplitComposition} schema={VersusSplitSchema} {...video} durationInFrames={versusSplitDuration(versusSplitForDay(1))} defaultProps={versusSplitForDay(1)}
         calculateMetadata={({ props }: { props: VersusSplit }) => ({ durationInFrames: versusSplitDuration(props) })} />
+    </Folder>
+    <Folder name="AiToolShort">
+      <Composition id="AiToolShort" component={AiToolShortComposition} schema={AiToolShortSchema} {...video} durationInFrames={aiToolShortDuration(aiToolShortForDay(1))} defaultProps={aiToolShortForDay(1)}
+        calculateMetadata={({ props }: { props: AiToolShort }) => ({ durationInFrames: aiToolShortDuration(props) })} />
     </Folder>
 {/* @engine-builder:compositions */}
     <Folder name="NarratorVideo">

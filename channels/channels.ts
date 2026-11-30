@@ -24,6 +24,8 @@ import type { StoryStyleId } from "../engines/story-visual-v2/src/presets";
 import { unpaperShortForDay } from "../engines/unpaper-short/src/model";
 import { breakingDeskForDay, breakingDeskVoiceLines, breakingDeskAnswerComment } from "../engines/breaking-desk/src/model";
 import { versusSplitForDay, versusSplitVoiceLines, versusSplitAnswerComment } from "../engines/versus-split/src/model";
+import { aiToolShortForDay, aiToolShortVoiceLines } from "../engines/ai-tool-short/src/model";
+import { aiToolSkipReason, toolForPost } from "../content/ai-free-hindi/tools";
 // @engine-builder:imports
 
 export interface PostMeta {
@@ -604,6 +606,35 @@ export const CHANNELS = {
         caption: `#${n} — ${d.fighterA.name} vs ${d.fighterB.name}\n${ASK_META.caption}\n#versus #anime #reels`,
         language: "hi",
         categoryId: "24"
+      };
+    }
+  },
+  // AI Free Hindi — one free AI tool per Short (content/ai-free-hindi/tools.ts, every free-plan line sourced).
+  // DISABLED until approved: set START_AI_FREE_HINDI=<date> and LIVE_AI_FREE_HINDI=true. A post with no verified tool is skipped.
+  "ai-free-hindi": {
+    name: "AI Free Hindi",
+    composition: "AiToolShort",
+    startDate: "2099-01-01",
+    slots: ["13:00"],
+    narrated: true,
+    autoPublish: false,
+    youtubeTokenSecret: "YT_TOKEN_AI_FREE_HINDI",
+    metaSecretPrefix: "META_AI_FREE_HINDI",
+    youtubeHandle: "@AIFreeHindi",
+    pinterestSecretPrefix: "PINTEREST_AI_FREE_HINDI",
+    resolve: (n) => aiToolShortForDay(n),
+    voice: (n) => aiToolShortVoiceLines(aiToolShortForDay(n)),
+    skip: (n) => aiToolSkipReason(n),
+    meta: (n) => {
+      const t = toolForPost(n)!;
+      const src = `Source: ${t.source.url} (checked ${t.source.checked})`;
+      return {
+        title: `${t.name}: ${t.hook.roman} | Free AI Tool #${n} #shorts`.slice(0, 100),
+        description: `${t.hook.roman}\n\nFREE MEIN KITNA: ${t.free.roman}\n${t.caution ? `DHYAN RAKHO: ${t.caution.roman}\n` : ""}\n${src}\nFree plan ki limits badalti rehti hain — official page par check karo.\n\nAgla kaunsa free AI tool chahiye? Comment karo 👇\nSubscribe @AIFreeHindi\n#freeai #aitools #hindi #shorts`,
+        tags: [...t.tags, "free AI tools", "AI tools in Hindi", "AI Free Hindi", "shorts"],
+        caption: `#${n} ${t.name} — ${t.free.roman}\nAgla tool kaunsa chahiye? Comment karo 👇\n#freeai #aitools #hindi #reels`,
+        language: "hi",
+        categoryId: "28"
       };
     }
   },

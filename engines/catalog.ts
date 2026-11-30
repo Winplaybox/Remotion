@@ -14,6 +14,7 @@ import { CodeLockSchema, codeLockForDay, codeLockDuration, codeLockVoiceLines, c
 import { UnpaperShortSchema, unpaperShortForDay, unpaperShortDuration, unpaperEpisodes } from "./unpaper-short/src/model";
 import { BreakingDeskSchema, breakingDeskForDay, breakingDeskDuration, breakingDeskVoiceLines, breakingDeskAnswerComment } from "./breaking-desk/src/model";
 import { VersusSplitSchema, versusSplitForDay, versusSplitDuration, versusSplitVoiceLines, versusSplitAnswerComment } from "./versus-split/src/model";
+import { AI_TOOL_COUNT, AiToolShortSchema, aiToolShortForDay, aiToolShortDuration, aiToolShortVoiceLines } from "./ai-tool-short/src/model";
 // @engine-builder:imports
 
 export interface VoiceLine { file: string; text: string; at: number }
@@ -88,6 +89,11 @@ export const ENGINE_CATALOG: EngineEntry[] = [
     slug: "versus-split", compositionId: "VersusSplit", schema: VersusSplitSchema, forDay: versusSplitForDay,
     durationFrames: versusSplitDuration as (p: never) => number, voiceLines: versusSplitVoiceLines as (p: never) => VoiceLine[],
     answer: (n) => versusSplitAnswerComment(versusSplitForDay(n)), seconds: [20, 35], days: () => range(30), askFrom: 1
+  },
+  {
+    slug: "ai-tool-short", compositionId: "AiToolShort", schema: AiToolShortSchema, forDay: aiToolShortForDay,
+    durationFrames: aiToolShortDuration as (p: never) => number, voiceLines: aiToolShortVoiceLines as (p: never) => VoiceLine[],
+    seconds: [25, 60], days: () => range(AI_TOOL_COUNT)
   },
   // @engine-builder:catalog
 ];
