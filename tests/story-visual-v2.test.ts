@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
-import { MINDNEST_CHARACTERS, MINDNEST_LANGS, mindNestCast, mindNestCount } from "../content/mindnest/fables";
+import { MINDNEST_CHARACTERS, MINDNEST_LANGS, mindNestCast, mindNestCharacterLabel, mindNestCount, mindNestText } from "../content/mindnest/fables";
 import { episodeArtFor, fablesWithArt } from "../engines/story-visual-v2/src/episode/art";
 import { episodeDuration, episodeTimeline, mindNestEpisode, voiceSpans, type MindNestEpisodeProps } from "../engines/story-visual-v2/src/episode/model";
 import { episodeChunks, EPISODE_CAPTION, ADVANCE } from "../engines/story-visual-v2/src/captions";
@@ -51,6 +51,27 @@ describe("StoryVisualEngine V2 — MindNest episode", () => {
           for (const x of xs) { expect(x - a.w / 2).toBeGreaterThanOrEqual(-a.w * 0.2); expect(x + a.w / 2).toBeLessThanOrEqual(FRAME.width + a.w * 0.2); }
           // feet above the caption block, inside the frame
           expect(a.y).toBeLessThanOrEqual(1620);
+        }
+      }
+    }
+  });
+
+  it("every language's script names the same cast: no animal lost or swapped in translation", () => {
+    const latin = (w: string) => /^[A-Za-z]/.test(w);
+    const says = (text: string, w: string) => (latin(w) ? new RegExp(`(?<!\\p{L})${w}(?!\\p{L})`, "u").test(text) : text.includes(w));
+    for (let n = 1; n <= mindNestCount(); n++) {
+      const cast = mindNestCast(n);
+      for (const lang of MINDNEST_LANGS) {
+        const t = mindNestText(lang, n);
+        const text = [...t.title, ...t.story, ...t.moral].join(" ");
+        for (const id of cast) {
+          const label = mindNestCharacterLabel(id, lang);
+          if (label) expect({ n, lang, id, named: says(text, label) }).toEqual({ n, lang, id, named: true });
+        }
+        for (const [id, c] of Object.entries(MINDNEST_CHARACTERS)) {
+          if (cast.includes(id) || c.words) continue;
+          const label = mindNestCharacterLabel(id, lang);
+          if (label) expect({ n, lang, stray: id, named: says(text, label) }).toEqual({ n, lang, stray: id, named: false });
         }
       }
     }

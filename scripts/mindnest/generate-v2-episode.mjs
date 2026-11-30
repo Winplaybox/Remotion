@@ -66,7 +66,7 @@ Return ONLY valid JSON wrapped in \`\`\`json ... \`\`\`:
 {
   "id": "unique-kebab-slug",
   "cast": ["chintu", "existing-id-or-new-id"],
-  "newCharacters": [{ "id": "kebab-id", "name": "Name", "species": "one of: ${LEGACY_KINDS.join(", ")} (or another animal)", "look": "one-line visual design: colours, one accessory" }],
+  "newCharacters": [{ "id": "kebab-id", "name": "Name", "names": { "hi": "Name exactly as written in the hi text", "ar": "... ar text", "ja": "... ja text", "ko": "... ko text" }, "species": "one of: ${LEGACY_KINDS.join(", ")} (or another animal)", "look": "one-line visual design: colours, one accessory" }],
   "text": {
     "hi": { "title": ["line1", "line2"], "moral": ["line1", "line2"], "s": ["s1", "s2", "s3", "s4"] },
     "es": { "title": ["line1", "line2"], "moral": ["line1", "line2"], "s": ["s1", "s2", "s3", "s4"] },
@@ -199,6 +199,21 @@ if im.width>w: x=(im.width-w)//2; im=im.crop((x,0,x+w,im.height))
 im.save(${JSON.stringify(outJpg)}, quality=86)`]);
 }
 
+/** Every language's script must name every cast member (same rule as tests/story-visual-v2.test.ts), else the run fails. */
+function checkNames(text, castIds, characters) {
+  const problems = [];
+  for (const lang of ALL_LANGS) {
+    const all = JSON.stringify(text[lang]);
+    for (const id of castIds) {
+      const c = characters[id];
+      const label = c.words ? c.words[lang] : id === "butterfly" ? null : (c.names?.[lang] ?? c.name);
+      if (c.words && !label) problems.push(`${lang}: no word for ${id}`);
+      else if (label && !all.includes(label)) problems.push(`${lang}: script never says "${label}" (${id})`);
+    }
+  }
+  if (problems.length) throw new Error(`Generated scripts don't name the cast:\n  ${problems.join("\n  ")}`);
+}
+
 /** A reference sheet for a character the registry has never drawn, so every later pose (and episode) matches it. */
 async function drawNewCharacter(c, cast, tmp) {
   const rel = `cast/${c.id}.webp`;
@@ -206,7 +221,7 @@ async function drawNewCharacter(c, cast, tmp) {
   const png = path.join(tmp, `ref-${c.id}.png`);
   await drawImage(`${STYLE}Character design sheet: ${c.name}, ${c.look}, a ${c.species}. Standing, friendly smile, three-quarter view.${CUT_TAIL}`, [path.join(styleDir, "characters.png")], png, "1:1");
   execFileSync(python, [cutoutPy, png, path.join(styleDir, rel), "900"], { stdio: "inherit" });
-  cast.characters[c.id] = { name: c.name, species: c.species, legacyKind: LEGACY_KINDS.includes(c.species) ? c.species : null, ref: rel, look: c.look };
+  cast.characters[c.id] = { name: c.name, ...(c.names ? { names: c.names } : {}), species: c.species, legacyKind: LEGACY_KINDS.includes(c.species) ? c.species : null, ref: rel, look: c.look };
 }
 
 /** Frame layout for a page's cut-outs (feet on one ground line, left to right). */
@@ -325,14 +340,14 @@ for (let k = 0; k < count; k++) {
     const generated = await generateViralFable(n, fableIds);
     fableId = generated.id.toLowerCase().replace(/[^a-z0-9-]+/g, "-");
     if (cast.fables[fableId]) throw new Error(`Fable id "${fableId}" already exists`);
-    for (const lang of ALL_LANGS) {
-      if (!generated.text[lang]) generated.text[lang] = generated.text.hi;
-    }
+    const missingLangs = ALL_LANGS.filter((lang) => !generated.text?.[lang]?.s?.length);
+    if (missingLangs.length) throw new Error(`Generated fable is missing languages: ${missingLangs.join(", ")}`);
     const castIds = [...new Set(["chintu", ...(generated.cast || [])])];
     const fresh = (generated.newCharacters || []).filter((c) => castIds.includes(c.id) && !cast.characters[c.id]);
     const unknown = castIds.filter((id) => !cast.characters[id] && !fresh.some((c) => c.id === id));
     if (unknown.length) throw new Error(`Script cast has undefined characters: ${unknown.join(", ")}`);
     if (castIds.length < 2) throw new Error("Script must star Chintu plus at least one other animal");
+    checkNames(generated.text, castIds, { ...cast.characters, ...Object.fromEntries(fresh.map((c) => [c.id, c])) });
     newFable = { id: fableId, text: generated.text, cast: castIds, fresh };
     story = generated.text.en?.s;
     if (!Array.isArray(story) || story.length !== 4) throw new Error("Generated fable needs 4 English story pages");

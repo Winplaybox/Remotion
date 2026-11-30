@@ -15,7 +15,7 @@
 import { execFileSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
-import { MINDNEST_LANGS, type MindNestLang } from "../content/mindnest/fables";
+import { MINDNEST_CHARACTERS, MINDNEST_LANGS, type MindNestLang } from "../content/mindnest/fables";
 import { VOICES } from "../channels/voices";
 import { episodeChunks, mindNestEpisode, STORY_STYLE_IDS, type EpisodeCue, type StoryStyleId } from "../engines/story-visual-v2/src";
 import { SCRIPT } from "../engines/story-visual-v2/src/content";
@@ -36,7 +36,10 @@ const seconds = (f: string) => Number(execFileSync("ffprobe", ["-v", "error", "-
 const ep = mindNestEpisode(lang, fable, style, { requireArt: true });
 const script = SCRIPT[lang];
 const pages = ep.scenes.map((s, i) => ({ i, chunks: s.kind === "story" ? episodeChunks(s.narration, script) : [s.narration] }));
-const lines = pages.flatMap((p) => p.chunks.map((text, j) => ({ file: `s${p.i}-c${j}.wav`, text })));
+/** Names the voice mispronounces get a spoken spelling (content/mindnest/cast.json `say`); captions keep the real name. */
+const SAY = Object.values(MINDNEST_CHARACTERS).flatMap((c) => (c.say?.[lang] ? [[new RegExp(`\\b${c.name}\\b`, "g"), c.say[lang]!] as const] : []));
+const spoken = (text: string) => SAY.reduce((t, [re, say]) => t.replace(re, say), text);
+const lines = pages.flatMap((p) => p.chunks.map((text, j) => ({ file: `s${p.i}-c${j}.wav`, text: spoken(text) })));
 
 const work = path.resolve("output", "mindnest-v2", `fable-${fable}-${lang}`);
 fs.rmSync(work, { recursive: true, force: true });

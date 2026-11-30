@@ -568,7 +568,26 @@ export function mindNestCast(n: number): string[] {
   return cast;
 }
 
-export const MINDNEST_CHARACTERS: Record<string, { name: string; species: string; legacyKind: string | null; ref: string; look: string }> = CAST.characters;
+export interface MindNestCharacter {
+  name: string; species: string; legacyKind: string | null; ref: string; look: string;
+  /** Name as written in scripts that don't use Latin letters (lang -> name); other languages use `name`. */
+  names?: Partial<Record<MindNestLang, string>>;
+  /** Unnamed characters: the word each language's script uses for them. */
+  words?: Partial<Record<MindNestLang, string>>;
+  /** Spelling the narrator should say instead of `name` (lang -> spoken form), when the TTS mispronounces it. */
+  say?: Partial<Record<MindNestLang, string>>;
+}
+
+export const MINDNEST_CHARACTERS: Record<string, MindNestCharacter> = CAST.characters;
+
+/** How the character appears in that language's script text, or null if it is never named in words (e.g. the butterfly). */
+export function mindNestCharacterLabel(id: string, lang: MindNestLang): string | null {
+  const c = MINDNEST_CHARACTERS[id];
+  if (!c) throw new Error(`MindNest: no character "${id}" in content/mindnest/cast.json`);
+  if (c.words) return c.words[lang] ?? null;
+  if (id === "butterfly") return null;
+  return c.names?.[lang] ?? c.name;
+}
 
 export function mindNestText(lang: MindNestLang, n: number) {
   const f = fable(n);
