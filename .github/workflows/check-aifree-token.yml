@@ -1,0 +1,40 @@
+name: Check AI Free Hindi token
+on:
+  push:
+    branches: [check/ai-free-hindi-token]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "20", cache: "npm" }
+      - run: npm ci --silent
+      - name: Open the channel with the token (prints only names, never the token)
+        env:
+          T: ${{ secrets.YT_TOKEN_AI_FREE_HINDI }}
+          C_OWN: ${{ secrets.YT_TOKEN_AI_FREE_HINDI_CLIENT }}
+          C_SHARED: ${{ secrets.YT_CLIENT_SECRET_JSON }}
+        run: |
+          node --input-type=module -e '
+          import { google } from "googleapis";
+          const T = process.env.T;
+          if (!T) { console.log("RESULT: secret YT_TOKEN_AI_FREE_HINDI is EMPTY / not found"); process.exit(1); }
+          let t; try { t = JSON.parse(T); } catch { console.log("RESULT: secret is not valid JSON (pasted only part of it?)"); process.exit(1); }
+          console.log("fields:", Object.keys(t).join(","), "| has refresh_token:", !!t.refresh_token);
+          for (const [label, raw] of [["own client", process.env.C_OWN], ["shared YT_CLIENT_SECRET_JSON", process.env.C_SHARED]]) {
+            if (!raw) { console.log(label + ": not set"); continue; }
+            const conf = JSON.parse(raw); const c = conf.installed ?? conf.web ?? conf;
+            const auth = new google.auth.OAuth2(c.client_id, c.client_secret, "http://localhost");
+            auth.setCredentials({ refresh_token: t.refresh_token });
+            try {
+              await auth.refreshAccessToken();
+              const me = await google.youtube({ version: "v3", auth }).channels.list({ part: ["snippet","statistics"], mine: true });
+              const ch = me.data.items?.[0];
+              console.log("RESULT OK with " + label + ": channel=" + ch?.snippet?.title + " id=" + ch?.id + " handle=" + ch?.snippet?.customUrl + " videos=" + ch?.statistics?.videoCount);
+              process.exit(0);
+            } catch (e) { console.log(label + ": refresh failed: " + (e.response?.data?.error ?? e.message)); }
+          }
+          process.exit(1);'
