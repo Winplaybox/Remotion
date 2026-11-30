@@ -14,3 +14,8 @@ __pycache__/
 queue/
 qa/
 public/photos/
+
+# MindNest art scratch
+.art-work/
+.mindnest-art-*/
+.mindnest-ref-*/

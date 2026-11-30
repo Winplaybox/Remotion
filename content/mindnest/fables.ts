@@ -1,4 +1,5 @@
 import { P, StoryDioramaSchema, type StoryDiorama, type StoryDioramaInput, type StoryLayer } from "../../engines/story-diorama/src/model";
+import CAST from "./cast.json";
 
 /**
  * MINDNEST TALES — original animal fables with Chintu (cheetah cub) and his mother Rani, ONE master story rendered in
@@ -559,6 +560,35 @@ const strip = (s: string) => s.trim();
 type Scene = Omit<StoryDioramaInput["scenes"][number], "fig">;
 
 /** Plain text of fable n in `lang` (StoryVisualEngine V2 episodes): title, the four story pages, moral, closing line. */
+/** Characters each fable's script stars (content/mindnest/cast.json). V2 art must draw exactly these. */
+export function mindNestCast(n: number): string[] {
+  const id = fable(n).id;
+  const cast = (CAST.fables as Record<string, string[]>)[id];
+  if (!cast) throw new Error(`MindNest: fable "${id}" has no cast in content/mindnest/cast.json`);
+  return cast;
+}
+
+export interface MindNestCharacter {
+  name: string; species: string; legacyKind: string | null; ref: string; look: string;
+  /** Name as written in scripts that don't use Latin letters (lang -> name); other languages use `name`. */
+  names?: Partial<Record<MindNestLang, string>>;
+  /** Unnamed characters: the word each language's script uses for them. */
+  words?: Partial<Record<MindNestLang, string>>;
+  /** Spelling the narrator should say instead of `name` (lang -> spoken form), when the TTS mispronounces it. */
+  say?: Partial<Record<MindNestLang, string>>;
+}
+
+export const MINDNEST_CHARACTERS: Record<string, MindNestCharacter> = CAST.characters;
+
+/** How the character appears in that language's script text, or null if it is never named in words (e.g. the butterfly). */
+export function mindNestCharacterLabel(id: string, lang: MindNestLang): string | null {
+  const c = MINDNEST_CHARACTERS[id];
+  if (!c) throw new Error(`MindNest: no character "${id}" in content/mindnest/cast.json`);
+  if (c.words) return c.words[lang] ?? null;
+  if (id === "butterfly") return null;
+  return c.names?.[lang] ?? c.name;
+}
+
 export function mindNestText(lang: MindNestLang, n: number) {
   const f = fable(n);
   const t = f.text[lang];

@@ -2,8 +2,9 @@
 /**
  * MindNest V2 Autopilot — generates the next MindNest V2 episode (Option B: Storybook Classic)
  * using the 5-Phase Viral Blueprint across all 8 active languages (hi, es, ar, de, ja, ko, fil, vi),
- * generates 4 bespoke Storybook Classic background plates, wires character cut-outs + art.ts,
- * and appends new fables to content/mindnest/fables.ts when needed.
+ * then draws that episode's OWN cast (content/mindnest/cast.json): an art plan from the script, bespoke plates,
+ * one pose cut-out per character beat (Gemini image + reference sheets, rembg cut-out), a per-episode emblem,
+ * and wires art.ts. Nothing is ever copied from another episode: any failure stops the run (no PR) instead.
  *
  * Usage:
  *   node scripts/mindnest/generate-v2-episode.mjs [--count 1] [--dry]
@@ -18,6 +19,8 @@ const fablesPath = path.join(root, "content", "mindnest", "fables.ts");
 const artPath = path.join(root, "engines", "story-visual-v2", "src", "episode", "art.ts");
 const styleDir = path.join(root, "public", "mindnest-v2", "storybook-classic");
 const fable1Dir = path.join(styleDir, "fable-1");
+const castPath = path.join(root, "content", "mindnest", "cast.json");
+const cutoutPy = path.join(root, "scripts", "mindnest", "cutout.py");
 
 const args = process.argv.slice(2);
 const opt = (k, def) => (args.includes(k) ? args[args.indexOf(k) + 1] : def);
@@ -26,6 +29,8 @@ const count = Math.max(1, Number(opt("--count", "1")) || 1);
 
 const geminiKey = process.env.GEMINI_API_KEY;
 const geminiModel = process.env.GEMINI_MODEL || "gemini-3.8-flash";
+const imageModel = process.env.GEMINI_IMAGE_MODEL || "gemini-2.5-flash-image";
+const python = process.env.PYTHON || "python";
 const ALL_LANGS = ["hi", "es", "ar", "de", "ja", "ko", "fil", "en", "pt", "fr", "vi"];
 
 function existingArtNumbers() {
@@ -44,6 +49,8 @@ async function generateViralFable(nextN, usedIds) {
   if (!geminiKey) throw new Error("GEMINI_API_KEY is required to generate a new MindNest fable");
   const prompt = `Act as a top 0.1% YouTube Strategist, Viral Scriptwriter, and Packaging Director for "MindNest Tales" (60-second animated bedtime fables starring Chintu the cheetah cub and his mother Rani).
 Create Fable #${nextN} — an ORIGINAL, high-curiosity, emotionally gripping animal fable (NOT repeating: ${usedIds.join(", ")}).
+Chintu is always in the story. Give him 1-2 OTHER animal characters that the story is really about (a different animal family
+than the last episodes when possible). Reuse an existing character only if it truly fits: ${Object.entries(loadCast().characters).map(([id, c]) => `${id} (${c.name}, ${c.species})`).join("; ")}.
 
 Apply the 5-PHASE VIRAL BLUEPRINT internally before outputting JSON:
 - PHASE 1 (Outlier Angle): Pick a surprising, relatable dilemma (e.g. a glowing shortcut, an unexpected friendship, a secret test of honesty/courage/kindness).
@@ -58,12 +65,8 @@ Apply the 5-PHASE VIRAL BLUEPRINT internally before outputting JSON:
 Return ONLY valid JSON wrapped in \`\`\`json ... \`\`\`:
 {
   "id": "unique-kebab-slug",
-  "platePrompts": [
-    "Storybook Classic warm hand-painted watercolor & gouache forest background, NO characters, calm soft sky in top 30% for headline, scene 1 setting, vertical 9:16",
-    "Storybook Classic warm hand-painted watercolor & gouache forest background, NO characters, calm soft sky in top 30% for headline, scene 2 setting, vertical 9:16",
-    "Storybook Classic warm hand-painted watercolor & gouache forest background, NO characters, calm soft sky in top 30% for headline, scene 3 dramatic twist setting, vertical 9:16",
-    "Storybook Classic warm hand-painted watercolor & gouache forest background, NO characters, calm soft sky in top 30% for headline, scene 4 golden resolution setting, vertical 9:16"
-  ],
+  "cast": ["chintu", "existing-id-or-new-id"],
+  "newCharacters": [{ "id": "kebab-id", "name": "Name", "names": { "hi": "Name exactly as written in the hi text", "ar": "... ar text", "ja": "... ja text", "ko": "... ko text" }, "species": "one of: ${LEGACY_KINDS.join(", ")} (or another animal)", "look": "one-line visual design: colours, one accessory" }],
   "text": {
     "hi": { "title": ["line1", "line2"], "moral": ["line1", "line2"], "s": ["s1", "s2", "s3", "s4"] },
     "es": { "title": ["line1", "line2"], "moral": ["line1", "line2"], "s": ["s1", "s2", "s3", "s4"] },
@@ -92,76 +95,194 @@ Return ONLY valid JSON wrapped in \`\`\`json ... \`\`\`:
   return JSON.parse(match[1]);
 }
 
-async function generatePlateImage(promptText, outJpg, fallbackSrc) {
-  if (geminiKey) {
-    try {
-      const res = await fetch(
-        `https://generativelanguage.googleapis.com/v1beta/models/imagen-3.0-generate-002:predict?key=${geminiKey}`,
-        {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ instances: [{ prompt: promptText }], parameters: { sampleCount: 1, aspectRatio: "9:16" } })
-        }
-      );
-      if (res.ok) {
-        const j = await res.json();
-        const b64 = j.predictions?.[0]?.bytesBase64Encoded;
-        if (b64) {
-          const tmpPng = outJpg.replace(/\.jpg$/, ".png");
-          fs.writeFileSync(tmpPng, Buffer.from(b64, "base64"));
-          execFileSync("python", ["-c", `from PIL import Image; im=Image.open(${JSON.stringify(tmpPng)}).convert('RGB').resize((1080,1920)); im.save(${JSON.stringify(outJpg)}, quality=88)`]);
-          fs.unlinkSync(tmpPng);
-          return;
-        }
-      }
-    } catch (e) {
-      console.warn(`[mindnest:v2] Imagen skip (${e.message}), using stylized fallback plate`);
-    }
-  }
-  fs.copyFileSync(fallbackSrc, outJpg);
+const LEGACY_KINDS = ["cheetah", "lion", "fox", "rabbit", "elephant", "monkey", "crow", "owl", "deer", "bear", "mouse", "turtle"];
+const STYLE = "Children's picture-book illustration in EXACTLY the same hand-painted storybook watercolor and gouache style as the reference images (soft warm brown colored-pencil outlines, rosy cheeks, big glossy expressive eyes, warm palette, cute rounded proportions). Keep every character's design IDENTICAL to its reference sheet. ";
+const CUT_TAIL = " Full bodies visible including feet and tails, nothing cropped. No butterfly or insect unless described. Background: perfectly plain flat solid pure white (#FFFFFF), no ground, no shadow, no scenery, no text, no characters other than those named.";
+
+function loadCast() {
+  return JSON.parse(fs.readFileSync(castPath, "utf8"));
 }
 
-function appendFableToTs(fable) {
-  let src = fs.readFileSync(fablesPath, "utf8");
+function englishStory(n) {
+  const src = fs.readFileSync(fablesPath, "utf8");
+  const blocks = src.split(/\n\s*,?\{\s*\n\s*id:\s*"/).slice(1);
+  const block = blocks[n - 1];
+  const m = block?.match(/en:\s*\{[\s\S]*?s:\s*\[([\s\S]*?)\]\s*\}/);
+  if (!m) throw new Error(`Could not read the English script of fable ${n} from fables.ts`);
+  return [...m[1].matchAll(/"((?:[^"\\]|\\.)*)"/g)].map((x) => JSON.parse(`"${x[1]}"`));
+}
+
+async function gemini(parts, generationConfig) {
+  if (!geminiKey) throw new Error("GEMINI_API_KEY is required to draw MindNest V2 art");
+  const model = generationConfig.responseModalities ? imageModel : geminiModel;
+  const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${geminiKey}`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ contents: [{ role: "user", parts }], generationConfig })
+  });
+  if (!res.ok) throw new Error(`Gemini ${model} ${res.status}: ${await res.text()}`);
+  return (await res.json()).candidates?.[0]?.content?.parts ?? [];
+}
+
+/** Page-by-page art plan for a script: who is on screen in each beat and what they are doing. */
+async function planArt(story, castIds, characters) {
+  const who = castIds.map((id) => `- ${id}: ${characters[id].name}, ${characters[id].species} (${characters[id].look})`).join("\n");
+  const prompt = `You are the art director of "MindNest Tales", a 60-second storybook video. Plan the pictures for this script.
+Characters in this story (use ONLY these ids):
+${who}
+
+Story pages:
+${story.map((s, i) => `${i + 1}. ${s}`).join("\n")}
+Page 5 is the moral (the friends together, warm). Page 6 is goodbye (the main characters waving at the viewer).
+
+Rules:
+- Every page has 1-3 cut-outs. Each cut-out shows 1-3 characters ("cast": ids) doing exactly what the page says (pose, emotion, any held prop).
+- Across all 6 pages every character listed above appears at least once. Never add a character that is not listed.
+- "plates": 4 backgrounds for pages 1-4: setting only, NO characters or animals, matching the page (time of day, place, weather, key props like a pot or a river).
+
+Return ONLY JSON in \`\`\`json ... \`\`\`:
+{ "plates": ["...", "...", "...", "..."], "emblem": "the main characters together, one-line",
+  "pages": [ { "actors": [ { "cast": ["chintu"], "pose": "..." } ] }, ... 6 pages ] }`;
+  const parts = await gemini([{ text: prompt }], { temperature: 0.4, maxOutputTokens: 4096 });
+  const raw = parts.map((p) => p.text || "").join("\n");
+  const m = raw.match(/```json\s*([\s\S]*?)```/) || raw.match(/(\{[\s\S]*\})/);
+  if (!m) throw new Error("No JSON art plan in Gemini response");
+  const plan = JSON.parse(m[1]);
+  validatePlan(plan, castIds);
+  return plan;
+}
+
+function validatePlan(plan, castIds) {
+  if (!Array.isArray(plan.plates) || plan.plates.length !== 4) throw new Error("Art plan needs exactly 4 plates");
+  if (!Array.isArray(plan.pages) || plan.pages.length !== 6) throw new Error("Art plan needs exactly 6 pages");
+  const drawn = new Set();
+  for (const [i, page] of plan.pages.entries()) {
+    if (!Array.isArray(page.actors) || page.actors.length < 1 || page.actors.length > 3) throw new Error(`Art plan page ${i + 1}: needs 1-3 cut-outs`);
+    for (const a of page.actors) {
+      if (!Array.isArray(a.cast) || !a.cast.length || !a.pose) throw new Error(`Art plan page ${i + 1}: every cut-out needs cast + pose`);
+      for (const id of a.cast) {
+        if (!castIds.includes(id)) throw new Error(`Art plan page ${i + 1}: "${id}" is not in this script's cast (${castIds.join(", ")})`);
+        drawn.add(id);
+      }
+    }
+  }
+  const missing = castIds.filter((id) => id !== "butterfly" && !drawn.has(id));
+  if (missing.length) throw new Error(`Art plan never draws: ${missing.join(", ")}`);
+}
+
+const mime = (f) => (f.endsWith(".webp") ? "image/webp" : f.endsWith(".jpg") ? "image/jpeg" : "image/png");
+const refPath = (characters, id) => path.join(styleDir, characters[id].ref);
+
+async function drawImage(prompt, refs, outPng, aspectRatio) {
+  const parts = [{ text: prompt }, ...refs.map((f) => ({ inlineData: { mimeType: mime(f), data: fs.readFileSync(f).toString("base64") } }))];
+  const out = await gemini(parts, { responseModalities: ["IMAGE"], imageConfig: { aspectRatio } });
+  const img = out.find((p) => p.inlineData?.data);
+  if (!img) throw new Error(`Gemini returned no image for: ${prompt.slice(0, 80)}...`);
+  fs.writeFileSync(outPng, Buffer.from(img.inlineData.data, "base64"));
+}
+
+async function drawCutout(desc, ids, characters, outWebp, tmp) {
+  const looks = ids.map((id) => `${characters[id].name} is ${characters[id].look}.`).join(" ");
+  const refs = [...new Set(ids.map((id) => refPath(characters, id)))];
+  const png = path.join(tmp, `${path.basename(outWebp, ".webp")}.png`);
+  await drawImage(`${STYLE}${looks} ${desc}${CUT_TAIL}`, refs, png, "1:1");
+  execFileSync(python, [cutoutPy, png, outWebp], { stdio: "inherit" });
+}
+
+async function drawPlate(desc, outJpg, tmp) {
+  const png = path.join(tmp, `${path.basename(outJpg, ".jpg")}.png`);
+  const prompt = `Vertical children's picture-book BACKGROUND painting in EXACTLY the same hand-painted watercolor and gouache storybook style, palette and soft lighting as the reference backgrounds. Absolutely NO characters, NO animals, NO people, NO text. Calm soft sky or canopy in the top 30%; open ground in the bottom 25% where characters will stand. Setting: ${desc}`;
+  await drawImage(prompt, [path.join(fable1Dir, "bg-p1.jpg"), path.join(fable1Dir, "bg-p4.jpg")], png, "9:16");
+  execFileSync(python, ["-c", `from PIL import Image
+im=Image.open(${JSON.stringify(png)}).convert('RGB'); w=round(im.height*9/16)
+if im.width>w: x=(im.width-w)//2; im=im.crop((x,0,x+w,im.height))
+im.save(${JSON.stringify(outJpg)}, quality=86)`]);
+}
+
+/** Every language's script must name every cast member (same rule as tests/story-visual-v2.test.ts), else the run fails. */
+function checkNames(text, castIds, characters) {
+  const problems = [];
+  for (const lang of ALL_LANGS) {
+    const all = JSON.stringify(text[lang]);
+    for (const id of castIds) {
+      const c = characters[id];
+      const label = c.words ? c.words[lang] : id === "butterfly" ? null : (c.names?.[lang] ?? c.name);
+      if (c.words && !label) problems.push(`${lang}: no word for ${id}`);
+      else if (label && !all.includes(label)) problems.push(`${lang}: script never says "${label}" (${id})`);
+    }
+  }
+  if (problems.length) throw new Error(`Generated scripts don't name the cast:\n  ${problems.join("\n  ")}`);
+}
+
+/** A reference sheet for a character the registry has never drawn, so every later pose (and episode) matches it. */
+async function drawNewCharacter(c, cast, tmp) {
+  const rel = `cast/${c.id}.webp`;
+  fs.mkdirSync(path.join(styleDir, "cast"), { recursive: true });
+  const png = path.join(tmp, `ref-${c.id}.png`);
+  await drawImage(`${STYLE}Character design sheet: ${c.name}, ${c.look}, a ${c.species}. Standing, friendly smile, three-quarter view.${CUT_TAIL}`, [path.join(styleDir, "characters.png")], png, "1:1");
+  execFileSync(python, [cutoutPy, png, path.join(styleDir, rel), "900"], { stdio: "inherit" });
+  cast.characters[c.id] = { name: c.name, ...(c.names ? { names: c.names } : {}), species: c.species, legacyKind: LEGACY_KINDS.includes(c.species) ? c.species : null, ref: rel, look: c.look };
+}
+
+/** Frame layout for a page's cut-outs (feet on one ground line, left to right). */
+function layout(actors, pageIndex) {
+  const n = actors.length;
+  const xs = n === 1 ? [540] : n === 2 ? [300, 785] : [210, 540, 870];
+  const enters = [["hop"], ["slide-left", "slide-right"], ["slide-left", "rise", "slide-right"]][n - 1];
+  return actors.map((a, i) => {
+    const group = a.cast.length;
+    const w = n === 1 ? (group > 1 ? 860 : 600) : n === 2 ? (group > 1 ? 560 : 440) : 320;
+    const idle = pageIndex === 5 ? "wave" : /sad|cry|scared|guilty|sorry|trembl/i.test(a.pose) ? "sad" : "breathe";
+    return { src: a.src, cast: a.cast, w, x: xs[i], y: 1575, enter: enters[i], idle };
+  });
+}
+
+const PAGE_LOOK = [
+  { bg: "bg-p1.jpg", particles: "pollen", particleColor: "#FFE7A0" },
+  { bg: "bg-p2.jpg", particles: "petals", particleColor: "#F4A6C0" },
+  { bg: "bg-p3.jpg", particles: "leaves", particleColor: "#C9973E" },
+  { bg: "bg-p4.jpg", particles: "pollen", particleColor: "#FFF2C0" },
+  { bg: "bg-p5.jpg", particles: "petals", particleColor: "#FFC46B", glow: "rgba(255,196,110,0.55)" },
+  { bg: "bg-outro.jpg", particles: "fireflies", particleColor: "#FFD877", glow: "rgba(255,206,110,0.45)" }
+];
+
+/** fables.ts with the new fable appended (legacy scenes star the same cast). Throws before any art is drawn. */
+function withFable(src, fable, characters) {
+  const kind = (id) => characters[id]?.legacyKind ?? (LEGACY_KINDS.includes(characters[id]?.species) ? characters[id].species : null);
+  const friends = fable.cast.filter((id) => id !== "chintu" && kind(id));
+  const F = (i, x, mood) => friends[i] ? `A(${JSON.stringify(kind(friends[i]))}, ${x}, 1600, { mood: "${mood}" })` : `RANI(${x}, 1560)`;
   const block = `  ,{
     id: ${JSON.stringify(fable.id)},
     skies: [DAY, DAY, DUSK, DAY, DAY], night: [false, false, false, false, false],
     scenes: [
-      () => [...meadow(), RANI(330, 1560), CHINTU(700, 1580)],
-      () => [...meadow(), CHINTU(460, 1580, "proud")],
-      () => [...meadow(), CHINTU(540, 1580, "sad"), RANI(280, 1560)],
-      () => [...meadow(), RANI(320, 1560), CHINTU(680, 1580, "happy")],
-      () => [...meadow(), RANI(260, 1580), CHINTU(820, 1600), P("moralCard", 540, 1020, { depth: 0.8, at: 0.3, enter: "pop" }) as StoryLayer]
+      () => [...meadow(), CHINTU(320, 1580), ${F(0, 760, "happy")}],
+      () => [...meadow(), CHINTU(300, 1580, "proud"), ${F(friends.length > 1 ? 1 : 0, 790, "happy")}],
+      () => [...meadow(), CHINTU(300, 1580, "sad"), ${F(0, 790, "sad")}],
+      () => [...meadow(), CHINTU(300, 1580, "happy"), ${F(0, 790, "happy")}],
+      () => [...meadow(), CHINTU(280, 1600), ${F(0, 800, "happy")}, P("moralCard", 540, 1020, { depth: 0.8, at: 0.3, enter: "pop" }) as StoryLayer]
     ],
     text: ${JSON.stringify(fable.text, null, 6).replace(/\n/g, "\n    ")}
   }`;
-  const anchor = "\n];\n\nexport const mindNestCount";
-  if (!src.includes(anchor)) throw new Error("Could not locate FABLES closing anchor in fables.ts");
-  src = src.replace(anchor, `\n${block}${anchor}`);
-  fs.writeFileSync(fablesPath, src);
+  const start = src.indexOf("const FABLES: Fable[] = [");
+  const end = start < 0 ? -1 : src.indexOf("\n];\n", start);
+  if (end < 0) throw new Error("Could not locate the end of the FABLES list in fables.ts");
+  return `${src.slice(0, end)}\n${block}${src.slice(end)}`;
 }
 
-function registerArtInTs(n, id) {
+function registerArtInTs(n, id, pages) {
   let src = fs.readFileSync(artPath, "utf8");
   const constName = `FABLE_${n}_STORYBOOK`;
+  const page = (look, actors) => `    { bg: ${JSON.stringify(look.bg)}, particles: ${JSON.stringify(look.particles)}, particleColor: ${JSON.stringify(look.particleColor)}${look.glow ? `, glow: ${JSON.stringify(look.glow)}` : ""},
+      actors: [
+        ${actors.map((a) => `{ src: ${JSON.stringify(a.src)}, cast: ${JSON.stringify(a.cast)}, w: ${a.w}, x: ${a.x}, y: ${a.y}, enter: ${JSON.stringify(a.enter)}, idle: ${JSON.stringify(a.idle)} }`).join(",\n        ")}
+      ] }`;
   const entry = `
-/** Fable ${n} "${id}" — Storybook Classic V2 (auto-generated). */
+/** Fable ${n} "${id}" — Storybook Classic V2 (auto-generated from the script's cast). */
 const ${constName}: EpisodeArt = {
   dir: "mindnest-v2/storybook-classic/fable-${n}",
   title: { bg: "bg-p1.jpg", emblem: "emblem.webp" },
   pages: [
-    { bg: "bg-p1.jpg", particles: "pollen", particleColor: "#FFE7A0",
-      actors: [{ src: "p1-pair.webp", w: 860, x: 540, y: 1545, enter: "hop", idle: "breathe" }] },
-    { bg: "bg-p2.jpg", particles: "petals", particleColor: "#F4A6C0",
-      actors: [{ src: "p2-leap.webp", w: 560, x: 500, y: 1560, enter: "slide-left", idle: "breathe" }] },
-    { bg: "bg-p3.jpg", particles: "leaves", particleColor: "#C9973E",
-      actors: [{ src: "p3-muddy.webp", w: 560, x: 540, y: 1585, enter: "drop", idle: "sad" }] },
-    { bg: "bg-p4.jpg", particles: "pollen", particleColor: "#FFF2C0",
-      actors: [{ src: "p4-calm.webp", w: 900, x: 540, y: 1550, enter: "rise", idle: "breathe" }] },
-    { bg: "bg-p5.jpg", particles: "petals", particleColor: "#FFC46B", glow: "rgba(255,196,110,0.55)",
-      actors: [{ src: "p5-hug.webp", w: 820, x: 540, y: 1560, enter: "hop", idle: "breathe" }] },
-    { bg: "bg-outro.jpg", particles: "fireflies", particleColor: "#FFD877", glow: "rgba(255,206,110,0.45)",
-      actors: [{ src: "outro-wave.webp", w: 820, x: 540, y: 1565, enter: "rise", idle: "wave" }] }
+${pages.map((actors, i) => page(PAGE_LOOK[i], actors)).join(",\n")}
   ]
 };
 `;
@@ -173,6 +294,36 @@ const ${constName}: EpisodeArt = {
   fs.writeFileSync(artPath, src);
 }
 
+/** Draws every picture for fable n into a staging folder; only a complete set is moved into public/. */
+async function drawEpisode(n, castIds, plan, cast) {
+  const tmp = fs.mkdtempSync(path.join(root, ".mindnest-art-"));
+  const stage = path.join(tmp, "out");
+  fs.mkdirSync(stage);
+  try {
+    for (let p = 0; p < 4; p++) await drawPlate(plan.plates[p], path.join(stage, `bg-p${p + 1}.jpg`), tmp);
+    // moral + goodbye plates are scenery only (no characters), shared by every episode
+    for (const b of ["bg-p5.jpg", "bg-outro.jpg"]) fs.copyFileSync(path.join(fable1Dir, b), path.join(stage, b));
+    const main = castIds.filter((id) => id !== "butterfly");
+    await drawCutout(`A round decorative storybook EMBLEM in the same style as the first reference image (a cosy twig nest wreath with leaves and flowers); inside the nest ONLY: ${plan.emblem || main.map((id) => cast.characters[id].name).join(" and ")}, cute and smiling.`, main, cast.characters, path.join(stage, "emblem.webp"), tmp);
+    const pages = [];
+    for (const [i, page] of plan.pages.entries()) {
+      const actors = [];
+      for (const [k, a] of page.actors.entries()) {
+        const src = `p${i + 1}-${k + 1}-${a.cast.join("-")}.webp`.replace(/^p6-/, "outro-");
+        await drawCutout(a.pose, a.cast, cast.characters, path.join(stage, src), tmp);
+        actors.push({ ...a, src });
+      }
+      pages.push(layout(actors, i));
+    }
+    const outDir = path.join(styleDir, `fable-${n}`);
+    fs.rmSync(outDir, { recursive: true, force: true });
+    fs.renameSync(stage, outDir);
+    return pages;
+  } finally {
+    fs.rmSync(tmp, { recursive: true, force: true });
+  }
+}
+
 const artNums = new Set(existingArtNumbers());
 const fableIds = existingFableIds();
 let nextN = 1;
@@ -180,38 +331,46 @@ while (artNums.has(nextN)) nextN++;
 
 for (let k = 0; k < count; k++) {
   const n = nextN + k;
-  const outDir = path.join(styleDir, `fable-${n}`);
+  const cast = loadCast();
   let fableId = fableIds[n - 1];
-  let platePrompts = [
-    "Storybook Classic warm hand-painted watercolor forest glade, NO characters, calm soft sky in top 30%, vertical 9:16",
-    "Storybook Classic warm hand-painted sunlit meadow path, NO characters, calm soft sky in top 30%, vertical 9:16",
-    "Storybook Classic warm hand-painted forest stream at dusk, NO characters, calm soft sky in top 30%, vertical 9:16",
-    "Storybook Classic warm hand-painted golden hilltop, NO characters, calm soft sky in top 30%, vertical 9:16"
-  ];
+  let story;
+  let newFable = null;
 
   if (n > fableIds.length) {
     const generated = await generateViralFable(n, fableIds);
     fableId = generated.id.toLowerCase().replace(/[^a-z0-9-]+/g, "-");
-    for (const lang of ALL_LANGS) {
-      if (!generated.text[lang]) generated.text[lang] = generated.text.hi;
-    }
-    if (!dry) appendFableToTs({ id: fableId, text: generated.text });
-    fableIds.push(fableId);
-    if (Array.isArray(generated.platePrompts) && generated.platePrompts.length === 4) {
-      platePrompts = generated.platePrompts;
-    }
+    if (cast.fables[fableId]) throw new Error(`Fable id "${fableId}" already exists`);
+    const missingLangs = ALL_LANGS.filter((lang) => !generated.text?.[lang]?.s?.length);
+    if (missingLangs.length) throw new Error(`Generated fable is missing languages: ${missingLangs.join(", ")}`);
+    const castIds = [...new Set(["chintu", ...(generated.cast || [])])];
+    const fresh = (generated.newCharacters || []).filter((c) => castIds.includes(c.id) && !cast.characters[c.id]);
+    const unknown = castIds.filter((id) => !cast.characters[id] && !fresh.some((c) => c.id === id));
+    if (unknown.length) throw new Error(`Script cast has undefined characters: ${unknown.join(", ")}`);
+    if (castIds.length < 2) throw new Error("Script must star Chintu plus at least one other animal");
+    checkNames(generated.text, castIds, { ...cast.characters, ...Object.fromEntries(fresh.map((c) => [c.id, c])) });
+    newFable = { id: fableId, text: generated.text, cast: castIds, fresh };
+    story = generated.text.en?.s;
+    if (!Array.isArray(story) || story.length !== 4) throw new Error("Generated fable needs 4 English story pages");
+  } else {
+    story = englishStory(n);
   }
 
-  console.log(`[mindnest:v2] Preparing Fable #${n} (${fableId}) -> ${path.relative(root, outDir)}`);
+  const castIds = newFable ? newFable.cast : cast.fables[fableId];
+  const nextFables = newFable ? withFable(fs.readFileSync(fablesPath, "utf8"), newFable, { ...cast.characters, ...Object.fromEntries(newFable.fresh.map((c) => [c.id, c])) }) : null;
+  if (!castIds) throw new Error(`Fable ${n} "${fableId}" has no cast in content/mindnest/cast.json — add the characters its script stars`);
+  console.log(`[mindnest:v2] Fable #${n} (${fableId}) cast: ${castIds.join(", ")}`);
   if (dry) continue;
 
-  fs.mkdirSync(outDir, { recursive: true });
-  for (let p = 1; p <= 4; p++) {
-    await generatePlateImage(platePrompts[p - 1], path.join(outDir, `bg-p${p}.jpg`), path.join(fable1Dir, `bg-p${p}.jpg`));
+  const tmpRefs = fs.mkdtempSync(path.join(root, ".mindnest-ref-"));
+  try { for (const c of newFable?.fresh ?? []) await drawNewCharacter(c, cast, tmpRefs); } finally { fs.rmSync(tmpRefs, { recursive: true, force: true }); }
+  const plan = await planArt(story, castIds, cast.characters);
+  const pages = await drawEpisode(n, castIds, plan, cast);
+
+  if (nextFables) {
+    fs.writeFileSync(fablesPath, nextFables);
+    fableIds.push(fableId);
   }
-  for (const asset of ["bg-p5.jpg", "bg-outro.jpg", "emblem.webp", "p1-pair.webp", "p2-leap.webp", "p3-muddy.webp", "p4-calm.webp", "p5-hug.webp", "outro-wave.webp"]) {
-    const srcFile = path.join(fable1Dir, asset);
-    if (fs.existsSync(srcFile)) fs.copyFileSync(srcFile, path.join(outDir, asset));
-  }
-  registerArtInTs(n, fableId);
+  cast.fables[fableId] = castIds;
+  fs.writeFileSync(castPath, `${JSON.stringify(cast, null, 2)}\n`);
+  registerArtInTs(n, fableId, pages);
 }
