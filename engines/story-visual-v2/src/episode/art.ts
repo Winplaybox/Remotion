@@ -188,10 +188,10 @@ const FABLE_4_STORYBOOK: EpisodeArt = {
   dir: "mindnest-v2/storybook-classic/fable-4",
   title: { bg: "bg-p1.jpg", emblem: "emblem.webp" },
   pages: [
-    // 1. Nini the little owl is afraid of the dark and hides.
+    // 1. Nini the little owl is afraid of the dark and hides in her tree.
     { bg: "bg-p1.jpg", particles: "fireflies", particleColor: "#CFE3FF", glow: "rgba(150,180,255,0.3)",
       actors: [
-        { src: "p1-nini-scared.webp", cast: ["nini"], w: 330, x: 780, y: 1590, enter: "rise", idle: "sad" }
+        { src: "p1-nini-hollow.webp", cast: ["nini"], w: 520, x: 790, y: 1615, enter: "rise", idle: "sad" }
       ] },
     // 2. Boom! A storm comes and brave Chintu trembles.
     { bg: "bg-p2.jpg", particles: "leaves", particleColor: "#8FA6C9", glow: "rgba(170,150,255,0.3)",
