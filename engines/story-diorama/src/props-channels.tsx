@@ -343,6 +343,7 @@ const Animal: React.FC<PropCtx> = ({ lf, data }) => {
           {kind === "monkey" ? <ellipse cy={hy + 16} rx={66} ry={60} fill="#E7C29A" /> : null}
           {kind === "owl" ? <><circle cx={-34} cy={hy - 6} r={34} fill="#F6E3C6" /><circle cx={34} cy={hy - 6} r={34} fill="#F6E3C6" /></> : null}
           {kind === "cheetah" ? <path d={`M -30 ${hy + 4} l -10 40 M 30 ${hy + 4} l 10 40`} stroke={dark} strokeWidth={5} /> : null}
+          {kind === "cheetah" ? ([[-70, -22], [-52, -50], [-20, -66], [20, -66], [52, -50], [70, -22], [-74, 14], [74, 14]] as [number, number][]).map(([x, y], i) => <circle key={i} cx={x} cy={hy + y} r={i % 2 ? 6 : 8} fill={dark} opacity={0.85} />) : null}
           {kind === "elephant"
             ? <path d={`M -14 ${hy + 20} Q -20 ${hy + 120} ${10 + Math.sin(lf / 12) * 20} ${hy + 150}`} fill="none" stroke={c} strokeWidth={34} strokeLinecap="round" />
             : bird
@@ -357,8 +358,8 @@ const Animal: React.FC<PropCtx> = ({ lf, data }) => {
               <circle cx={-32} cy={eyeY - 10} r={10} fill={dark} /><circle cx={36} cy={eyeY - 10} r={10} fill={dark} />
               <circle cx={-28} cy={eyeY - 15} r={3.5} fill="#FFFFFF" /><circle cx={40} cy={eyeY - 15} r={3.5} fill="#FFFFFF" />
             </g>}
-          {mood === "sad" ? <path d={`M -54 ${eyeY - 36} l 30 10 M 54 ${eyeY - 36} l -30 10`} stroke={dark} strokeWidth={5} /> : null}
-          {mood === "proud" ? <path d={`M -54 ${eyeY - 32} l 30 -6 M 54 ${eyeY - 32} l -30 -6`} stroke={dark} strokeWidth={5} /> : null}
+          {mood === "sad" ? <path d={`M -54 ${eyeY - 26} l 30 -12 M 54 ${eyeY - 26} l -30 -12`} stroke={dark} strokeWidth={5} strokeLinecap="round" /> : null}
+          {mood === "proud" ? <path d={`M -54 ${eyeY - 40} l 30 -2 M 54 ${eyeY - 40} l -30 -2`} stroke={dark} strokeWidth={5} strokeLinecap="round" /> : null}
           {!bird && kind !== "elephant" ? <path d={mouth} fill="none" stroke={dark} strokeWidth={5} strokeLinecap="round" /> : null}
           {mood === "happy" || mood === "proud" ? <g fill="#F28C9A" opacity={0.45}><circle cx={-62} cy={hy + 26} r={14} /><circle cx={62} cy={hy + 26} r={14} /></g> : null}
           {mood === "scared" ? <ellipse cx={74} cy={hy - 30} rx={8} ry={14} fill="#9ED8F5" /> : null}

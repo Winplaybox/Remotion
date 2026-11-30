@@ -1,6 +1,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, Easing, interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { getAudioDurationInSeconds } from "@remotion/media-utils";
+import { mindNestPageLayers } from "../../../../content/mindnest/fables";
 import { useStoryFonts } from "../fonts";
 import { STORY_STYLES } from "../presets";
 import { SceneLayer } from "../SceneLayer";
@@ -50,7 +51,7 @@ export const MindNestEpisodeV2: React.FC<MindNestEpisodeProps> = (p) => {
         return (
           <Sequence key={slot.index} from={slot.from} durationInFrames={slot.frames} layout="none">
             <Dissolve first={slot.index === 0}>
-              {art && scene.kind === "title" ? <TitleArt art={art} style={s} /> : art && pageArt ? <EpisodePage art={art} page={pageArt} style={s} body={body} /> : <SceneLayer style={s} />}
+              {art && scene.kind === "title" ? <TitleArt art={art} style={s} /> : art && pageArt ? <EpisodePage art={art} page={pageArt} style={s} body={body} {...(art.rig ? { rigLayers: mindNestPageLayers(p.fable, slot.index - 1) } : {})} /> : <SceneLayer style={s} />}
             </Dissolve>
           </Sequence>
         );

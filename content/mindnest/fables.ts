@@ -1,4 +1,4 @@
-import { P, StoryDioramaSchema, type StoryDiorama, type StoryDioramaInput, type StoryLayer } from "../../engines/story-diorama/src/model";
+import { LayerSchema, P, StoryDioramaSchema, type StoryDiorama, type StoryDioramaInput, type StoryLayer } from "../../engines/story-diorama/src/model";
 
 /**
  * MINDNEST TALES — original animal fables with Chintu (cheetah cub) and his mother Rani, ONE master story rendered in
@@ -545,6 +545,46 @@ const FABLES: Fable[] = [
 const PAL = { paper: "#FFF8EA", ink: "#2A2018", accent: "#E8553A", accent2: "#F6B93B", accent3: "#4BB37A" };
 
 export const mindNestCount = () => FABLES.length;
+
+export const MINDNEST_PALETTE = PAL;
+
+/** Sky of a page in the master fable (drives the V2 plate choice + grade). */
+export type PageMood = "day" | "dusk" | "night" | "storm";
+export function mindNestPageMood(n: number, page: number): PageMood {
+  const f = fable(n);
+  const sky = f.skies[Math.min(page, f.skies.length - 1)]!;
+  return sky === NIGHT ? "night" : sky === STORM ? "storm" : sky === DUSK ? "dusk" : "day";
+}
+
+/** Backdrop props that the painted V2 plate already supplies (everything else is a character or a story prop). */
+const BACKDROP_PROPS = new Set<string>(["sun", "moon", "clouds", "hills", "tree", "moralCard"]);
+
+/**
+ * Characters + story props of V2 page `page` (0-3 story, 4 moral, 5 goodbye) of fable n, taken from the SAME scene
+ * definitions the legacy renderer uses, so the animals on screen are always the ones the script is about.
+ */
+export function mindNestPageLayers(n: number, page: number): StoryLayer[] {
+  const f = fable(n);
+  const scene = f.scenes[Math.min(page, f.scenes.length - 1)];
+  if (!scene) throw new Error(`MindNest fable #${n} has no scene for page ${page}`);
+  // parse: applies the schema defaults (at, scale, depth, flip) the legacy path gets from StoryDioramaSchema.parse
+  return scene().filter((l) => !(l.kind === "prop" && BACKDROP_PROPS.has(l.prop))).map((l) => LayerSchema.parse(l));
+}
+
+/** Animal species that appear in fable n (Chintu's cheetah included), in order of first appearance. */
+export function mindNestSpecies(n: number): string[] {
+  const seen: string[] = [];
+  for (const sc of fable(n).scenes) {
+    for (const l of sc()) {
+      const k = l.kind === "prop" && l.prop === "animal" ? String((l.data as Record<string, unknown>).kind ?? "") : "";
+      if (k && !seen.includes(k)) seen.push(k);
+    }
+  }
+  return seen;
+}
+
+/** Stable id of fable n (e.g. "kindness"). */
+export const mindNestFableId = (n: number) => fable(n).id;
 
 function fable(n: number): Fable {
   const f = FABLES[Math.floor(n) - 1];

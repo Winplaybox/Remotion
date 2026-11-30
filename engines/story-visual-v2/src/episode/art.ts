@@ -1,5 +1,6 @@
 import type { ParticleKind } from "../types";
 import type { StoryStyleId } from "../presets";
+import { mindNestCount, mindNestPageMood, type PageMood } from "../../../../content/mindnest/fables";
 
 /**
  * Per-episode ART manifests: one background plate + pose cut-outs per page, positioned in 1080x1920 frame pixels.
@@ -51,10 +52,20 @@ export interface PageArt {
   butterfly?: Butterfly;
   /** Warm light pool behind the characters (CSS colour) — dusk / night pages. */
   glow?: string;
+  /** CSS filter on the plate only (dusk / storm grade). */
+  plateFilter?: string;
+  /** CSS filter on the rig-drawn cast (so it sits in the same light as the plate). */
+  castFilter?: string;
 }
 
 export interface EpisodeArt {
+  /** Folder of the plates / emblem / painted cut-outs. Rig episodes REFERENCE the shared plates here (never copy them). */
   dir: string;
+  /**
+   * true = the cast on every page is drawn by the story-diorama rig from the fable's own scene definitions
+   * (content/mindnest/fables.ts), so the animals always match the script. false/absent = hand-painted cut-outs in `dir`.
+   */
+  rig?: boolean;
   /** Hook card: emblem over a softened first plate. */
   title: { bg: string; emblem: string };
   /** One entry per non-title page, in order: story x4, moral, goodbye. */
@@ -100,98 +111,64 @@ const PATIENCE_STORYBOOK: EpisodeArt = {
 };
 
 
-/** Fable 2 "kindness" — Storybook Classic V2 (auto-generated). */
-const FABLE_2_STORYBOOK: EpisodeArt = {
-  dir: "mindnest-v2/storybook-classic/fable-2",
-  title: { bg: "bg-p1.jpg", emblem: "emblem.webp" },
-  pages: [
-    { bg: "bg-p1.jpg", particles: "pollen", particleColor: "#FFE7A0",
-      actors: [{ src: "p1-pair.webp", w: 860, x: 540, y: 1545, enter: "hop", idle: "breathe" }] },
-    { bg: "bg-p2.jpg", particles: "petals", particleColor: "#F4A6C0",
-      actors: [{ src: "p2-leap.webp", w: 560, x: 500, y: 1560, enter: "slide-left", idle: "breathe" }] },
-    { bg: "bg-p3.jpg", particles: "leaves", particleColor: "#C9973E",
-      actors: [{ src: "p3-muddy.webp", w: 560, x: 540, y: 1585, enter: "drop", idle: "sad" }] },
-    { bg: "bg-p4.jpg", particles: "pollen", particleColor: "#FFF2C0",
-      actors: [{ src: "p4-calm.webp", w: 900, x: 540, y: 1550, enter: "rise", idle: "breathe" }] },
-    { bg: "bg-p5.jpg", particles: "petals", particleColor: "#FFC46B", glow: "rgba(255,196,110,0.55)",
-      actors: [{ src: "p5-hug.webp", w: 820, x: 540, y: 1560, enter: "hop", idle: "breathe" }] },
-    { bg: "bg-outro.jpg", particles: "fireflies", particleColor: "#FFD877", glow: "rgba(255,206,110,0.45)",
-      actors: [{ src: "outro-wave.webp", w: 820, x: 540, y: 1565, enter: "rise", idle: "wave" }] }
-  ]
+const PAINTED: Partial<Record<StoryStyleId, Record<number, EpisodeArt>>> = {
+  "storybook-classic": { 1: PATIENCE_STORYBOOK }
 };
 
-
-/** Fable 3 "sharing" — Storybook Classic V2 (auto-generated). */
-const FABLE_3_STORYBOOK: EpisodeArt = {
-  dir: "mindnest-v2/storybook-classic/fable-3",
-  title: { bg: "bg-p1.jpg", emblem: "emblem.webp" },
-  pages: [
-    { bg: "bg-p1.jpg", particles: "pollen", particleColor: "#FFE7A0",
-      actors: [{ src: "p1-pair.webp", w: 860, x: 540, y: 1545, enter: "hop", idle: "breathe" }] },
-    { bg: "bg-p2.jpg", particles: "petals", particleColor: "#F4A6C0",
-      actors: [{ src: "p2-leap.webp", w: 560, x: 500, y: 1560, enter: "slide-left", idle: "breathe" }] },
-    { bg: "bg-p3.jpg", particles: "leaves", particleColor: "#C9973E",
-      actors: [{ src: "p3-muddy.webp", w: 560, x: 540, y: 1585, enter: "drop", idle: "sad" }] },
-    { bg: "bg-p4.jpg", particles: "pollen", particleColor: "#FFF2C0",
-      actors: [{ src: "p4-calm.webp", w: 900, x: 540, y: 1550, enter: "rise", idle: "breathe" }] },
-    { bg: "bg-p5.jpg", particles: "petals", particleColor: "#FFC46B", glow: "rgba(255,196,110,0.55)",
-      actors: [{ src: "p5-hug.webp", w: 820, x: 540, y: 1560, enter: "hop", idle: "breathe" }] },
-    { bg: "bg-outro.jpg", particles: "fireflies", particleColor: "#FFD877", glow: "rgba(255,206,110,0.45)",
-      actors: [{ src: "outro-wave.webp", w: 820, x: 540, y: 1565, enter: "rise", idle: "wave" }] }
-  ]
+/** Shared painted plates (fable 1's folder). Fable 1's own pages use p3 (the mud puddle), which is patience-specific. */
+const SHARED_DIR = "mindnest-v2/storybook-classic/fable-1";
+const PLATES: Record<PageMood, string[]> = {
+  day: ["bg-p1.jpg", "bg-p2.jpg", "bg-p4.jpg", "bg-p1.jpg", "bg-p5.jpg", "bg-p5.jpg"],
+  dusk: ["bg-p5.jpg", "bg-p5.jpg", "bg-p5.jpg", "bg-p5.jpg", "bg-p5.jpg", "bg-outro.jpg"],
+  night: ["bg-outro.jpg", "bg-outro.jpg", "bg-outro.jpg", "bg-outro.jpg", "bg-outro.jpg", "bg-outro.jpg"],
+  storm: ["bg-p4.jpg", "bg-p4.jpg", "bg-p4.jpg", "bg-p4.jpg", "bg-p4.jpg", "bg-p4.jpg"]
+};
+const PLATE_FILTER: Record<PageMood, string | undefined> = {
+  day: undefined,
+  dusk: undefined,
+  night: undefined,
+  storm: "brightness(0.62) saturate(0.7) contrast(1.05)"
+};
+const CAST_FILTER: Record<PageMood, string | undefined> = {
+  day: undefined,
+  dusk: "sepia(0.12) saturate(1.05) brightness(0.98)",
+  night: "brightness(0.8) saturate(0.9)",
+  storm: "brightness(0.72) saturate(0.85)"
+};
+const PARTICLES: Record<PageMood, { kind: ParticleKind; color: string }> = {
+  day: { kind: "pollen", color: "#FFE7A0" },
+  dusk: { kind: "petals", color: "#FFC46B" },
+  night: { kind: "fireflies", color: "#FFD877" },
+  storm: { kind: "leaves", color: "#C9973E" }
 };
 
+/** Fable n >= 2: every page = shared painted plate + the cast the fable itself defines (species follow the script). */
+function rigEpisode(n: number): EpisodeArt {
+  const pages: PageArt[] = Array.from({ length: 6 }, (_, i) => {
+    const mood = mindNestPageMood(n, Math.min(i, 4));
+    const pk = PARTICLES[mood];
+    return {
+      bg: PLATES[mood][i]!, particles: pk.kind, particleColor: pk.color, actors: [],
+      ...(PLATE_FILTER[mood] ? { plateFilter: PLATE_FILTER[mood]! } : {}),
+      ...(CAST_FILTER[mood] ? { castFilter: CAST_FILTER[mood]! } : {}),
+      ...(i >= 4 ? { glow: "rgba(255,196,110,0.45)" } : {})
+    };
+  });
+  return { dir: SHARED_DIR, rig: true, title: { bg: PLATES.day[0]!, emblem: "emblem.webp" }, pages };
+}
 
-/** Fable 4 "bravery" — Storybook Classic V2 (auto-generated). */
-const FABLE_4_STORYBOOK: EpisodeArt = {
-  dir: "mindnest-v2/storybook-classic/fable-4",
-  title: { bg: "bg-p1.jpg", emblem: "emblem.webp" },
-  pages: [
-    { bg: "bg-p1.jpg", particles: "pollen", particleColor: "#FFE7A0",
-      actors: [{ src: "p1-pair.webp", w: 860, x: 540, y: 1545, enter: "hop", idle: "breathe" }] },
-    { bg: "bg-p2.jpg", particles: "petals", particleColor: "#F4A6C0",
-      actors: [{ src: "p2-leap.webp", w: 560, x: 500, y: 1560, enter: "slide-left", idle: "breathe" }] },
-    { bg: "bg-p3.jpg", particles: "leaves", particleColor: "#C9973E",
-      actors: [{ src: "p3-muddy.webp", w: 560, x: 540, y: 1585, enter: "drop", idle: "sad" }] },
-    { bg: "bg-p4.jpg", particles: "pollen", particleColor: "#FFF2C0",
-      actors: [{ src: "p4-calm.webp", w: 900, x: 540, y: 1550, enter: "rise", idle: "breathe" }] },
-    { bg: "bg-p5.jpg", particles: "petals", particleColor: "#FFC46B", glow: "rgba(255,196,110,0.55)",
-      actors: [{ src: "p5-hug.webp", w: 820, x: 540, y: 1560, enter: "hop", idle: "breathe" }] },
-    { bg: "bg-outro.jpg", particles: "fireflies", particleColor: "#FFD877", glow: "rgba(255,206,110,0.45)",
-      actors: [{ src: "outro-wave.webp", w: 820, x: 540, y: 1565, enter: "rise", idle: "wave" }] }
-  ]
-};
-
-
-/** Fable 5 "truth" — Storybook Classic V2 (auto-generated). */
-const FABLE_5_STORYBOOK: EpisodeArt = {
-  dir: "mindnest-v2/storybook-classic/fable-5",
-  title: { bg: "bg-p1.jpg", emblem: "emblem.webp" },
-  pages: [
-    { bg: "bg-p1.jpg", particles: "pollen", particleColor: "#FFE7A0",
-      actors: [{ src: "p1-pair.webp", w: 860, x: 540, y: 1545, enter: "hop", idle: "breathe" }] },
-    { bg: "bg-p2.jpg", particles: "petals", particleColor: "#F4A6C0",
-      actors: [{ src: "p2-leap.webp", w: 560, x: 500, y: 1560, enter: "slide-left", idle: "breathe" }] },
-    { bg: "bg-p3.jpg", particles: "leaves", particleColor: "#C9973E",
-      actors: [{ src: "p3-muddy.webp", w: 560, x: 540, y: 1585, enter: "drop", idle: "sad" }] },
-    { bg: "bg-p4.jpg", particles: "pollen", particleColor: "#FFF2C0",
-      actors: [{ src: "p4-calm.webp", w: 900, x: 540, y: 1550, enter: "rise", idle: "breathe" }] },
-    { bg: "bg-p5.jpg", particles: "petals", particleColor: "#FFC46B", glow: "rgba(255,196,110,0.55)",
-      actors: [{ src: "p5-hug.webp", w: 820, x: 540, y: 1560, enter: "hop", idle: "breathe" }] },
-    { bg: "bg-outro.jpg", particles: "fireflies", particleColor: "#FFD877", glow: "rgba(255,206,110,0.45)",
-      actors: [{ src: "outro-wave.webp", w: 820, x: 540, y: 1565, enter: "rise", idle: "wave" }] }
-  ]
-};
-
-const ART: Partial<Record<StoryStyleId, Record<number, EpisodeArt>>> = {
-  "storybook-classic": { 1: PATIENCE_STORYBOOK, 2: FABLE_2_STORYBOOK, 3: FABLE_3_STORYBOOK, 4: FABLE_4_STORYBOOK, 5: FABLE_5_STORYBOOK }
-};
+const RIG_STYLES: StoryStyleId[] = ["storybook-classic"];
 
 export function episodeArtFor(style: StoryStyleId, fable: number): EpisodeArt | null {
-  return ART[style]?.[fable] ?? null;
+  const painted = PAINTED[style]?.[fable];
+  if (painted) return painted;
+  if (RIG_STYLES.includes(style) && Number.isInteger(fable) && fable >= 2 && fable <= mindNestCount()) return rigEpisode(fable);
+  return null;
 }
 
 /** Fables that can render as a full V2 episode in this style (everything else fails closed). */
 export function fablesWithArt(style: StoryStyleId): number[] {
-  return Object.keys(ART[style] ?? {}).map(Number).sort((a, b) => a - b);
+  const out: number[] = [];
+  for (let n = 1; n <= mindNestCount(); n++) if (episodeArtFor(style, n)) out.push(n);
+  return out;
 }

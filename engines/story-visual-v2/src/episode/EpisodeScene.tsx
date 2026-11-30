@@ -2,7 +2,9 @@ import React from "react";
 import { AbsoluteFill, Easing, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Particles } from "../SceneLayer";
 import { FRAME, type StoryStyleConfig } from "../types";
+import type { StoryLayer } from "../../../story-diorama/src/model";
 import type { Actor, Butterfly, EpisodeArt, PageArt, PathKey } from "./art";
+import { RigActors } from "./RigActors";
 
 /**
  * ART for one page of an episode (language-free). Local frame 0 = page start; `body` = frames until the next page's
@@ -115,15 +117,16 @@ const ButterflyView: React.FC<{ b: Butterfly; dir: string; local: number; body: 
   );
 };
 
-export const EpisodePage: React.FC<{ art: EpisodeArt; page: PageArt; style: StoryStyleConfig; body: number }> = ({ art, page, style, body }) => {
+export const EpisodePage: React.FC<{ art: EpisodeArt; page: PageArt; style: StoryStyleConfig; body: number; rigLayers?: StoryLayer[] }> = ({ art, page, style, body, rigLayers }) => {
   const local = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = local / fps;
   return (
     <AbsoluteFill style={{ overflow: "hidden", backgroundColor: style.background.palette.mid }}>
-      <Plate src={staticFile(`${art.dir}/${page.bg}`)} t={t} parallax={style.motion.parallax} />
+      <Plate src={staticFile(`${art.dir}/${page.bg}`)} t={t} parallax={style.motion.parallax} {...(page.plateFilter ? { filter: page.plateFilter } : {})} />
       {page.glow ? <div style={{ position: "absolute", left: FRAME.width / 2 - 600, top: 640, width: 1200, height: 1000, borderRadius: "50%", background: `radial-gradient(closest-side, ${page.glow}, rgba(0,0,0,0))`, opacity: 0.8 + Math.sin(t * 1.3) * 0.12 }} /> : null}
       <Particles kind={page.particles} color={page.particleColor} t={t} />
+      {rigLayers ? <RigActors layers={rigLayers} frame={local} fps={fps} {...(page.castFilter ? { filter: page.castFilter } : {})} /> : null}
       {page.actors.map((a, i) => <ActorView key={i} a={a} dir={art.dir} local={local} body={body} fps={fps} style={style} />)}
       {page.butterfly ? <ButterflyView b={page.butterfly} dir={art.dir} local={local} body={body} fps={fps} /> : null}
       <Vignette />
