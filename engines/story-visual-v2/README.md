@@ -35,6 +35,10 @@ fable 1 / storybook-classic has art, so fables 2-7 need art (or `MINDNEST_ENGINE
    `public/mindnest-v2/storybook-classic/characters.png` as the identity reference; key green -> alpha.
 2. Put them in `public/mindnest-v2/<style>/fable-<n>/` (JPEG plates, WebP cut-outs).
 3. Add an `EpisodeArt` entry in `episode/art.ts` (positions in 1080x1920 px, times as page fractions).
+   Every actor lists the characters it draws (`cast`), which must be exactly the script's cast in
+   `content/mindnest/cast.json` (tests fail if an episode reuses another episode's animals). Supporting
+   characters keep their identity sheet in `public/mindnest-v2/storybook-classic/cast/<id>.webp`.
+   `scripts/mindnest/generate-v2-episode.mjs` does all of this automatically from the script.
 4. `npm test -- story-visual-v2`.
 
 Licences and sources: `public/mindnest-v2/CREDITS.md`.

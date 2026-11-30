@@ -1,4 +1,5 @@
 import { P, StoryDioramaSchema, type StoryDiorama, type StoryDioramaInput, type StoryLayer } from "../../engines/story-diorama/src/model";
+import CAST from "./cast.json";
 
 /**
  * MINDNEST TALES — original animal fables with Chintu (cheetah cub) and his mother Rani, ONE master story rendered in
@@ -559,6 +560,16 @@ const strip = (s: string) => s.trim();
 type Scene = Omit<StoryDioramaInput["scenes"][number], "fig">;
 
 /** Plain text of fable n in `lang` (StoryVisualEngine V2 episodes): title, the four story pages, moral, closing line. */
+/** Characters each fable's script stars (content/mindnest/cast.json). V2 art must draw exactly these. */
+export function mindNestCast(n: number): string[] {
+  const id = fable(n).id;
+  const cast = (CAST.fables as Record<string, string[]>)[id];
+  if (!cast) throw new Error(`MindNest: fable "${id}" has no cast in content/mindnest/cast.json`);
+  return cast;
+}
+
+export const MINDNEST_CHARACTERS: Record<string, { name: string; species: string; legacyKind: string | null; ref: string; look: string }> = CAST.characters;
+
 export function mindNestText(lang: MindNestLang, n: number) {
   const f = fable(n);
   const t = f.text[lang];

@@ -17,6 +17,8 @@ export interface PathKey { t: number; x: number; y: number; s?: number }
 export interface Actor {
   /** File in the fable folder. */
   src: string;
+  /** Who is drawn in this cut-out (ids from content/mindnest/cast.json). Must match the fable's script cast. */
+  cast: string[];
   /** Width on screen (px); height follows the image. */
   w: number;
   /** Feet anchor: horizontal centre + ground line (px). */
@@ -70,121 +72,281 @@ const PATIENCE_STORYBOOK: EpisodeArt = {
   pages: [
     // 1. Chintu lives with his mum Rani; he loves to run.
     { bg: "bg-p1.jpg", particles: "pollen", particleColor: "#FFE7A0",
-      actors: [{ src: "p1-pair.webp", w: 860, x: 540, y: 1545, enter: "hop", idle: "breathe" }] },
+      actors: [{ src: "p1-pair.webp", cast: ["chintu", "rani"], w: 860, x: 540, y: 1545, enter: "hop", idle: "breathe" }] },
     // 2. He sees a shining blue butterfly — "I'll catch it!" — and runs after it.
     { bg: "bg-p2.jpg", particles: "petals", particleColor: "#F4A6C0",
       actors: [
-        { src: "p2-leap.webp", w: 540, x: 390, y: 1560, enter: "slide-left", until: 0.66, idle: "breathe" },
-        { src: "p2-run.webp", w: 660, x: 420, y: 1560, enter: "none", at: 0.64, idle: "gallop", path: [{ t: 0.64, x: 380, y: 1560 }, { t: 1, x: 640, y: 1560 }] }
+        { src: "p2-leap.webp", cast: ["chintu"], w: 540, x: 390, y: 1560, enter: "slide-left", until: 0.66, idle: "breathe" },
+        { src: "p2-run.webp", cast: ["chintu"], w: 660, x: 420, y: 1560, enter: "none", at: 0.64, idle: "gallop", path: [{ t: 0.64, x: 380, y: 1560 }, { t: 1, x: 640, y: 1560 }] }
       ],
       butterfly: { src: B, path: [{ t: 0, x: 860, y: 860, s: 96 }, { t: 0.2, x: 760, y: 780, s: 100 }, { t: 0.45, x: 700, y: 830, s: 100 }, { t: 0.65, x: 860, y: 720, s: 96 }, { t: 1, x: 1010, y: 600, s: 90 }] } },
     // 3. The faster he runs, the faster it flies. Splash! He slips into the mud.
     { bg: "bg-p3.jpg", particles: "leaves", particleColor: "#C9973E",
       actors: [
-        { src: "p2-run.webp", w: 620, x: 300, y: 1530, enter: "slide-left", until: 0.55, idle: "gallop", path: [{ t: 0, x: 200, y: 1530 }, { t: 0.55, x: 560, y: 1540 }] },
-        { src: "p3-muddy.webp", w: 540, x: 540, y: 1600, enter: "drop", at: 0.55, idle: "sad", splash: "#6E4A26" }
+        { src: "p2-run.webp", cast: ["chintu"], w: 620, x: 300, y: 1530, enter: "slide-left", until: 0.55, idle: "gallop", path: [{ t: 0, x: 200, y: 1530 }, { t: 0.55, x: 560, y: 1540 }] },
+        { src: "p3-muddy.webp", cast: ["chintu"], w: 540, x: 540, y: 1600, enter: "drop", at: 0.55, idle: "sad", splash: "#6E4A26" }
       ],
       butterfly: { src: B, path: [{ t: 0, x: 620, y: 860, s: 90 }, { t: 0.25, x: 820, y: 760, s: 88 }, { t: 0.5, x: 980, y: 600, s: 80 }, { t: 0.62, x: 1160, y: 470, s: 72 }] } },
     // 4. "Sit quietly and wait." Chintu sits still... and the butterfly lands on his nose.
     { bg: "bg-p4.jpg", particles: "pollen", particleColor: "#FFF2C0",
-      actors: [{ src: "p4-calm.webp", w: 900, x: 540, y: 1550, enter: "rise", idle: "still" }],
+      actors: [{ src: "p4-calm.webp", cast: ["chintu", "rani"], w: 900, x: 540, y: 1550, enter: "rise", idle: "still" }],
       // Nose of the cub in p4-calm.webp is at (0.631, 0.477) of the image -> (658, 1124) on screen.
       butterfly: { src: B, restAt: 0.86, path: [{ t: 0, x: 1180, y: 560, s: 96 }, { t: 0.45, x: 1180, y: 560, s: 96 }, { t: 0.58, x: 930, y: 700, s: 96 }, { t: 0.72, x: 780, y: 900, s: 90 }, { t: 0.86, x: 660, y: 1096, s: 78 }] } },
     // 5. Moral.
     { bg: "bg-p5.jpg", particles: "petals", particleColor: "#FFC46B", glow: "rgba(255,196,110,0.55)",
-      actors: [{ src: "p5-hug.webp", w: 820, x: 540, y: 1560, enter: "hop", idle: "breathe" }] },
+      actors: [{ src: "p5-hug.webp", cast: ["chintu", "rani"], w: 820, x: 540, y: 1560, enter: "hop", idle: "breathe" }] },
     // 6. See you tomorrow.
     { bg: "bg-outro.jpg", particles: "fireflies", particleColor: "#FFD877", glow: "rgba(255,206,110,0.45)",
-      actors: [{ src: "outro-wave.webp", w: 820, x: 540, y: 1565, enter: "rise", idle: "wave" }] }
+      actors: [{ src: "outro-wave.webp", cast: ["chintu", "rani"], w: 820, x: 540, y: 1565, enter: "rise", idle: "wave" }] }
   ]
 };
 
 
-/** Fable 2 "kindness" — Storybook Classic V2 (auto-generated). */
+/** Fable 2 "kindness" — Chintu helps Mimi the lost bunny find her family. Storybook Classic. */
 const FABLE_2_STORYBOOK: EpisodeArt = {
   dir: "mindnest-v2/storybook-classic/fable-2",
   title: { bg: "bg-p1.jpg", emblem: "emblem.webp" },
   pages: [
-    { bg: "bg-p1.jpg", particles: "pollen", particleColor: "#FFE7A0",
-      actors: [{ src: "p1-pair.webp", w: 860, x: 540, y: 1545, enter: "hop", idle: "breathe" }] },
-    { bg: "bg-p2.jpg", particles: "petals", particleColor: "#F4A6C0",
-      actors: [{ src: "p2-leap.webp", w: 560, x: 500, y: 1560, enter: "slide-left", idle: "breathe" }] },
-    { bg: "bg-p3.jpg", particles: "leaves", particleColor: "#C9973E",
-      actors: [{ src: "p3-muddy.webp", w: 560, x: 540, y: 1585, enter: "drop", idle: "sad" }] },
-    { bg: "bg-p4.jpg", particles: "pollen", particleColor: "#FFF2C0",
-      actors: [{ src: "p4-calm.webp", w: 900, x: 540, y: 1550, enter: "rise", idle: "breathe" }] },
+    // 1. One evening Chintu hears crying behind a bush: Mimi the bunny, lost.
+    { bg: "bg-p1.jpg", particles: "fireflies", particleColor: "#FFD877", glow: "rgba(255,190,120,0.35)",
+      actors: [
+        { src: "p1-chintu-hears.webp", cast: ["chintu"], w: 460, x: 300, y: 1560, enter: "slide-left", idle: "breathe" },
+        { src: "p1-mimi-cry.webp", cast: ["mimi"], w: 360, x: 800, y: 1580, enter: "rise", at: 0.2, idle: "sad" }
+      ] },
+    // 2. "Are you going to scare me?" Mimi shivers.
+    { bg: "bg-p2.jpg", particles: "fireflies", particleColor: "#FFD877", glow: "rgba(255,190,120,0.35)",
+      actors: [
+        { src: "p2-chintu-gentle.webp", cast: ["chintu"], w: 520, x: 320, y: 1570, enter: "none", idle: "breathe" },
+        { src: "p2-mimi-scared.webp", cast: ["mimi"], w: 360, x: 810, y: 1580, enter: "none", idle: "sad" }
+      ] },
+    // 3. "I'll help you." He sniffs out tiny bunny footprints.
+    { bg: "bg-p3.jpg", particles: "fireflies", particleColor: "#FFD877", glow: "rgba(255,190,120,0.35)",
+      actors: [
+        { src: "p3-search.webp", cast: ["chintu", "mimi"], w: 760, x: 540, y: 1575, enter: "slide-left", path: [{ t: 0, x: 440, y: 1575 }, { t: 1, x: 600, y: 1575 }], idle: "breathe" }
+      ] },
+    // 4. The hollow tree: Mimi's family hugs her and thanks Chintu.
+    { bg: "bg-p4.jpg", particles: "fireflies", particleColor: "#FFD877", glow: "rgba(255,206,110,0.5)",
+      actors: [
+        { src: "p4-family.webp", cast: ["mimi"], w: 560, x: 360, y: 1580, enter: "rise", idle: "breathe" },
+        { src: "p4-chintu-proud.webp", cast: ["chintu"], w: 400, x: 820, y: 1570, enter: "slide-right", at: 0.15, idle: "breathe" }
+      ] },
+    // 5. Moral.
     { bg: "bg-p5.jpg", particles: "petals", particleColor: "#FFC46B", glow: "rgba(255,196,110,0.55)",
-      actors: [{ src: "p5-hug.webp", w: 820, x: 540, y: 1560, enter: "hop", idle: "breathe" }] },
+      actors: [
+        { src: "p5-hug.webp", cast: ["chintu", "mimi"], w: 700, x: 540, y: 1560, enter: "hop", idle: "breathe" }
+      ] },
+    // 6. See you tomorrow.
     { bg: "bg-outro.jpg", particles: "fireflies", particleColor: "#FFD877", glow: "rgba(255,206,110,0.45)",
-      actors: [{ src: "outro-wave.webp", w: 820, x: 540, y: 1565, enter: "rise", idle: "wave" }] }
+      actors: [
+        { src: "outro-wave.webp", cast: ["chintu", "mimi"], w: 860, x: 540, y: 1565, enter: "rise", idle: "wave" }
+      ] }
   ]
 };
 
-
-/** Fable 3 "sharing" — Storybook Classic V2 (auto-generated). */
+/** Fable 3 "sharing" — Chintu and Bholu the monkey fight over one mango. Storybook Classic. */
 const FABLE_3_STORYBOOK: EpisodeArt = {
   dir: "mindnest-v2/storybook-classic/fable-3",
   title: { bg: "bg-p1.jpg", emblem: "emblem.webp" },
   pages: [
+    // 1. One ripe golden mango on a low branch.
     { bg: "bg-p1.jpg", particles: "pollen", particleColor: "#FFE7A0",
-      actors: [{ src: "p1-pair.webp", w: 860, x: 540, y: 1545, enter: "hop", idle: "breathe" }] },
-    { bg: "bg-p2.jpg", particles: "petals", particleColor: "#F4A6C0",
-      actors: [{ src: "p2-leap.webp", w: 560, x: 500, y: 1560, enter: "slide-left", idle: "breathe" }] },
+      actors: [
+        { src: "p1-chintu-look.webp", cast: ["chintu"], w: 440, x: 300, y: 1570, enter: "slide-left", idle: "breathe" },
+        { src: "p1-bholu-point.webp", cast: ["bholu"], w: 420, x: 790, y: 1570, enter: "slide-right", idle: "breathe" }
+      ] },
+    // 2. "It's mine!" "No, mine!" They pull and tug.
+    { bg: "bg-p2.jpg", particles: "leaves", particleColor: "#C9973E",
+      actors: [
+        { src: "p2-tug.webp", cast: ["chintu", "bholu"], w: 900, x: 540, y: 1570, enter: "hop", idle: "breathe" }
+      ] },
+    // 3. Plop! The mango floats away down the river.
     { bg: "bg-p3.jpg", particles: "leaves", particleColor: "#C9973E",
-      actors: [{ src: "p3-muddy.webp", w: 560, x: 540, y: 1585, enter: "drop", idle: "sad" }] },
+      actors: [
+        { src: "p3-chintu-sad.webp", cast: ["chintu"], w: 440, x: 300, y: 1580, enter: "drop", idle: "sad" },
+        { src: "p3-bholu-sad.webp", cast: ["bholu"], w: 360, x: 800, y: 1580, enter: "drop", idle: "sad" }
+      ] },
+    // 4. Next day they cut the mango in half and eat together.
     { bg: "bg-p4.jpg", particles: "pollen", particleColor: "#FFF2C0",
-      actors: [{ src: "p4-calm.webp", w: 900, x: 540, y: 1550, enter: "rise", idle: "breathe" }] },
+      actors: [
+        { src: "p4-share.webp", cast: ["chintu", "bholu"], w: 880, x: 540, y: 1570, enter: "rise", idle: "breathe" }
+      ] },
+    // 5. Moral.
     { bg: "bg-p5.jpg", particles: "petals", particleColor: "#FFC46B", glow: "rgba(255,196,110,0.55)",
-      actors: [{ src: "p5-hug.webp", w: 820, x: 540, y: 1560, enter: "hop", idle: "breathe" }] },
+      actors: [
+        { src: "p5-hug.webp", cast: ["chintu", "bholu"], w: 700, x: 540, y: 1560, enter: "hop", idle: "breathe" }
+      ] },
+    // 6. See you tomorrow.
     { bg: "bg-outro.jpg", particles: "fireflies", particleColor: "#FFD877", glow: "rgba(255,206,110,0.45)",
-      actors: [{ src: "outro-wave.webp", w: 820, x: 540, y: 1565, enter: "rise", idle: "wave" }] }
+      actors: [
+        { src: "outro-wave.webp", cast: ["chintu", "bholu"], w: 860, x: 540, y: 1565, enter: "rise", idle: "wave" }
+      ] }
   ]
 };
 
-
-/** Fable 4 "bravery" — Storybook Classic V2 (auto-generated). */
+/** Fable 4 "bravery" — Nini the owl and Chintu face the storm together. Storybook Classic. */
 const FABLE_4_STORYBOOK: EpisodeArt = {
   dir: "mindnest-v2/storybook-classic/fable-4",
   title: { bg: "bg-p1.jpg", emblem: "emblem.webp" },
   pages: [
-    { bg: "bg-p1.jpg", particles: "pollen", particleColor: "#FFE7A0",
-      actors: [{ src: "p1-pair.webp", w: 860, x: 540, y: 1545, enter: "hop", idle: "breathe" }] },
-    { bg: "bg-p2.jpg", particles: "petals", particleColor: "#F4A6C0",
-      actors: [{ src: "p2-leap.webp", w: 560, x: 500, y: 1560, enter: "slide-left", idle: "breathe" }] },
-    { bg: "bg-p3.jpg", particles: "leaves", particleColor: "#C9973E",
-      actors: [{ src: "p3-muddy.webp", w: 560, x: 540, y: 1585, enter: "drop", idle: "sad" }] },
-    { bg: "bg-p4.jpg", particles: "pollen", particleColor: "#FFF2C0",
-      actors: [{ src: "p4-calm.webp", w: 900, x: 540, y: 1550, enter: "rise", idle: "breathe" }] },
+    // 1. Nini the little owl is afraid of the dark and hides.
+    { bg: "bg-p1.jpg", particles: "fireflies", particleColor: "#CFE3FF", glow: "rgba(150,180,255,0.3)",
+      actors: [
+        { src: "p1-nini-scared.webp", cast: ["nini"], w: 330, x: 780, y: 1590, enter: "rise", idle: "sad" }
+      ] },
+    // 2. Boom! A storm comes and brave Chintu trembles.
+    { bg: "bg-p2.jpg", particles: "leaves", particleColor: "#8FA6C9", glow: "rgba(170,150,255,0.3)",
+      actors: [
+        { src: "p2-chintu-scared.webp", cast: ["chintu"], w: 600, x: 480, y: 1590, enter: "drop", idle: "sad" }
+      ] },
+    // 3. Nini flies down: "Let's sit together."
+    { bg: "bg-p3.jpg", particles: "fireflies", particleColor: "#CFE3FF", glow: "rgba(255,206,110,0.4)",
+      actors: [
+        { src: "p3-chintu-listen.webp", cast: ["chintu"], w: 420, x: 320, y: 1580, enter: "none", idle: "breathe" },
+        { src: "p3-nini-comfort.webp", cast: ["nini"], w: 380, x: 790, y: 1580, enter: "drop", idle: "breathe" }
+      ] },
+    // 4. Side by side until the storm passes; the moonlit dark isn't scary.
+    { bg: "bg-p4.jpg", particles: "fireflies", particleColor: "#FFF2C0", glow: "rgba(200,220,255,0.45)",
+      actors: [
+        { src: "p4-together.webp", cast: ["chintu", "nini"], w: 720, x: 540, y: 1580, enter: "rise", idle: "breathe" }
+      ] },
+    // 5. Moral.
     { bg: "bg-p5.jpg", particles: "petals", particleColor: "#FFC46B", glow: "rgba(255,196,110,0.55)",
-      actors: [{ src: "p5-hug.webp", w: 820, x: 540, y: 1560, enter: "hop", idle: "breathe" }] },
+      actors: [
+        { src: "p5-hug.webp", cast: ["chintu", "nini"], w: 640, x: 540, y: 1560, enter: "hop", idle: "breathe" }
+      ] },
+    // 6. See you tomorrow.
     { bg: "bg-outro.jpg", particles: "fireflies", particleColor: "#FFD877", glow: "rgba(255,206,110,0.45)",
-      actors: [{ src: "outro-wave.webp", w: 820, x: 540, y: 1565, enter: "rise", idle: "wave" }] }
+      actors: [
+        { src: "outro-wave.webp", cast: ["chintu", "nini"], w: 860, x: 540, y: 1565, enter: "rise", idle: "wave" }
+      ] }
   ]
 };
 
-
-/** Fable 5 "truth" — Storybook Classic V2 (auto-generated). */
+/** Fable 5 "truth" — Chintu knocks over Gaju the elephant's pot and tells the truth. Storybook Classic. */
 const FABLE_5_STORYBOOK: EpisodeArt = {
   dir: "mindnest-v2/storybook-classic/fable-5",
   title: { bg: "bg-p1.jpg", emblem: "emblem.webp" },
   pages: [
+    // 1. Gaju fills a big clay pot with river water and leaves it under a tree.
     { bg: "bg-p1.jpg", particles: "pollen", particleColor: "#FFE7A0",
-      actors: [{ src: "p1-pair.webp", w: 860, x: 540, y: 1545, enter: "hop", idle: "breathe" }] },
-    { bg: "bg-p2.jpg", particles: "petals", particleColor: "#F4A6C0",
-      actors: [{ src: "p2-leap.webp", w: 560, x: 500, y: 1560, enter: "slide-left", idle: "breathe" }] },
+      actors: [
+        { src: "p1-gaju-pot.webp", cast: ["gaju"], w: 720, x: 560, y: 1570, enter: "slide-right", idle: "breathe" }
+      ] },
+    // 2. Chintu plays chase and, crash! The pot tips over.
+    { bg: "bg-p2.jpg", particles: "leaves", particleColor: "#C9973E",
+      actors: [
+        { src: "p2-crash.webp", cast: ["chintu"], w: 760, x: 540, y: 1590, enter: "slide-left", idle: "still" }
+      ] },
+    // 3. "Who knocked over my pot?" "Maybe the wind?"
     { bg: "bg-p3.jpg", particles: "leaves", particleColor: "#C9973E",
-      actors: [{ src: "p3-muddy.webp", w: 560, x: 540, y: 1585, enter: "drop", idle: "sad" }] },
-    { bg: "bg-p4.jpg", particles: "pollen", particleColor: "#FFF2C0",
-      actors: [{ src: "p4-calm.webp", w: 900, x: 540, y: 1550, enter: "rise", idle: "breathe" }] },
+      actors: [
+        { src: "p3-gaju-ask.webp", cast: ["gaju"], w: 600, x: 340, y: 1575, enter: "none", idle: "breathe" },
+        { src: "p3-chintu-guilty.webp", cast: ["chintu"], w: 400, x: 820, y: 1580, enter: "rise", idle: "sad" }
+      ] },
+    // 4. "It was me. I'm sorry." Gaju smiles: let's fill a new one.
+    { bg: "bg-p4.jpg", particles: "pollen", particleColor: "#FFF2C0", glow: "rgba(255,206,110,0.4)",
+      actors: [
+        { src: "p4-sorry.webp", cast: ["chintu", "gaju"], w: 860, x: 540, y: 1570, enter: "rise", idle: "breathe" }
+      ] },
+    // 5. Moral.
     { bg: "bg-p5.jpg", particles: "petals", particleColor: "#FFC46B", glow: "rgba(255,196,110,0.55)",
-      actors: [{ src: "p5-hug.webp", w: 820, x: 540, y: 1560, enter: "hop", idle: "breathe" }] },
+      actors: [
+        { src: "p5-hug.webp", cast: ["chintu", "gaju"], w: 740, x: 540, y: 1560, enter: "hop", idle: "breathe" }
+      ] },
+    // 6. See you tomorrow.
     { bg: "bg-outro.jpg", particles: "fireflies", particleColor: "#FFD877", glow: "rgba(255,206,110,0.45)",
-      actors: [{ src: "outro-wave.webp", w: 820, x: 540, y: 1565, enter: "rise", idle: "wave" }] }
+      actors: [
+        { src: "outro-wave.webp", cast: ["chintu", "gaju"], w: 860, x: 540, y: 1565, enter: "rise", idle: "wave" }
+      ] }
+  ]
+};
+
+/** Fable 6 "clever-crow" — Kalu the thirsty crow fills the pot with pebbles. Storybook Classic. */
+const FABLE_6_STORYBOOK: EpisodeArt = {
+  dir: "mindnest-v2/storybook-classic/fable-6",
+  title: { bg: "bg-p1.jpg", emblem: "emblem.webp" },
+  pages: [
+    // 1. A hot day: thirsty Kalu lands beside an old pot.
+    { bg: "bg-p1.jpg", particles: "pollen", particleColor: "#FFE7A0",
+      actors: [
+        { src: "p1-chintu-watch.webp", cast: ["chintu"], w: 420, x: 270, y: 1580, enter: "slide-left", idle: "breathe" },
+        { src: "p1-kalu-pot.webp", cast: ["kalu"], w: 540, x: 750, y: 1580, enter: "drop", idle: "breathe" }
+      ] },
+    // 2. The water is too low to reach. "Give up, Kalu."
+    { bg: "bg-p2.jpg", particles: "pollen", particleColor: "#FFE7A0",
+      actors: [
+        { src: "p2-chintu-sigh.webp", cast: ["chintu"], w: 400, x: 260, y: 1580, enter: "none", idle: "sad" },
+        { src: "p2-kalu-peek.webp", cast: ["kalu"], w: 540, x: 750, y: 1580, enter: "none", idle: "sad" }
+      ] },
+    // 3. Kalu drops pebbles in, one by one. Plink!
+    { bg: "bg-p3.jpg", particles: "leaves", particleColor: "#C9973E",
+      actors: [
+        { src: "p3-chintu-curious.webp", cast: ["chintu"], w: 380, x: 260, y: 1580, enter: "none", idle: "breathe" },
+        { src: "p3-kalu-pebble.webp", cast: ["kalu"], w: 540, x: 750, y: 1580, enter: "hop", idle: "breathe" }
+      ] },
+    // 4. The water rises and Kalu drinks. "You used your brain!"
+    { bg: "bg-p4.jpg", particles: "pollen", particleColor: "#FFF2C0", glow: "rgba(255,206,110,0.4)",
+      actors: [
+        { src: "p4-chintu-wow.webp", cast: ["chintu"], w: 360, x: 260, y: 1580, enter: "hop", idle: "breathe" },
+        { src: "p4-kalu-drink.webp", cast: ["kalu"], w: 540, x: 750, y: 1580, enter: "none", idle: "breathe" }
+      ] },
+    // 5. Moral.
+    { bg: "bg-p5.jpg", particles: "petals", particleColor: "#FFC46B", glow: "rgba(255,196,110,0.55)",
+      actors: [
+        { src: "p5-friends.webp", cast: ["chintu", "kalu"], w: 800, x: 540, y: 1560, enter: "hop", idle: "breathe" }
+      ] },
+    // 6. See you tomorrow.
+    { bg: "bg-outro.jpg", particles: "fireflies", particleColor: "#FFD877", glow: "rgba(255,206,110,0.45)",
+      actors: [
+        { src: "outro-wave.webp", cast: ["chintu", "kalu"], w: 860, x: 540, y: 1565, enter: "rise", idle: "wave" }
+      ] }
+  ]
+};
+
+/** Fable 7 "thank-you" — the deer and the bear help Chintu; Rani reminds him to say thank you. Storybook Classic. */
+const FABLE_7_STORYBOOK: EpisodeArt = {
+  dir: "mindnest-v2/storybook-classic/fable-7",
+  title: { bg: "bg-p1.jpg", emblem: "emblem.webp" },
+  pages: [
+    // 1. A deer shows Chintu a cool stream; a bear gives him honey.
+    { bg: "bg-p1.jpg", particles: "pollen", particleColor: "#FFE7A0",
+      actors: [
+        { src: "p1-deer.webp", cast: ["deer"], w: 330, x: 210, y: 1580, enter: "slide-left", idle: "breathe" },
+        { src: "p1-chintu.webp", cast: ["chintu"], w: 300, x: 540, y: 1590, enter: "rise", at: 0.1, idle: "breathe" },
+        { src: "p1-bear.webp", cast: ["bear"], w: 340, x: 870, y: 1580, enter: "slide-right", at: 0.3, idle: "breathe" }
+      ] },
+    // 2. He eats, drinks and runs home, forgetting one small word.
+    { bg: "bg-p2.jpg", particles: "petals", particleColor: "#F4A6C0",
+      actors: [
+        { src: "p2-run.webp", cast: ["chintu"], w: 620, x: 420, y: 1560, enter: "slide-left", path: [{ t: 0, x: 300, y: 1560 }, { t: 1, x: 760, y: 1560 }], idle: "gallop" }
+      ] },
+    // 3. Rani: "Did you thank your friends?" "Oh no, I forgot!"
+    { bg: "bg-p3.jpg", particles: "fireflies", particleColor: "#FFD877", glow: "rgba(255,206,110,0.45)",
+      actors: [
+        { src: "p3-rani-ask.webp", cast: ["chintu", "rani"], w: 860, x: 540, y: 1575, enter: "rise", idle: "breathe" }
+      ] },
+    // 4. "Thank you, Deer! Thank you, Bear!" Everyone smiles.
+    { bg: "bg-p4.jpg", particles: "pollen", particleColor: "#FFF2C0", glow: "rgba(255,206,110,0.4)",
+      actors: [
+        { src: "p4-deer.webp", cast: ["deer"], w: 330, x: 210, y: 1580, enter: "slide-left", idle: "breathe" },
+        { src: "p4-chintu-thanks.webp", cast: ["chintu"], w: 290, x: 540, y: 1590, enter: "hop", idle: "breathe" },
+        { src: "p4-bear.webp", cast: ["bear"], w: 300, x: 870, y: 1580, enter: "slide-right", idle: "breathe" }
+      ] },
+    // 5. Moral.
+    { bg: "bg-p5.jpg", particles: "petals", particleColor: "#FFC46B", glow: "rgba(255,196,110,0.55)",
+      actors: [
+        { src: "p5-hug.webp", cast: ["chintu", "rani"], w: 820, x: 540, y: 1560, enter: "hop", idle: "breathe" }
+      ] },
+    // 6. See you tomorrow.
+    { bg: "bg-outro.jpg", particles: "fireflies", particleColor: "#FFD877", glow: "rgba(255,206,110,0.45)",
+      actors: [
+        { src: "outro-wave.webp", cast: ["chintu", "deer", "bear"], w: 900, x: 540, y: 1565, enter: "rise", idle: "wave" }
+      ] }
   ]
 };
 
 const ART: Partial<Record<StoryStyleId, Record<number, EpisodeArt>>> = {
-  "storybook-classic": { 1: PATIENCE_STORYBOOK, 2: FABLE_2_STORYBOOK, 3: FABLE_3_STORYBOOK, 4: FABLE_4_STORYBOOK, 5: FABLE_5_STORYBOOK }
+  "storybook-classic": { 1: PATIENCE_STORYBOOK, 2: FABLE_2_STORYBOOK, 3: FABLE_3_STORYBOOK, 4: FABLE_4_STORYBOOK, 5: FABLE_5_STORYBOOK, 6: FABLE_6_STORYBOOK, 7: FABLE_7_STORYBOOK }
 };
 
 export function episodeArtFor(style: StoryStyleId, fable: number): EpisodeArt | null {

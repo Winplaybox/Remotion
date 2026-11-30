@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
-import { MINDNEST_LANGS, mindNestCount } from "../content/mindnest/fables";
+import crypto from "node:crypto";
+import { MINDNEST_CHARACTERS, MINDNEST_LANGS, mindNestCast, mindNestCount } from "../content/mindnest/fables";
 import { episodeArtFor, fablesWithArt } from "../engines/story-visual-v2/src/episode/art";
 import { episodeDuration, episodeTimeline, mindNestEpisode, voiceSpans, type MindNestEpisodeProps } from "../engines/story-visual-v2/src/episode/model";
 import { episodeChunks, EPISODE_CAPTION, ADVANCE } from "../engines/story-visual-v2/src/captions";
@@ -36,16 +37,50 @@ describe("StoryVisualEngine V2 — MindNest episode", () => {
     expect(() => mindNestEpisode("hi", 1, "night-story", { requireArt: true })).toThrow(/no episode art/);
   });
 
-  it("fable 1 art: every file exists, one page of art per non-title page, characters stay in frame", () => {
-    const art = episodeArtFor("storybook-classic", 1)!;
-    expect(art.pages).toHaveLength(6);
-    const files = [art.title.bg, art.title.emblem, ...art.pages.flatMap((p) => [p.bg, ...p.actors.map((a) => a.src), ...(p.butterfly ? [p.butterfly.src] : [])])];
-    for (const f of files) expect(fs.existsSync(pub(`${art.dir}/${f}`))).toBe(true);
-    for (const p of art.pages) for (const a of p.actors) {
-      const xs = a.path ? a.path.map((k) => k.x) : [a.x];
-      for (const x of xs) { expect(x - a.w / 2).toBeGreaterThanOrEqual(-a.w * 0.2); expect(x + a.w / 2).toBeLessThanOrEqual(FRAME.width + a.w * 0.2); }
-      // feet above the caption block, inside the frame
-      expect(a.y).toBeLessThanOrEqual(1620);
+  it("every fable's art: every file exists, one page of art per non-title page, characters stay in frame", () => {
+    for (const n of fablesWithArt("storybook-classic")) {
+      const art = episodeArtFor("storybook-classic", n)!;
+      expect(art.dir).toBe(`mindnest-v2/storybook-classic/fable-${n}`);
+      expect(art.pages).toHaveLength(6);
+      const files = [art.title.bg, art.title.emblem, ...art.pages.flatMap((p) => [p.bg, ...p.actors.map((a) => a.src), ...(p.butterfly ? [p.butterfly.src] : [])])];
+      for (const f of files) expect(fs.existsSync(pub(`${art.dir}/${f}`))).toBe(true);
+      for (const p of art.pages) {
+        expect(p.actors.length).toBeGreaterThan(0);
+        for (const a of p.actors) {
+          const xs = a.path ? a.path.map((k) => k.x) : [a.x];
+          for (const x of xs) { expect(x - a.w / 2).toBeGreaterThanOrEqual(-a.w * 0.2); expect(x + a.w / 2).toBeLessThanOrEqual(FRAME.width + a.w * 0.2); }
+          // feet above the caption block, inside the frame
+          expect(a.y).toBeLessThanOrEqual(1620);
+        }
+      }
+    }
+  });
+
+  it("animals follow the script: every fable's art draws exactly its script cast, never another episode's characters", () => {
+    const style = "storybook-classic";
+    expect(fablesWithArt(style)).toEqual(Array.from({ length: mindNestCount() }, (_, i) => i + 1));
+    const castOfImage = new Map<string, string>();
+    for (const n of fablesWithArt(style)) {
+      const art = episodeArtFor(style, n)!;
+      const script = [...mindNestCast(n)].sort();
+      for (const id of script) expect(MINDNEST_CHARACTERS[id]).toBeDefined();
+      const drawn = new Set<string>();
+      for (const p of art.pages) {
+        for (const a of p.actors) {
+          expect(a.cast.length).toBeGreaterThan(0);
+          for (const id of a.cast) { expect(script).toContain(id); drawn.add(id); }
+          // the same picture can only ever be labelled with the same characters (catches copied cut-outs)
+          const hash = crypto.createHash("md5").update(fs.readFileSync(pub(`${art.dir}/${a.src}`))).digest("hex");
+          const label = [...a.cast].sort().join(",");
+          expect(castOfImage.get(hash) ?? label).toBe(label);
+          castOfImage.set(hash, label);
+        }
+        if (p.butterfly) { expect(script).toContain("butterfly"); drawn.add("butterfly"); }
+      }
+      expect([...drawn].sort()).toEqual(script);
+      // the hook emblem is drawn for this episode, not shared
+      const emblems = fablesWithArt(style).filter((m) => m !== n).map((m) => episodeArtFor(style, m)!).map((o) => crypto.createHash("md5").update(fs.readFileSync(pub(`${o.dir}/${o.title.emblem}`))).digest("hex"));
+      expect(emblems).not.toContain(crypto.createHash("md5").update(fs.readFileSync(pub(`${art.dir}/${art.title.emblem}`))).digest("hex"));
     }
   });
 

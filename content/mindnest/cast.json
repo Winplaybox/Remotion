@@ -1,0 +1,23 @@
+{
+  "characters": {
+    "chintu": { "name": "Chintu", "species": "cheetah cub", "legacyKind": "cheetah", "ref": "characters.png", "look": "the SMALL cheetah cub from the reference sheet: golden fur with black spots, black tear lines, red scarf around his neck" },
+    "rani": { "name": "Rani", "species": "cheetah", "legacyKind": "cheetah", "ref": "characters.png", "look": "the grown-up mother cheetah from the reference sheet, no scarf" },
+    "butterfly": { "name": "Blue butterfly", "species": "butterfly", "legacyKind": null, "ref": "fable-1/butterfly.webp", "look": "a shining blue butterfly" },
+    "mimi": { "name": "Mimi", "species": "rabbit", "legacyKind": "rabbit", "ref": "cast/mimi.webp", "look": "a baby bunny with cream-grey fur, long pink-lined ears and a pink flower on her head" },
+    "bholu": { "name": "Bholu", "species": "monkey", "legacyKind": "monkey", "ref": "cast/bholu.webp", "look": "a cheerful young brown monkey with a tan face, curly tail and a green leaf scarf" },
+    "nini": { "name": "Nini", "species": "owl", "legacyKind": "owl", "ref": "cast/nini.webp", "look": "a tiny fluffy baby owl with grey-brown feathers, huge amber eyes and a lilac bow" },
+    "gaju": { "name": "Gaju", "species": "elephant", "legacyKind": "elephant", "ref": "cast/gaju.webp", "look": "a gentle young grey elephant with pink-lined ears and an orange-and-yellow cloth on his back" },
+    "kalu": { "name": "Kalu", "species": "crow", "legacyKind": "crow", "ref": "cast/kalu.webp", "look": "a clever little glossy black crow with a grey neck ruff and a yellow beak" },
+    "deer": { "name": "Hiran", "species": "deer", "legacyKind": "deer", "ref": "cast/deer.webp", "look": "a friendly spotted young chital deer with small antlers" },
+    "bear": { "name": "Bhalu", "species": "bear", "legacyKind": "bear", "ref": "cast/bear.webp", "look": "a big friendly round brown bear with a cream muzzle and chest crescent" }
+  },
+  "fables": {
+    "patience": ["chintu", "rani", "butterfly"],
+    "kindness": ["chintu", "mimi"],
+    "sharing": ["chintu", "bholu"],
+    "bravery": ["chintu", "nini"],
+    "truth": ["chintu", "gaju"],
+    "clever-crow": ["chintu", "kalu"],
+    "thank-you": ["chintu", "deer", "bear", "rani"]
+  }
+}
