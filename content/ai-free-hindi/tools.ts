@@ -217,6 +217,189 @@ export const AI_TOOLS: AiTool[] = [
     caution: { roman: "Image ke andar ka text galat ho sakta hai", tts: "इमेज के अंदर का टेक्स्ट गलत या अलग भाषा में आ सकता है।" },
     source: { url: "https://support.microsoft.com/en-us/designer/frequently-asked-questions-about-microsoft-designer", checked: CHECKED, confidence: "official" },
     tags: ["Microsoft Designer", "AI design", "free"]
+  },
+  {
+    id: "claude", name: "Claude", domain: "claude.ai",
+    hook: { roman: "Free AI assistant jo files bhi samajhta hai", tts: "एक फ्री AI असिस्टेंट जो फाइलें भी समझता है। नाम है Claude।" },
+    steps: [
+      { roman: "claude.ai pe account banao", tts: "claude.ai पर अकाउंट बनाओ।" },
+      { roman: "Sawaal likho ya file attach karo", tts: "सवाल लिखो या कोई फाइल अटैच करो।" },
+      { roman: "Jawab se aage chat karte raho", tts: "जवाब पर आगे चैट करके उसे बेहतर बनवाओ।" }
+    ],
+    free: { roman: "Free plan hai · usage limited (har 5 ghante aur har hafte) · Sonnet aur Haiku models", tts: "फ्री प्लान में उपयोग सीमित है, हर पाँच घंटे और हर हफ्ते की लिमिट के साथ, और Sonnet व Haiku मॉडल मिलते हैं।" },
+    caution: { roman: "Free plan mein Opus nahi · model training ka opt-out setting dekho", tts: "फ्री प्लान में Opus मॉडल नहीं मिलता, और डेटा ट्रेनिंग वाली सेटिंग ज़रूर देख लो।" },
+    source: { url: "https://claude.com/pricing", checked: CHECKED, confidence: "official" },
+    tags: ["Claude", "AI assistant", "free", "Anthropic"]
+  },
+  {
+    id: "gemini-app", name: "Gemini", domain: "gemini.google.com",
+    hook: { roman: "Google ka free AI — image, research sab", tts: "Google का फ्री AI, जिसमें इमेज और रिसर्च दोनों मिलते हैं। नाम है Gemini।" },
+    steps: [
+      { roman: "Google account se Gemini kholo", tts: "अपने Google अकाउंट से Gemini खोलो।" },
+      { roman: "Prompt likho ya Deep Research chuno", tts: "प्रॉम्प्ट लिखो या Deep Research चुनो।" },
+      { roman: "Image banwao ya edit karo", tts: "चाहो तो इमेज बनवाओ या एडिट करो।" }
+    ],
+    free: { roman: "Free plan mein image generation, Deep Research, Gemini Live · usage limits hain", tts: "फ्री प्लान में इमेज जनरेशन, Deep Research और Gemini Live मिलते हैं, पर उपयोग की लिमिट रहती है।" },
+    caution: { roman: "Limits compute ke hisaab se har 5 ghante refresh hoti hain", tts: "लिमिट कंप्यूट के हिसाब से होती है और हर पाँच घंटे में रीफ्रेश होती है।" },
+    source: { url: "https://gemini.google/subscriptions/", checked: CHECKED, confidence: "official" },
+    tags: ["Gemini", "Google AI", "free", "Deep Research"]
+  },
+  {
+    id: "mistral", name: "Mistral AI", domain: "mistral.ai",
+    hook: { roman: "Europe ka free AI chat — image bhi", tts: "यूरोप का फ्री AI चैट, जिसमें इमेज भी बनती है। नाम है Mistral।" },
+    steps: [
+      { roman: "mistral.ai pe sign up karo", tts: "mistral.ai पर साइन अप करो।" },
+      { roman: "Chat mein sawaal poochho", tts: "चैट में अपना सवाल पूछो।" },
+      { roman: "Basic image generation try karo", tts: "बेसिक इमेज जनरेशन भी आज़माओ।" }
+    ],
+    free: { roman: "Free plan: web aur mobile · basic image generation · messages capped", tts: "फ्री प्लान में वेब और मोबाइल एक्सेस, बेसिक इमेज जनरेशन मिलता है, और मैसेज की लिमिट रहती है।" },
+    caution: { roman: "Data training ka opt-out available hai", tts: "डेटा ट्रेनिंग के लिए ऑप्ट-आउट का विकल्प मिलता है।" },
+    source: { url: "https://mistral.ai/pricing", checked: CHECKED, confidence: "official" },
+    tags: ["Mistral", "AI chat", "free"]
+  },
+  {
+    id: "huggingface", name: "Hugging Face Spaces", domain: "huggingface.co",
+    hook: { roman: "Hazaron AI demo free mein chalao", tts: "हज़ारों AI डेमो फ्री में चलाओ। जगह का नाम है Hugging Face Spaces।" },
+    steps: [
+      { roman: "huggingface.co/spaces kholo", tts: "huggingface.co/spaces खोलो।" },
+      { roman: "Koi demo chuno", tts: "कोई भी डेमो चुनो।" },
+      { roman: "Apna input daalo aur result lo", tts: "अपना इनपुट डालो और रिज़ल्ट लो।" }
+    ],
+    free: { roman: "Spaces ke liye CPU Basic aur ZeroGPU hardware FREE listed hai", tts: "Spaces के लिए CPU Basic और ZeroGPU हार्डवेयर पर FREE लिखा है।" },
+    caution: { roman: "Har Space ka license alag hota hai — use se pehle dekho", tts: "हर Space का लाइसेंस अलग होता है, इस्तेमाल से पहले ज़रूर देखो।" },
+    source: { url: "https://huggingface.co/pricing", checked: CHECKED, confidence: "official" },
+    tags: ["Hugging Face", "Spaces", "AI demos", "free"]
+  },
+  {
+    id: "otter", name: "Otter.ai", domain: "otter.ai",
+    hook: { roman: "Meeting ko free mein text banao", tts: "मीटिंग की बातचीत को फ्री में टेक्स्ट बनाओ। टूल का नाम है Otter।" },
+    steps: [
+      { roman: "Otter pe account banao", tts: "Otter पर अकाउंट बनाओ।" },
+      { roman: "Meeting record karo ya file import karo", tts: "मीटिंग रिकॉर्ड करो या फाइल इम्पोर्ट करो।" },
+      { roman: "Transcript aur summary dekho", tts: "ट्रांसक्रिप्ट और समरी देखो।" }
+    ],
+    free: { roman: "Basic free: 300 min/mahina · 30 min/conversation · AI chat 20/mahina", tts: "फ्री बेसिक प्लान में महीने के तीन सौ मिनट, हर बातचीत के तीस मिनट और महीने में बीस AI चैट मिलती हैं।" },
+    caution: { roman: "Sirf 3 pre-recorded files import (lifetime)", tts: "पहले से रिकॉर्ड की हुई सिर्फ तीन फाइलें ही इम्पोर्ट कर सकते हो, वो भी पूरी ज़िंदगी में।" },
+    source: { url: "https://otter.ai/pricing", checked: CHECKED, confidence: "official" },
+    tags: ["Otter", "transcription", "meeting notes", "free"]
+  },
+  {
+    id: "grammarly", name: "Grammarly", domain: "grammarly.com",
+    hook: { roman: "English likhte waqt galti pakdo — free", tts: "अंग्रेज़ी लिखते समय गलतियाँ फ्री में पकड़ो। टूल का नाम है Grammarly।" },
+    steps: [
+      { roman: "Grammarly account banao", tts: "Grammarly अकाउंट बनाओ।" },
+      { roman: "Extension ya app install karo", tts: "एक्सटेंशन या ऐप इंस्टॉल करो।" },
+      { roman: "Likhte hi suggestions dekho", tts: "लिखते ही सुझाव देखो।" }
+    ],
+    free: { roman: "Free plan: 100 AI prompts/mahina · galti aur tone check", tts: "फ्री प्लान में महीने के सौ AI प्रॉम्प्ट मिलते हैं और गलती व टोन चेक होता है।" },
+    caution: { roman: "Plagiarism check aur full-sentence rewrite free mein nahi", tts: "प्लेजरिज़्म चेक और पूरे वाक्य का रीराइट फ्री प्लान में नहीं है।" },
+    source: { url: "https://www.grammarly.com/plans", checked: CHECKED, confidence: "official" },
+    tags: ["Grammarly", "writing", "English", "free"]
+  },
+  {
+    id: "krea", name: "Krea", domain: "krea.ai",
+    hook: { roman: "Roz free image generation — Krea", tts: "रोज़ फ्री इमेज जनरेशन। टूल का नाम है Krea।" },
+    steps: [
+      { roman: "krea.ai pe sign up karo", tts: "krea.ai पर साइन अप करो।" },
+      { roman: "Prompt likho aur model chuno", tts: "प्रॉम्प्ट लिखो और मॉडल चुनो।" },
+      { roman: "Image generate karke save karo", tts: "इमेज जनरेट करके सेव कर लो।" }
+    ],
+    free: { roman: "Free plan: 100 units/din · Krea 3 available", tts: "फ्री प्लान में रोज़ सौ यूनिट मिलते हैं और Krea 3 मॉडल उपलब्ध है।" },
+    caution: { roman: "Commercial license free plan mein saaf nahi likha — terms dekho", tts: "फ्री प्लान में कमर्शियल लाइसेंस साफ नहीं लिखा है, इसलिए उनकी शर्तें पढ़ लो।" },
+    source: { url: "https://www.krea.ai/pricing", checked: CHECKED, confidence: "official" },
+    tags: ["Krea", "AI image", "free"]
+  },
+  {
+    id: "descript", name: "Descript", domain: "descript.com",
+    hook: { roman: "Text edit karke video edit karo", tts: "टेक्स्ट एडिट करके वीडियो एडिट करो। टूल का नाम है Descript।" },
+    steps: [
+      { roman: "Video ya audio upload karo", tts: "वीडियो या ऑडियो अपलोड करो।" },
+      { roman: "Transcript mein text badlo ya hatao", tts: "ट्रांसक्रिप्ट में टेक्स्ट बदलो या हटाओ।" },
+      { roman: "Export karo", tts: "एक्सपोर्ट कर लो।" }
+    ],
+    free: { roman: "Free: 60 min media/mahina · 720p export · 100 AI credits (ek baar)", tts: "फ्री प्लान में महीने के साठ मिनट मीडिया, सात सौ बीस पिक्सल तक एक्सपोर्ट और सौ AI क्रेडिट एक बार मिलते हैं।" },
+    caution: { roman: "Free export mein watermark rehta hai", tts: "फ्री एक्सपोर्ट में वॉटरमार्क रहता है।" },
+    source: { url: "https://www.descript.com/pricing", checked: CHECKED, confidence: "official" },
+    tags: ["Descript", "video editing", "transcription", "free"]
+  },
+  {
+    id: "heygen", name: "HeyGen", domain: "heygen.com",
+    hook: { roman: "AI avatar se video — free try", tts: "AI अवतार से वीडियो बनाओ, फ्री में आज़माओ। टूल का नाम है HeyGen।" },
+    steps: [
+      { roman: "HeyGen pe account banao", tts: "HeyGen पर अकाउंट बनाओ।" },
+      { roman: "Avatar chuno, script likho", tts: "अवतार चुनो और स्क्रिप्ट लिखो।" },
+      { roman: "Video generate karo", tts: "वीडियो जनरेट करो।" }
+    ],
+    free: { roman: "Free: 3 videos/mahina · har video 1 min tak · watermarked", tts: "फ्री प्लान में महीने के तीन वीडियो, हर एक एक मिनट तक, वॉटरमार्क के साथ मिलते हैं।" },
+    caution: { roman: "Watermark hatana paid plan mein hai", tts: "वॉटरमार्क हटाना पेड प्लान में मिलता है।" },
+    source: { url: "https://www.heygen.com/pricing", checked: CHECKED, confidence: "official" },
+    tags: ["HeyGen", "AI avatar", "video", "free"]
+  },
+  {
+    id: "runway", name: "Runway", domain: "runway.com",
+    hook: { roman: "AI video tools — free credits ke saath", tts: "AI वीडियो टूल्स, फ्री क्रेडिट के साथ। नाम है Runway।" },
+    steps: [
+      { roman: "Runway pe sign up karo", tts: "Runway पर साइन अप करो।" },
+      { roman: "Model chuno aur prompt likho", tts: "मॉडल चुनो और प्रॉम्प्ट लिखो।" },
+      { roman: "Generate karke dekho", tts: "जनरेट करके नतीजा देखो।" }
+    ],
+    free: { roman: "Free: 125 credits (ek baar, expire nahi) · 5 GB storage", tts: "फ्री प्लान में एक बार सवा सौ क्रेडिट मिलते हैं जो एक्सपायर नहीं होते, और पाँच जीबी स्टोरेज।" },
+    caution: { roman: "Credits khatam to paid plan chahiye · commercial use page par saaf nahi", tts: "क्रेडिट खत्म होने पर पेड प्लान लगेगा, और कमर्शियल इस्तेमाल पेज पर साफ नहीं लिखा।" },
+    source: { url: "https://runway.com/pricing", checked: CHECKED, confidence: "official" },
+    tags: ["Runway", "AI video", "free credits"]
+  },
+  {
+    id: "clipdrop", name: "Clipdrop", domain: "clipdrop.co",
+    hook: { roman: "Background hatao, photo saaf karo — free", tts: "फोटो का बैकग्राउंड हटाओ और उसे साफ करो, फ्री में। टूल का नाम है Clipdrop।" },
+    steps: [
+      { roman: "clipdrop.co kholo", tts: "clipdrop.co खोलो।" },
+      { roman: "Tool chuno aur photo daalo", tts: "टूल चुनो और फोटो डालो।" },
+      { roman: "Result download karo", tts: "रिज़ल्ट डाउनलोड करो।" }
+    ],
+    free: { roman: "Free: roz 20 background removal, 20 cleanup, 50 text remover", tts: "फ्री प्लान में रोज़ बीस बैकग्राउंड रिमूवल, बीस क्लीनअप और पचास टेक्स्ट रिमूवर मिलते हैं।" },
+    caution: { roman: "Free resolution aur use ke rules page par nahi — terms dekho", tts: "फ्री रेज़ोल्यूशन और इस्तेमाल के नियम पेज पर नहीं लिखे, इसलिए उनकी शर्तें देख लो।" },
+    source: { url: "https://clipdrop.co/pricing", checked: CHECKED, confidence: "official" },
+    tags: ["Clipdrop", "background remover", "AI photo", "free"]
+  },
+  {
+    id: "opusclip", name: "OpusClip", domain: "opus.pro",
+    hook: { roman: "Lambi video se Shorts automatic", tts: "लंबी वीडियो से शॉर्ट्स अपने आप बनाओ। टूल का नाम है OpusClip।" },
+    steps: [
+      { roman: "Video link ya file daalo", tts: "वीडियो का लिंक या फाइल डालो।" },
+      { roman: "AI clips chunta hai", tts: "AI खुद अच्छे क्लिप चुन लेता है।" },
+      { roman: "Clips export karo", tts: "क्लिप एक्सपोर्ट करो।" }
+    ],
+    free: { roman: "Free: 60 credits/mahina · 1080p tak · watermark", tts: "फ्री प्लान में महीने के साठ क्रेडिट, एक हज़ार अस्सी पिक्सल तक एक्सपोर्ट और वॉटरमार्क मिलता है।" },
+    caution: { roman: "3 din baad clips export nahi hote", tts: "तीन दिन बाद क्लिप एक्सपोर्ट नहीं हो पाते।" },
+    source: { url: "https://www.opus.pro/pricing", checked: CHECKED, confidence: "official" },
+    tags: ["OpusClip", "Shorts", "clipping", "free"]
+  },
+  {
+    id: "adobe-express", name: "Adobe Express", domain: "adobe.com/express",
+    hook: { roman: "Templates aur AI — free design tool", tts: "टेम्पलेट और AI के साथ फ्री डिज़ाइन टूल। नाम है Adobe Express।" },
+    steps: [
+      { roman: "Adobe Express kholo", tts: "Adobe Express खोलो।" },
+      { roman: "Template chuno ya AI se banao", tts: "टेम्पलेट चुनो या AI से बनवाओ।" },
+      { roman: "Download ya share karo", tts: "डाउनलोड या शेयर करो।" }
+    ],
+    free: { roman: "Free: 345,000+ templates · 5 GB storage · roz kuch free AI generations", tts: "फ्री प्लान में तीन लाख पैंतालीस हज़ार से ज़्यादा टेम्पलेट, पाँच जीबी स्टोरेज और रोज़ कुछ फ्री AI जनरेशन मिलते हैं।" },
+    caution: { roman: "Beta features ka output kabhi non-commercial hota hai", tts: "बीटा फीचर्स का आउटपुट कभी-कभी सिर्फ निजी इस्तेमाल के लिए होता है।" },
+    source: { url: "https://www.adobe.com/express/pricing", checked: CHECKED, confidence: "official" },
+    tags: ["Adobe Express", "design", "templates", "free"]
+  },
+  {
+    id: "fliki", name: "Fliki", domain: "fliki.ai",
+    hook: { roman: "Text se voice video — par free ki shart dekho", tts: "टेक्स्ट से वॉइस वाला वीडियो बनाओ, पर फ्री प्लान की शर्त ज़रूर देखो। टूल का नाम है Fliki।" },
+    steps: [
+      { roman: "Script paste karo", tts: "अपनी स्क्रिप्ट पेस्ट करो।" },
+      { roman: "Voice chuno", tts: "वॉइस चुनो।" },
+      { roman: "Video generate karo", tts: "वीडियो जनरेट करो।" }
+    ],
+    free: { roman: "Free: 720p · 5 min tak · Fliki watermark", tts: "फ्री प्लान में सात सौ बीस पिक्सल, पाँच मिनट तक और Fliki वॉटरमार्क मिलता है।" },
+    caution: { roman: "Free plan mein commercial rights nahi — monetized channel pe mat daalo", tts: "फ्री प्लान में कमर्शियल राइट्स नहीं हैं, इसलिए मॉनेटाइज़्ड चैनल पर मत डालो।" },
+    source: { url: "https://fliki.ai/pricing", checked: CHECKED, confidence: "official" },
+    tags: ["Fliki", "text to video", "free"],
+    freeNonCommercial: true
   }
 ];
 
