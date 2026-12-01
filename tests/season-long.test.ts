@@ -40,6 +40,7 @@ describe("EpicBharatSaga season long video", () => {
     expect(m.teaser!.length).toBeGreaterThan(20);
   });
   it("fails closed when a season is not fully written", () => {
-    expect(() => seasonLongForPost(3)).toThrow(/not written/);
+    expect(() => seasonLongForPost(3)).not.toThrow();
+    expect(() => seasonLongForPost(4)).toThrow(/not written/);
   });
 });
