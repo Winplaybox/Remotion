@@ -82,17 +82,28 @@ Return ONLY valid JSON wrapped in \`\`\`json ... \`\`\`:
   }
 }`;
 
-  const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${geminiModel}:generateContent?key=${geminiKey}`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ contents: [{ role: "user", parts: [{ text: prompt }] }], generationConfig: { temperature: 0.7, maxOutputTokens: 4096 } })
-  });
-  if (!res.ok) throw new Error(`Gemini API ${res.status}: ${await res.text()}`);
-  const data = await res.json();
-  const raw = (data.candidates?.[0]?.content?.parts || []).map((p) => p.text || "").join("\n");
-  const match = raw.match(/```json\s*([\s\S]*?)```/) || raw.match(/(\{[\s\S]*\})/);
-  if (!match) throw new Error("No JSON in Gemini response");
-  return JSON.parse(match[1]);
+  // 11 languages of text need far more than 4096 tokens; a cut-off reply is invalid JSON, so ask for JSON mode and retry.
+  let lastErr;
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${geminiModel}:generateContent?key=${geminiKey}`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ contents: [{ role: "user", parts: [{ text: prompt }] }], generationConfig: { temperature: 0.7, maxOutputTokens: 32768, responseMimeType: "application/json" } })
+    });
+    if (!res.ok) throw new Error(`Gemini API ${res.status}: ${await res.text()}`);
+    const data = await res.json();
+    const cand = data.candidates?.[0];
+    const raw = (cand?.content?.parts || []).map((p) => p.text || "").join("\n");
+    const match = raw.match(/```json\s*([\s\S]*?)```/) || raw.match(/(\{[\s\S]*\})/);
+    try {
+      if (!match) throw new Error("No JSON in Gemini response");
+      return JSON.parse(match[1]);
+    } catch (e) {
+      lastErr = new Error(`Gemini fable JSON attempt ${attempt} failed (finishReason ${cand?.finishReason}): ${e.message}`);
+      console.warn(lastErr.message);
+    }
+  }
+  throw lastErr;
 }
 
 const LEGACY_KINDS = ["cheetah", "lion", "fox", "rabbit", "elephant", "monkey", "crow", "owl", "deer", "bear", "mouse", "turtle"];
