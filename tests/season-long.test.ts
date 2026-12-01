@@ -25,6 +25,7 @@ describe("EpicBharatSaga season long video", () => {
   it("posts on Sundays after each season: Vishnu 15 Nov, Shiv after EP20", () => {
     expect(SEASON_LONG_DATES[0]).toBe("2026-11-15");
     expect(SEASON_LONG_DATES[1]).toBe("2026-11-29");
+    expect(SEASON_LONG_DATES[2]).toBe("2026-12-13"); // Sunday after Ganesh EP28 (2026-12-07), never before the last Short
     for (const d of SEASON_LONG_DATES) expect(new Date(`${d}T00:00:00Z`).getUTCDay()).toBe(0);
     expect(isPostDay("ebs-season-long", "2026-11-15")).toBe(true);
     expect(isPostDay("ebs-season-long", "2026-11-22")).toBe(false);
