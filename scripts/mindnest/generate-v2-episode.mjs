@@ -28,6 +28,17 @@ const dry = args.includes("--dry");
 const count = Math.max(1, Number(opt("--count", "1")) || 1);
 
 const geminiKey = process.env.GEMINI_API_KEY;
+
+/** Gemini often answers 429/5xx under load ("high demand"); wait and retry instead of failing the day's episode. */
+async function geminiFetch(url, init, tries = 5) {
+  for (let i = 1; ; i++) {
+    const res = await fetch(url, init);
+    if (res.ok || i >= tries || ![429, 500, 502, 503, 504].includes(res.status)) return res;
+    const wait = 15000 * 2 ** (i - 1);
+    console.warn(`Gemini ${res.status}, retry ${i}/${tries - 1} in ${wait / 1000}s`);
+    await new Promise((r) => setTimeout(r, wait));
+  }
+}
 const geminiModel = process.env.GEMINI_MODEL || "gemini-3.8-flash";
 const imageModel = process.env.GEMINI_IMAGE_MODEL || "gemini-2.5-flash-image";
 const python = process.env.PYTHON || "python";
@@ -85,7 +96,7 @@ Return ONLY valid JSON wrapped in \`\`\`json ... \`\`\`:
   // 11 languages of text need far more than 4096 tokens; a cut-off reply is invalid JSON, so ask for JSON mode and retry.
   let lastErr;
   for (let attempt = 1; attempt <= 3; attempt++) {
-    const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${geminiModel}:generateContent?key=${geminiKey}`, {
+    const res = await geminiFetch(`https://generativelanguage.googleapis.com/v1beta/models/${geminiModel}:generateContent?key=${geminiKey}`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ contents: [{ role: "user", parts: [{ text: prompt }] }], generationConfig: { temperature: 0.7, maxOutputTokens: 32768, responseMimeType: "application/json" } })
@@ -126,7 +137,7 @@ function englishStory(n) {
 async function gemini(parts, generationConfig) {
   if (!geminiKey) throw new Error("GEMINI_API_KEY is required to draw MindNest V2 art");
   const model = generationConfig.responseModalities ? imageModel : geminiModel;
-  const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${geminiKey}`, {
+  const res = await geminiFetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${geminiKey}`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ contents: [{ role: "user", parts }], generationConfig })
