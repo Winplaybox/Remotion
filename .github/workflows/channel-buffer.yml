@@ -30,9 +30,11 @@ jobs:
       - name: Restore Unpaper daily cache
         uses: actions/cache/restore@v4
         with:
+          # Same paths as the save in unpaper-daily-episodes.yml: the cache version depends on them, so fewer paths never match.
           path: |
             content/unpaper/daily
             public/unpaper/daily
+            output/unpaper-short
           key: unpaper-daily-restore-miss
           restore-keys: |
             unpaper-daily-
