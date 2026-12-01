@@ -1500,7 +1500,7 @@ const EPISODES: Record<number, Ep> = {
           P("lotus", 540, 1560, { depth: 0.6 }),
           P("figure", 440, 1560, { depth: 0.9, scale: 0.8, data: { ...SHIVA, pose: "seated" } }),
           P("figure", 640, 1560, { depth: 0.9, scale: 0.8, flip: true, data: { ...PARVATI, pose: "seated" } }),
-          P("figure", 820, 1660, { depth: 1, at: 0.6, enter: "slideLeft", idle: "walk", scale: 0.7, data: { ...GANESH, item: "namaste" } })
+          P("figure", 820, 1660, { depth: 1, at: 0.6, enter: "slideLeft", scale: 0.7, data: { ...GANESH, item: "namaste" } })
         ]
       },
       {
