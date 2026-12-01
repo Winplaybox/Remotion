@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-02",
+  "slot": "am",
+  "id": "ep-2026-12-02-am-sebi-ipo-gmp",
+  "series": "Fine Print",
+  "title": "IPO GMP pe paisa lagaya? ZERO protection! #shorts",
+  "sourceUrl": "https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2026/advisory-regarding-unregulated-pre-listing-premium-often-called-as-grey-market-premium-gmp-for-upcoming-initial-public-offers-ipos-_105942.html",
+  "source": {
+    "title": "Advisory Regarding Unregulated Pre-listing Premium often called as Grey Market Premium (GMP) for Upcoming Initial Public Offers (IPOs) (PR No. 75/2026)",
+    "date": "23 Nov 2026",
+    "issuer": "Securities and Exchange Board of India (SEBI)"
+  },
+  "script": {
+    "hook": {
+      "number": "0% Shield",
+      "line": "IPO Grey Market Premium Alert",
+      "caption": "IPO apply karne se pehle GMP dekhte ho? SEBI ka naya red alert — Grey Market Premium mein ghaate par aapko ZERO legal protection milegi!",
+      "tts": "IPO apply करने से पहले GMP देखते हो? SEBI का नया red alert — Grey Market Premium में घाटे पर आपको zero legal protection मिलेगी!",
+      "seconds": 4,
+      "proof": {
+        "source": "SEBI PR 75/2026",
+        "page": "Page 1–2",
+        "date": "23 Nov 2026"
+      }
+    },
+    "doc": {
+      "name": "SEBI IPO Grey Market Premium Advisory",
+      "issuer": "SEBI · PR No. 75/2026",
+      "date": "23 Nov 2026",
+      "image": "daily/2026-12-02-am/doc-1.jpg",
+      "caption": "Official SEBI Press Release (23 Nov 2026): Upcoming IPOs ke liye Grey Market Premium (GMP) dikhane aur trade karne par sakht warning.",
+      "tts": "यह 23 November 2026 की official SEBI press release है, जिसमें upcoming IPOs के Grey Market Premium यानी GMP पर बड़ी warning दी गई है.",
+      "seconds": 6,
+      "proof": {
+        "source": "SEBI PR 75/2026",
+        "page": "Header · p.1",
+        "date": "23 Nov 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Unofficial & No Settlement Guarantee",
+        "page": "daily/2026-12-02-am/doc-1.jpg",
+        "box": [
+          0.1104,
+          0.5808,
+          0.8022,
+          0.073
+        ],
+        "quote": "Investors are hereby cautioned that such pre-listing premium figures are unofficial, unverified, and unregulated at which shares are supposedly traded before they are formally listed on a recognized stock exchange.",
+        "decoded": "GMP figures unofficial & unregulated — na price discovery, na settlement guarantee",
+        "proof": {
+          "source": "SEBI PR 75/2026",
+          "page": "Page 1 · Para 2",
+          "date": "23 Nov 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 1: SEBI ne saaf kaha ki GMP numbers unofficial, unverified aur unregulated hain — na koi formal price discovery hai, na koi settlement guarantee! Par kya brokers ab bhi GMP dikha sakte hain?",
+        "tts": "पहला point. SEBI ने साफ कहा कि GMP numbers unofficial और unregulated हैं — न कोई price discovery है, न settlement guarantee. पर क्या brokers अब भी GMP दिखा सकते हैं?",
+        "seconds": 9
+      },
+      {
+        "title": "Website, SMS & Social Media Ban Call",
+        "page": "daily/2026-12-02-am/doc-2.jpg",
+        "box": [
+          0.1104,
+          0.1397,
+          0.8019,
+          0.073
+        ],
+        "quote": "All SEBI-registered intermediaries and market participants are advised to refrain from publishing, displaying, or broadcasting GMP figures for IPOs on their websites, platforms, or any other communication channels-including email, SMS, and social media.",
+        "decoded": "Twist: Brokers & market participants ko website, SMS, email aur social media par GMP se roka",
+        "proof": {
+          "source": "SEBI PR 75/2026",
+          "page": "Page 2 · Para 2",
+          "date": "23 Nov 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! SEBI ne sabhi registered intermediaries aur market participants ko websites, email, SMS aur social media par GMP publish ya broadcast karne se mana kiya hai!",
+        "tts": "यही सबसे बड़ा twist है! SEBI ने सभी registered intermediaries और market participants को website, email, SMS और social media पर GMP दिखाने से साफ मना किया है!",
+        "seconds": 10
+      },
+      {
+        "title": "Zero SEBI or SmartODR Redressal",
+        "page": "daily/2026-12-02-am/doc-2.jpg",
+        "box": [
+          0.1104,
+          0.5087,
+          0.8025,
+          0.0469
+        ],
+        "quote": "Investors should note that in the event of any dispute arising from or relating to GMP transactions, none of the following regulatory recourses will be available:",
+        "decoded": "GMP dispute mein SEBI, Stock Exchange ya smartodr.in — kisi se madad nahi milegi",
+        "proof": {
+          "source": "SEBI PR 75/2026",
+          "page": "Page 2 · Redressal",
+          "date": "23 Nov 2026"
+        },
+        "caption": "Point 3: Sabse khatarnak fine print — agar GMP deal mein koi fraud ya dispute hua, toh na SEBI, na Stock Exchange aur na hi smartodr.in par aapki complaint suni jayegi!",
+        "tts": "तीसरा point. अगर GMP deal में कोई fraud या dispute हुआ, तो न SEBI, न Stock Exchange और न ही smartodr.in पर आपकी कोई शिकायत सुनी जाएगी!",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "GMP dekh kar listing gain ki guarantee mat maano",
+        "Sirf SEBI-registered platforms & RHP fundamentals dekho",
+        "Kya aap GMP dekh ke IPO apply karte ho? Comment karo"
+      ],
+      "proof": {
+        "source": "SEBI PR 75/2026",
+        "page": "Page 2 · Investor Advisory",
+        "date": "23 Nov 2026"
+      },
+      "prop": "chart",
+      "caption": "Aap par asar: Sirf social media par GMP dekh kar paisa mat lagao — RHP aur company financials dekho. Kya aap GMP dekh kar IPO apply karte ho? Comment mein YES ya NO likho aur share karo!",
+      "tts": "आप पर असर. सिर्फ़ GMP देखकर IPO में पैसा मत लगाओ — company के RHP और fundamentals देखो. क्या आप GMP देखकर apply करते हो? Comment में YES या NO लिखो और दोस्तों को share करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — aur agli baar jab bhi koi...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — और अगली बार जब भी कोई...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya aap GMP dekh kar IPO apply karte ho?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: 3 mahine mein $122.8B NRI paisa? RBI shock",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "IPO GMP pe paisa lagaya? ZERO protection! #shorts",
+    "description": "SEBI (PR No. 75/2026) warns investors against unofficial IPO Grey Market Premium (GMP) figures, asks intermediaries to stop displaying GMP, and clarifies zero SEBI/Exchange/smartodr.in recourse.\nOfficial SEBI Source: https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2026/advisory-regarding-unregulated-pre-listing-premium-often-called-as-grey-market-premium-gmp-for-upcoming-initial-public-offers-ipos-_105942.html\n#SEBI #IPOGMP #IPOIndia #StockMarketIndia #Unpaper",
+    "tags": [
+      "SEBI IPO GMP warning",
+      "Grey Market Premium India",
+      "SEBI PR 75 2026",
+      "IPO listing gain risk",
+      "smartodr.in",
+      "retail investor India",
+      "Unpaper"
+    ],
+    "caption": "IPO apply karne se pehle Grey Market Premium (GMP) dekhte ho? ⚠️📉 SEBI ki 23 Nov 2026 warning: ZERO protection & ZERO ODR redressal!\n\nOfficial SEBI Source: https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2026/advisory-regarding-unregulated-pre-listing-premium-often-called-as-grey-market-premium-gmp-for-upcoming-initial-public-offers-ipos-_105942.html\n#SEBI #IPOGMP #IPOIndia #StockMarketIndia #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Trap?"
+}

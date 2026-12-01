@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-03",
+  "slot": "am",
+  "id": "ep-2026-12-03-am-sebi-kyc-folio",
+  "series": "Rule Badla",
+  "title": "Purana MF folio hai? SEBI ka 6-month rule! #shorts",
+  "sourceUrl": "https://www.sebi.gov.in/legal/circulars/nov-2026/simplification-of-client-on-boarding-and-rationalisation-of-risk-management-framework-at-kyc-registration-agencies_105839.html",
+  "source": {
+    "title": "Simplification of client on-boarding and rationalisation of risk management framework at KYC Registration Agencies (Circular No. HO/38/14/(25)2026-MIRSD-POD3)",
+    "date": "25 Nov 2026",
+    "issuer": "Securities and Exchange Board of India (SEBI)"
+  },
+  "script": {
+    "hook": {
+      "number": "6 Months",
+      "line": "SEBI New KYC & MF Rule",
+      "caption": "Agar aapke paas koi purana zero-balance Mutual Fund folio hai, toh 24 December se SEBI ka naya KRA rule aapka KYC link badal dega!",
+      "tts": "अगर आपके पास कोई पुराना zero-balance Mutual Fund folio है, तो 24 December से SEBI का नया KRA rule आपका KYC link बदल देगा!",
+      "seconds": 4,
+      "proof": {
+        "source": "SEBI KRA Circular",
+        "page": "Para 3.4.2 & 6",
+        "date": "25 Nov 2026"
+      }
+    },
+    "doc": {
+      "name": "SEBI KYC Simplification & KRA Circular",
+      "issuer": "SEBI · HO/38/14/(25)2026",
+      "date": "25 Nov 2026",
+      "image": "daily/2026-12-03-am/doc-1.jpg",
+      "caption": "Official SEBI Circular (25 Nov 2026): Demat aur Mutual Fund onboarding easy banane aur dormant accounts se KYC delink karne ka naya niyam.",
+      "tts": "यह 25 November 2026 का official SEBI circular है, जो demat और mutual fund KYC onboarding आसान बनाने और dormant folios को delink करने का नियम लाता है.",
+      "seconds": 6,
+      "proof": {
+        "source": "SEBI KRA Circular",
+        "page": "Cover · p.1",
+        "date": "25 Nov 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "No Repeat Aadhaar-Mobile Verification",
+        "page": "daily/2026-12-03-am/doc-2.jpg",
+        "box": [
+          0.2352,
+          0.5946,
+          0.6555,
+          0.0686
+        ],
+        "quote": "If the client mobile number is tagged by KRA as seeded with Aadhaar and verified, verification of such mobile number shall be optional for the intermediary accessing the information from the KRA database.",
+        "decoded": "Aadhaar-seeded mobile pehle se verified hai toh naye broker/MF ko repeat check optional",
+        "proof": {
+          "source": "SEBI KRA Circular",
+          "page": "p.4 · Para 104B",
+          "date": "25 Nov 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 1: Naya broker ya Mutual Fund kholte waqt agar aapka mobile number KRA mein Aadhaar-seeded verified hai, toh baar-baar verify karna ab optional hoga! Par purane khaali folios ka kya?",
+        "tts": "पहला point. नया broker या mutual fund खोलते वक्त अगर आपका mobile number KRA में Aadhaar-seeded verified है, तो बार-बार verification अब optional होगा. पर पुराने खाली folios का क्या?",
+        "seconds": 9
+      },
+      {
+        "title": "Zero-Balance MF Folio 6-Month Delink",
+        "page": "daily/2026-12-03-am/doc-3.jpg",
+        "box": [
+          0.2654,
+          0.2011,
+          0.6262,
+          0.0931
+        ],
+        "quote": "If a client account across folios has zero balance for a period of six (6) months, then the Mutual Fund or the RTA appointed by it, shall within five working days, from the date of end of six (6) months, notify the KRA about such client.",
+        "decoded": "Twist: 6 mahine zero-balance MF folio raha toh 5 din mein KRA ko notice — KYC updates band!",
+        "proof": {
+          "source": "SEBI KRA Circular",
+          "page": "p.6 · Para 89C",
+          "date": "25 Nov 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! Agar aapke MF folios mein 6 mahine tak zero balance raha, toh Mutual Fund 5 working days mein KRA ko batayega aur KRA unhe KYC updates bhejna band karega!",
+        "tts": "यही सबसे बड़ा twist है! अगर आपके mutual fund folios में 6 महीने तक zero balance रहा, तो fund 5 working days में KRA को बताएगा और KRA उन्हें आपके KYC updates भेजना बंद कर देगा!",
+        "seconds": 10
+      },
+      {
+        "title": "21-Day Unused KYC Lock & 24 Dec Start",
+        "page": "daily/2026-12-03-am/doc-4.jpg",
+        "box": [
+          0.2594,
+          0.1765,
+          0.6299,
+          0.0933
+        ],
+        "quote": "After download of a KYC record from the KRA, if a client account is not opened within twenty-one working days, the intermediary shall, within five working days’, from the date of end of twenty-one working days, send intimation to KRA.",
+        "decoded": "21 din mein account nahi khula toh KYC delink — rule 24 Dec 2026 se laagu",
+        "proof": {
+          "source": "SEBI KRA Circular",
+          "page": "p.7 · Para 89D & p.10",
+          "date": "25 Nov 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 3: Agar kisi app ne aapka KYC fetch kiya aur 21 working days mein account nahi khola, toh use bhi delink karna hoga — aur name change bhi sirf PAN-Aadhaar se! Effective 24 Dec 2026.",
+        "tts": "तीसरा point. अगर किसी app ने आपका KYC fetch किया और 21 working days में account नहीं खोला, तो उसे भी delink करना होगा — यह पूरा नियम 24 December 2026 से लागू होगा.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Purane unused apps/MFs ko aapka live KYC data nahi milega",
+        "Name change ke liye sirf updated PAN + Aadhaar kaafi",
+        "Kya aapko baar-baar KYC irritating lagta hai? Comment karo"
+      ],
+      "proof": {
+        "source": "SEBI KRA Circular",
+        "page": "p.4–10 · Impact",
+        "date": "25 Nov 2026"
+      },
+      "caption": "Aap par asar: Zyada privacy aur kam repeat KYC! Name change bhi ab sirf updated PAN aur Aadhaar se hoga. Kya aapko baar-baar KYC karana irritating lagta hai? Comment mein likho aur share karo!",
+      "tts": "आप पर असर. ज़्यादा privacy और कम repeat KYC! Name change भी अब सिर्फ़ updated PAN और Aadhaar से हो जाएगा. क्या आपको बार-बार KYC कराना irritating लगता है? Comment में लिखो और share करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — isliye yaad rakhna...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — इसलिए याद रखना...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya aapko baar-baar KYC karana irritating lagta hai?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: AI Judge vs 31 Human Judges: Kaun zyada fair?",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Purana MF folio hai? SEBI ka 6-month rule! #shorts",
+    "description": "SEBI Circular (HO/38/14/(25)2026-MIRSD-POD3, effective 24 Dec 2026) simplifies KRA KYC onboarding, makes Aadhaar-verified mobile checks optional, and delinks 6-month zero-balance MF folios.\nOfficial SEBI Source: https://www.sebi.gov.in/legal/circulars/nov-2026/simplification-of-client-on-boarding-and-rationalisation-of-risk-management-framework-at-kyc-registration-agencies_105839.html\n#SEBIKYC #MutualFundsIndia #DematAccount #InvestorPrivacy #Unpaper",
+    "tags": [
+      "SEBI KYC circular 2026",
+      "zero balance mutual fund folio",
+      "KRA KYC rules India",
+      "Aadhaar mobile KYC SEBI",
+      "mutual fund KYC update",
+      "demat KYC India",
+      "Unpaper"
+    ],
+    "caption": "24 Dec 2026 se SEBI ka naya KYC rule! 📄✅ 6-month zero-balance Mutual Fund folios ab auto-delink honge aur repeat mobile KYC optional.\n\nOfficial SEBI Source: https://www.sebi.gov.in/legal/circulars/nov-2026/simplification-of-client-on-boarding-and-rationalisation-of-risk-management-framework-at-kyc-registration-agencies_105839.html\n#SEBIKYC #MutualFundsIndia #DematAccount #InvestorPrivacy #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Better?"
+}
