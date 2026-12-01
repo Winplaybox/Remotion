@@ -26,6 +26,17 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: "20", cache: "npm" }
       - run: npm ci
+      # Same Unpaper episodes the publisher sees: restored daily cache + committed files.
+      - name: Restore Unpaper daily cache
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            content/unpaper/daily
+            public/unpaper/daily
+          key: unpaper-daily-restore-miss
+          restore-keys: |
+            unpaper-daily-
+      - run: npm run unpaper:index
       - run: npx ts-node scripts/buffer.ts --out out/channel-buffer
       - name: Push buffer.json to the channel-buffer branch
         run: |
