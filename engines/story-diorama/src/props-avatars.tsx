@@ -18,7 +18,7 @@ const GOLD_DARK = "#C9861A";
 
 /**
  * Generic paper figure, ~420px tall standing (~280 seated). Origin = feet.
- * data: robe, skin, sash, head ("plain"|"crown"|"feather"|"sage"|"jata"|"child"|"bun"),
+ * data: robe, skin, sash, head ("plain"|"crown"|"feather"|"sage"|"jata"|"child"|"bun"|"gajmukh"; gajmukh = Ganesh, tusk "one"|"two"),
  * item ("none"|"bow"|"axe"|"flute"|"umbrella"|"sword"|"kamandalu"|"basket"|"lift"|"abhaya"|"namaste"|"trishul"), moon (bool, crescent on "jata"),
  * pose ("stand"|"seated"), horns (bool), heads (number, Ravana = 10), halo (bool), glowEyes (bool).
  */
@@ -37,6 +37,12 @@ const Figure: React.FC<PropCtx> = ({ lf, data }) => {
   const Head: React.FC<{ x: number; s?: number }> = ({ x, s = 1 }) => (
     <g transform={`translate(${x} ${hy}) scale(${s})`}>
       {head === "jata" || head === "bun" ? <ellipse cy={-58} rx={24} ry={22} fill={head === "jata" ? "#4A2A14" : "#1C1A17"} /> : null}
+      {head === "gajmukh" ? (
+        <>
+          <ellipse cx={-58} cy={4} rx={38} ry={50} fill={skin} stroke="#00000022" strokeWidth={3} />
+          <ellipse cx={58} cy={4} rx={38} ry={50} fill={skin} stroke="#00000022" strokeWidth={3} />
+        </>
+      ) : null}
       <circle r={46} fill={skin} />
       {head === "plain" || head === "crown" || head === "feather" || head === "child" || head === "bun" || head === "jata" ? (
         <path d="M -46 -4 Q -48 -52 0 -54 Q 48 -52 46 -4 Q 30 -30 0 -32 Q -30 -30 -46 -4 Z" fill={head === "jata" ? "#4A2A14" : "#1C1A17"} />
@@ -49,7 +55,7 @@ const Figure: React.FC<PropCtx> = ({ lf, data }) => {
         </>
       ) : null}
       {head === "jata" && data.moon === true ? <path d="M 30 -78 A 26 26 0 1 1 6 -40 A 20 20 0 1 0 30 -78 Z" fill="#FFF3D1" /> : null}
-      {head === "crown" || head === "feather" ? (
+      {head === "crown" || head === "feather" || head === "gajmukh" ? (
         <g filter={SHADOW}>
           <path d="M -40 -30 L -40 -74 L -20 -58 L 0 -96 L 20 -58 L 40 -74 L 40 -30 Z" fill={GOLD} />
           <circle cy={-50} r={8} fill="#F0533F" />
@@ -72,7 +78,15 @@ const Figure: React.FC<PropCtx> = ({ lf, data }) => {
       <circle cx={-15} cy={2} r={5} fill={data.glowEyes === true ? "#FFD23F" : "#1C1A17"} />
       <circle cx={15} cy={2} r={5} fill={data.glowEyes === true ? "#FFD23F" : "#1C1A17"} />
       <path d="M -6 -18 L 6 -18" stroke="#F0533F" strokeWidth={4} />
-      <path d="M -12 22 Q 0 28 12 22" stroke="#7A3A1A" strokeWidth={4} fill="none" strokeLinecap="round" />
+      {head === "gajmukh" ? (
+        <>
+          {data.tusk === "one" ? null : <path d="M -14 26 Q -30 44 -40 40 Q -28 36 -22 22 Z" fill="#FFF6E0" />}
+          <path d="M 14 26 Q 30 44 40 40 Q 28 36 22 22 Z" fill="#FFF6E0" />
+          <path d="M -12 10 Q -14 60 8 84 Q 26 98 34 84 Q 20 84 14 66 Q 10 40 12 10 Z" fill={skin} stroke="#00000022" strokeWidth={3} />
+        </>
+      ) : (
+        <path d="M -12 22 Q 0 28 12 22" stroke="#7A3A1A" strokeWidth={4} fill="none" strokeLinecap="round" />
+      )}
     </g>
   );
 

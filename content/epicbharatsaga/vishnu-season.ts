@@ -118,6 +118,11 @@ const VISHNU = { robe: "#F6B93B", skin: "#4A78B8", head: "crown", item: "abhaya"
 const BHAGIRATH = { robe: "#F28C28", head: "crown", item: "namaste" };
 const YAMA = { robe: "#1C1A17", skin: "#3E4656", head: "crown", glowEyes: true, sash: "#8A2A2A" };
 const MARKANDEYA = { robe: "#E06A1B", head: "child", item: "namaste" };
+const G = SEASONS[2]!;
+const GANESH = { robe: "#F6B93B", skin: "#E7A9A0", head: "gajmukh", sash: "#F0533F" };
+const BAAL_GANESH_HUMAN = { robe: "#F6B93B", head: "child", sash: "#F0533F" };
+const KARTIKEYA = { robe: "#D6336C", head: "crown", item: "sword", sash: "#F6B93B", skin: "#E8B48A" };
+const GANDHARVA = { robe: "#5BA3D8", head: "feather", item: "flute" };
 
 /** Fully authored episodes, keyed by GLOBAL episode number. */
 const EPISODES: Record<number, Ep> = {
@@ -1322,6 +1327,262 @@ const EPISODES: Record<number, Ep> = {
         layers: [P("noteCard", 540, 1120, { depth: 0.7, at: 0.4, enter: "drop", data: { title: "KAALANTAK:", items: ["KAAL KA BHI ANT", "MAHAMRITYUNJAY"] } })]
       },
       nextScene(S, 7, "कल देखिए, जब शिव शिकारी बनकर अर्जुन से लड़े। फॉलो कीजिए, एपिक भारत सागा।", "Kal dekhiye: jab Shiv kiraat banke Arjun se lade. Follow kijiye Epic Bharat Saga.", "KIRAT ARJUN")
+    ]
+  },
+  21: {
+    scenes: [
+      {
+        id: "hook", seconds: 5, location: "GANESH SEASON · EP 01", sky: DAWN_SKY, particles: "petals",
+        narration: "एक बालक ने दरवाज़े पर खुद महादेव को रोक दिया। कौन था वो?",
+        caption: "Ek baalak ne darwaze par khud Mahadev ko rok diya. Kaun tha wo?",
+        headlines: [
+          { at: 0, lines: [{ text: "MAHADEV KO" }, { text: "ROKA", tone: "accent" }] },
+          { at: 2.6, lines: [{ text: "KAUN THA" }, { text: "YE BAALAK?", tone: "accent2" }] }
+        ],
+        layers: [
+          P("doorway", 540, 1640, { depth: 0.6 }),
+          P("figure", 420, 1620, { depth: 1, at: 0.4, enter: "rise", scale: 0.75, data: { ...BAAL_GANESH_HUMAN, item: "abhaya" } }),
+          P("figure", 760, 1620, { depth: 0.9, at: 0.8, enter: "slideLeft", flip: true, data: { ...SHIVA, item: "trishul" } })
+        ]
+      },
+      {
+        id: "rachna", seconds: 7.5, location: "KAILASH · MAA PARVATI", sky: DAWN_SKY, tone: "dark", particles: "fireflies",
+        narration: "शिव पुराण कहता है, माँ पार्वती स्नान से पहले उबटन लगा रही थीं। उसी उबटन से उन्होंने एक बालक बनाया, और उसमें प्राण डाल दिए।",
+        caption: "Shiv Puran kehta hai: Maa Parvati ne ubtan se ek baalak banaya aur usmein praan daal diye.",
+        headlines: [{ at: 0, lines: [{ text: "UBTAN SE" }, { text: "BAALAK", tone: "accent2" }] }],
+        layers: [
+          P("figure", 640, 1620, { depth: 1, at: 0.3, enter: "rise", data: { ...PARVATI, item: "abhaya" } }),
+          P("figure", 380, 1640, { depth: 1, at: 1.2, enter: "pop", scale: 0.7, data: BAAL_GANESH_HUMAN })
+        ]
+      },
+      {
+        id: "pahra", seconds: 6.5, location: "DWAR KA PEHRA", sky: DAWN_SKY, tone: "dark", particles: "none",
+        narration: "माँ ने कहा, तुम मेरे पुत्र हो। द्वार पर खड़े रहो, और किसी को भी अंदर मत आने देना।",
+        caption: "Maa ne kaha: tum mere putra ho. Dwaar par khade raho, kisi ko andar mat aane dena.",
+        headlines: [{ at: 0, lines: [{ text: "KISI KO" }, { text: "ANDAR NAHI", tone: "accent" }] }],
+        layers: [
+          P("doorway", 540, 1640, { depth: 0.6 }),
+          P("figure", 540, 1640, { depth: 1, at: 0.3, enter: "rise", scale: 0.75, data: { ...BAAL_GANESH_HUMAN, item: "abhaya" } })
+        ]
+      },
+      {
+        id: "shiv", seconds: 7, location: "SHIV LAUTE", sky: STORM_SKY, particles: "embers", camera: "still",
+        narration: "तभी शिव लौटे। बालक ने उन्हें भी रोक दिया। शिव के गणों ने समझाया, पर बालक अपनी माँ की आज्ञा से नहीं हटा।",
+        caption: "Tabhi Shiv laute. Baalak ne unhe bhi roka. Ganon ne samjhaya, par baalak maa ki aagya se nahi hata.",
+        headlines: [{ at: 0, lines: [{ text: "MAA KI" }, { text: "AAGYA", tone: "accent2" }] }],
+        layers: [
+          P("figure", 300, 1620, { depth: 1, at: 0.2, enter: "rise", scale: 0.75, data: { ...BAAL_GANESH_HUMAN, item: "abhaya" } }),
+          P("figure", 740, 1620, { depth: 1, at: 0.4, enter: "slideLeft", flip: true, data: { ...SHIVA, item: "trishul" } })
+        ]
+      },
+      {
+        id: "yuddh", seconds: 7, location: "YUDDH", sky: FIRE_SKY, particles: "embers",
+        narration: "युद्ध हुआ। देवता भी उस बालक को हरा नहीं पाए। अंत में शिव के त्रिशूल से बालक का सिर कट गया।",
+        caption: "Yuddh hua. Devta bhi us baalak ko hara nahi paaye. Ant mein Shiv ke trishul se baalak ka sir kat gaya.",
+        headlines: [{ at: 0, lines: [{ text: "TRISHUL" }, { text: "CHALA", tone: "accent" }] }],
+        layers: [P("figure", 540, 1620, { depth: 1, at: 0.3, enter: "pop", scale: 1.05, data: { ...SHIVA, item: "trishul", glowEyes: true } })]
+      },
+      {
+        id: "krodh", seconds: 6.5, location: "MAA KA KRODH", sky: STORM_SKY, particles: "rain",
+        narration: "माँ पार्वती ने देखा, तो उनका क्रोध पूरी सृष्टि को डराने लगा। अब शिव को बालक को वापस लाना था।",
+        caption: "Maa Parvati ka krodh poori srishti ko daraane laga. Ab Shiv ko baalak ko waapas laana tha.",
+        headlines: [{ at: 0, lines: [{ text: "MAA KA" }, { text: "KRODH", tone: "accent" }] }],
+        layers: [P("figure", 540, 1620, { depth: 1, at: 0.3, enter: "rise", scale: 1.05, data: { ...PARVATI, item: "trishul", halo: true } })]
+      },
+      nextScene(G, 1, "कल देखिए, बालक को हाथी का सिर कैसे मिला। फॉलो कीजिए, एपिक भारत सागा।", "Kal dekhiye: baalak ko haathi ka sir kaise mila. Follow kijiye Epic Bharat Saga.", "GAJMUKH")
+    ]
+  },
+  22: {
+    scenes: [
+      {
+        id: "hook", seconds: 5, location: "GANESH SEASON · EP 02", sky: NIGHT_SKY, particles: "stars",
+        narration: "गणेश जी का सिर हाथी का क्यों है? शिव पुराण की पूरी कथा।",
+        caption: "Ganesh ji ka sir haathi ka kyon hai? Shiv Puran ki poori katha.",
+        headlines: [
+          { at: 0, lines: [{ text: "SIR HAATHI KA" }, { text: "KYON?", tone: "accent" }] },
+          { at: 2.6, lines: [{ text: "NAAM:" }, { text: "GAJMUKH", tone: "accent2" }] }
+        ],
+        layers: [
+          P("moon", 540, 860, { depth: 0.1, idle: "pulse" }),
+          P("figure", 540, 1620, { depth: 1, at: 0.4, enter: "rise", scale: 0.9, data: { ...GANESH, item: "abhaya" } })
+        ]
+      },
+      {
+        id: "pichhla", seconds: 6.5, location: "PICHHLI KATHA", sky: STORM_SKY, tone: "dark", particles: "rain",
+        narration: "माँ पार्वती के बनाए बालक ने शिव को द्वार पर रोका, और युद्ध में उसका सिर कट गया। माँ का क्रोध थमा नहीं।",
+        caption: "Maa Parvati ke banaaye baalak ne Shiv ko roka, aur yuddh mein uska sir kat gaya. Maa ka krodh thama nahi.",
+        headlines: [{ at: 0, lines: [{ text: "MAA KI" }, { text: "SHART", tone: "accent" }] }],
+        layers: [P("figure", 540, 1620, { depth: 1, at: 0.3, enter: "rise", data: { ...PARVATI, halo: true } })]
+      },
+      {
+        id: "uttar", seconds: 7, location: "UTTAR DISHA", sky: FOREST_SKY, particles: "fireflies",
+        narration: "शिव ने अपने गणों को उत्तर दिशा में भेजा। आदेश था, जो पहला प्राणी मिले, उसका सिर ले आओ।",
+        caption: "Shiv ne gano ko uttar disha bheja: jo pehla praani mile, uska sir le aao.",
+        headlines: [{ at: 0, lines: [{ text: "PEHLA" }, { text: "PRAANI", tone: "accent2" }] }],
+        layers: [
+          P("hills", 540, 1500, { depth: 0.3 }),
+          P("tree", 260, 1600, { depth: 0.6 }),
+          P("animal", 680, 1640, { depth: 1, at: 0.6, enter: "rise", data: { kind: "elephant", mood: "sleepy" } })
+        ]
+      },
+      {
+        id: "gajmukh", seconds: 7, location: "NAYA JEEVAN", sky: DAWN_SKY, particles: "petals",
+        narration: "गणों को एक हाथी मिला। शिव ने वो सिर बालक के धड़ पर रखा, और उसे फिर से जीवन दे दिया।",
+        caption: "Gano ko ek haathi mila. Shiv ne wo sir baalak ke dhad par rakha aur use phir se jeevan diya.",
+        headlines: [{ at: 0, lines: [{ text: "PHIR SE" }, { text: "JEEVAN", tone: "accent3" }] }],
+        layers: [
+          P("figure", 380, 1620, { depth: 0.9, at: 0.2, enter: "rise", data: { ...SHIVA, item: "abhaya" } }),
+          P("figure", 680, 1640, { depth: 1, at: 1, enter: "pop", scale: 0.8, data: { ...GANESH, halo: true } })
+        ]
+      },
+      {
+        id: "vardaan", seconds: 7.5, location: "DEVTAON KA VARDAAN", sky: NIGHT_SKY, particles: "stars",
+        narration: "शिव ने उन्हें अपने गणों का अध्यक्ष बनाया, इसलिए नाम पड़ा गणेश। और वरदान दिया, हर पूजा में सबसे पहले इन्हीं की पूजा होगी।",
+        caption: "Shiv ne unhe gano ka adhyaksh banaya, isliye naam pada GANESH. Vardaan: har pooja mein pehle inki pooja.",
+        headlines: [{ at: 0, lines: [{ text: "PRATHAM" }, { text: "PUJYA", tone: "accent2" }] }],
+        layers: [
+          P("diyaRow", 540, 1660, { depth: 0.6 }),
+          P("figure", 540, 1620, { depth: 1, at: 0.3, enter: "rise", scale: 1.05, data: { ...GANESH, item: "abhaya", halo: true } })
+        ]
+      },
+      {
+        id: "arth", seconds: 6.5, location: "GAN + ISH", sky: DAWN_SKY, tone: "dark", particles: "none",
+        narration: "गण यानी शिव के गण, ईश यानी स्वामी। गणेश, गणपति, गजानन, तीनों नाम इसी कथा से आते हैं।",
+        caption: "Gan yaani Shiv ke gan, Ish yaani swaami. Ganesh, Ganpati, Gajanan: teeno naam isi katha se.",
+        headlines: [{ at: 0, lines: [{ text: "GAN + ISH" }, { text: "GANESH", tone: "accent" }] }],
+        layers: [P("noteCard", 540, 1120, { depth: 0.7, at: 0.4, enter: "drop", data: { title: "TEEN NAAM:", items: ["GANESH", "GANPATI", "GAJANAN"] } })]
+      },
+      nextScene(G, 2, "कल देखिए, जब गणेश ने माता-पिता की परिक्रमा से दौड़ जीत ली। फॉलो कीजिए, एपिक भारत सागा।", "Kal dekhiye: jab Ganesh ne maata-pita ki parikrama se daud jeet li. Follow kijiye Epic Bharat Saga.", "PARIKRAMA")
+    ]
+  },
+  23: {
+    scenes: [
+      {
+        id: "hook", seconds: 5, location: "GANESH SEASON · EP 03", sky: DAWN_SKY, particles: "petals",
+        narration: "एक भाई मोर पर पूरी पृथ्वी घूमने निकला। दूसरा तीन कदम में जीत गया। कैसे?",
+        caption: "Ek bhai mor par poori prithvi ghoomne nikla. Doosra teen kadam mein jeet gaya. Kaise?",
+        headlines: [
+          { at: 0, lines: [{ text: "POORI PRITHVI" }, { text: "VS", tone: "accent" }] },
+          { at: 2.6, lines: [{ text: "MAATA-PITA", tone: "accent2" }] }
+        ],
+        layers: [
+          P("figure", 380, 1620, { depth: 1, at: 0.3, enter: "rise", scale: 0.85, data: GANESH }),
+          P("figure", 720, 1620, { depth: 1, at: 0.6, enter: "slideLeft", flip: true, scale: 0.85, data: KARTIKEYA })
+        ]
+      },
+      {
+        id: "shart", seconds: 7, location: "KAILASH · SHART", sky: DAWN_SKY, tone: "dark", particles: "none",
+        narration: "शिव पुराण कहता है, दोनों पुत्र पहले विवाह करना चाहते थे। शिव और पार्वती ने शर्त रखी, जो पहले पृथ्वी की परिक्रमा कर आए, उसका विवाह पहले।",
+        caption: "Shiv Puran: dono putra pehle vivaah chahte the. Shart: jo pehle prithvi ki parikrama kare, uska vivaah pehle.",
+        headlines: [{ at: 0, lines: [{ text: "PRITHVI KI" }, { text: "PARIKRAMA", tone: "accent2" }] }],
+        layers: [
+          P("figure", 380, 1620, { depth: 0.9, data: { ...SHIVA, item: "abhaya" } }),
+          P("figure", 680, 1620, { depth: 0.9, flip: true, data: PARVATI }),
+          P("earth", 540, 1080, { depth: 0.5, at: 0.6, enter: "drop", scale: 0.7 })
+        ]
+      },
+      {
+        id: "kartikeya", seconds: 6, location: "KARTIKEYA NIKLE", sky: OCEAN_SKY, particles: "none",
+        narration: "कार्तिकेय तुरंत अपने मोर पर बैठकर पृथ्वी की परिक्रमा के लिए निकल पड़े।",
+        caption: "Kartikeya turant apne mor par baith kar prithvi ki parikrama ke liye nikal pade.",
+        headlines: [{ at: 0, lines: [{ text: "MOR PAR" }, { text: "KARTIKEYA", tone: "accent" }] }],
+        layers: [
+          P("clouds", 540, 900, { depth: 0.2 }),
+          P("figure", 540, 1500, { depth: 1, at: 0.2, enter: "slideRight", idle: "drift", data: KARTIKEYA })
+        ]
+      },
+      {
+        id: "ganesh", seconds: 7.5, location: "GANESH KI BUDDHI", sky: DAWN_SKY, particles: "petals",
+        narration: "गणेश ने माता-पिता को आसन पर बैठाया, उनकी पूजा की, और उनकी सात परिक्रमाएँ कर लीं।",
+        caption: "Ganesh ne maata-pita ko aasan par baithaya, pooja ki aur unki saat parikrama kar li.",
+        headlines: [{ at: 0, lines: [{ text: "SAAT" }, { text: "PARIKRAMA", tone: "accent2" }] }],
+        layers: [
+          P("lotus", 540, 1560, { depth: 0.6 }),
+          P("figure", 440, 1560, { depth: 0.9, scale: 0.8, data: { ...SHIVA, pose: "seated" } }),
+          P("figure", 640, 1560, { depth: 0.9, scale: 0.8, flip: true, data: { ...PARVATI, pose: "seated" } }),
+          P("figure", 820, 1660, { depth: 1, at: 0.6, enter: "slideLeft", idle: "walk", scale: 0.7, data: { ...GANESH, item: "namaste" } })
+        ]
+      },
+      {
+        id: "uttar", seconds: 7, location: "GANESH KA UTTAR", sky: NIGHT_SKY, particles: "stars",
+        narration: "गणेश बोले, शास्त्र कहते हैं, माता-पिता की परिक्रमा पृथ्वी की परिक्रमा के बराबर है। शिव और पार्वती प्रसन्न हुए।",
+        caption: "Ganesh bole: shaastra kehte hain, maata-pita ki parikrama prithvi ki parikrama ke baraabar hai.",
+        headlines: [{ at: 0, lines: [{ text: "MAATA-PITA =" }, { text: "PRITHVI", tone: "accent3" }] }],
+        layers: [P("figure", 540, 1620, { depth: 1, at: 0.3, enter: "pop", scale: 1.05, data: { ...GANESH, item: "abhaya", halo: true } })]
+      },
+      {
+        id: "seekh", seconds: 6.5, location: "SEEKH", sky: DAWN_SKY, tone: "dark", particles: "none",
+        narration: "उनका विवाह सिद्धि और बुद्धि से हुआ। संदेश साफ़ है, बुद्धि और माता-पिता का सम्मान, दोनों से जीत मिलती है।",
+        caption: "Unka vivaah Siddhi aur Buddhi se hua. Sandesh: buddhi aur maata-pita ka samman, dono se jeet.",
+        headlines: [{ at: 0, lines: [{ text: "SIDDHI +" }, { text: "BUDDHI", tone: "accent2" }] }],
+        layers: [P("noteCard", 540, 1120, { depth: 0.7, at: 0.4, enter: "drop", data: { title: "SEEKH:", items: ["BUDDHI SE JEET", "MAATA-PITA KA SAMMAN"] } })]
+      },
+      nextScene(G, 3, "कल देखिए, एक चूहा गणेश का वाहन कैसे बना। फॉलो कीजिए, एपिक भारत सागा।", "Kal dekhiye: ek chooha Ganesh ka vaahan kaise bana. Follow kijiye Epic Bharat Saga.", "MOOSHAK")
+    ]
+  },
+  24: {
+    scenes: [
+      {
+        id: "hook", seconds: 5, location: "GANESH SEASON · EP 04", sky: NIGHT_SKY, particles: "stars",
+        narration: "इतने बड़े गणेश, और वाहन एक छोटा सा चूहा? इसके पीछे एक श्राप है।",
+        caption: "Itne bade Ganesh, aur vaahan ek chhota sa chooha? Iske peeche ek shraap hai.",
+        headlines: [
+          { at: 0, lines: [{ text: "VAAHAN:" }, { text: "CHOOHA?", tone: "accent" }] },
+          { at: 2.6, lines: [{ text: "PEECHHE:" }, { text: "EK SHRAAP", tone: "accent2" }] }
+        ],
+        layers: [
+          P("figure", 600, 1620, { depth: 1, at: 0.3, enter: "rise", data: GANESH }),
+          P("animal", 300, 1660, { depth: 1, at: 0.8, enter: "pop", data: { kind: "mouse", small: true } })
+        ]
+      },
+      {
+        id: "krauncha", seconds: 7.5, location: "INDRA KI SABHA", sky: NIGHT_SKY, tone: "dark", particles: "fireflies",
+        narration: "गणेश पुराण की कथा है। गंधर्व क्रौंच का पैर गलती से ऋषि वामदेव पर पड़ गया। ऋषि ने श्राप दिया, तुम चूहा बन जाओ।",
+        caption: "Ganesh Puran ki katha: gandharva Krauncha ka pair Rishi Vamadev par pada. Shraap mila: chooha ban jaao.",
+        headlines: [{ at: 0, lines: [{ text: "RISHI KA" }, { text: "SHRAAP", tone: "accent" }] }],
+        layers: [
+          P("figure", 320, 1600, { depth: 1, at: 0.3, enter: "rise", data: { ...SAGE, item: "kamandalu" } }),
+          P("figure", 720, 1620, { depth: 1, at: 0.6, enter: "slideLeft", flip: true, scale: 0.85, data: GANDHARVA })
+        ]
+      },
+      {
+        id: "utpaat", seconds: 7, location: "RISHI PARASHAR KA ASHRAM", sky: FOREST_SKY, particles: "none",
+        narration: "वो पहाड़ जितना बड़ा चूहा बना, और ऋषि पराशर के आश्रम में सब कुछ कुतरने लगा।",
+        caption: "Wo pahaad jitna bada chooha bana aur Rishi Parashar ke ashram mein sab kuch kutarne laga.",
+        headlines: [{ at: 0, lines: [{ text: "PAHAAD JITNA" }, { text: "CHOOHA", tone: "accent" }] }],
+        layers: [
+          P("temple", 300, 1560, { depth: 0.5 }),
+          P("animal", 640, 1660, { depth: 1, at: 0.3, enter: "rise", scale: 1.6, data: { kind: "mouse", mood: "proud" } })
+        ]
+      },
+      {
+        id: "paash", seconds: 7, location: "GANESH KA PAASH", sky: FIRE_SKY, particles: "embers",
+        narration: "गणेश ने अपना पाश फेंका। पाश ने चूहे को बाँध लिया, और खींचकर गणेश के चरणों में ला दिया।",
+        caption: "Ganesh ne apna paash phenka. Paash ne choohe ko baandh kar Ganesh ke charanon mein la diya.",
+        headlines: [{ at: 0, lines: [{ text: "PAASH MEIN" }, { text: "BANDHA", tone: "accent2" }] }],
+        layers: [
+          P("figure", 700, 1620, { depth: 1, at: 0.2, enter: "rise", data: { ...GANESH, item: "abhaya" } }),
+          P("animal", 300, 1660, { depth: 1, at: 0.6, enter: "slideRight", data: { kind: "mouse", mood: "scared" } })
+        ]
+      },
+      {
+        id: "vaahan", seconds: 7, location: "MOOSHAK VAAHAN", sky: DAWN_SKY, particles: "petals",
+        narration: "क्रौंच ने क्षमा माँगी। गणेश ने उसे अपना वाहन बना लिया, और नाम पड़ा मूषक।",
+        caption: "Krauncha ne kshama maangi. Ganesh ne use apna vaahan bana liya. Naam pada MOOSHAK.",
+        headlines: [{ at: 0, lines: [{ text: "VAAHAN:" }, { text: "MOOSHAK", tone: "accent3" }] }],
+        layers: [
+          P("figure", 600, 1620, { depth: 1, at: 0.2, enter: "rise", data: { ...GANESH, item: "abhaya", halo: true } }),
+          P("animal", 320, 1660, { depth: 1, at: 0.6, enter: "pop", data: { kind: "mouse", small: true, mood: "happy" } })
+        ]
+      },
+      {
+        id: "arth", seconds: 6.5, location: "ARTH", sky: NIGHT_SKY, particles: "stars",
+        narration: "परंपरा कहती है, चूहा चंचल मन और इच्छाओं का प्रतीक है, और गणेश उस मन पर सवार हैं।",
+        caption: "Parampara: chooha chanchal mann aur ichhaon ka prateek hai, aur Ganesh us mann par savaar hain.",
+        headlines: [{ at: 0, lines: [{ text: "MANN PAR" }, { text: "SAVAARI", tone: "accent2" }] }],
+        layers: [P("noteCard", 540, 1120, { depth: 0.7, at: 0.4, enter: "drop", data: { title: "PRATEEK:", items: ["CHOOHA = CHANCHAL MANN", "GANESH = BUDDHI"] } })]
+      },
+      nextScene(G, 4, "कल देखिए, चंद्रमा को गणेश ने श्राप क्यों दिया। फॉलो कीजिए, एपिक भारत सागा।", "Kal dekhiye: Chandrama ko Ganesh ne shraap kyon diya. Follow kijiye Epic Bharat Saga.", "CHANDRA SHRAAP")
     ]
   }
 
