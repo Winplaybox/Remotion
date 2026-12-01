@@ -19,7 +19,7 @@ IndicF5 needs a GPU for sane speed (local CUDA or Google Colab T4). CPU works bu
 Output: public/audio/<channel>/post-NNN/scene-N.wav (48 kHz mono, -16 LUFS; small enough to commit).
 Batch: --n 1-7 narrates a whole week in one go.
 """
-import argparse, json, os, shutil, subprocess, sys, tempfile
+import argparse, json, os, shutil, subprocess, sys, tempfile, time
 
 p = argparse.ArgumentParser()
 p.add_argument("--channel", required=True)
@@ -120,11 +120,20 @@ def say_gemini(text: str, raw: str) -> None:
     raise RuntimeError(f"gemini failed ({last})")
 
 
-def say_edge(text: str, raw: str) -> None:
-    with tempfile.TemporaryDirectory() as tmp:
-        mp3 = os.path.join(tmp, "raw.mp3")
-        subprocess.run([sys.executable, "-m", "edge_tts", "--voice", a.edge_voice, f"--rate={a.edge_rate}", "--text", text, "--write-media", mp3], check=True)
-        subprocess.run([ffmpeg, "-y", "-loglevel", "error", "-i", mp3, raw], check=True)
+def say_edge(text: str, raw: str, tries: int = 5) -> None:
+    """Edge drops connections now and then (close code 1006, 'closed before sending any audio'): retry with backoff."""
+    for attempt in range(tries):
+        with tempfile.TemporaryDirectory() as tmp:
+            mp3 = os.path.join(tmp, "raw.mp3")
+            try:
+                subprocess.run([sys.executable, "-m", "edge_tts", "--voice", a.edge_voice, f"--rate={a.edge_rate}", "--text", text, "--write-media", mp3], check=True, timeout=90)
+                subprocess.run([ffmpeg, "-y", "-loglevel", "error", "-i", mp3, raw], check=True)
+                return
+            except (subprocess.CalledProcessError, subprocess.TimeoutExpired):
+                if attempt == tries - 1:
+                    raise
+                print(f"[edge] try {attempt + 1}/{tries} failed, retrying", flush=True)
+                time.sleep(min(30, 2 ** (attempt + 1)))
 
 
 ENGINES = {"kokoro": say_kokoro, "gemini": say_gemini, "edge": say_edge}
