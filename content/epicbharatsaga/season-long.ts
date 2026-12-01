@@ -9,7 +9,7 @@ import { SEASONS, epicBharatSagaForDay } from "./vishnu-season";
  */
 
 /** EP01 aired on this date (START_EPICBHARATSAGA); episode N airs on START + N - 1. */
-export const EBS_EP1_DATE = "2026-11-08";
+export const EBS_EP1_DATE = "2026-11-10";
 
 type Scene = StoryDioramaInput["scenes"][number];
 
@@ -96,6 +96,7 @@ export function seasonLongForPost(n: number): SagaLong {
 /** IST date on which the season-n long video goes out: the Sunday after the season's last Short has aired (n=1: 2026-11-15). */
 export function seasonLongDate(n: number): string {
   if (n === 1) return "2026-11-15";
+  if (n === 2) return "2026-11-29"; // already scheduled from the old 11-08 EP1 date; keep it
   const last = seasonFirstEpisode(n - 1) + SEASONS[n - 1]!.outline.length - 1;
   const t = Date.parse(`${EBS_EP1_DATE}T00:00:00Z`) + (last - 1) * 86_400_000;
   let d = new Date(t + 86_400_000);
