@@ -1,0 +1,35 @@
+name: Channel Buffer
+
+# Days of posts written ahead per channel -> branch channel-buffer (buffer.json), read by the Creator Intelligence
+# super admin Buffer tab. Read only: no secrets, nothing is rendered or posted.
+on:
+  schedule:
+    - cron: "40 0 * * *" # daily ~06:10 IST
+  push:
+    branches: [main]
+    paths: ["channels/**", "content/**", "engines/**", "scripts/buffer.ts", ".github/workflows/channel-buffer.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: { group: channel-buffer, cancel-in-progress: true }
+
+jobs:
+  buffer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      REPO_VARS: ${{ toJSON(vars) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "20", cache: "npm" }
+      - run: npm ci
+      - run: npx ts-node scripts/buffer.ts --out out/channel-buffer
+      - name: Push buffer.json to the channel-buffer branch
+        run: |
+          cd out/channel-buffer
+          git init -q -b channel-buffer && git add -A
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "buffer $(date -u +%FT%TZ)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" channel-buffer
