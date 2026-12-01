@@ -55,8 +55,10 @@ export function bufferOf(channel: ChannelId, today: string = todayIST(), now: nu
       let date: string;
       try { date = dateOfPost(channel, n); } catch { break; } // dated list (long videos) ended
       if (date > until) { row.generated = true; break; }
-      if (cfg.skip?.(n)) continue;
-      try { cfg.resolve(n); } catch { row.firstMissing = n; last = addDays(date, -1); break; }
+      // A skipped slot (Unpaper / AI Free Hindi with no sourced episode) is a day the publisher posts nothing.
+      let written = !cfg.skip?.(n);
+      if (written) try { cfg.resolve(n); } catch { written = false; }
+      if (!written) { row.firstMissing = n; last = addDays(date, -1); break; }
       last = date;
     }
     if (last && last >= dateOfPost(channel, first)) {

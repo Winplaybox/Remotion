@@ -19,6 +19,13 @@ describe("buffer report", () => {
     expect(r.daysAhead).toBe(HORIZON_DAYS);
   });
 
+  it("a skipped slot (no sourced episode) ends the buffer instead of counting as generated", () => {
+    process.env.REPO_VARS = JSON.stringify({ START_UNPAPER_SHORT: "2026-12-01" });
+    const r = bufferOf("unpaper-short", "2026-12-01");
+    expect(r.generated).toBe(false);
+    expect(r.firstMissing).not.toBeNull();
+  });
+
   it("a channel still off by its 2099 start is not started, not generated", () => {
     expect(bufferOf("breaking-desk", "2026-12-01")).toMatchObject({ notStarted: true, generated: false, daysAhead: 0, coveredThrough: null });
   });
