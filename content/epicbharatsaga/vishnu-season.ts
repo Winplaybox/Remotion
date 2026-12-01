@@ -1411,7 +1411,7 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "pichhla", seconds: 6.5, location: "PICHHLI KATHA", sky: STORM_SKY, tone: "dark", particles: "rain",
+        id: "pichhla", seconds: 6.5, location: "PICHHLI KATHA", sky: STORM_SKY, particles: "rain",
         narration: "माँ पार्वती के बनाए बालक ने शिव को द्वार पर रोका, और युद्ध में उसका सिर कट गया। माँ का क्रोध थमा नहीं।",
         caption: "Maa Parvati ke banaaye baalak ne Shiv ko roka, aur yuddh mein uska sir kat gaya. Maa ka krodh thama nahi.",
         headlines: [{ at: 0, lines: [{ text: "MAA KI" }, { text: "SHART", tone: "accent" }] }],
@@ -1539,7 +1539,7 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "krauncha", seconds: 7.5, location: "INDRA KI SABHA", sky: NIGHT_SKY, tone: "dark", particles: "fireflies",
+        id: "krauncha", seconds: 7.5, location: "INDRA KI SABHA", sky: NIGHT_SKY, particles: "fireflies",
         narration: "गणेश पुराण की कथा है। गंधर्व क्रौंच का पैर गलती से ऋषि वामदेव पर पड़ गया। ऋषि ने श्राप दिया, तुम चूहा बन जाओ।",
         caption: "Ganesh Puran ki katha: gandharva Krauncha ka pair Rishi Vamadev par pada. Shraap mila: chooha ban jaao.",
         headlines: [{ at: 0, lines: [{ text: "RISHI KA" }, { text: "SHRAAP", tone: "accent" }] }],
@@ -1604,7 +1604,7 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "modak", seconds: 7, location: "CHATURTHI KI RAAT", sky: NIGHT_SKY, tone: "dark", particles: "fireflies",
+        id: "modak", seconds: 7, location: "CHATURTHI KI RAAT", sky: NIGHT_SKY, particles: "fireflies",
         narration: "गणेश पुराण की कथा है। एक रात गणेश ढेर सारे मोदक खाकर अपने मूषक पर घर लौट रहे थे।",
         caption: "Ganesh Puran ki katha: ek raat Ganesh dher saare modak kha kar mooshak par ghar laut rahe the.",
         headlines: [{ at: 0, lines: [{ text: "DHER SAARE" }, { text: "MODAK", tone: "accent2" }] }],
@@ -1667,7 +1667,7 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "vyas", seconds: 7, location: "VYAS KI CHINTA", sky: FOREST_SKY, tone: "dark", particles: "fireflies",
+        id: "vyas", seconds: 7, location: "VYAS KI CHINTA", sky: FOREST_SKY, particles: "fireflies",
         narration: "महाभारत की परंपरा कहती है, वेद व्यास के मन में पूरी कथा थी, पर उसे लिखने वाला कोई चाहिए था।",
         caption: "Mahabharat ki parampara: Ved Vyas ke mann mein poori katha thi, par likhne wala koi chahiye tha.",
         headlines: [{ at: 0, lines: [{ text: "LIKHEGA" }, { text: "KAUN?", tone: "accent" }] }],
@@ -1696,7 +1696,6 @@ const EPISODES: Record<number, Ep> = {
         caption: "Vyas ko samay chahiye hota to kathin shlok bolte. Ganesh samajhte, tab tak Vyas agla soch lete.",
         headlines: [{ at: 0, lines: [{ text: "KATHIN" }, { text: "SHLOK", tone: "accent2" }] }],
         layers: [
-          P("vedas", 540, 1300, { depth: 0.7, at: 0.2, enter: "none" }),
           P("figure", 340, 1640, { depth: 1, scale: 0.85, data: { ...VYAS, pose: "seated" } }),
           P("figure", 740, 1640, { depth: 1, scale: 0.85, flip: true, data: { ...GANESH, pose: "seated" } })
         ]
@@ -1724,7 +1723,7 @@ const EPISODES: Record<number, Ep> = {
         layers: [P("figure", 540, 1620, { depth: 1, at: 0.4, enter: "rise", scale: 1.05, data: { ...EKDANT, item: "abhaya" } })]
       },
       {
-        id: "parshuram", seconds: 7, location: "KAILASH KA DWAAR", sky: STORM_SKY, tone: "dark", particles: "none",
+        id: "parshuram", seconds: 7, location: "KAILASH KA DWAAR", sky: STORM_SKY, particles: "none",
         narration: "ब्रह्माण्ड पुराण कहता है, परशुराम अपने गुरु शिव से मिलने कैलाश आए। शिव उस समय विश्राम में थे।",
         caption: "Brahmand Puran: Parshuram apne guru Shiv se milne Kailash aaye. Shiv us samay vishraam mein the.",
         headlines: [{ at: 0, lines: [{ text: "PARSHURAM" }, { text: "KAILASH PAR", tone: "accent" }] }],
@@ -1758,7 +1757,7 @@ const EPISODES: Record<number, Ep> = {
         layers: [P("figure", 540, 1620, { depth: 1, at: 0.3, enter: "rise", scale: 1.05, data: { ...EKDANT, item: "namaste", halo: true } })]
       },
       {
-        id: "naam", seconds: 6.5, location: "EKDANT", sky: NIGHT_SKY, tone: "dark", particles: "stars",
+        id: "naam", seconds: 6.5, location: "EKDANT", sky: NIGHT_SKY, particles: "stars",
         narration: "तभी से गणेश कहलाए एकदंत। अपनी जीत से बड़ा, पिता के अस्त्र का सम्मान।",
         caption: "Tabhi se Ganesh kehlaaye EKDANT. Apni jeet se bada, pita ke astra ka samman.",
         headlines: [{ at: 0, lines: [{ text: "JEET SE BADA:" }, { text: "SAMMAN", tone: "accent3" }] }],
@@ -1783,7 +1782,7 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "vardaan", seconds: 7, location: "SHIV KA VARDAAN", sky: NIGHT_SKY, tone: "dark", particles: "stars",
+        id: "vardaan", seconds: 7, location: "SHIV KA VARDAAN", sky: NIGHT_SKY, particles: "stars",
         narration: "याद है, शिव पुराण में शिव ने वरदान दिया था, हर पूजा में सबसे पहले गणेश की पूजा होगी।",
         caption: "Yaad hai? Shiv Puran mein vardaan: har pooja mein sabse pehle Ganesh ki pooja hogi.",
         headlines: [{ at: 0, lines: [{ text: "PRATHAM" }, { text: "PUJYA", tone: "accent2" }] }],
