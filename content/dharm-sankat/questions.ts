@@ -220,10 +220,10 @@ const QUESTIONS: Q[] = [
     left: LAKSHMAN, right: SITA, leftName: "LAKSHMAN", rightName: "SITA",
     title: "Lakshman ne Sita ko akela kyun chhoda?", sources: "Valmiki Ramayan: Aranya Kand 43–45"
   },
-  // 18. Sources: Sabha Parva 63 (Bhima's vow to break Duryodhana's thigh), Shalya Parva 57-60 (the blow below the navel; Balarama's anger).
+  // 18. Sources: Sabha Parva 63 (Bhima's vow to break Duryodhana's thigh), Shalya Parva 57-60 (Krishna advises Arjuna, Arjuna slaps his own thigh as the signal; the blow below the navel; Balarama's anger).
   {
     h1: "JANGH PE", h2: "GADA?", hookHi: "गदा युद्ध में कमर के नीचे वार मना था। फिर भीम ने दुर्योधन की जाँघ क्यों तोड़ी?", hookEn: "Gada yuddh mein kamar ke neeche vaar mana tha. Phir Bheem ne Duryodhan ki jaangh kyun todi?",
-    ctxHi: "अंतिम गदा युद्ध में दुर्योधन भारी पड़ रहा था। कृष्ण के इशारे पर भीम ने जाँघ पर वार किया। बलराम ये देखकर क्रोधित हो गए।", ctxEn: "Antim gada yuddh mein Duryodhan bhaari pad raha tha. Krishna ke ishaare pe Bheem ne jaangh pe vaar kiya. Balram krodhit ho gaye.", c1: "KAMAR KE NEECHE", c2: "VAAR?",
+    ctxHi: "अंतिम गदा युद्ध में दुर्योधन भारी पड़ रहा था। कृष्ण की सलाह पर अर्जुन ने अपनी जाँघ थपथपाकर इशारा किया, और भीम ने वहीं वार किया। बलराम क्रोधित हो गए।", ctxEn: "Antim gada yuddh mein Duryodhan bhaari pad raha tha. Krishna ki salaah pe Arjun ne apni jaangh thapthapakar ishaara kiya, Bheem ne wahin vaar kiya. Balram krodhit ho gaye.", c1: "KAMAR KE NEECHE", c2: "VAAR?",
     a: { label: "PRATIGYA", hi: "पहला पक्ष: भीम ने भरी सभा में प्रण लिया था, जिस जाँघ पर दुर्योधन ने द्रौपदी को बुलाया, वही तोड़ूँगा। उन्होंने प्रतिज्ञा पूरी की।", en: "Pehla paksh: Bheem ka pran tha, jis jaangh pe Duryodhan ne Draupadi ko bulaya, wahi todunga. Pratigya poori ki.", card: ["SABHA KA PRAN", "DRAUPADI KA BADLA"] },
     b: { label: "NIYAM TOOTA", hi: "दूसरा पक्ष: युद्ध के नियम सबके लिए थे। बलराम ने भी कहा ये अधर्म है। जीत के लिए नियम तोड़ना, जीत को छोटा करता है।", en: "Doosra paksh: niyam sabke liye the. Balram ne bhi kaha ye adharm hai. Niyam todkar jeet chhoti ho jaati hai.", card: ["GADA KA NIYAM", "BALRAM NARAAZ"] },
     ask: "BHEEM KA VAAR?", askHi: "भीम का जाँघ पर वार, A, प्रतिज्ञा, या B, नियम टूटा?",
