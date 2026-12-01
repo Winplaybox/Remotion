@@ -32,10 +32,16 @@ const geminiKey = process.env.GEMINI_API_KEY;
 /** Gemini often answers 429/5xx under load ("high demand"); wait and retry instead of failing the day's episode. */
 async function geminiFetch(url, init, tries = 5) {
   for (let i = 1; ; i++) {
-    const res = await fetch(url, init);
-    if (res.ok || i >= tries || ![429, 500, 502, 503, 504].includes(res.status)) return res;
+    let res;
+    try {
+      res = await fetch(url, init);
+    } catch (e) {
+      if (i >= tries) throw e;
+      console.warn(`Gemini request failed (${e.cause?.code || e.message})`);
+    }
+    if (res && (res.ok || i >= tries || ![429, 500, 502, 503, 504].includes(res.status))) return res;
     const wait = 15000 * 2 ** (i - 1);
-    console.warn(`Gemini ${res.status}, retry ${i}/${tries - 1} in ${wait / 1000}s`);
+    console.warn(`Gemini ${res?.status ?? "network error"}, retry ${i}/${tries - 1} in ${wait / 1000}s`);
     await new Promise((r) => setTimeout(r, wait));
   }
 }
