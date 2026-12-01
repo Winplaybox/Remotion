@@ -60,7 +60,100 @@ const C: Character[] = [
     clues: [{ hi: "एक वरदान से, मैं बहुत लंबी नींद सोता था।", card: "LAMBI NEEND" }, { hi: "मुझे जगाने के लिए, नगाड़े बजे और हाथी चलाए गए।", card: "HAATHI SE JAAGA" }, { hi: "मैंने भाई से साफ़ कहा, तुमने ग़लती की है।", card: "\"TUMNE GALTI KI\"" }] },
   // Adi Parva 100 (born to a maid of Ambika's palace; incarnation of Dharma), Adi Parva 135-136 (warns Pandavas of the lac house).
   { name: "VIDUR", nameHi: "विदुर", others: ["SANJAY", "BHISHMA", "KRIPACHARYA"], fig: { robe: "#F6E2B3", head: "sage", item: "namaste" }, sources: "Mahabharat: Adi Parva 100, 106, 135–136",
-    clues: [{ hi: "मैं एक दासी का पुत्र, पर हस्तिनापुर का महामंत्री बना।", card: "DAASI-PUTRA MANTRI" }, { hi: "मुझे धर्मराज यम का अंश माना जाता है।", card: "YAM KA ANSH" }, { hi: "लाक्षागृह का ख़तरा, मैंने पांडवों को पहले ही बता दिया।", card: "LAAKSHAGRIH" }] }
+    clues: [{ hi: "मैं एक दासी का पुत्र, पर हस्तिनापुर का महामंत्री बना।", card: "DAASI-PUTRA MANTRI" }, { hi: "मुझे धर्मराज यम का अंश माना जाता है।", card: "YAM KA ANSH" }, { hi: "लाक्षागृह का ख़तरा, मैंने पांडवों को पहले ही बता दिया।", card: "LAAKSHAGRIH" }] },
+  // Adi Parva 123 (sees only the bird's eye in Drona's test), 179–180 (pierces the fish-eye target, wins Draupadi); Virata Parva 2, 10 (Brihannala).
+  { name: "ARJUN", nameHi: "अर्जुन", others: ["KARNA", "BHEEM", "NAKUL"], fig: { robe: "#E8C547", head: "crown", item: "bow" }, sources: "Mahabharat: Adi Parva 123, 179–180; Virata Parva 2, 10",
+    clues: [{ hi: "गुरु द्रोण की परीक्षा में, मुझे सिर्फ़ चिड़िया की आँख दिखी।", card: "CHIDIYA KI AANKH" }, { hi: "स्वयंवर में, मछली की आँख भेदकर मैंने द्रौपदी को जीता।", card: "MACHHLI KI AANKH" }, { hi: "अज्ञातवास में, मैं बृहन्नला बनकर रहा।", card: "BRIHANNALA" }] },
+  // Adi Parva 119 (poisoned and thrown into the river, saved by the Nagas), 145–152 (kills Baka); Vana Parva 146–150 (meets Hanuman).
+  { name: "BHEEM", nameHi: "भीम", others: ["ARJUN", "DURYODHAN", "GHATOTKACH"], fig: { robe: "#9A3B2E", head: "crown", item: "lift" }, sources: "Mahabharat: Adi Parva 119, 145–152; Vana Parva 146–150",
+    clues: [{ hi: "दुर्योधन ने मुझे ज़हर देकर नदी में फेंका, नागों ने मुझे बचाया।", card: "ZEHAR, PHIR NAAG" }, { hi: "मैंने बकासुर राक्षस को मारा।", card: "BAKASUR KA ANT" }, { hi: "एक फूल लाते समय, रास्ते में मुझे हनुमान मिले।", card: "HANUMAN SE MILA" }] },
+  // Sabha Parva 40–42 (forgives Shishupala's hundred offences), Udyoga Parva 7 (will not take up arms), Bhishma Parva 23–40 (the Gita).
+  { name: "KRISHNA", nameHi: "कृष्ण", others: ["BALRAM", "ARJUN", "VIDUR"], fig: { robe: "#E8C547", skin: "#3B5BA5", head: "feather", item: "flute" }, sources: "Mahabharat: Sabha Parva 40–42, Udyoga Parva 7, Bhishma Parva 23–40",
+    clues: [{ hi: "मैंने शिशुपाल के सौ अपराध माफ़ किए।", card: "100 APRADH MAAF" }, { hi: "युद्ध में मैंने हथियार न उठाने का वचन दिया, बस सारथी बना।", card: "SIRF SAARATHI" }, { hi: "युद्ध से पहले, मैंने अर्जुन को गीता का ज्ञान दिया।", card: "GEETA KA GYAAN" }] },
+  // Adi Parva 103 & 110 (Gandhari's brother from Gandhara), Sabha Parva 43–58 (plays dice for Duryodhana), Shalya Parva 27 (killed by Sahadeva).
+  { name: "SHAKUNI", nameHi: "शकुनि", others: ["DURYODHAN", "DUSHASAN", "KARNA"], fig: { robe: "#4A3A2A", head: "crown", item: "abhaya" }, sources: "Mahabharat: Adi Parva 103, Sabha Parva 43–58, Shalya Parva 27",
+    clues: [{ hi: "मैं गांधारी का भाई हूँ।", card: "GANDHARI KA BHAI" }, { hi: "मैंने दुर्योधन की ओर से पांडवों के साथ पासे खेले।", card: "PAASE KA KHEL" }, { hi: "युद्ध में, सहदेव के हाथों मेरा अंत हुआ।", card: "SAHADEV SE ANT" }] },
+  // Valmiki Ramayana Aranya Kanda 46–49 (comes as an ascetic and carries Sita off), Uttara Kanda 16 (shakes Kailasa), ten heads throughout.
+  { name: "RAVAN", nameHi: "रावण", others: ["KUMBHAKARNA", "MEGHNAD", "MAREECH"], fig: { robe: "#3A2A4A", skin: "#7A5A8A", head: "crown", heads: 10 }, sources: "Valmiki Ramayan: Aranya Kand 46–49, Uttar Kand 16",
+    clues: [{ hi: "मेरे दस सिर थे।", card: "DAS SIR" }, { hi: "साधु का वेश बनाकर, मैं सीता को ले गया।", card: "SAADHU KA VESH" }, { hi: "मैंने कैलाश पर्वत को उठाने की कोशिश की।", card: "KAILASH UTHAYA" }] },
+  // Valmiki Ramayana Bala Kanda 66–67 (found in a ploughed field by Janaka; Shiva's bow is broken), Uttara Kanda 97 (returns into the earth).
+  { name: "SITA", nameHi: "सीता", others: ["URMILA", "MANDODARI", "KAUSHALYA"], fig: { robe: "#E0A21B", head: "bun", item: "namaste" }, sources: "Valmiki Ramayan: Bal Kand 66–67, Uttar Kand 97",
+    clues: [{ hi: "राजा जनक को, मैं हल चलाते समय धरती में मिली।", card: "DHARTI SE JANMI" }, { hi: "मेरे विवाह की शर्त था शिव का धनुष, और वो टूट गया।", card: "SHIV DHANUSH TUTA" }, { hi: "अंत में, मैं धरती माँ की गोद में समा गई।", card: "DHARTI MEIN LAUTI" }] },
+  // Valmiki Ramayana Ayodhya Kanda 31 (goes to the forest with Rama), Aranya Kanda 18 (cuts Shurpanakha's nose), Yuddha Kanda 101–102 (Hanuman brings the herb mountain).
+  { name: "LAKSHMAN", nameHi: "लक्ष्मण", others: ["BHARAT", "SHATRUGHNA", "ANGAD"], fig: { robe: "#C9861A", head: "crown", item: "bow" }, sources: "Valmiki Ramayan: Ayodhya Kand 31, Aranya Kand 18, Yuddha Kand 101–102",
+    clues: [{ hi: "भाई के साथ, मैं भी चौदह साल वन में रहा।", card: "BHAI KE SAATH VAN" }, { hi: "मैंने शूर्पणखा की नाक काटी।", card: "NAAK KAATI" }, { hi: "मेरी जान बचाने, हनुमान पूरा पर्वत उठा लाए।", card: "PARVAT AAYA" }] },
+  // Valmiki Ramayana Ayodhya Kanda 112–115 (son of Kaikeyi; rules with Rama's sandals on the throne, from Nandigrama).
+  { name: "BHARAT", nameHi: "भरत", others: ["LAKSHMAN", "SHATRUGHNA", "VIBHISHAN"], fig: { robe: "#F2E6C9", head: "jata", item: "namaste" }, sources: "Valmiki Ramayan: Ayodhya Kand 112–115",
+    clues: [{ hi: "मेरी माँ कैकेयी हैं।", card: "MAA: KAIKEYI" }, { hi: "मैंने राम की खड़ाऊँ सिंहासन पर रखकर राज चलाया।", card: "RAM KI KHADAUN" }, { hi: "चौदह साल, मैं नंदीग्राम में रहकर इंतज़ार करता रहा।", card: "NANDIGRAM" }] },
+  // Adi Parva 104 (named Pritha; Durvasa's mantra to call the gods), 113–114 (sons by Dharma, Vayu and Indra).
+  { name: "KUNTI", nameHi: "कुंती", others: ["GANDHARI", "MADRI", "DRAUPADI"], fig: { robe: "#F2F2F2", head: "bun", item: "namaste" }, sources: "Mahabharat: Adi Parva 104, 113–114",
+    clues: [{ hi: "मेरा बचपन का नाम पृथा था।", card: "NAAM: PRITHA" }, { hi: "ऋषि दुर्वासा ने मुझे देवताओं को बुलाने का मंत्र दिया।", card: "DURVASA MANTRA" }, { hi: "युधिष्ठिर, भीम और अर्जुन, देवताओं के वरदान से मेरे पुत्र हुए।", card: "3 DEV-PUTRA" }] },
+  // Sabha Parva 58–65 (loses the kingdom at dice), Vana Parva 297–298 (answers the Yaksha), Mahaprasthanika Parva 3 (the dog).
+  { name: "YUDHISHTHIR", nameHi: "युधिष्ठिर", others: ["ARJUN", "NAKUL", "SAHADEV"], fig: { robe: "#F6E2B3", head: "crown", item: "abhaya" }, sources: "Mahabharat: Sabha Parva 58–65, Vana Parva 297–298, Mahaprasthanika Parva 3",
+    clues: [{ hi: "मैंने यक्ष के सारे सवालों का जवाब दिया।", card: "YAKSH KE SAWAAL" }, { hi: "जुए में, मैं अपना राज्य हार गया।", card: "JUE MEIN HAARA" }, { hi: "स्वर्ग जाते समय, एक कुत्ता मेरे साथ चला।", card: "KUTTA SAATH CHALA" }] },
+  // Adi Parva 121 (born in a vessel, hence the name), 122–131 (teacher of Kauravas and Pandavas), Drona Parva 164–165 (lays down arms).
+  { name: "DRONA", nameHi: "द्रोण", others: ["KRIPACHARYA", "BHISHMA", "PARSHURAM"], fig: { robe: "#F6E2B3", head: "sage", item: "bow" }, sources: "Mahabharat: Adi Parva 121–131, Drona Parva 164–165",
+    clues: [{ hi: "मेरा जन्म एक कलश में हुआ, उसी से मेरा नाम पड़ा।", card: "KALASH SE JANMA" }, { hi: "मैंने कौरवों और पांडवों को धनुष चलाना सिखाया।", card: "SABKE GURU" }, { hi: "बेटे की मौत की ख़बर सुनकर, मैंने हथियार डाल दिए।", card: "HATHIYAAR DAALE" }] },
+  // Adi Parva 107–108 (eldest of the hundred), Sabha Parva 43 (mistakes floor for water in the Maya Sabha), Shalya Parva 57 (thigh broken).
+  { name: "DURYODHAN", nameHi: "दुर्योधन", others: ["DUSHASAN", "KARNA", "SHAKUNI"], fig: { robe: "#5E3015", head: "crown", item: "lift" }, sources: "Mahabharat: Adi Parva 107–108, Sabha Parva 43, Shalya Parva 57",
+    clues: [{ hi: "मैं सौ भाइयों में सबसे बड़ा हूँ।", card: "100 MEIN BADA" }, { hi: "मय सभा में, मैं ज़मीन को पानी समझ बैठा।", card: "MAYA SABHA" }, { hi: "भीम की गदा ने मेरी जाँघ तोड़ दी।", card: "JAANGH TUTI" }] },
+  // Valmiki Ramayana Uttara Kanda 12 & 30 (Ravana's son; defeats Indra, named Indrajit), Yuddha Kanda 91 (killed by Lakshmana).
+  { name: "MEGHNAD", nameHi: "मेघनाद", others: ["KUMBHAKARNA", "PRAHAST", "VIBHISHAN"], fig: { robe: "#2E2448", skin: "#7A5A8A", head: "crown", item: "bow" }, sources: "Valmiki Ramayan: Uttar Kand 12 & 30, Yuddha Kand 91",
+    clues: [{ hi: "मैंने देवराज इंद्र को हराया, इसलिए मेरा एक नाम इंद्रजीत है।", card: "INDRA KO HARAYA" }, { hi: "मैं रावण का बेटा हूँ।", card: "RAVAN KA BETA" }, { hi: "लक्ष्मण के हाथों मेरा अंत हुआ।", card: "LAKSHMAN SE ANT" }] },
+  // Valmiki Ramayana Kishkindha Kanda 5 (friendship with Rama, fire as witness), 9–10 (driven out by his brother), 40–43 (sends search parties).
+  { name: "SUGREEV", nameHi: "सुग्रीव", others: ["VALI", "ANGAD", "HANUMAN"], fig: { robe: "#C98A4A", skin: "#C98A4A", head: "crown", item: "abhaya" }, sources: "Valmiki Ramayan: Kishkindha Kand 5, 9–10, 40–43",
+    clues: [{ hi: "मेरे भाई ने मुझे राज्य से निकाल दिया।", card: "BHAI NE NIKALA" }, { hi: "मैंने अग्नि को साक्षी मानकर, राम से दोस्ती की।", card: "AGNI SAAKSHI" }, { hi: "सीता को ढूँढने, मैंने चारों दिशाओं में वानर भेजे।", card: "CHAARON DISHA" }] },
+  // Valmiki Ramayana Kishkindha Kanda 11 (kills Dundubhi), 16–18 (shot by Rama from cover), Uttara Kanda 34 (carries Ravana under his arm).
+  { name: "VALI", nameHi: "वाली", others: ["SUGREEV", "ANGAD", "JAMBAVAN"], fig: { robe: "#E0A21B", skin: "#C98A4A", head: "crown", item: "lift" }, sources: "Valmiki Ramayan: Kishkindha Kand 11, 16–18; Uttar Kand 34",
+    clues: [{ hi: "मैंने राक्षस दुंदुभि को मारकर दूर फेंक दिया।", card: "DUNDUBHI KA ANT" }, { hi: "मैंने रावण को बगल में दबाकर, चारों समुद्रों की सैर की।", card: "RAVAN BAGAL MEIN" }, { hi: "राम ने मुझे छिपकर बाण मारा।", card: "CHHIPKAR BAAN" }] },
+  // Valmiki Ramayana Uttara Kanda 12 (daughter of Maya, wife of Ravana, mother of Meghanada), Yuddha Kanda 111 (laments Ravana).
+  { name: "MANDODARI", nameHi: "मंदोदरी", others: ["SHURPANAKHA", "TRIJATA", "KAIKEYI"], fig: { robe: "#6A2A4A", head: "bun", item: "namaste" }, sources: "Valmiki Ramayan: Uttar Kand 12, Yuddha Kand 111",
+    clues: [{ hi: "मेरे पिता, असुरों के शिल्पी मय हैं।", card: "PITA: MAYA DANAV" }, { hi: "मैं लंका की पटरानी हूँ।", card: "LANKA KI RANI" }, { hi: "मेघनाद मेरा बेटा है।", card: "BETA: MEGHNAD" }] },
+  // Valmiki Ramayana Ayodhya Kanda 9–11 (saved Dasharatha in battle; on Manthara's advice asks two boons: Bharata crowned, Rama exiled).
+  { name: "KAIKEYI", nameHi: "कैकेयी", others: ["KAUSHALYA", "SUMITRA", "MANTHARA"], fig: { robe: "#8A2A5A", head: "bun", item: "abhaya" }, sources: "Valmiki Ramayan: Ayodhya Kand 9–11",
+    clues: [{ hi: "युद्ध में, मैंने राजा दशरथ की जान बचाई।", card: "RAJA KO BACHAYA" }, { hi: "मंथरा की बातों में आकर, मैंने दो वरदान माँगे।", card: "DO VARDAAN" }, { hi: "मैंने राम के लिए चौदह साल का वनवास माँगा।", card: "14 SAAL VANVAAS" }] },
+  // Vana Parva 117 & Shanti Parva 49 (rids the earth of Kshatriyas twenty-one times, axe-bearer), Shanti Parva 3 (curses his pupil Karna).
+  { name: "PARSHURAM", nameHi: "परशुराम", others: ["DRONA", "VISHWAMITRA", "BHISHMA"], fig: { robe: "#E06A1B", head: "jata", item: "axe" }, sources: "Mahabharat: Vana Parva 117, Shanti Parva 3 & 49",
+    clues: [{ hi: "मेरा हथियार फरसा है।", card: "HATHIYAAR: FARSA" }, { hi: "मैंने इक्कीस बार धरती को क्षत्रियों से खाली किया।", card: "21 BAAR" }, { hi: "मैंने अपने ही शिष्य कर्ण को श्राप दिया।", card: "SHISHYA KO SHRAAP" }] },
+  // Udyoga Parva 170–193 (Amba reborn as Drupada's child), Bhishma Parva 103–114 (Bhishma will not fight him; Arjuna shoots from behind him).
+  { name: "SHIKHANDI", nameHi: "शिखंडी", others: ["DHRISHTADYUMNA", "SATYAKI", "UTTAR"], fig: { robe: "#4A78B8", head: "crown", item: "bow" }, sources: "Mahabharat: Udyoga Parva 170–193, Bhishma Parva 103–114",
+    clues: [{ hi: "पिछले जन्म में, मैं काशी की राजकुमारी अंबा थी।", card: "PEHLE: AMBA" }, { hi: "मैं राजा द्रुपद की संतान हूँ।", card: "PITA: DRUPAD" }, { hi: "मुझे सामने देखकर, भीष्म ने हथियार नहीं चलाए।", card: "BHISHMA RUKE" }] },
+  // Bhishma Parva 2 & 14 (Vyasa grants divine sight; narrates the war to Dhritarashtra).
+  { name: "SANJAY", nameHi: "संजय", others: ["VIDUR", "VYAS", "YUYUTSU"], fig: { robe: "#F6E2B3", head: "plain", item: "namaste" }, sources: "Mahabharat: Bhishma Parva 2, 14",
+    clues: [{ hi: "महर्षि व्यास ने मुझे दिव्य दृष्टि दी।", card: "DIVYA DRISHTI" }, { hi: "मैंने महल में बैठे-बैठे पूरा युद्ध देखा।", card: "MAHAL SE YUDDH" }, { hi: "मैं राजा को युद्ध का हाल सुनाता रहा।", card: "RAJA KO SUNAYA" }] },
+  // Adi Parva 100 (born blind), Bhishma Parva 2 (Sanjaya narrates to him), Stri Parva 12 (crushes the iron image of Bhima).
+  { name: "DHRITARASHTRA", nameHi: "धृतराष्ट्र", others: ["PANDU", "VIDUR", "BHISHMA"], fig: { robe: "#5E3015", head: "crown", item: "abhaya" }, sources: "Mahabharat: Adi Parva 100, Bhishma Parva 2, Stri Parva 12",
+    clues: [{ hi: "मैं जन्म से देख नहीं सकता।", card: "JANAM SE ANDHA" }, { hi: "संजय मुझे युद्ध का हाल सुनाते थे।", card: "SANJAY SUNATE" }, { hi: "गुस्से में, मैंने भीम की लोहे की मूर्ति तोड़ दी।", card: "LOHE KI MURTI" }] },
+  // Adi Parva 100 (born pale, hence the name), 105 & 109–110 (wives Kunti and Madri; cursed by the sage Kindama in deer form).
+  { name: "PANDU", nameHi: "पांडु", others: ["DHRITARASHTRA", "VIDUR", "SHANTANU"], fig: { robe: "#F2F2F2", skin: "#E9D8B8", head: "crown", item: "bow" }, sources: "Mahabharat: Adi Parva 100, 105, 109–110",
+    clues: [{ hi: "जन्म से मेरा रंग पीला था, इसी से मेरा नाम पड़ा।", card: "PEELA RANG" }, { hi: "मेरी दो रानियाँ थीं, कुंती और माद्री।", card: "KUNTI AUR MADRI" }, { hi: "हिरण बने एक ऋषि पर बाण चलाने से, मुझे श्राप मिला।", card: "HIRAN KA SHRAAP" }] },
+  // Adi Parva 92–94 (marries Ganga on her condition; father of Bhishma; grants him death at will).
+  { name: "SHANTANU", nameHi: "शांतनु", others: ["PANDU", "VICHITRAVIRYA", "DUSHYANT"], fig: { robe: "#4A78B8", head: "crown", item: "abhaya" }, sources: "Mahabharat: Adi Parva 92–94",
+    clues: [{ hi: "मेरी पहली पत्नी स्वयं गंगा थीं।", card: "PATNI: GANGA" }, { hi: "मैंने वचन दिया, पत्नी से कभी कोई सवाल नहीं करूँगा।", card: "KOI SAWAAL NAHI" }, { hi: "मैंने अपने बेटे भीष्म को इच्छा मृत्यु का वर दिया।", card: "BETE KO VARDAAN" }] },
+  // Adi Parva 57 (raised by the fisher chief; mother of Vyasa), 94 (her father's condition leads to Bhishma's vow).
+  { name: "SATYAVATI", nameHi: "सत्यवती", others: ["GANGA", "KUNTI", "AMBIKA"], fig: { robe: "#2E7A8A", head: "bun", item: "namaste" }, sources: "Mahabharat: Adi Parva 57, 94",
+    clues: [{ hi: "मुझे एक मछुआरों के सरदार ने पाला।", card: "MACHHUARIN" }, { hi: "महर्षि व्यास मेरे पुत्र हैं।", card: "BETA: VYAS" }, { hi: "मेरे पिता की शर्त पर, भीष्म ने प्रतिज्ञा ली।", card: "PITA KI SHART" }] },
+  // Adi Parva 1 & 57 (born on an island in the Yamuna; divides the Veda; composes the Bharata).
+  { name: "VYAS", nameHi: "व्यास", others: ["VALMIKI", "NARAD", "VASHISHTH"], fig: { robe: "#F6E2B3", head: "sage", item: "kamandalu" }, sources: "Mahabharat: Adi Parva 1, 57",
+    clues: [{ hi: "मेरा जन्म यमुना के एक द्वीप पर हुआ।", card: "DWEEP PE JANMA" }, { hi: "मैंने वेद को चार भागों में बाँटा।", card: "VED KE 4 BHAAG" }, { hi: "मैंने महाभारत की कथा रची।", card: "MAHABHARAT RACHI" }] },
+  // Valmiki Ramayana Bala Kanda 2 (the krauncha birds and the first shloka), Uttara Kanda 66 (Lava and Kusha born in his ashram).
+  { name: "VALMIKI", nameHi: "वाल्मीकि", others: ["VYAS", "NARAD", "VISHWAMITRA"], fig: { robe: "#F6E2B3", head: "sage", item: "kamandalu" }, sources: "Valmiki Ramayan: Bal Kand 2, Uttar Kand 66",
+    clues: [{ hi: "एक क्रौंच पक्षी को मरते देख, मेरे मुँह से पहला श्लोक निकला।", card: "KRAUNCH PAKSHI" }, { hi: "लव और कुश का जन्म, मेरे आश्रम में हुआ।", card: "MERA ASHRAM" }, { hi: "मैंने रामायण लिखी।", card: "RAMAYAN LIKHI" }] },
+  // Valmiki Ramayana Bala Kanda 19–30 (takes Rama and Lakshmana to guard his yajna), 51–65 (king Kaushika becomes a brahmarshi; Trishanku's heaven).
+  { name: "VISHWAMITRA", nameHi: "विश्वामित्र", others: ["VASHISHTH", "VALMIKI", "PARSHURAM"], fig: { robe: "#E06A1B", head: "sage", item: "kamandalu" }, sources: "Valmiki Ramayan: Bal Kand 19–30, 51–65",
+    clues: [{ hi: "पहले मैं एक राजा था, फिर ब्रह्मर्षि बना।", card: "RAJA SE RISHI" }, { hi: "मैंने त्रिशंकु के लिए एक नया स्वर्ग बनाया।", card: "NAYA SWARG" }, { hi: "यज्ञ की रक्षा के लिए, मैं राम-लक्ष्मण को वन ले गया।", card: "YAGYA KI RAKSHA" }] },
+  // Valmiki Ramayana Kishkindha Kanda 41 (leads the southern search party), Yuddha Kanda 41 (envoy to Ravana); son of Vali.
+  { name: "ANGAD", nameHi: "अंगद", others: ["SUGREEV", "HANUMAN", "NAL"], fig: { robe: "#C9861A", skin: "#C98A4A", head: "crown", item: "abhaya" }, sources: "Valmiki Ramayan: Kishkindha Kand 22 & 41, Yuddha Kand 41",
+    clues: [{ hi: "मेरे पिता, वानरराज वाली थे।", card: "PITA: VALI" }, { hi: "सीता की खोज में, मैं दक्षिण दिशा के दल का नेता था।", card: "DAKSHIN KA NETA" }, { hi: "मैं राम का दूत बनकर, रावण की सभा में गया।", card: "RAM KA DOOT" }] },
+  // Valmiki Ramayana Kishkindha Kanda 65–66 (king of the bears; circled Trivikrama twenty-one times; reminds Hanuman of his power).
+  { name: "JAMBAVAN", nameHi: "जाम्बवान", others: ["SUGREEV", "NAL", "ANGAD"], fig: { robe: "#5E3015", skin: "#5A4030", head: "sage", item: "abhaya" }, sources: "Valmiki Ramayan: Kishkindha Kand 65–66",
+    clues: [{ hi: "मैं भालुओं का राजा हूँ।", card: "BHAALU RAJA" }, { hi: "जवानी में, मैंने भगवान वामन की इक्कीस बार परिक्रमा की।", card: "21 PARIKRAMA" }, { hi: "मैंने हनुमान को उनकी शक्ति याद दिलाई।", card: "SHAKTI YAAD DILAI" }] },
+  // Valmiki Ramayana Aranya Kanda 17–18 (Ravana's sister; at Panchavati, Lakshmana cuts her nose), 34 (goes to Ravana).
+  { name: "SHURPANAKHA", nameHi: "शूर्पणखा", others: ["MANDODARI", "TATAKA", "TRIJATA"], fig: { robe: "#3A2A4A", skin: "#7A5A8A", head: "bun", item: "abhaya" }, sources: "Valmiki Ramayan: Aranya Kand 17–18, 34",
+    clues: [{ hi: "मैं रावण की बहन हूँ।", card: "RAVAN KI BEHEN" }, { hi: "पंचवटी में, मैंने राम से विवाह करना चाहा।", card: "PANCHVATI" }, { hi: "लक्ष्मण ने मेरी नाक काट दी।", card: "NAAK KATI" }] },
+  // Valmiki Ramayana Bala Kanda 25–30 (Tataka's son; Rama's arrow throws him into the sea), Aranya Kanda 42–44 (the golden deer; calls out in Rama's voice).
+  { name: "MAREECH", nameHi: "मारीच", others: ["KUMBHAKARNA", "MEGHNAD", "SUBAHU"], fig: { robe: "#E0A21B", skin: "#7A5A8A", head: "plain", item: "abhaya" }, sources: "Valmiki Ramayan: Bal Kand 25–30, Aranya Kand 42–44",
+    clues: [{ hi: "मैं ताड़का का बेटा हूँ।", card: "MAA: TATAKA" }, { hi: "मैं सोने का हिरण बनकर पंचवटी गया।", card: "SONE KA HIRAN" }, { hi: "मरते समय, मैंने राम की आवाज़ में पुकारा, हा लक्ष्मण!", card: "\"HA LAKSHMAN!\"" }] }
 ];
 
 export const KHM_HANDLE = "@DigitalImmortals";

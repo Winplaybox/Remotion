@@ -5,9 +5,14 @@ import { storyDioramaDuration, FPS } from "../engines/story-diorama/src/model";
 describe("Kaun Hoon Main?", () => {
   const n = kaunHoonMainCount();
   const all = Array.from({ length: n }, (_, i) => kaunHoonMainForDay(i + 1));
-  it("two weeks written, fails closed after", () => {
-    expect(n).toBeGreaterThanOrEqual(14);
+  it("written through 31 Dec (post 45), fails closed after", () => {
+    expect(n).toBeGreaterThanOrEqual(45);
     expect(() => kaunHoonMainForDay(n + 1)).toThrow(/not written/);
+  });
+  it("every character appears once and is never one of its own wrong options", () => {
+    const names = Array.from({ length: n }, (_, i) => kaunHoonMainCharacter(i + 1).name);
+    expect(new Set(names).size).toBe(n);
+    for (let k = 1; k <= n; k++) expect(kaunHoonMainCharacter(k).others).not.toContain(kaunHoonMainCharacter(k).name);
   });
   it("4 distinct options incl. the answer; answer slot rotates; never revealed in the same video", () => {
     const slots = new Set<number>();
