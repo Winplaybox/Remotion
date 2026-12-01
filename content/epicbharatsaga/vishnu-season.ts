@@ -123,6 +123,9 @@ const GANESH = { robe: "#F6B93B", skin: "#E7A9A0", head: "gajmukh", sash: "#F053
 const BAAL_GANESH_HUMAN = { robe: "#F6B93B", head: "child", sash: "#F0533F" };
 const KARTIKEYA = { robe: "#D6336C", head: "crown", item: "sword", sash: "#F6B93B", skin: "#E8B48A" };
 const GANDHARVA = { robe: "#5BA3D8", head: "feather", item: "flute" };
+const EKDANT = { ...GANESH, tusk: "one" };
+const VYAS = { robe: "#E06A1B", head: "sage", item: "kamandalu", sash: "#F6B93B" };
+const PARSHURAM = { robe: "#8A5A2E", head: "jata", item: "axe", sash: "#F0533F" };
 
 /** Fully authored episodes, keyed by GLOBAL episode number. */
 const EPISODES: Record<number, Ep> = {
@@ -1583,6 +1586,249 @@ const EPISODES: Record<number, Ep> = {
         layers: [P("noteCard", 540, 1120, { depth: 0.7, at: 0.4, enter: "drop", data: { title: "PRATEEK:", items: ["CHOOHA = CHANCHAL MANN", "GANESH = BUDDHI"] } })]
       },
       nextScene(G, 4, "कल देखिए, चंद्रमा को गणेश ने श्राप क्यों दिया। फॉलो कीजिए, एपिक भारत सागा।", "Kal dekhiye: Chandrama ko Ganesh ne shraap kyon diya. Follow kijiye Epic Bharat Saga.", "CHANDRA SHRAAP")
+    ]
+  },
+  25: {
+    scenes: [
+      {
+        id: "hook", seconds: 5, location: "GANESH SEASON · EP 05", sky: NIGHT_SKY, particles: "stars",
+        narration: "चंद्रमा हँसा, और गणेश ने उसे श्राप दे दिया। इसलिए चाँद घटता है?",
+        caption: "Chandrama hansa, aur Ganesh ne use shraap de diya. Isliye chaand ghatta hai?",
+        headlines: [
+          { at: 0, lines: [{ text: "CHANDRA KO" }, { text: "SHRAAP", tone: "accent" }] },
+          { at: 2.6, lines: [{ text: "KYON GHATTA" }, { text: "HAI CHAAND?", tone: "accent2" }] }
+        ],
+        layers: [
+          P("moon", 540, 860, { depth: 0.1, idle: "pulse" }),
+          P("figure", 540, 1620, { depth: 1, at: 0.4, enter: "rise", data: { ...GANESH, item: "abhaya" } })
+        ]
+      },
+      {
+        id: "modak", seconds: 7, location: "CHATURTHI KI RAAT", sky: NIGHT_SKY, tone: "dark", particles: "fireflies",
+        narration: "गणेश पुराण की कथा है। एक रात गणेश ढेर सारे मोदक खाकर अपने मूषक पर घर लौट रहे थे।",
+        caption: "Ganesh Puran ki katha: ek raat Ganesh dher saare modak kha kar mooshak par ghar laut rahe the.",
+        headlines: [{ at: 0, lines: [{ text: "DHER SAARE" }, { text: "MODAK", tone: "accent2" }] }],
+        layers: [
+          P("moon", 820, 760, { depth: 0.1 }),
+          P("figure", 560, 1600, { depth: 1, at: 0.2, enter: "slideRight", data: GANESH }),
+          P("animal", 300, 1680, { depth: 1, at: 0.4, enter: "slideRight", data: { kind: "mouse", small: true } })
+        ]
+      },
+      {
+        id: "gire", seconds: 6.5, location: "SAANP AUR MOOSHAK", sky: NIGHT_SKY, particles: "none",
+        narration: "रास्ते में एक साँप दिखा। मूषक डरकर उछला, और गणेश नीचे गिर पड़े।",
+        caption: "Raaste mein ek saanp dikha. Mooshak darr kar uchhla, aur Ganesh neeche gir pade.",
+        headlines: [{ at: 0, lines: [{ text: "MOOSHAK" }, { text: "UCHHLA", tone: "accent" }] }],
+        layers: [
+          P("animal", 400, 1680, { depth: 1, at: 0.2, enter: "pop", data: { kind: "mouse", mood: "scared" } }),
+          P("figure", 700, 1640, { depth: 1, at: 0.5, enter: "drop", data: GANESH })
+        ]
+      },
+      {
+        id: "hansi", seconds: 7, location: "CHANDRA KI HANSI", sky: NIGHT_SKY, particles: "stars", camera: "still",
+        narration: "ऊपर से चंद्रमा ने देखा, और अपनी सुंदरता के घमंड में ज़ोर से हँस पड़ा।",
+        caption: "Upar se Chandrama ne dekha, aur apni sundarta ke ghamand mein zor se hans pada.",
+        headlines: [{ at: 0, lines: [{ text: "GHAMAND KI" }, { text: "HANSI", tone: "accent" }] }],
+        layers: [P("moon", 540, 1000, { depth: 0.2, at: 0.2, enter: "pop", scale: 1.4, idle: "pulse" })]
+      },
+      {
+        id: "shraap", seconds: 7.5, location: "GANESH KA SHRAAP", sky: FIRE_SKY, particles: "embers",
+        narration: "गणेश ने श्राप दिया, आज से तुम्हें कोई नहीं देखेगा। चंद्रमा ने क्षमा माँगी, तो श्राप घटाया, तुम घटोगे और फिर बढ़ोगे।",
+        caption: "Shraap: aaj se tumhe koi nahi dekhega. Kshama maangi to shraap ghataaya: tum ghatoge aur phir badhoge.",
+        headlines: [{ at: 0, lines: [{ text: "GHATO AUR" }, { text: "BADHO", tone: "accent2" }] }],
+        layers: [
+          P("figure", 540, 1640, { depth: 1, at: 0.2, enter: "rise", data: { ...GANESH, item: "abhaya", glowEyes: true } }),
+          P("moonPhases", 540, 1000, { depth: 0.6, at: 1.4, enter: "none" })
+        ]
+      },
+      {
+        id: "parampara", seconds: 7, location: "AAJ KI PARAMPARA", sky: DAWN_SKY, tone: "dark", particles: "none",
+        narration: "इसीलिए परंपरा है, भाद्रपद शुक्ल चतुर्थी यानी गणेश चतुर्थी की रात चंद्रमा को नहीं देखते।",
+        caption: "Isiliye parampara: Bhadrapad Shukla Chaturthi, yaani Ganesh Chaturthi ki raat chaand nahi dekhte.",
+        headlines: [{ at: 0, lines: [{ text: "GANESH CHATURTHI:" }, { text: "CHAAND NAHI", tone: "accent" }] }],
+        layers: [P("noteCard", 540, 1120, { depth: 0.7, at: 0.4, enter: "drop", data: { title: "SEEKH:", items: ["GHAMAND MAT KARO", "KISI PAR MAT HANSO"] } })]
+      },
+      nextScene(G, 5, "कल देखिए, जब गणेश ने बिना रुके पूरा महाभारत लिखा। फॉलो कीजिए, एपिक भारत सागा।", "Kal dekhiye: jab Ganesh ne bina ruke poora Mahabharat likha. Follow kijiye Epic Bharat Saga.", "MAHABHARAT KE LEKHAK")
+    ]
+  },
+  26: {
+    scenes: [
+      {
+        id: "hook", seconds: 5, location: "GANESH SEASON · EP 06", sky: DAWN_SKY, particles: "petals",
+        narration: "दुनिया का सबसे लंबा महाकाव्य किसने लिखा? बोले व्यास, लिखा गणेश ने।",
+        caption: "Duniya ka sabse lamba mahakavya kisne likha? Bole Vyas, likha Ganesh ne.",
+        headlines: [
+          { at: 0, lines: [{ text: "MAHABHARAT" }, { text: "KISNE LIKHA?", tone: "accent" }] },
+          { at: 2.6, lines: [{ text: "LEKHAK:" }, { text: "GANESH", tone: "accent2" }] }
+        ],
+        layers: [
+          P("figure", 340, 1600, { depth: 1, at: 0.3, enter: "rise", data: VYAS }),
+          P("figure", 720, 1620, { depth: 1, at: 0.6, enter: "rise", flip: true, data: { ...GANESH, item: "abhaya" } })
+        ]
+      },
+      {
+        id: "vyas", seconds: 7, location: "VYAS KI CHINTA", sky: FOREST_SKY, tone: "dark", particles: "fireflies",
+        narration: "महाभारत की परंपरा कहती है, वेद व्यास के मन में पूरी कथा थी, पर उसे लिखने वाला कोई चाहिए था।",
+        caption: "Mahabharat ki parampara: Ved Vyas ke mann mein poori katha thi, par likhne wala koi chahiye tha.",
+        headlines: [{ at: 0, lines: [{ text: "LIKHEGA" }, { text: "KAUN?", tone: "accent" }] }],
+        layers: [
+          P("tree", 260, 1600, { depth: 0.6 }),
+          P("figure", 600, 1600, { depth: 1, at: 0.2, enter: "rise", data: { ...VYAS, pose: "seated" } })
+        ]
+      },
+      {
+        id: "brahma", seconds: 6.5, location: "BRAHMA KI SALAAH", sky: NIGHT_SKY, particles: "stars",
+        narration: "ब्रह्मा जी ने सलाह दी, गणेश को याद करो। बुद्धि के देवता से अच्छा लेखक कोई नहीं।",
+        caption: "Brahma ji ne salaah di: Ganesh ko yaad karo. Buddhi ke devta se achha lekhak koi nahi.",
+        headlines: [{ at: 0, lines: [{ text: "BUDDHI KE" }, { text: "DEVTA", tone: "accent2" }] }],
+        layers: [P("figure", 540, 1620, { depth: 1, at: 0.3, enter: "rise", data: { ...BRAHMA, halo: true } })]
+      },
+      {
+        id: "shart", seconds: 7.5, location: "DO SHARTEIN", sky: DAWN_SKY, particles: "none",
+        narration: "गणेश ने शर्त रखी, मेरी कलम एक पल भी नहीं रुकेगी। व्यास ने भी शर्त रखी, हर श्लोक का अर्थ समझकर ही लिखना।",
+        caption: "Ganesh: meri kalam ek pal bhi nahi rukegi. Vyas: har shlok ka arth samajh kar hi likhna.",
+        headlines: [{ at: 0, lines: [{ text: "KALAM NAHI" }, { text: "RUKEGI", tone: "accent" }] }],
+        layers: [P("noteCard", 540, 1120, { depth: 0.7, at: 0.4, enter: "drop", data: { title: "DO SHARTEIN:", items: ["GANESH: BINA RUKE", "VYAS: ARTH SAMAJH KAR"] } })]
+      },
+      {
+        id: "likhna", seconds: 7, location: "LEKHAN", sky: FOREST_SKY, particles: "fireflies",
+        narration: "जब व्यास को सोचने का समय चाहिए होता, वो एक कठिन श्लोक बोल देते। गणेश उसे समझते, तब तक व्यास अगला सोच लेते।",
+        caption: "Vyas ko samay chahiye hota to kathin shlok bolte. Ganesh samajhte, tab tak Vyas agla soch lete.",
+        headlines: [{ at: 0, lines: [{ text: "KATHIN" }, { text: "SHLOK", tone: "accent2" }] }],
+        layers: [
+          P("vedas", 540, 1300, { depth: 0.7, at: 0.2, enter: "none" }),
+          P("figure", 340, 1640, { depth: 1, scale: 0.85, data: { ...VYAS, pose: "seated" } }),
+          P("figure", 740, 1640, { depth: 1, scale: 0.85, flip: true, data: { ...GANESH, pose: "seated" } })
+        ]
+      },
+      {
+        id: "granth", seconds: 6.5, location: "MAHAGRANTH", sky: DAWN_SKY, tone: "dark", particles: "petals",
+        narration: "इसी तरह लिखा गया महाभारत, जिसमें भगवद गीता भी है। धैर्य और बुद्धि, दोनों की कथा।",
+        caption: "Isi tarah likha gaya Mahabharat, jismein Bhagavad Gita bhi hai. Dhairya aur buddhi, dono ki katha.",
+        headlines: [{ at: 0, lines: [{ text: "MAHABHARAT +" }, { text: "GITA", tone: "accent3" }] }],
+        layers: [P("figure", 540, 1620, { depth: 1, at: 0.3, enter: "pop", scale: 1.05, data: { ...GANESH, item: "abhaya", halo: true } })]
+      },
+      nextScene(G, 6, "कल देखिए, गणेश का एक दाँत कैसे टूटा। फॉलो कीजिए, एपिक भारत सागा।", "Kal dekhiye: Ganesh ka ek daant kaise toota. Follow kijiye Epic Bharat Saga.", "EKDANT")
+    ]
+  },
+  27: {
+    scenes: [
+      {
+        id: "hook", seconds: 5, location: "GANESH SEASON · EP 07", sky: FIRE_SKY, particles: "embers",
+        narration: "गणेश के पास एक ही दाँत क्यों है? परशुराम के फरसे की कथा।",
+        caption: "Ganesh ke paas ek hi daant kyon hai? Parshuram ke farse ki katha.",
+        headlines: [
+          { at: 0, lines: [{ text: "EK HI" }, { text: "DAANT?", tone: "accent" }] },
+          { at: 2.6, lines: [{ text: "NAAM:" }, { text: "EKDANT", tone: "accent2" }] }
+        ],
+        layers: [P("figure", 540, 1620, { depth: 1, at: 0.4, enter: "rise", scale: 1.05, data: { ...EKDANT, item: "abhaya" } })]
+      },
+      {
+        id: "parshuram", seconds: 7, location: "KAILASH KA DWAAR", sky: STORM_SKY, tone: "dark", particles: "none",
+        narration: "ब्रह्माण्ड पुराण कहता है, परशुराम अपने गुरु शिव से मिलने कैलाश आए। शिव उस समय विश्राम में थे।",
+        caption: "Brahmand Puran: Parshuram apne guru Shiv se milne Kailash aaye. Shiv us samay vishraam mein the.",
+        headlines: [{ at: 0, lines: [{ text: "PARSHURAM" }, { text: "KAILASH PAR", tone: "accent" }] }],
+        layers: [
+          P("doorway", 540, 1640, { depth: 0.6 }),
+          P("figure", 740, 1620, { depth: 1, at: 0.3, enter: "slideLeft", flip: true, data: PARSHURAM })
+        ]
+      },
+      {
+        id: "roka", seconds: 6.5, location: "GANESH NE ROKA", sky: STORM_SKY, particles: "none",
+        narration: "द्वार पर गणेश थे। उन्होंने कहा, पिता विश्राम कर रहे हैं, अभी अंदर नहीं जा सकते।",
+        caption: "Dwaar par Ganesh the. Bole: pita vishraam kar rahe hain, abhi andar nahi ja sakte.",
+        headlines: [{ at: 0, lines: [{ text: "ABHI" }, { text: "NAHI", tone: "accent" }] }],
+        layers: [
+          P("figure", 340, 1620, { depth: 1, at: 0.2, enter: "rise", data: { ...GANESH, item: "abhaya" } }),
+          P("figure", 740, 1620, { depth: 1, flip: true, data: PARSHURAM })
+        ]
+      },
+      {
+        id: "farsa", seconds: 7.5, location: "SHIV KA FARSA", sky: FIRE_SKY, particles: "embers",
+        narration: "बहस युद्ध बन गई। परशुराम ने वो फरसा चलाया जो शिव ने ही उन्हें दिया था।",
+        caption: "Bahas yuddh ban gayi. Parshuram ne wo farsa chalaya jo Shiv ne hi unhe diya tha.",
+        headlines: [{ at: 0, lines: [{ text: "SHIV KA" }, { text: "FARSA", tone: "accent" }] }],
+        layers: [P("figure", 540, 1620, { depth: 1, at: 0.3, enter: "pop", scale: 1.05, data: { ...PARSHURAM, glowEyes: true } })]
+      },
+      {
+        id: "daant", seconds: 7.5, location: "PITA KA SAMMAN", sky: DAWN_SKY, particles: "petals",
+        narration: "गणेश पहचान गए, ये पिता का अस्त्र है। उसका वार खाली न जाए, इसलिए उन्होंने उसे अपने दाँत पर ले लिया। दाँत टूट गया।",
+        caption: "Ganesh pehchaan gaye: ye pita ka astra hai. Uska vaar khaali na jaaye, isliye daant par le liya. Daant toot gaya.",
+        headlines: [{ at: 0, lines: [{ text: "DAANT" }, { text: "TOOT GAYA", tone: "accent2" }] }],
+        layers: [P("figure", 540, 1620, { depth: 1, at: 0.3, enter: "rise", scale: 1.05, data: { ...EKDANT, item: "namaste", halo: true } })]
+      },
+      {
+        id: "naam", seconds: 6.5, location: "EKDANT", sky: NIGHT_SKY, tone: "dark", particles: "stars",
+        narration: "तभी से गणेश कहलाए एकदंत। अपनी जीत से बड़ा, पिता के अस्त्र का सम्मान।",
+        caption: "Tabhi se Ganesh kehlaaye EKDANT. Apni jeet se bada, pita ke astra ka samman.",
+        headlines: [{ at: 0, lines: [{ text: "JEET SE BADA:" }, { text: "SAMMAN", tone: "accent3" }] }],
+        layers: [P("noteCard", 540, 1120, { depth: 0.7, at: 0.4, enter: "drop", data: { title: "NAAM:", items: ["EKDANT", "EK DAANT WALE"] } })]
+      },
+      nextScene(G, 7, "कल देखिए, गणेश सीज़न का आख़िरी एपिसोड, विघ्नहर्ता। फॉलो कीजिए, एपिक भारत सागा।", "Kal dekhiye: Ganesh season ka aakhri episode, Vighnaharta. Follow kijiye Epic Bharat Saga.", "VIGHNAHARTA")
+    ]
+  },
+  28: {
+    scenes: [
+      {
+        id: "hook", seconds: 5, location: "GANESH SEASON · EP 08", sky: DAWN_SKY, particles: "petals",
+        narration: "हर शुभ काम से पहले श्री गणेश क्यों? गणेश सीज़न का आख़िरी एपिसोड।",
+        caption: "Har shubh kaam se pehle Shri Ganesh kyon? Ganesh season ka aakhri episode.",
+        headlines: [
+          { at: 0, lines: [{ text: "PEHLE" }, { text: "SHRI GANESH", tone: "accent" }] },
+          { at: 2.6, lines: [{ text: "KYON?", tone: "accent2" }] }
+        ],
+        layers: [
+          P("diyaRow", 540, 1660, { depth: 0.6 }),
+          P("figure", 540, 1620, { depth: 1, at: 0.4, enter: "rise", data: { ...GANESH, item: "abhaya", halo: true } })
+        ]
+      },
+      {
+        id: "vardaan", seconds: 7, location: "SHIV KA VARDAAN", sky: NIGHT_SKY, tone: "dark", particles: "stars",
+        narration: "याद है, शिव पुराण में शिव ने वरदान दिया था, हर पूजा में सबसे पहले गणेश की पूजा होगी।",
+        caption: "Yaad hai? Shiv Puran mein vardaan: har pooja mein sabse pehle Ganesh ki pooja hogi.",
+        headlines: [{ at: 0, lines: [{ text: "PRATHAM" }, { text: "PUJYA", tone: "accent2" }] }],
+        layers: [
+          P("figure", 380, 1620, { depth: 0.9, data: { ...SHIVA, item: "abhaya" } }),
+          P("figure", 700, 1640, { depth: 1, at: 0.5, enter: "pop", scale: 0.85, data: { ...GANESH, halo: true } })
+        ]
+      },
+      {
+        id: "vighna", seconds: 7, location: "VIGHNAHARTA", sky: DAWN_SKY, particles: "petals",
+        narration: "विघ्न यानी रुकावट। गणेश रुकावटें हटाते हैं, इसलिए विघ्नहर्ता, और काम की शुरुआत को कहते हैं श्री गणेश करना।",
+        caption: "Vighna yaani rukaavat. Ganesh rukaavat hataate hain: VIGHNAHARTA. Shuruaat = Shri Ganesh karna.",
+        headlines: [{ at: 0, lines: [{ text: "RUKAAVAT" }, { text: "HATAANE WALE", tone: "accent3" }] }],
+        layers: [
+          P("toran", 540, 760, { depth: 0.4 }),
+          P("figure", 540, 1620, { depth: 1, at: 0.3, enter: "rise", scale: 1.05, data: { ...GANESH, item: "abhaya" } })
+        ]
+      },
+      {
+        id: "shlok", seconds: 8, location: "GANESH VANDANA", sky: NIGHT_SKY, particles: "stars", camera: "still",
+        narration: "वक्रतुण्ड महाकाय, सूर्यकोटि समप्रभ। निर्विघ्नं कुरु मे देव, सर्वकार्येषु सर्वदा।",
+        caption: "Vakratunda Mahakaya, Suryakoti Samaprabha. Nirvighnam Kuru Me Deva, Sarva-Karyeshu Sarvada.",
+        headlines: [
+          { at: 0, lines: [{ text: "VAKRATUNDA" }, { text: "MAHAKAYA", tone: "accent" }] },
+          { at: 4, lines: [{ text: "NIRVIGHNAM" }, { text: "KURU ME DEVA", tone: "accent2" }] }
+        ],
+        layers: [
+          P("sun", 540, 1000, { depth: 0.1, idle: "pulse", data: { color: "#FFF6DA" } }),
+          P("lotus", 540, 1560, { depth: 0.8, at: 0.4, enter: "rise", scale: 1.2 })
+        ]
+      },
+      {
+        id: "saar", seconds: 7, location: "GANESH SEASON · SAAR", sky: DAWN_SKY, tone: "dark", particles: "none",
+        narration: "आठ कथाएँ, एक संदेश। माँ की आज्ञा, माता-पिता का सम्मान, बुद्धि, धैर्य, और घमंड से दूरी।",
+        caption: "Aath kathayein, ek sandesh: maa ki aagya, maata-pita ka samman, buddhi, dhairya, aur ghamand se doori.",
+        headlines: [{ at: 0, lines: [{ text: "8 KATHAYEIN" }, { text: "EK SANDESH", tone: "accent" }] }],
+        layers: [P("noteCard", 540, 1120, { depth: 0.7, at: 0.4, enter: "drop", data: { title: "GANESH SE SEEKHO:", items: ["BUDDHI", "DHAIRYA", "SAMMAN"] } })]
+      },
+      {
+        id: "next", seconds: 6, location: "GANESH SEASON · POORA", sky: NIGHT_SKY, particles: "stars",
+        narration: "गणेश सीज़न पूरा हुआ। कल से नया सीज़न, माँ दुर्गा के नौ रूप। फॉलो कीजिए, एपिक भारत सागा।",
+        caption: "Ganesh season poora hua! Kal se naya season: MAA DURGA ke nau roop. Follow kijiye Epic Bharat Saga.",
+        headlines: [{ at: 0, lines: [{ text: "KAL SE NAYA:" }, { text: "DEVI SEASON", tone: "accent3" }] }],
+        layers: [tracker(G, 8)]
+      }
     ]
   }
 
