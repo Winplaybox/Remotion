@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-03",
+  "slot": "pm",
+  "id": "ep-2026-12-03-pm-sc-remission-victim-rights",
+  "series": "Rule Badla",
+  "title": "1 month mein surrender! SC ka bada order #shorts",
+  "sourceUrl": "https://indiankanoon.org/doc/75709250/",
+  "source": {
+    "title": "Telugu Umadevi Krishnaiah & Anr. v. The State of Bihar & Ors. (2026 INSC 1281 · W.P.(Crl.) No. 204/2023)",
+    "date": "26 Nov 2026",
+    "issuer": "Supreme Court of India (Dipankar Datta & Sheel Nagu, JJ.)"
+  },
+  "script": {
+    "hook": {
+      "number": "1 Month",
+      "line": "SC Cancels Jail Release",
+      "caption": "Kisi convict ko jail se jaldi chhodne ke liye sarkar rule badal de, toh kya hoga? Supreme Court ne release cancel karke 1 month mein surrender order kar diya!",
+      "tts": "किसी convict को जेल से जल्दी छोड़ने के लिए सरकार rule बदल दे, तो क्या होगा? Supreme Court ने release cancel करके 1 month में surrender का order दे दिया!",
+      "seconds": 4,
+      "proof": {
+        "source": "SC · 2026 INSC 1281",
+        "page": "p.51 · Para 91",
+        "date": "26 Nov 2026"
+      }
+    },
+    "doc": {
+      "name": "Telugu Umadevi Krishnaiah v. State of Bihar",
+      "issuer": "Supreme Court of India · 2026 INSC 1281",
+      "date": "26 Nov 2026",
+      "image": "daily/2026-12-03-pm/doc-1.jpg",
+      "caption": "Official SC Judgment (54 pages, 26 Nov 2026): DM G. Krishnaiah ki vidhwa ki petition par Bihar Prison Manual amendment aur remission order dono radd.",
+      "tts": "यह 26 November 2026 का Supreme Court का 54 page का judgment है, जिसमें Bihar सरकार का remission order रद्द कर दिया गया.",
+      "seconds": 6,
+      "proof": {
+        "source": "SC · 2026 INSC 1281",
+        "page": "Cover · p.1",
+        "date": "26 Nov 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "2023 Rule Change & Release Quashed",
+        "page": "daily/2026-12-03-pm/doc-1.jpg",
+        "box": [
+          0.0655,
+          0.2282,
+          0.8619,
+          0.0794
+        ],
+        "quote": "The order dated 24th April, 2023 granting premature release to the fourth respondent is hereby quashed, having regard to the findings recorded in this judgment on the applicable provisions of Rule 481 of the Bihar Prison Manual; The fourth respondent shall surrender before the competent prison authority within a period of 1 (one) month from date without fail",
+        "decoded": "Rule 481 amendment radd, premature release cancel — 1 month mein surrender",
+        "proof": {
+          "source": "SC · 2026 INSC 1281",
+          "page": "p.51 · Para 91(b)–(c)",
+          "date": "26 Nov 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 1: SC ne Bihar ka 2023 jail-rule amendment aur premature release dono radd kiye, aur 1 month mein surrender bola! Par kya yeh order sirf ek case tak seemit hai?",
+        "tts": "पहला point. Supreme Court ने 2023 का rule बदलाव और जेल से रिहाई दोनों रद्द कर दिए, और 1 महीने में surrender को कहा. पर क्या यह फैसला सिर्फ़ एक केस तक सीमित है?",
+        "seconds": 9
+      },
+      {
+        "title": "Article 21 Victim Ki Family Ka Bhi",
+        "page": "daily/2026-12-03-pm/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.1198,
+          0.867,
+          0.0794
+        ],
+        "quote": "In matters relating to the grant of remission, Article 21 of the Constitution cannot be read as a guarantee tilted in favour of one side. It must, therefore, extend to equally protecting the right of the victim, if alive, or his family, if he is no more, to live a life that is fulfilling – a life full of dignity, meaning and freedom from fear.",
+        "decoded": "Twist: Article 21 sirf qaidi ke liye nahi — victim ki family ko bina darr jeene ka haq",
+        "proof": {
+          "source": "SC · 2026 INSC 1281",
+          "page": "p.52–53 · Para 96",
+          "date": "26 Nov 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! Court ne kaha Article 21 sirf convict ki azaadi ka haq nahi — victim ki family ka bhi right hai ki woh bina darr aur trauma ke jiye!",
+        "tts": "यही सबसे बड़ा twist है! Court ने साफ कहा कि Article 21 सिर्फ़ दोषी की आज़ादी के लिए नहीं — victim के परिवार को भी बिना डर और सम्मान के जीने का हक देता है!",
+        "seconds": 10
+      },
+      {
+        "title": "Release Se Pehle Victim Ko Sunna Hoga",
+        "page": "daily/2026-12-03-pm/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.2885,
+          0.8288,
+          0.0794
+        ],
+        "quote": "The competent authority, while considering the case of the fourth respondent for premature release afresh, as and when it happens, shall afford the first petitioner a reasonable opportunity to submit a representation. Such representation shall be duly considered, along with the other relevant materials, before a decision is taken.",
+        "decoded": "Remission se pehle victim ki family ko representation dene ka poora mauka zaroori",
+        "proof": {
+          "source": "SC · 2026 INSC 1281",
+          "page": "p.52 · Para 93",
+          "date": "26 Nov 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 3: Aur naya procedural rule: agar kabhi dobara premature release par vichar ho, toh authority ko victim ki family ka paksh aur representation sunna hi padega!",
+        "tts": "तीसरा point. अब अगर कभी दोबारा premature release पर विचार हो, तो authority को victim के परिवार को अपना पक्ष रखने का पूरा मौका देना ही होगा!",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Kisi ek ke liye arbitrary remission rule badalna invalid",
+        "Article 21 mein victim family ka haq equally balance hoga",
+        "Kya har remission se pehle victim ki rai zaroori ho? Comment karo"
+      ],
+      "proof": {
+        "source": "SC · 2026 INSC 1281",
+        "page": "p.51–53 · Summary",
+        "date": "26 Nov 2026"
+      },
+      "prop": "gavel",
+      "caption": "Aap par asar: Ab remission sirf jail board ka faisla nahi, victim ke haq bhi Article 21 mein ginen jayenge. Comment mein batao — kya har release se pehle victim ki family ko sunna chahiye? Share karo!",
+      "tts": "आप पर असर. अब सज़ा माफी सिर्फ़ सरकार का एकतरफा फैसला नहीं, victim के अधिकार भी बराबर गिने जाएंगे. Comment में बताओ — क्या हर release से पहले victim के परिवार को सुनना ज़रूरी हो? Share करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — kyunki ab agar...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — क्योंकि अब अगर...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Har release se pehle victim family ko sunna chahiye?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: ₹50 lakh se kam default? RBI badal raha rule!",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "1 month mein surrender! SC ka bada order #shorts",
+    "description": "Supreme Court (2026 INSC 1281) quashes Bihar's Rule 481 amendment and premature release, orders surrender within 1 month, and upholds victims' Article 21 right to be heard in remission.\nOfficial SC Judgment: https://indiankanoon.org/doc/75709250/\n#SupremeCourt #Article21 #VictimRights #IndianLaw #Unpaper",
+    "tags": [
+      "Supreme Court remission order",
+      "2026 INSC 1281",
+      "Telugu Umadevi Krishnaiah",
+      "Article 21 victim rights",
+      "Bihar Prison Manual Rule 481",
+      "Supreme Court 2026 judgment",
+      "Unpaper"
+    ],
+    "caption": "1 month mein surrender! ⚖️ Supreme Court ne Bihar sarkar ka 2023 remission rule change aur premature release radd kiya — aur kaha Article 21 victim ki family ko bhi protect karta hai.\n\nOfficial SC Judgment: https://indiankanoon.org/doc/75709250/\n#SupremeCourt #Article21 #VictimRights #IndianLaw #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Fair?"
+}

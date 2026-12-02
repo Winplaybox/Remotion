@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-04",
+  "slot": "am",
+  "id": "ep-2026-12-04-am-rbi-wilful-defaulter-limit",
+  "series": "Rule Badla",
+  "title": "₹50 lakh se kam default? RBI badal raha rule! #shorts",
+  "sourceUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64107",
+  "source": {
+    "title": "RBI invites public comments on the Draft “Reserve Bank of India (Treatment of Wilful Defaulters and Large Defaulters) Directions, 2026” (PR 2026-2027/1629)",
+    "date": "02 Dec 2026",
+    "issuer": "Reserve Bank of India"
+  },
+  "script": {
+    "hook": {
+      "number": "₹25L → ₹50L",
+      "line": "RBI Wilful Defaulter Rule",
+      "caption": "Loan default karne walon ke liye 27 saal purana RBI rule badalne wala hai — aur iske peeche ka data aapko chaunka dega!",
+      "tts": "Loan default करने वालों के लिए 27 साल पुराना RBI rule बदलने वाला है — और इसके पीछे का data आपको चौंका देगा!",
+      "seconds": 4,
+      "proof": {
+        "source": "RBI PR 2026-2027/1629",
+        "page": "Para 2 · Threshold",
+        "date": "02 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "Draft Wilful Defaulters Directions 2026",
+      "issuer": "Reserve Bank of India · PR 1629",
+      "date": "02 Dec 2026",
+      "image": "daily/2026-12-04-am/doc-1.jpg",
+      "caption": "Official RBI Press Release (02 Dec 2026): Commercial Banks ke liye Wilful Defaulters aur Large Defaulters par naye draft Directions jari.",
+      "tts": "यह 2 December 2026 की official RBI press release है, जिसमें Wilful Defaulters के नियमों पर नया draft जारी किया गया है.",
+      "seconds": 6,
+      "proof": {
+        "source": "RBI PR 2026-2027/1629",
+        "page": "Header · 02 Dec 2026",
+        "date": "02 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "30% Cases, Sirf 0.6% Paisa!",
+        "page": "daily/2026-12-04-am/doc-1.jpg",
+        "box": [
+          0.0655,
+          0.2282,
+          0.8499,
+          0.0987
+        ],
+        "quote": "Further, data indicates that wilful defaulters with outstanding amounts below ₹50 lakh constitute about 30 per cent of total cases by number but account for only about 0.6 per cent of the total outstanding liabilities of willful defaulters. Taking this into account, along with the operational challenges faced by banks, the draft Directions propose to raise the threshold for classification and reporting of wilful defaulters from ₹25 lakh to ₹50 lakh prospectively, with effect from April 1, 2027.",
+        "decoded": "1999 ke baad pehli baar ₹25L se ₹50L limit (April 1, 2027 se) — 99.4% paisa bade cases mein",
+        "proof": {
+          "source": "RBI PR 2026-2027/1629",
+          "page": "Para 2 · Data & Limit",
+          "date": "02 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 1: 1999 se ₹25 lakh limit thi! RBI data dikhata hai ₹50L se kam wale 30% cases hain par sirf 0.6% paisa — isliye April 1, 2027 se limit ₹50 lakh hogi! Par kya bade defaulters bach jayenge?",
+        "tts": "पहला point. 1999 से ₹25 लाख की limit थी! RBI का data बताता है कि ₹50 लाख से कम वाले 30% cases हैं पर सिर्फ़ 0.6% पैसा — इसलिए 1 April 2027 से limit ₹50 लाख होगी! पर क्या बड़े defaulters को राहत मिलेगी?",
+        "seconds": 9
+      },
+      {
+        "title": "2-Stage Se 1-Stage Fast Process",
+        "page": "daily/2026-12-04-am/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.1198,
+          0.8605,
+          0.0794
+        ],
+        "quote": "The existing two-stage process involving Identification Committee and Review Committee will be replaced with a one stage process involving a Competent Authority designated under the RE's Board-approved policy, with suitable safeguards to ensure the principles of natural justice; A Special Committee of the Board will review material cases of wilful default;",
+        "decoded": "Twist: 2 committees hata kar 1-stage Competent Authority + Board Special Committee",
+        "proof": {
+          "source": "RBI PR 2026-2027/1629",
+          "page": "Para 3 · Fast Track",
+          "date": "02 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! RBI 2-stage Identification aur Review Committee hata kar 1-stage Competent Authority laa raha hai — aur material cases Board ki Special Committee dekhegi!",
+        "tts": "यही सबसे बड़ा twist है! RBI ने दो-stage committee हटाकर तेज़ 1-stage Competent Authority प्रस्तावित की है — और बड़े cases को Board की Special Committee खुद review करेगी!",
+        "seconds": 10
+      },
+      {
+        "title": "Public Feedback Dec 28 Tak Open",
+        "page": "daily/2026-12-04-am/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.2885,
+          0.8179,
+          0.0604
+        ],
+        "quote": "Comments / feedback on the draft Directions may be submitted by the REs and other stakeholders / members of public on or before December 28, 2026 through the following channels: the ' Connect 2 Regulate ' section on the Reserve Bank's Website;",
+        "decoded": "Commercial banks se shuru, baad mein NBFCs/SFBs pe bhi — 28 Dec 2026 tak feedback",
+        "proof": {
+          "source": "RBI PR 2026-2027/1629",
+          "page": "Para 4–5 · Consultation",
+          "date": "02 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 3: Pehle Commercial Banks par laagu hoga, phir SFBs, RRBs aur NBFCs ke liye alag directions aayenge — aur aap 28 December 2026 tak RBI ko apna feedback bhej sakte ho!",
+        "tts": "तीसरा point. पहले Commercial Banks पर लागू होगा, फिर SFBs, Co-op Banks और NBFCs के लिए अलग नियम आएंगे — और आप 28 December 2026 तक RBI को अपना feedback भेज सकते हैं!",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Loan recovery nahi rukegi, sirf Wilful tag limit ₹50L hogi",
+        "Banks 99.4% bade default paison par focus kar sakenge",
+        "Kya ₹25L se ₹50L limit badhana sahi hai? Comment karo"
+      ],
+      "proof": {
+        "source": "RBI PR 2026-2027/1629",
+        "page": "Para 2–5 · Impact",
+        "date": "02 Dec 2026"
+      },
+      "prop": "rupee",
+      "caption": "Aap par asar: Normal loan recovery jaise thi waise hi chalegi — bas wilful defaulter tag ₹50L par shift ho raha hai. Comment mein batao — kya yeh limit badhana sahi hai? Share karo!",
+      "tts": "आप पर असर. Normal loan recovery पहले जैसी ही चलेगी — सिर्फ़ wilful defaulter tag की limit ₹50 लाख हो रही है. Comment में बताओ — क्या यह बदलाव सही है? Share करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — aur yaad rakho...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — और याद रखो...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Wilful defaulter limit ₹50L karna sahi hai?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: Bank AI kyun fail? NPCI ka Sovereign AI!",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "₹50 lakh se kam default? RBI badal raha rule! #shorts",
+    "description": "RBI Draft Wilful Defaulters Directions (PR 2026-2027/1629, Dec 02, 2026): threshold doubles from ₹25L to ₹50L (April 1, 2027) as <₹50L accounts are 30% of cases but just 0.6% of dues; 1-stage process proposed.\nOfficial RBI Source: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64107\n#RBIRules #WilfulDefaulter #BankingIndia #LoanDefault #Unpaper",
+    "tags": [
+      "RBI wilful defaulter 50 lakh",
+      "RBI draft directions 2026",
+      "PR 2026-2027 1629",
+      "bank loan default rule India",
+      "RBI 25 lakh 50 lakh",
+      "banking news India",
+      "Unpaper"
+    ],
+    "caption": "27 saal baad RBI badal raha hai Wilful Defaulter rule! 🏦 ₹50 lakh se kam cases = 30% sankhya, par sirf 0.6% paisa — isliye limit ₹25L se ₹50L karne ka proposal (02 Dec 2026).\n\nOfficial RBI Source: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64107\n#RBIRules #WilfulDefaulter #BankingIndia #LoanDefault #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Fair?"
+}
