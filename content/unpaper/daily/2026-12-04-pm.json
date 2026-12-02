@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-04",
+  "slot": "pm",
+  "id": "ep-2026-12-04-pm-npci-fimi-banking-ai",
+  "series": "Fine Print",
+  "title": "Bank AI kyun fail? NPCI ka Sovereign AI #shorts",
+  "sourceUrl": "https://arxiv.org/abs/2609.03960",
+  "source": {
+    "title": "FiMI Banking: A Sovereign Model for Indian Retail Banking",
+    "date": "04 Sep 2026",
+    "issuer": "arXiv:2609.03960 · NPCI AI Research Team"
+  },
+  "script": {
+    "hook": {
+      "number": "52% → 80%",
+      "line": "NPCI Sovereign Banking AI",
+      "caption": "Aam AI chatbots sirf 52% out-of-scope banking traps rok paate hain — isliye UPI banane wale NPCI ne apna Sovereign Banking AI banaya hai!",
+      "tts": "आम AI chatbots सिर्फ़ 52% out-of-scope banking traps रोक पाते हैं — इसलिए UPI बनाने वाले NPCI ने अपना Sovereign Banking AI बनाया है!",
+      "seconds": 4,
+      "proof": {
+        "source": "arXiv:2609.03960 · NPCI",
+        "page": "Abstract · p.1",
+        "date": "04 Sep 2026"
+      }
+    },
+    "doc": {
+      "name": "FiMI Banking: Sovereign Indian Bank AI",
+      "issuer": "NPCI AI Research Team · arXiv",
+      "date": "04 Sep 2026",
+      "image": "daily/2026-12-04-pm/doc-1.jpg",
+      "caption": "Official NPCI AI Research Paper (32 pages): KYC, loan EMIs, govt schemes, insurance aur Form 15G/15H TDS par Indian banking AI benchmark.",
+      "tts": "यह NPCI AI Research Team का 32 page का paper है, जो KYC, EMI और TDS जैसे Indian retail banking tasks पर AI को test करता है.",
+      "seconds": 6,
+      "proof": {
+        "source": "arXiv:2609.03960 · NPCI",
+        "page": "Title & Intro · p.1",
+        "date": "04 Sep 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Out-of-Scope Refusal 52% Se 80%",
+        "page": "daily/2026-12-04-pm/doc-1.jpg",
+        "box": [
+          0.1534,
+          0.3776,
+          0.6935,
+          0.0302
+        ],
+        "quote": "Preference optimization improves safe behavior substantially: out-of-scope refusal rises from 52% to 80%.",
+        "decoded": "Hinglish aur fragmented banking sawalon mein safe refusal 52% se 80% pahuncha",
+        "proof": {
+          "source": "arXiv:2609.03960 · NPCI",
+          "page": "Abstract · p.1",
+          "date": "04 Sep 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 1: Aam AI models Hinglish aur rule-heavy bank queries mein phas jaate the! Preference optimization ke baad safe out-of-scope refusal 52% se seedha 80% ho gaya. Par multi-step actions ka kya?",
+        "tts": "पहला point. आम AI models Hinglish और bank rules में फँस जाते थे! Preference optimization से safe out-of-scope refusal 52% से बढ़कर 80% हो गया. पर tricky multi-step काम का क्या?",
+        "seconds": 9
+      },
+      {
+        "title": "RL Se Edge-Case Jump, 29% Kam Tokens",
+        "page": "daily/2026-12-04-pm/doc-1.jpg",
+        "box": [
+          0.1534,
+          0.3925,
+          0.6932,
+          0.0449
+        ],
+        "quote": "Reinforcement learning improves edge-case performance from 0.509 to 0.718 and order-sensitive task performance from 0.590 to 0.679, while using 29% fewer generated tokens.",
+        "decoded": "Twist: Edge-case score 0.509 → 0.718, order-sensitive 0.590 → 0.679, aur 29% kam tokens",
+        "proof": {
+          "source": "arXiv:2609.03960 · NPCI",
+          "page": "Abstract · p.1",
+          "date": "04 Sep 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! Verifiable-reward RL ne edge-case accuracy 0.509 se 0.718 aur order-sensitive tasks 0.590 se 0.679 kiye — woh bhi 29% kam tokens mein!",
+        "tts": "यही सबसे बड़ा twist है! Reinforcement learning ने edge-case performance 0.509 से 0.718 और order-sensitive tasks 0.590 से 0.679 तक बढ़ा दी — और 29% कम tokens खर्च हुए!",
+        "seconds": 10
+      },
+      {
+        "title": "4.5B Model Bank Ke Apne Server Par",
+        "page": "daily/2026-12-04-pm/doc-2.jpg",
+        "box": [
+          0.1067,
+          0.3623,
+          0.7857,
+          0.0332
+        ],
+        "quote": "We select a small open model so that it can be deployed within bank-controlled infrastructure. The target is Gemma 4 E4B [2], with 4.5B effective parameters.",
+        "decoded": "Sirf 4.5B model (~80 MiB KV cache) — bank ke apne GPU server par sovereign run",
+        "proof": {
+          "source": "arXiv:2609.03960 · NPCI",
+          "page": "Sec 3.2.1 · p.4",
+          "date": "04 Sep 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 3: Bahar ke cloud par customer data bhejne ki zaroorat nahi! 4.5B parameter Gemma 4 E4B ek 80 GB GPU par bank ke apne server par hundreds of live chats chala sakta hai!",
+        "tts": "तीसरा point. Customer data बाहर cloud पर भेजने की ज़रूरत नहीं! 4.5B का यह छोटा model bank के अपने 80 GB GPU server पर सैकड़ों live chats एक साथ चला सकता है!",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "KYC, loan EMI, Form 15G/15H TDS Hinglish mein handle honge",
+        "Irreversible action se pehle confirmation & charge check hoga",
+        "Kya aap bank AI chatbot par bharosa karoge? Comment karo"
+      ],
+      "proof": {
+        "source": "arXiv:2609.03960 · NPCI",
+        "page": "Table 1 & Sec 3 · p.3",
+        "date": "04 Sep 2026"
+      },
+      "prop": "rupee",
+      "caption": "Aap par asar: Hinglish banking bots ab bank ke apne sovereign server par safe checks ke saath chalenge. Comment mein batao — kya aap apna KYC ya deposit kaam bank AI chatbot par karwaoge? Share karo!",
+      "tts": "आप पर असर. अब Hinglish banking bots bank के अपने सुरक्षित server पर rules के साथ काम कर सकेंगे. Comment में बताओ — क्या आप अपना KYC या EMI काम bank AI chatbot पर करोगे? Share करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — kyunki paise ke maamle mein...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — क्योंकि पैसे के मामले में...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Bank AI chatbot pe KYC ya EMI bharose se karoge?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: naya official regulatory breakdown",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Bank AI kyun fail? NPCI ka Sovereign AI #shorts",
+    "description": "NPCI AI Research Team (arXiv:2609.03960) introduces FiMI Banking (4.5B Gemma 4 E4B) for Indian retail banking: out-of-scope refusal rises 52% -> 80%, edge-case score 0.509 -> 0.718, 29% fewer tokens.\nOfficial Paper: https://arxiv.org/abs/2609.03960\n#NPCIAI #BankingAI #SovereignAI #FintechIndia #Unpaper",
+    "tags": [
+      "NPCI FiMI Banking",
+      "sovereign banking AI India",
+      "arXiv 2609.03960",
+      "Indian retail banking LLM",
+      "Hinglish banking chatbot",
+      "Gemma 4 E4B banking",
+      "Unpaper"
+    ],
+    "caption": "Aam AI chatbots 52% banking traps par hi ruk paate hain — isliye NPCI ne banaya FiMI Banking Sovereign AI! 🤖🏦 Safe refusal 52% -> 80% aur 29% kam tokens.\n\nOfficial Paper: https://arxiv.org/abs/2609.03960\n#NPCIAI #BankingAI #SovereignAI #FintechIndia #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Trust?"
+}

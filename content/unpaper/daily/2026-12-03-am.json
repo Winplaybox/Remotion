@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-03",
+  "slot": "am",
+  "id": "ep-2026-12-03-am-sebi-foreign-unregulated",
+  "series": "Rule Badla",
+  "title": "Foreign app mein paisa dooba? Zero help! #shorts",
+  "sourceUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796222224123.pdf",
+  "source": {
+    "title": "Advisory regarding Investment in Unregulated Products, including Foreign Securities (PR No. 79/2026)",
+    "date": "02 Dec 2026",
+    "issuer": "Securities and Exchange Board of India (SEBI)"
+  },
+  "script": {
+    "hook": {
+      "number": "0 Help",
+      "line": "SEBI Unregulated Product Alert",
+      "caption": "Foreign stocks ya Digi Gold app mein paisa lagate ho? Agar data breach ya fraud hua, toh SEBI kehta hai aapko ZERO legal protection milegi!",
+      "tts": "Foreign stocks या Digi Gold app में पैसा लगाते हो? अगर data breach या fraud हुआ, तो SEBI कहता है आपको zero legal protection मिलेगी!",
+      "seconds": 4,
+      "proof": {
+        "source": "SEBI PR 79/2026",
+        "page": "p.1 · Advisory",
+        "date": "02 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "SEBI Unregulated & Foreign Securities Advisory",
+      "issuer": "SEBI · PR No. 79/2026",
+      "date": "02 Dec 2026",
+      "image": "daily/2026-12-03-am/doc-1.jpg",
+      "caption": "Official SEBI Advisory (02 Dec 2026): Indian investors ko foreign securities aur unregulated platforms par hue nuksaan ke baad urgent warning jari.",
+      "tts": "यह 2 December 2026 की official SEBI advisory है, जो Indian investors को foreign securities में हुए नुकसान के बाद जारी की गई है.",
+      "seconds": 6,
+      "proof": {
+        "source": "SEBI PR 79/2026",
+        "page": "Header · p.1",
+        "date": "02 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Data Breach Se Foreign Losses",
+        "page": "daily/2026-12-03-am/doc-1.jpg",
+        "box": [
+          0.1143,
+          0.3076,
+          0.7766,
+          0.0931
+        ],
+        "quote": "It has come to the notice of Securities and Exchange Board of India (SEBI), through investor complaints and media reports, that certain Indian investors have suffered financial losses in their foreign securities investments held abroad pursuant to a suspected data breach and compromised trading accounts.",
+        "decoded": "Overseas account breach se Indian investors ko loss — SEBI jurisdiction ke bahar",
+        "proof": {
+          "source": "SEBI PR 79/2026",
+          "page": "p.1 · Para 1",
+          "date": "02 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 1: Indian investors ke foreign trading accounts compromise hue aur paisa dooba — par trades overseas hone se yeh SEBI ke bahar hain! Par kya sirf foreign stocks hi risky hain?",
+        "tts": "पहला point. Indian investors के foreign trading accounts compromise हुए और पैसा डूबा — पर trades overseas होने से ये SEBI की jurisdiction से बाहर हैं! पर क्या सिर्फ़ foreign stocks ही इस list में हैं?",
+        "seconds": 9
+      },
+      {
+        "title": "Digi Gold & Unlisted Products Bhi!",
+        "page": "daily/2026-12-03-am/doc-1.jpg",
+        "box": [
+          0.1143,
+          0.4938,
+          0.7771,
+          0.1178
+        ],
+        "quote": "advised the investors against participating in unregulated investment products such as, unlisted securities, digital gold (Digi Gold) and foreign derivative products offered through web portals / entities where trades are executed or undertaken on the terminals of foreign exchanges or overseas platforms.",
+        "decoded": "Twist: Unlisted shares, Digital Gold (Digi Gold) aur foreign derivatives sab included",
+        "proof": {
+          "source": "SEBI PR 79/2026",
+          "page": "p.1 · Para 2",
+          "date": "02 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! SEBI ne unlisted securities, Digital Gold (Digi Gold) aur foreign derivative web portals sab par warning di hai — koi Indian market safety nahi!",
+        "tts": "यही सबसे बड़ा twist है! SEBI ने unlisted securities, Digital Gold और foreign derivative web portals सभी के खिलाफ़ चेताया है — यहाँ कोई Indian exchange सुरक्षा नहीं है!",
+        "seconds": 10
+      },
+      {
+        "title": "Na SCORES, Na SmartODR Help",
+        "page": "daily/2026-12-03-am/doc-2.jpg",
+        "box": [
+          0.1143,
+          0.1178,
+          0.7765,
+          0.0688
+        ],
+        "quote": "Investor grievance redressal mechanism administered via SCORES or the Online Dispute Resolution (ODR) portal administered by Exchanges/Depositories (smartodr.in).",
+        "decoded": "Dispute hone par na SEBI protection milegi, na SCORES aur na SmartODR portal",
+        "proof": {
+          "source": "SEBI PR 79/2026",
+          "page": "p.2 · Recourse List",
+          "date": "02 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 3: Agar koi dispute ya scam hua, toh SEBI/Stock Exchange protection, SCORES complaint portal aur SmartODR — teeno mein se kuch bhi aapke kaam nahi aayega!",
+        "tts": "तीसरा point. अगर कोई dispute या scam हुआ, तो SEBI protection, SCORES और SmartODR — तीनों में से कोई भी मदद आपके लिए उपलब्ध नहीं होगी!",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Trading/Demat account par MFA turant on karo",
+        "Statements aur data-sharing consents regular check karo",
+        "Kya Digi Gold & foreign apps par SEBI rule hona chahiye?"
+      ],
+      "proof": {
+        "source": "SEBI PR 79/2026",
+        "page": "p.2 · Safety Steps",
+        "date": "02 Dec 2026"
+      },
+      "prop": "rupee",
+      "caption": "Aap par asar: Apne trading/demat account par MFA enable karo aur OTP/password kabhi share mat karo. Comment mein batao — kya Digital Gold aur foreign apps par SEBI control hona chahiye? Share karo!",
+      "tts": "आप पर असर. अपने trading और demat account पर MFA तुरंत चालू करें और OTP कभी share न करें. Comment में बताओ — क्या Digital Gold और foreign apps पर SEBI control होना चाहिए? Share करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — aur yaad rakho, agar aap bhi...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — और याद रखो, अगर आप भी...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Digi Gold aur foreign apps par SEBI rule ho?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: 1 month mein surrender! SC ka bada order",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Foreign app mein paisa dooba? Zero help! #shorts",
+    "description": "SEBI Advisory (PR No. 79/2026, Dec 02, 2026) warns Indian investors after overseas data breaches: unregulated products like Digi Gold, unlisted shares & foreign stocks have ZERO SEBI, SCORES, or SmartODR protection.\nOfficial SEBI PDF: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796222224123.pdf\n#SEBIWarning #DigiGold #ForeignStocks #InvestorAlert #Unpaper",
+    "tags": [
+      "SEBI advisory December 2026",
+      "Digi Gold SEBI warning",
+      "foreign stocks India risk",
+      "unregulated investment products",
+      "SCORES SmartODR",
+      "SEBI PR 79 2026",
+      "Unpaper"
+    ],
+    "caption": "Foreign stocks ya Digital Gold apps mein invest karte ho? ⚠️ SEBI ki 02 Dec 2026 urgent warning: breach ya fraud hone par ZERO Indian protection (na SCORES, na SmartODR)! 🛡️\n\nOfficial SEBI PDF: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796222224123.pdf\n#SEBIWarning #DigiGold #ForeignStocks #InvestorAlert #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Safe?"
+}
