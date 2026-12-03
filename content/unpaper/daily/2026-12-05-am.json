@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-05",
+  "slot": "am",
+  "id": "ep-2026-12-05-am-sc-tet-teachers",
+  "series": "Rule Badla",
+  "title": "Bina TET teacher permanent nahi! SC order #shorts",
+  "sourceUrl": "https://indiankanoon.org/doc/189862429/",
+  "source": {
+    "title": "The State of Tripura & Ors. v. Sri Sajal Deb (2026 INSC 1306 · Civil Appeal No. 9189 of 2026)",
+    "date": "01 Dec 2026",
+    "issuer": "Supreme Court of India"
+  },
+  "script": {
+    "hook": {
+      "number": "Aug 31, 2028",
+      "line": "No TET, No Regularisation",
+      "caption": "Bina TET pass kiye ab koi contractual teacher permanent nahi ho sakta — Supreme Court ne High Court ka faisla palat diya!",
+      "tts": "बिना TET pass किए अब कोई contractual teacher permanent नहीं हो सकता — Supreme Court ने High Court का फैसला पलट दिया!",
+      "seconds": 4,
+      "proof": {
+        "source": "2026 INSC 1306",
+        "page": "Para 31 & 39",
+        "date": "01 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "State of Tripura v. Sajal Deb (2026 INSC 1306)",
+      "issuer": "Supreme Court · Justice Dipankar Datta",
+      "date": "01 Dec 2026",
+      "image": "daily/2026-12-05-am/doc-1.jpg",
+      "caption": "Supreme Court Judgment (01 Dec 2026): SSA contractual teachers ke liye TET exemption dene wala High Court order radd.",
+      "tts": "यह 1 December 2026 का Supreme Court judgment है, जिसमें Sarva Shiksha Abhiyan teachers के TET exemption को रद्द कर दिया गया.",
+      "seconds": 6,
+      "proof": {
+        "source": "2026 INSC 1306",
+        "page": "p.1 · Header",
+        "date": "01 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "TET Is a Pre-Condition, Not Post-Hire",
+        "page": "daily/2026-12-05-am/doc-1.jpg",
+        "box": [
+          0.0655,
+          0.2282,
+          0.8539,
+          0.0794
+        ],
+        "quote": "Next, the private respondents have urged that in the event the TET qualification is held mandatory, they may first be regularized and then be made to qualify the TET within a specified time period. We are unable to accept this contention too, for, it would amount to rewriting the terms of the impugned scheme.",
+        "decoded": "Pehle regularize hokar baad mein TET pass karne ki demand SC ne reject ki",
+        "proof": {
+          "source": "2026 INSC 1306",
+          "page": "Para 31",
+          "date": "01 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 1: Teachers ne maanga ki pehle permanent kar do, baad mein TET de denge — Supreme Court ne saaf mana kar diya! Par kya 55+ aur retired teachers par bhi yahi rule chalega?",
+        "tts": "पहला point. Teachers ने कहा पहले permanent कर दो, बाद में TET पास कर लेंगे — Supreme Court ने साफ मना कर दिया! पर क्या 55 plus और retired teachers पर भी यही लागू होगा?",
+        "seconds": 9
+      },
+      {
+        "title": "55+ Exempt — Par Promotion Nahi!",
+        "page": "daily/2026-12-05-am/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.1198,
+          0.8609,
+          0.0414
+        ],
+        "quote": "the teachers who had less than 5 (five) years of service left as on 1st September, 2025 are exempted from qualifying the T-TET",
+        "decoded": "Twist: 55+ teachers regular honge bina TET — par promotion nahi; retired ko arrears nahi",
+        "proof": {
+          "source": "2026 INSC 1306",
+          "page": "Para 36–37",
+          "date": "01 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! Jinki 1 Sept 2025 ko 5 saal se kam service bachi (55+ age), unhe TET se chhoot hai — par promotion bina TET nahi! Aur retired teachers ko arrears nahi milenge.",
+        "tts": "यही सबसे बड़ा twist है! जिनकी 1 September 2025 को 5 साल से कम service बची थी, उन्हें TET से छूट मिली है — पर बिना TET promotion नहीं! और retired teachers को arrears नहीं.",
+        "seconds": 10
+      },
+      {
+        "title": "Article 142 Last Chance: 31 Aug 2028",
+        "page": "daily/2026-12-05-am/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.2505,
+          0.8438,
+          0.0414
+        ],
+        "quote": "we direct that the contract teachers who fall under Category III(A) of the impugned scheme (being the private respondents in the present civil appeals) be given time till 31st August, 2028 to qualify the TET",
+        "decoded": "Final deadline 31 Aug 2028; State ko saal mein 2 baar T-TET karana hoga",
+        "proof": {
+          "source": "2026 INSC 1306",
+          "page": "Para 39 · Art 142",
+          "date": "01 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 3: Article 142 ke tahat aakhiri mauka — 31 August 2028 tak TET pass karna hoga, aur State Government ko saal mein 2 baar TET exam karana hoga!",
+        "tts": "तीसरा point. Article 142 के तहत आखिरी मौका — 31 August 2028 तक TET pass करना होगा, और सरकार को साल में 2 बार exam कराना होगा.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "In-service & contract teachers ke liye 31 Aug 2028 hard deadline",
+        "Bina TET regularization ya promotion dono ruk sakte hain",
+        "Kya experienced teachers ke liye bhi TET zaroori hai? Comment karo"
+      ],
+      "proof": {
+        "source": "2026 INSC 1306",
+        "page": "Para 3 & 39",
+        "date": "01 Dec 2026"
+      },
+      "caption": "Aap par asar: Agar parivar mein koi school teacher hai toh unhe yeh 2028 deadline zaroor bhejo. Comment mein batao — kya senior teachers ke liye TET mandatory hona chahiye?",
+      "tts": "आप पर असर. अगर आपके परिवार में कोई school teacher है तो यह video तुरंत भेजें. Comment में बताओ — क्या experienced teachers के लिए भी TET जरूरी होना चाहिए?",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — kyunki SC ke baad...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — क्योंकि Supreme Court के बाद...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Experienced teachers ke liye TET mandatory hona chahiye?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: Mixed language mein AI safety 2x fail!",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Bina TET teacher permanent nahi! SC order #shorts",
+    "description": "Supreme Court (State of Tripura v. Sajal Deb, 2026 INSC 1306, 01 Dec 2026): TET is mandatory before regularization; 55+ teachers exempt (no promotion without TET) & final deadline is 31 Aug 2028.\nOfficial Source: https://indiankanoon.org/doc/189862429/\n#SupremeCourt #TETExam #TeachersIndia #LegalUpdate #Unpaper",
+    "tags": [
+      "Supreme Court TET order 2026",
+      "2026 INSC 1306",
+      "contract teacher regularization TET",
+      "NCTE TET mandatory India",
+      "August 2028 TET deadline",
+      "teaching job rules India",
+      "Unpaper"
+    ],
+    "caption": "Bina TET pass kiye contractual teacher permanent nahi ho sakte! ⚖️📚 Supreme Court judgment (2026 INSC 1306, 01 Dec 2026) decoded: 55+ relief & Aug 31, 2028 final deadline.\n\nOfficial Source: https://indiankanoon.org/doc/189862429/\n#SupremeCourt #TETExam #TeachersIndia #LegalUpdate #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Fair?"
+}

@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-04",
+  "slot": "pm",
+  "id": "ep-2026-12-04-pm-sebi-mii-dr",
+  "series": "Fine Print",
+  "title": "Stock Exchange crash ho toh? SEBI new rule #shorts",
+  "sourceUrl": "https://www.sebi.gov.in/legal/circulars/dec-2026/additional-measures-to-strengthen-business-continuity-plan-bcp-and-disaster-recovery-dr-of-market-infrastructure-institutions-miis-_83903.html",
+  "source": {
+    "title": "Additional measures to strengthen Business Continuity Plan (BCP) and Disaster Recovery (DR) of Market Infrastructure Institutions (MIIs) (Circular No. HO/47/17/12(55)2026-MRD/POD4/I/27007/2026)",
+    "date": "03 Dec 2026",
+    "issuer": "Securities and Exchange Board of India (SEBI)"
+  },
+  "script": {
+    "hook": {
+      "number": "4-Hr Drill",
+      "line": "Exchange Crash Backup Rule",
+      "caption": "Agar live market mein stock exchange crash ho jaye aur uska apna backup bhi fail ho, toh aapke trades kaise bachenge? SEBI ka naya order!",
+      "tts": "अगर live market में stock exchange crash हो जाए और उसका अपना backup भी fail हो, तो आपके trades कैसे बचेंगे? SEBI का नया order!",
+      "seconds": 4,
+      "proof": {
+        "source": "SEBI Circular 27007/2026",
+        "page": "Para 3 & 7",
+        "date": "03 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "SEBI BCP & Disaster Recovery Circular for MIIs",
+      "issuer": "SEBI · Market Regulation Dept",
+      "date": "03 Dec 2026",
+      "image": "daily/2026-12-04-pm/doc-1.jpg",
+      "caption": "Official SEBI Circular (03 Dec 2026): Sabhi Stock Exchanges, Clearing Corporations aur Depositories ke liye crash-recovery rules sakht.",
+      "tts": "यह 3 December 2026 का official SEBI circular है, जो सभी Stock Exchanges, Clearing Corporations और Depositories के लिए जारी हुआ है.",
+      "seconds": 6,
+      "proof": {
+        "source": "SEBI Circular 27007/2026",
+        "page": "p.1 · Header",
+        "date": "03 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "4-Hour Live-Load Disaster Drills",
+        "page": "daily/2026-12-04-pm/doc-1.jpg",
+        "box": [
+          0.0655,
+          0.2489,
+          0.8497,
+          0.0604
+        ],
+        "quote": "The drill shall involve running market operations for at least 4 hours, which includes time taken to shift operations to DRS in compliance with SEBI stipulated Recovery Time Objective (RTO) and Recovery Point Objective (RPO).",
+        "decoded": "Non-working day par real-load simulation ke saath 4 ghante ki DR drill zaroori",
+        "proof": {
+          "source": "SEBI Circular 27007/2026",
+          "page": "p.2 · Para 3.3",
+          "date": "03 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 1: Primary site mein intraday failure simulate karke kam se kam 4 ghante DR site se real-life load par market chalana hoga. Par agar exchange ka apna backup hi crash ho jaye toh?",
+        "tts": "पहला point. Primary site में disruption दिखाकर कम से कम 4 घंटे DR site से real load पर market चलाना होगा. पर अगर exchange का अपना backup भी fail हो जाए तो?",
+        "seconds": 9
+      },
+      {
+        "title": "Recover Lost Trades From Clearing Corp",
+        "page": "daily/2026-12-04-pm/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.1198,
+          0.8658,
+          0.0414
+        ],
+        "quote": "it is stipulated that the Stock Exchanges shall put in place a framework to recover the lost trade data from the CCs in case of disruption.",
+        "decoded": "Twist: Exchange ka NS/DRS fail ho toh lost trade data Clearing Corporations se recover hoga",
+        "proof": {
+          "source": "SEBI Circular 27007/2026",
+          "page": "p.4 · Para 7",
+          "date": "03 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! Agar replication break hone se Exchange ke Near Site aur DR Site dono se trade data udd jaye, toh ab Clearing Corporation (CC) se lost trades recover honge!",
+        "tts": "यही सबसे बड़ा twist है! अगर Exchange की अपनी backup replication भी fail हो जाए, तो अब Stock Exchanges को lost trade data सीधे Clearing Corporations से recover करना होगा!",
+        "seconds": 10
+      },
+      {
+        "title": "Matching Engine & Limit Monitoring",
+        "page": "daily/2026-12-04-pm/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.2505,
+          0.8657,
+          0.0604
+        ],
+        "quote": "MIIs shall proactively identify, document and monitor all boundary conditions/ upper limits / thresholds (such as configuration, table size, counter limits etc.) to prevent disruptions in smooth operations through breach of such conditions/limits.",
+        "decoded": "Table size & counter limits monitor hongi — deadlines: March 1 & June 1, 2027",
+        "proof": {
+          "source": "SEBI Circular 27007/2026",
+          "page": "p.3 & p.4 · Para 5.2, 8",
+          "date": "03 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 3: Table size aur counter limits breach na hon, iske liye matching engine stress testing hogi. DR aur trade-recovery rules March 1, 2027 tak aur resilience rules June 1, 2027 tak laagu honge.",
+        "tts": "तीसरा point. Table size या counter limits से system रुक न जाए, इसके लिए stress testing होगी. Trade recovery 1 March 2027 तक और resilience rules 1 June 2027 तक लागू होंगे.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Expiry day ya volatile market mein trade data khone ka risk kam hoga",
+        "Primary aur DR site ke configuration mismatch par continuous alerts",
+        "Kya aapne kabhi exchange ya broker glitch face kiya hai? Comment karo"
+      ],
+      "proof": {
+        "source": "SEBI Circular 27007/2026",
+        "page": "p.4–5 · Para 5.5–8.3",
+        "date": "03 Dec 2026"
+      },
+      "caption": "Aap par asar: Heavy volume expiry days par system choke ya trade data loss ka khatra kam hoga. Comment mein batao — kya aapne kabhi trading glitch mein loss dekha hai?",
+      "tts": "आप पर असर. Heavy volume या expiry days पर system रुकने और trade data खोने का खतरा कम होगा. Comment में बताओ — क्या आपने कभी trading glitch झेला है?",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — kyunki live market mein...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — क्योंकि live market में...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kabhi exchange ya broker glitch face kiya hai?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: Bina TET teacher permanent nahi — SC order!",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Stock Exchange crash ho toh? SEBI new rule #shorts",
+    "description": "SEBI Circular (03 Dec 2026): Stock Exchanges must run 4-hour DR drills, monitor matching-engine limits & recover lost trade data from Clearing Corporations by March 1 / June 1, 2027.\nOfficial SEBI Source: https://www.sebi.gov.in/legal/circulars/dec-2026/additional-measures-to-strengthen-business-continuity-plan-bcp-and-disaster-recovery-dr-of-market-infrastructure-institutions-miis-_83903.html\n#SEBI #StockMarketIndia #NSE #RetailInvestors #Unpaper",
+    "tags": [
+      "SEBI BCP DR circular 2026",
+      "stock exchange outage India",
+      "NSE BSE disaster recovery",
+      "clearing corporation trade data",
+      "SEBI retail investor protection",
+      "trading glitch India",
+      "Unpaper"
+    ],
+    "caption": "Agar live market mein Stock Exchange crash ho jaye aur backup bhi fail ho, toh aapke trades kaise bachenge? 📉🛡️ SEBI Dec 3, 2026 BCP-DR Circular decoded.\n\nOfficial SEBI Source: https://www.sebi.gov.in/legal/circulars/dec-2026/additional-measures-to-strengthen-business-continuity-plan-bcp-and-disaster-recovery-dr-of-market-infrastructure-institutions-miis-_83903.html\n#SEBI #StockMarketIndia #NSE #RetailInvestors #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Safe?"
+}
