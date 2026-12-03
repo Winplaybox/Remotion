@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-04",
+  "slot": "am",
+  "id": "ep-2026-12-04-am-rbi-nbfc-fd",
+  "series": "Rule Badla",
+  "title": "NBFC FD 3 mahine mein todi? ZERO interest! #shorts",
+  "sourceUrl": "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5237",
+  "source": {
+    "title": "Draft Reserve Bank of India (Non-Banking Financial Companies – Acceptance of Public Deposits) Amendment Directions, 2026",
+    "date": "02 Dec 2026",
+    "issuer": "Reserve Bank of India"
+  },
+  "script": {
+    "hook": {
+      "number": "0% Interest",
+      "line": "NBFC FD Premature Rule",
+      "caption": "NBFC mein FD kholi aur 3 mahine ke andar paise nikaale, toh ek rupaya interest nahi milega — RBI ka naya draft rule!",
+      "tts": "NBFC में FD खोली और तीन महीने के अंदर पैसे निकाले, तो एक रुपया भी interest नहीं मिलेगा — RBI का नया draft rule!",
+      "seconds": 4,
+      "proof": {
+        "source": "RBI NBFC Deposit Draft",
+        "page": "Para 40 · Premature",
+        "date": "02 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "RBI NBFC Public Deposits Draft Directions, 2026",
+      "issuer": "Reserve Bank of India · DoR",
+      "date": "02 Dec 2026",
+      "image": "daily/2026-12-04-am/doc-1.jpg",
+      "caption": "Official RBI Draft Directions (02 Dec 2026, eff. April 1, 2027): NBFC Public Deposits ke maturity alert aur premature interest rules mein bada badlav.",
+      "tts": "यह 2 December 2026 का official RBI draft है, जो April 2027 से NBFC public deposits के नियम बदलने वाला है.",
+      "seconds": 6,
+      "proof": {
+        "source": "RBI NBFC Deposit Draft",
+        "page": "Header · Para 3–4",
+        "date": "02 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "3 Months: 0% · 3–6 Months: Max 4%",
+        "page": "daily/2026-12-04-am/doc-1.jpg",
+        "box": [
+          0.0655,
+          0.2282,
+          0.8576,
+          0.0414
+        ],
+        "quote": "The maximum interest payable shall be four per cent per annum for individual depositor, and no interest in case of other depositors.",
+        "decoded": "3 mahine tak 0% interest; 3 se 6 mahine mein individual ko max 4% p.a.",
+        "proof": {
+          "source": "RBI NBFC Deposit Draft",
+          "page": "Para 40 · Table",
+          "date": "02 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 1: 3 mahine ke andar FD todne par ZERO interest! 3 se 6 mahine mein individual ko max 4% p.a. milega. Par kya ho agar aap FD maturity date hi bhool jaayein?",
+        "tts": "पहला point. तीन महीने के अंदर FD तोड़ने पर zero interest! तीन से छह महीने में individual को maximum 4 percent ही मिलेगा. पर अगर आप maturity date भूल जाएं तो twist क्या है?",
+        "seconds": 9
+      },
+      {
+        "title": "14-Day Alert & Auto Bank Credit",
+        "page": "daily/2026-12-04-am/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.1198,
+          0.8588,
+          0.0604
+        ],
+        "quote": "It shall be the obligation of the NBFC to intimate the details of maturity of the deposit to the depositor at least 14 days before the date of maturity of the deposit along with an advice that they may approach the NBFC in case they intend to change maturity instruction.",
+        "decoded": "Twist: NBFC ko 14 din pehle alert dena hoga — warna paisa seedha bank mein",
+        "proof": {
+          "source": "RBI NBFC Deposit Draft",
+          "page": "Para 22 · Maturity",
+          "date": "02 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! NBFC ko maturity se kam se kam 14 din pehle aapko alert bhejna mandatory hoga, aur koi instruction na hone par paisa seedha aapke bank account mein aayega!",
+        "tts": "यही सबसे बड़ा twist है! NBFC को maturity से कम से कम 14 दिन पहले आपको alert भेजना जरूरी होगा, और instruction न होने पर पैसा सीधे आपके bank account में आएगा!",
+        "seconds": 10
+      },
+      {
+        "title": "6-Month Bank Link & >6M 1% Cut",
+        "page": "daily/2026-12-04-am/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.2695,
+          0.8649,
+          0.0414
+        ],
+        "quote": "In case of existing deposits wherein details of designated bank accounts are not available, the NBFCs shall obtain such details from the depositors within six months of issuance of these directions",
+        "decoded": "Purani FD ke bank details 6 mahine mein collect honge; 6M+ premature pe 1% cut",
+        "proof": {
+          "source": "RBI NBFC Deposit Draft",
+          "page": "Para 22 Note & Para 40",
+          "date": "02 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 3: Purani deposits ke bank details 6 mahine mein lene honge, aur 6 mahine baad premature todne par applicable rate se 1% kam interest milega — April 1, 2027 se laagu!",
+        "tts": "तीसरा point. पुरानी deposits के bank details 6 महीने में लेने होंगे, और 6 महीने बाद FD तोड़ने पर तय rate से 1 percent कम interest मिलेगा — यह 1 April 2027 से लागू होगा.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "NBFC FD kholte waqt apna bank account & maturity mode check karein",
+        "Emergency money NBFC FD mein mat daalein (3M = 0% interest)",
+        "24 Dec 2026 tak RBI ko feedback de sakte hain — rule fair hai?"
+      ],
+      "proof": {
+        "source": "RBI PR 2026-2027/1627",
+        "page": "Para 2–5 · Impact",
+        "date": "02 Dec 2026"
+      },
+      "caption": "Aap par asar: High interest ke chakkar mein emergency fund NBFC FD mein lock mat karo. Comment mein batao — kya 3-month ZERO interest rule depositors ke liye fair hai?",
+      "tts": "आप पर असर. ज्यादा interest के चक्कर में emergency पैसा NBFC FD में lock मत करें. Comment में बताओ — क्या तीन महीने तक zero interest का नियम fair है?",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — kyunki agar aapne...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — क्योंकि अगर आपने...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "3-month ZERO interest rule depositors ke liye fair hai?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: Stock Exchange crash ho toh aapke trades?",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "NBFC FD 3 mahine mein todi? ZERO interest! #shorts",
+    "description": "RBI Draft NBFC Public Deposit Directions (02 Dec 2026, eff. Apr 1, 2027): 0% interest within 3 months, max 4% for 3-6 months, mandatory 14-day maturity alert & direct bank remittance.\nOfficial RBI Source: https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5237\n#RBIRules #NBFCFD #FixedDeposit #PersonalFinance #Unpaper",
+    "tags": [
+      "RBI NBFC FD rules",
+      "NBFC fixed deposit premature withdrawal",
+      "RBI draft directions 2026",
+      "14 day maturity alert NBFC",
+      "personal finance India",
+      "FD interest penalty",
+      "Unpaper"
+    ],
+    "caption": "NBFC FD 3 mahine mein todi toh ZERO interest! ⚠️🏦 RBI ke naye Draft Deposit Directions (eff. Apr 1, 2027) mein 14-day alert aur premature withdrawal rules decoded.\n\nOfficial RBI Source: https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5237\n#RBIRules #NBFCFD #FixedDeposit #PersonalFinance #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Fair?"
+}

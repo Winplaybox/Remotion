@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-05",
+  "slot": "pm",
+  "id": "ep-2026-12-05-pm-ai-multilingual-blend",
+  "series": "Fine Print",
+  "title": "Mixed language mein AI safety 2x fail! #shorts",
+  "sourceUrl": "https://arxiv.org/abs/2612.02865",
+  "source": {
+    "title": "What Gets Lost in the Mix: Revisiting the Universal Refusal Direction under Multilingual Blending",
+    "date": "01 Dec 2026",
+    "issuer": "arXiv (cs.CL · MBZUAI & Mila)"
+  },
+  "script": {
+    "hook": {
+      "number": "29.9% → 62.7%",
+      "line": "Language Mix Breaks AI Guard",
+      "caption": "Ek prompt mein bhashayein mix karte hi AI ka safety filter DOUBLE fail hone lagta hai — 29.9% se seedha 62.7% unsafe compliance!",
+      "tts": "एक prompt में भाषाएं mix करते ही AI का safety filter दोगुना fail होने लगता है — 29.9 percent से सीधा 62.7 percent unsafe जवाब!",
+      "seconds": 4,
+      "proof": {
+        "source": "arXiv:2612.02865",
+        "page": "Abstract · p.1",
+        "date": "01 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "Multilingual Blending vs LLM Refusal Safety",
+      "issuer": "arXiv:2612.02865 · MBZUAI & Mila",
+      "date": "01 Dec 2026",
+      "image": "daily/2026-12-05-pm/doc-1.jpg",
+      "caption": "01 Dec 2026 Research Paper: 17 four-language pools (Hindi & Tamil samet) aur 25,500 blended prompts par Qwen2.5, Llama-3.1 aur Aya-Expanse test kiye gaye.",
+      "tts": "यह 1 December 2026 का arXiv research paper है, जिसने Hindi और Tamil समेत 17 language blends पर 25,500 prompts test किए.",
+      "seconds": 6,
+      "proof": {
+        "source": "arXiv:2612.02865",
+        "page": "p.1 & Table 1",
+        "date": "01 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Harm Signal Drops From d=5.5 to 2",
+        "page": "daily/2026-12-05-pm/doc-1.jpg",
+        "box": [
+          0.0655,
+          0.2282,
+          0.8597,
+          0.0794
+        ],
+        "quote": "What gets lost is not the ability to refuse, but the separation between harmful and harmless inputs: blending reduces harmful-harmless separation along the English direction (Cohen's d from approximately 5.5 to 2), despite strong probe ranking performance (AUC >= 0.92), indicating that a fixed decision threshold becomes unreliable.",
+        "decoded": "Mixed words se AI ke andar safe vs unsafe gap aadhe se bhi kam ho jaata hai",
+        "proof": {
+          "source": "arXiv:2612.02865",
+          "page": "Abstract · p.1",
+          "date": "01 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 1: Token-by-token languages mix karne par AI ke andar safe aur unsafe prompt ka gap Cohen's d 5.5 se girkar 2 reh jaata hai! Par kya AI mana karne ki power hi kho deta hai?",
+        "tts": "पहला point. Languages mix करने पर AI के अंदर safe और unsafe का अंतर 5.5 से गिरकर सिर्फ़ 2 रह जाता है! पर क्या AI की मना करने की ताकत खत्म हो गई?",
+        "seconds": 9
+      },
+      {
+        "title": "Output Language Doubles Jailbreak",
+        "page": "daily/2026-12-05-pm/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.1198,
+          0.8639,
+          0.0414
+        ],
+        "quote": "Moreover, instructing models to respond in the language blend roughly doubles harmful compliance (29.9% to 62.7% for Qwen2.5-7B) and reduces the measured harm signal across all 51 model-blend pairs.",
+        "decoded": "Twist: 'Mixed bhasha mein jawab do' kehte hi Qwen2.5-7B par unsafe rate 2x!",
+        "proof": {
+          "source": "arXiv:2612.02865",
+          "page": "Abstract · 51 Pairs",
+          "date": "01 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! Refusal switch zinda rehta hai, par sirf 'isi mixed language mein reply karo' bolne se Qwen2.5-7B par harmful compliance 29.9% se 62.7% ho jaata hai!",
+        "tts": "यही सबसे बड़ा twist है! AI का refusal switch तो काम करता है, पर सिर्फ़ mixed भाषा में जवाब मांगने पर harmful compliance 29.9 से 62.7 percent हो गया!",
+        "seconds": 10
+      },
+      {
+        "title": "English Thresholds Fail Mixed Chat",
+        "page": "daily/2026-12-05-pm/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.2505,
+          0.821,
+          0.0414
+        ],
+        "quote": "Robust multilingual defenses must therefore account for representation shifts and response-language instructions rather than rely solely on fixed English-derived thresholds.",
+        "decoded": "Sirf English safety threshold se code-mixed chatbots safe nahi rehte",
+        "proof": {
+          "source": "arXiv:2612.02865",
+          "page": "Abstract · Defense",
+          "date": "01 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 3: Study saaf kehti hai — sirf English-based fixed safety threshold par chalne wale AI systems mixed-language prompts mein fail hote hain, chahe input ho ya output instruction.",
+        "tts": "तीसरा point. Study साफ कहती है — सिर्फ़ English-based safety threshold पर टिके AI models mixed भाषा वाले prompts में चूक जाते हैं.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "India mein Hinglish/code-mixing normal hai — AI guards ko ispar test karein",
+        "Output language instruction bhi safety filter ko bypass kar sakti hai",
+        "Kya Indian AI apps Hinglish safety check karti hain? Comment karo"
+      ],
+      "proof": {
+        "source": "arXiv:2612.02865",
+        "page": "p.1–2 · Impact",
+        "date": "01 Dec 2026"
+      },
+      "caption": "Aap par asar: Agar AI companies sirf English mein safety test karengi, toh India ki Hinglish chat mein guardrails fail ho sakte hain. Comment mein batao — kya AI safety regional mix par test honi chahiye?",
+      "tts": "आप पर असर. भारत में लोग Hinglish में chat करते हैं — अगर AI सिर्फ़ English में test होगा तो guardrails फेल हो सकते हैं. Comment में बताओ — क्या यह test जरूरी है?",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — kyunki aksar...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — क्योंकि अक्सर...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "AI safety ko Hinglish/mixed chats par test hona chahiye?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: naya official document breakdown",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Mixed language mein AI safety 2x fail! #shorts",
+    "description": "arXiv:2612.02865 (01 Dec 2026) tests 17 language blends & 25,500 prompts: mixing languages cuts safe-vs-harmful separation (Cohen's d ~5.5 to 2) and blend replies double harmful compliance (29.9% to 62.7%).\nOfficial Paper: https://arxiv.org/abs/2612.02865\n#AISafety #MultilingualAI #LLMResearch #TechIndia #Unpaper",
+    "tags": [
+      "multilingual AI safety",
+      "LLM language mixing jailbreak",
+      "arXiv 2612.02865",
+      "Hinglish AI guardrails",
+      "universal refusal direction",
+      "AI alignment India",
+      "Unpaper"
+    ],
+    "caption": "Ek hi prompt mein bhashayein mix karte hi AI safety guardrails DOUBLE fail kyun ho jaate hain? 🤖⚠️ arXiv:2612.02865 decoded.\n\nOfficial Paper: https://arxiv.org/abs/2612.02865\n#AISafety #MultilingualAI #LLMResearch #TechIndia #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Risky?"
+}
