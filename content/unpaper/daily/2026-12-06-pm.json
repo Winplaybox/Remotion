@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-06",
+  "slot": "pm",
+  "id": "ep-2026-12-06-pm-arxiv-bankgatebench",
+  "series": "Fine Print",
+  "title": "Aapka Bank AI 50% rules fail karta hai! #shorts",
+  "sourceUrl": "https://arxiv.org/abs/2612.04538",
+  "source": {
+    "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents (arXiv:2612.04538)",
+    "date": "02 Dec 2026",
+    "issuer": "arXiv Computer Science (cs.AI) · Zafin"
+  },
+  "script": {
+    "hook": {
+      "number": "46.6% Pass",
+      "line": "BankGateBench AI Audit",
+      "caption": "Banks mein AI agents ab payments, cards aur loans handle kar rahe hain — par naye study mein best AI bhi 50% rule sets pass nahi kar paya!",
+      "tts": "Banks में AI agents अब payments और loans handle कर रहे हैं — पर नए research में best AI भी 50 percent rule sets pass नहीं कर पाया!",
+      "seconds": 3,
+      "proof": {
+        "source": "arXiv:2612.04538",
+        "page": "Abstract · p.1",
+        "date": "02 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "BankGateBench: Banking AI Escalation",
+      "issuer": "arXiv:2612.04538 · Zafin Research",
+      "date": "02 Dec 2026",
+      "image": "daily/2026-12-06-pm/doc-1.jpg",
+      "caption": "arXiv Paper (02 Dec 2026): 558 banking scenarios aur 104 regulatory rules par top LLMs ka human-escalation benchmark.",
+      "tts": "यह 2 December 2026 का arXiv research paper है, जिसमें 558 banking scenarios पर top AI models को test किया गया.",
+      "seconds": 6,
+      "proof": {
+        "source": "arXiv:2612.04538",
+        "page": "p.1 · Header",
+        "date": "02 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "No Model Solves Half of Rule Sets",
+        "page": "daily/2026-12-06-pm/doc-1.jpg",
+        "box": [
+          0.0655,
+          0.2282,
+          0.8603,
+          0.0414
+        ],
+        "quote": "We evaluate three language models using each bank's rulebook, counting a set as solved only when every scenario in it is labeled correctly. Averaged over three runs, the best model solves 46.6% of the sets.",
+        "decoded": "558 scenarios (83 sets) mein best AI (Sonnet 5.5) sirf 46.6% aur GPT-5.6 Sol 46.2% solve kar paya",
+        "proof": {
+          "source": "arXiv:2612.04538",
+          "page": "Abstract & Table 2",
+          "date": "02 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 1: 558 banking scenarios aur 104 rules (39 distractor rules sahit) mein best AI model sirf 46.6% rule sets hi sahi solve kar paya! Par sabse khatarnak galti kahan hui?",
+        "tts": "पहला point. 558 banking scenarios और 104 rules में से best AI model भी सिर्फ 46.6 percent sets ही सही solve कर पाया! पर सबसे खतरनाक गलती कहां हुई?",
+        "seconds": 9
+      },
+      {
+        "title": "26.7% Risky Miss vs 25.5% False Block",
+        "page": "daily/2026-12-06-pm/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.1198,
+          0.8298,
+          0.0414
+        ],
+        "quote": "The two strongest models show opposing error patterns. One misses 26.7% of the actions that require approval, while the other escalates 25.5% of the actions that may proceed without approval.",
+        "decoded": "Twist: Ek model 26.7% human-approval actions skip karta hai; doosra 25.5% valid kaam rokta hai",
+        "proof": {
+          "source": "arXiv:2612.04538",
+          "page": "Abstract & Table 2",
+          "date": "02 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! Ek top model 26.7% aise actions bina human approval ke chhod deta hai jahan permission zaroori thi — aur doosra 25.5% sahi customer requests ko faltu mein block karta hai!",
+        "tts": "यही सबसे बड़ा twist है! एक top model 26.7 percent जरूरी human approvals को miss कर देता है — जबकि दूसरा 25.5 percent सही banking requests को बेवजह रोक देता है!",
+        "seconds": 10
+      },
+      {
+        "title": "Tiny Detail Badalte Hi AI Rule Bhoola",
+        "page": "daily/2026-12-06-pm/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.2505,
+          0.857,
+          0.0604
+        ],
+        "quote": "Individual-scenario accuracy is higher, from 72.8% to 81.3%, but the set-level results show that models still struggle to apply the same rule consistently across thresholds, exceptions, overlapping requirements, and irrelevant pressure.",
+        "decoded": "Single case mein 72.8–81.3% sahi, par threshold ya pressure badalte hi consistency toot jaati hai",
+        "proof": {
+          "source": "arXiv:2612.04538",
+          "page": "Sec 4 · p.4",
+          "date": "02 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 3: Ek-ek case mein accuracy 72.8% se 81.3% dikhti hai, par jaise hi ek limit cross hoti hai ya customer pressure dalta hai, AI wahi rule alag-alag tarah se tod deta hai!",
+        "tts": "तीसरा point. अकेले case में accuracy 72.8 से 81.3 percent दिखती है, पर एक limit या pressure बदलते ही AI उसी rule पर अलग फैसला देने लगता है!",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Dispute, loan forbearance ya fee waiver par sirf bank AI chatbot pe bharosa na karein",
+        "Edge-case banking issues mein hamesha human escalation maangein",
+        "Kya aap apna bank account AI agent se manage karwaoge? Comment karo"
+      ],
+      "proof": {
+        "source": "arXiv:2612.04538",
+        "page": "Sec 1 & 4 · Summary",
+        "date": "02 Dec 2026"
+      },
+      "caption": "Aap par asar: Agar aapka bank AI chatbot dispute ya fee waiver mana kare, toh turant human officer review maango! Comment mein batao — kya aap apna bank account AI agent ko manage karne doge?",
+      "tts": "आप पर असर. अगर बैंक का AI chatbot आपका dispute या fee waiver रोके, तो तुरंत human review मांगें. Comment में बताओ — क्या आप अपना bank account AI agent को संभालने दोगे?",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — warna...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — वरना...",
+      "seconds": 4
+    }
+  },
+  "cta": {
+    "comment": "Apna bank account AI agent ko manage karne doge?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: RBI repo hike se FD & EMI maths!",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Aapka Bank AI 50% rules fail karta hai! #shorts",
+    "description": "BankGateBench (arXiv:2612.04538, 02 Dec 2026): across 558 banking scenarios and 104 rules, the best LLM solves only 46.6% of sets, missing 26.7% required human gates.\nOfficial Source: https://arxiv.org/abs/2612.04538\n#BankingAI #FintechIndia #AIAgents #arXiv #Unpaper",
+    "tags": [
+      "BankGateBench arXiv",
+      "banking AI agents 2026",
+      "AI human escalation",
+      "LLM banking compliance",
+      "fintech AI safety",
+      "Unpaper"
+    ],
+    "caption": "Bank ke AI agents 50% rule sets pass nahi kar pa rahe! 🤖🏦 BankGateBench (arXiv:2612.04538, 02 Dec 2026) decoded.\n\nOfficial Source: https://arxiv.org/abs/2612.04538\n#BankingAI #FintechIndia #AIAgents #arXiv #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Trust?"
+}

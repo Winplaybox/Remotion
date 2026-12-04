@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-06",
+  "slot": "am",
+  "id": "ep-2026-12-06-am-sc-pension-lost-file",
+  "series": "Rule Badla",
+  "title": "35 saal pension roki! SC ka officers pe fine #shorts",
+  "sourceUrl": "https://indiankanoon.org/doc/128758320/",
+  "source": {
+    "title": "Delhi Development Authority v. Krishan Kant Sharma (2026 INSC 1307 · SLP (C) No. 22237 of 2026)",
+    "date": "27 Nov 2026",
+    "issuer": "Supreme Court of India"
+  },
+  "script": {
+    "hook": {
+      "number": "35 Saal",
+      "line": "Missing File Pension Order",
+      "caption": "Ek 87 saal ke retired officer ki pension 35 saal tak 'file missing' kehkar roki gayi — ab Supreme Court ne historic order diya hai!",
+      "tts": "एक 87 साल के retired officer की pension 35 साल तक file missing कहकर रोकी गई — अब Supreme Court ने ऐतिहासिक order दिया है!",
+      "seconds": 3,
+      "proof": {
+        "source": "2026 INSC 1307",
+        "page": "Para 19–20",
+        "date": "27 Nov 2026"
+      }
+    },
+    "doc": {
+      "name": "DDA v. Krishan Kant Sharma (2026 INSC 1307)",
+      "issuer": "Supreme Court · Justice Sandeep Mehta",
+      "date": "27 Nov 2026",
+      "image": "daily/2026-12-06-am/doc-1.jpg",
+      "caption": "Supreme Court Order (27 Nov 2026): 1991 se atke pension arrears par DDA ki appeal kharij aur ₹1 lakh ka harjana.",
+      "tts": "यह 27 November 2026 का Supreme Court order है, जिसमें 1991 से अटकी pension पर DDA को कड़ी फटकार लगी है.",
+      "seconds": 6,
+      "proof": {
+        "source": "2026 INSC 1307",
+        "page": "p.1 · Header",
+        "date": "27 Nov 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "87-Yr Old Waited 35 Years Since 1991",
+        "page": "daily/2026-12-06-am/doc-1.jpg",
+        "box": [
+          0.0655,
+          0.2282,
+          0.8625,
+          0.0794
+        ],
+        "quote": "As a consequence, we are of the firm opinion that the petitioner-DDA has clearly subjected the respondent-employee who is now aged about 87 years, to grave and undue harassment and also mental trauma by dragging him through protracted litigation and depriving him of his pensionary benefits as per entitlement for almost 35 years.",
+        "decoded": "24 Dec 1991 retirement ke baad ~35 saal tak pension, GPF aur gratuity atkaayi",
+        "proof": {
+          "source": "2026 INSC 1307",
+          "page": "Para 19 · p.8",
+          "date": "27 Nov 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 1: 1991 mein retirement ke baad 87-saal ke Krishan Kant Sharma ki pension, GPF aur gratuity 35 saal tak roki gayi! Par department ka 'file missing' bahana kya SC mein chala?",
+        "tts": "पहला point. 1991 से 87 साल के Krishan Kant Sharma की pension, GPF और gratuity 35 साल तक रोकी गई! पर क्या file missing का बहाना Supreme Court में चला?",
+        "seconds": 9
+      },
+      {
+        "title": "Service Record Duty Is Employer's!",
+        "page": "daily/2026-12-06-am/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.1198,
+          0.8522,
+          0.0604
+        ],
+        "quote": "Manifestly, the onus to maintain the service records of an employee would be on the employer. Even till decision of the original application by the Tribunal, the petitioner-DDA could not place the original service records of the respondent-employee.",
+        "decoded": "Twist: Service record rakhne ki zimmedari employer ki; officers 3 saal limit nahi laga sakte",
+        "proof": {
+          "source": "2026 INSC 1307",
+          "page": "Para 16 · p.7",
+          "date": "27 Nov 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! SC ne saaf kaha ki service record sambhalna employer ki zimmedari hai — aur officers khud se CAT ke order ko 3 saal ke arrears tak cut nahi kar sakte!",
+        "tts": "यही सबसे बड़ा twist है! Supreme Court ने कहा service record रखना employer की जिम्मेदारी है — और officers अपनी मर्जी से Tribunal के order को 3 साल के arrears तक सीमित नहीं कर सकते!",
+        "seconds": 10
+      },
+      {
+        "title": "₹1 Lakh Cost — Recover From Officers!",
+        "page": "daily/2026-12-06-am/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.2695,
+          0.847,
+          0.1173
+        ],
+        "quote": "We, therefore, dismiss the instant special leave petition with costs quantified at Rs. 1,00,000/- (Rupees One Lakh only), to be borne by the petitioner-DDA. The aforesaid amount shall be deposited with the Registry of the High Court of Delhi within a period of two months from today and, upon such deposit, shall be paid to the respondent-employee. As a matter of fact, we feel that the amount of cost should be recovered from the officers concerned of the petitioner-DDA who were responsible for this misinterpreting/reading down of the order passed by the Tribunal.",
+        "decoded": "2 mahine mein ₹1 lakh payment + zimmedar officers se vasooli ka nirdesh",
+        "proof": {
+          "source": "2026 INSC 1307",
+          "page": "Para 20 · p.8–9",
+          "date": "27 Nov 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 3: SC ne appeal kharij karke ₹1 lakh cost lagaya — 2 mahine mein 87-year-old ko do, aur zimmedar officers se yeh paisa vasoola jaye!",
+        "tts": "तीसरा point. Supreme Court ने appeal खारिज कर 1 लाख रुपये का fine लगाया — 2 महीने में बुजुर्ग को दें, और जिम्मेदार officers से यह रकम वसूली जाए!",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Service record missing hone par employer pension nahi rok sakta",
+        "Retirement documents aur submission receipts hamesha safe rakhein",
+        "Kya har late pension par officers se fine vasoolna chahiye? Comment karo"
+      ],
+      "proof": {
+        "source": "2026 INSC 1307",
+        "page": "Para 16 & 20",
+        "date": "27 Nov 2026"
+      },
+      "caption": "Aap par asar: Parivar mein koi retired employee hai toh unhe yeh judgment zaroor bhejo — missing file par pension nahi ruk sakti! Comment mein batao — kya delay karne wale officers se fine vasoolna chahiye?",
+      "tts": "आप पर असर. आपके परिवार में कोई retired employee है तो यह video ज़रूर भेजें — missing file पर pension नहीं रुक सकती. Comment में बताओ — क्या ऐसे officers से fine वसूला जाना चाहिए?",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — warna...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — वरना...",
+      "seconds": 4
+    }
+  },
+  "cta": {
+    "comment": "Delay karne wale officers se fine vasoolna chahiye?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: Aapka Bank AI 50% rules fail karta hai!",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "35 saal pension roki! SC ka officers pe fine #shorts",
+    "description": "Supreme Court (DDA v. Krishan Kant Sharma, 2026 INSC 1307) slams 35-year pension delay over missing service files, imposes ₹1 lakh cost recoverable from erring officers.\nOfficial Source: https://indiankanoon.org/doc/128758320/\n#SupremeCourt #PensionRights #IndiaLaw #SeniorCitizens #Unpaper",
+    "tags": [
+      "Supreme Court pension order",
+      "2026 INSC 1307",
+      "DDA Krishan Kant Sharma",
+      "missing service record",
+      "retirement benefits India",
+      "Unpaper"
+    ],
+    "caption": "87 saal ke retired officer ki pension 35 saal roki — Supreme Court ne lagaya ₹1 lakh fine! ⚖️👴 2026 INSC 1307 decoded.\n\nOfficial Source: https://indiankanoon.org/doc/128758320/\n#SupremeCourt #PensionRights #IndiaLaw #SeniorCitizens #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Justified?"
+}
