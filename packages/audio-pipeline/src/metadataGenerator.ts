@@ -18,7 +18,7 @@ function normalizeTags(values: unknown[]) {
 }
 
 function parseJson(raw: string) {
-  const text = raw.replace(/^\`\`\`(?:json)?/i, "").replace(/\`\`\`$/i, "").trim();
+  const text = raw.replace(/^\x60{3}(?:json)?/i, "").replace(/\x60{3}$/i, "").trim();
   return JSON.parse(text) as Record<string, unknown>;
 }
 
