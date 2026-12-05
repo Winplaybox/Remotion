@@ -53,14 +53,14 @@ export async function extractMp3(sourceUrl: string, jobDir: string): Promise<str
     if (!statusTemplate || !jobId) throw new Error("OVD /api/extract did not return a download URL/token. Configure OVD_AUDIO_STATUS_URL_TEMPLATE if extraction is asynchronous.");
     if (Date.now() > deadline) throw new Error("OVD audio extraction timed out");
     await sleep(Number(process.env.OVD_POLL_INTERVAL_MS ?? 3000));
-    result = await request(statusTemplate.replace("{jobId}", encodeURIComponent(jobId)));
+    result = await request(endpoint(statusTemplate.replace("{jobId}", encodeURIComponent(jobId))));
   }
   const direct = result.downloadUrl ?? result.download_url ?? result.audioUrl ?? result.audio_url ?? result.outputUrl ?? result.output_url;
   const token = result.token ?? result.downloadToken ?? result.download_token ?? (process.env.OVD_DOWNLOAD_TOKEN || undefined);
   const downloadPath = process.env.OVD_AUDIO_DOWNLOAD_PATH ?? "/api/download";
   const downloadUrl = direct ? endpoint(String(direct)) : token
     ? `${baseUrl.replace(/\/+$/, "")}${downloadPath.startsWith("/") ? downloadPath : `/${downloadPath}`}?token=${encodeURIComponent(String(token))}`
-    : process.env.OVD_AUDIO_DOWNLOAD_URL_TEMPLATE?.replace("{jobId}", encodeURIComponent(jobId));
+    : process.env.OVD_AUDIO_DOWNLOAD_URL_TEMPLATE ? endpoint(process.env.OVD_AUDIO_DOWNLOAD_URL_TEMPLATE.replace("{jobId}", encodeURIComponent(jobId))) : undefined;
   if (!downloadUrl) throw new Error("OVD extraction completed without a token or downloadable MP3 URL");
   const downloadHeaders = authHeaders();
   downloadHeaders.set("accept", "audio/mpeg, application/octet-stream, */*");
