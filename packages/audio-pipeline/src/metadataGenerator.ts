@@ -14,7 +14,7 @@ export async function generateMetadata(source: SourceMetadata, aspect: "16:9" | 
       method: "POST",
       headers: { authorization: `Bearer ${key}`, "content-type": "application/json" },
       body: JSON.stringify({ model, temperature: 0.7, response_format: { type: "json_object" }, messages: [
-        { role: "system", content: "You are a YouTube packaging and documentary storyboard editor. Return valid JSON only. Do not invent facts, claims, timestamps or quotes. Create original metadata; never copy source wording verbatim. Return title (<=100 chars), description, tags (<=30), overlay (2-5 words), scenes (5 objects with visualPrompt and caption). Visual prompts must describe original cinematic imagery and explicitly prohibit text, logos and watermarks." },
+        { role: "system", content: "You are a YouTube packaging and documentary storyboard editor. Return valid JSON only. Do not invent facts, claims, timestamps or quotes. Create original metadata; never copy source wording verbatim. Return title (<=100 chars), description, tags (<=30), overlay (2-5 words), scenes (8 objects with visualPrompt and caption). Visual prompts must describe original cinematic imagery and explicitly prohibit text, logos and watermarks." },
         { role: "user", content: JSON.stringify({ source, targetAspect: aspect, language: process.env.CONTENT_LANGUAGE ?? "en", channelContext: process.env.CHANNEL_CONTEXT ?? "" }) },
       ] }),
     });
@@ -45,6 +45,9 @@ export async function generateMetadata(source: SourceMetadata, aspect: "16:9" | 
       { visualPrompt: `A wide atmospheric scene illustrating: ${title}. No text, logos or watermark.`, caption: "A deeper perspective" },
       { visualPrompt: `A cinematic turning point visual for: ${title}. No text, logos or watermark.`, caption: "The turning point" },
       { visualPrompt: `A memorable final cinematic image about: ${title}. No text, logos or watermark.`, caption: "The lasting takeaway" },
+      { visualPrompt: `A new cinematic detail shot illustrating an important aspect of: ${title}. No text, logos or watermark.`, caption: "Look closer" },
+      { visualPrompt: `A wide visual transition that develops the story of: ${title}. No text, logos or watermark.`, caption: "The wider context" },
+      { visualPrompt: `A final atmospheric closing image for: ${title}. No text, logos or watermark.`, caption: "What remains" },
     ],
   };
 }
