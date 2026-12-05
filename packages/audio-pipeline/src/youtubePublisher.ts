@@ -5,7 +5,7 @@ export interface PublishMetadata { title: string; description: string; tags: str
 export async function publishVideo(args: { video: string; thumbnail: string; metadata: PublishMetadata; jobId: string; publishAt?: string }) {
   const token = process.env.YT_TOKEN_JSON;
   const secret = process.env.YT_CLIENT_SECRET_JSON;
-  const invisible = (n: number) => String.fromCharCode([0x200b, 0x200c, 0x200d, 0x2060][n]);
+  const invisible = (n: number) => String.fromCharCode([0x200b, 0x200c, 0x200d, 0x2060][n] ?? 0x200b);
   const marker = String.fromCharCode(0x2063) + Array.from(Buffer.from(args.jobId).toString("hex")).map((digit) => {
     const value = Number.parseInt(digit, 16);
     return invisible(value >> 2) + invisible(value & 3);
