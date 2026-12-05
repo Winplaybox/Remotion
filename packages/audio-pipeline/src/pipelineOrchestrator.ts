@@ -115,6 +115,10 @@ export async function runPipeline(input: { sourceUrl: string; aspect?: "16:9" | 
     job.youtube = published;
     job.status = job.publishAt ? "scheduled" : "uploaded";
     await saveJob(job);
+    if (process.env.PIPELINE_KEEP_ASSETS !== "true") {
+      await fs.rm(publicRoot, { recursive: true, force: true });
+      await fs.rm(path.join(root, "source.mp3"), { force: true });
+    }
     return job;
   } catch (error) {
     job.status = "failed"; job.error = (error as Error).message;
