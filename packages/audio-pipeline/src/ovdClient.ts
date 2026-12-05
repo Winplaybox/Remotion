@@ -7,10 +7,9 @@ type OvdJob = {
   outputUrl?: string; output_url?: string; token?: string; downloadToken?: string;
   download_token?: string; error?: string;
 };
-const required = (key: string) => { const v = process.env[key]; if (!v) throw new Error(`Missing environment variable ${key}`); return v; };
 const sleep = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
 function authHeaders() {
-  const headers = new Headers({ accept: "application/json" });
+  const headers = new Headers();
   const token = process.env.OVD_API_TOKEN;
   if (token) headers.set(process.env.OVD_AUTH_HEADER ?? "Authorization", process.env.OVD_AUTH_SCHEME === "raw" ? token : `Bearer ${token}`);
   return headers;
@@ -63,7 +62,9 @@ export async function extractMp3(sourceUrl: string, jobDir: string): Promise<str
     ? `${baseUrl.replace(/\/+$/, "")}${downloadPath.startsWith("/") ? downloadPath : `/${downloadPath}`}?token=${encodeURIComponent(String(token))}`
     : process.env.OVD_AUDIO_DOWNLOAD_URL_TEMPLATE?.replace("{jobId}", encodeURIComponent(jobId));
   if (!downloadUrl) throw new Error("OVD extraction completed without a token or downloadable MP3 URL");
-  const response = await fetch(downloadUrl, { headers: authHeaders(), signal: AbortSignal.timeout(Number(process.env.OVD_DOWNLOAD_TIMEOUT_MS ?? 10 * 60_000)) });
+  const downloadHeaders = authHeaders();
+  downloadHeaders.set("accept", "audio/mpeg, application/octet-stream, */*");
+  const response = await fetch(downloadUrl, { headers: downloadHeaders, signal: AbortSignal.timeout(Number(process.env.OVD_DOWNLOAD_TIMEOUT_MS ?? 10 * 60_000)) });
   if (!response.ok) throw new Error(`OVD MP3 download failed: HTTP ${response.status}`);
   await fs.mkdir(jobDir, { recursive: true });
   const target = path.join(jobDir, "source.mp3");
