@@ -38,7 +38,7 @@ async function request(url: string, init: RequestInit = {}) {
 export async function extractMp3(sourceUrl: string, jobDir: string): Promise<string> {
   const baseUrl = process.env.OVD_BASE_URL ?? "https://ovd.winplaybox.in";
   const startPath = process.env.OVD_AUDIO_START_PATH ?? "/api/extract";
-  const startUrl = process.env.OVD_AUDIO_START_URL ?? endpoint(startPath);
+  const startUrl = process.env.OVD_AUDIO_START_URL || endpoint(startPath);
   const start = await request(startUrl, {
     method: "POST",
     headers: { "content-type": "application/json" },
@@ -57,7 +57,7 @@ export async function extractMp3(sourceUrl: string, jobDir: string): Promise<str
     result = await request(statusTemplate.replace("{jobId}", encodeURIComponent(jobId)));
   }
   const direct = result.downloadUrl ?? result.download_url ?? result.audioUrl ?? result.audio_url ?? result.outputUrl ?? result.output_url;
-  const token = result.token ?? result.downloadToken ?? result.download_token ?? process.env.OVD_DOWNLOAD_TOKEN;
+  const token = result.token ?? result.downloadToken ?? result.download_token ?? (process.env.OVD_DOWNLOAD_TOKEN || undefined);
   const downloadPath = process.env.OVD_AUDIO_DOWNLOAD_PATH ?? "/api/download";
   const downloadUrl = direct ? endpoint(String(direct)) : token
     ? `${baseUrl.replace(/\/+$/, "")}${downloadPath.startsWith("/") ? downloadPath : `/${downloadPath}`}?token=${encodeURIComponent(String(token))}`
