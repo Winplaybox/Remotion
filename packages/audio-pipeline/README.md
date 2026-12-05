@@ -12,8 +12,10 @@ End-to-end YouTube source ingestion, OVD MP3 extraction, cinematic AI storyboard
 
 ## Configure
 Copy `.env.example` to `.env`. The OVD adapter intentionally does not implement a downloader. Map the existing OVD endpoint contract using:
-- `OVD_AUDIO_START_URL`: POST JSON `{ "url": "...", "format": "mp3", "audioOnly": true }`
-- start response: `{ "jobId": "...", "status": "queued" }` or a direct `downloadUrl`, `audioUrl` or `outputUrl`
+- `OVD_BASE_URL` defaults to `https://ovd.winplaybox.in`.
+- `OVD_AUDIO_START_PATH` defaults to `/api/extract`; POST JSON `{ "url": "..." }`.
+- `OVD_AUDIO_DOWNLOAD_PATH` defaults to `/api/download`; the adapter passes the returned `token` as `?token=...`.
+- start response may return a direct `downloadUrl`/`audioUrl` or a `token`/`download_token`; asynchronous responses can be polled using `OVD_AUDIO_STATUS_URL_TEMPLATE`.
 - `OVD_AUDIO_STATUS_URL_TEMPLATE`: status URL containing `{jobId}`; response returns status and one of the audio URL fields
 - optional `OVD_AUDIO_DOWNLOAD_URL_TEMPLATE`: download URL containing `{jobId}` when status endpoint does not return a URL
 - optional auth header/scheme variables for the existing service
@@ -52,4 +54,4 @@ Job manifests and rendered MP4s live under `output/audio-pipeline/<jobId>/`; gen
 - The generated poster contains no text. The thumbnail is composited separately with SVG overlay text.
 - Scene count and scene prompts are LLM-generated. Captions are burned into the composition.
 - Automatic publishing is enabled when credentials are present. Use licensed/owned audio and content only.
-- Configure the OVD adapter to match the deployed API contract before running; the repository does not contain the OVD base URL or route schema.
+- The adapter defaults to the known OVD routes `POST https://ovd.winplaybox.in/api/extract` and `GET /api/download?token=...`. It reports HTML responses explicitly because the frontend has previously intercepted /api requests. Confirm the extraction response contains a token or download URL before production use.
