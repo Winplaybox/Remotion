@@ -46,8 +46,8 @@ export async function generateAssets(scenes: { visualPrompt: string; caption: st
   await fs.writeFile(headlineFile, overlay.replace(/[\r\n]/g, " ").slice(0, 70), "utf8");
   const fontFile = process.env.THUMBNAIL_FONT_FILE;
   const font = fontFile ? `fontfile='${ffmpegPath(fontFile)}'` : "font='Sans'";
-  const fontSize = aspect === "16:9" ? 76 : 72;
-  const y = aspect === "16:9" ? "h*0.79" : "h*0.78";
+  const fontSize = aspect === "16:9" ? Math.max(42, Math.min(76, Math.floor(1260 / Math.max(10, overlay.length * 0.62)))) : Math.max(34, Math.min(58, Math.floor(680 / Math.max(10, overlay.length * 0.62))));
+  const y = aspect === "16:9" ? "h*0.76" : "h*0.68";
   const filter = `scale=${thumbWidth}:${thumbHeight}:force_original_aspect_ratio=increase,crop=${thumbWidth}:${thumbHeight},drawtext=textfile='${ffmpegPath(headlineFile)}':expansion=none:${font}:fontcolor=white:fontsize=${fontSize}:borderw=4:bordercolor=black:shadowcolor=black@0.7:shadowx=2:shadowy=3:x=(w-text_w)/2:y=${y}:box=1:boxcolor=black@0.22:boxborderw=22`;
   const thumbnail = path.join(dir, "thumbnail.jpg");
   execFileSync("ffmpeg", ["-y", "-v", "error", "-i", thumbBase, "-vf", filter, "-frames:v", "1", "-q:v", "4", thumbnail], { stdio: "pipe" });
