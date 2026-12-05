@@ -2,35 +2,43 @@ import fs from "node:fs";
 import { youtubeClient, uploadYouTube } from "../../../scripts/publish/youtube";
 
 export interface PublishMetadata { title: string; description: string; tags: string[]; }
-export async function publishVideo(args: { video: string; thumbnail: string; metadata: PublishMetadata; publishAt?: string }) {
+export async function publishVideo(args: { video: string; thumbnail: string; metadata: PublishMetadata; jobId: string; publishAt?: string }) {
   const token = process.env.YT_TOKEN_JSON;
   const secret = process.env.YT_CLIENT_SECRET_JSON;
+  const marker = `<!-- cinematic-pipeline:${args.jobId} -->`;
+  const metadata = { ...args.metadata, description: `${args.metadata.description}\n\n${marker}` };
   let videoId: string;
-  if (args.publishAt) {
-    videoId = await uploadYouTube({
-      video: args.video,
-      meta: { ...args.metadata, categoryId: process.env.YT_CATEGORY_ID ?? "22", language: process.env.CONTENT_LANGUAGE ?? "en", madeForKids: false },
-      publishAt: args.publishAt,
-      tokenJson: token,
-      clientSecretJson: secret,
-    });
+  const yt = youtubeClient(token, secret);
+  const channel = await yt.channels.list({ part: ["contentDetails"], mine: true });
+  const uploads = channel.data.items?.[0]?.contentDetails?.relatedPlaylists?.uploads;
+  if (uploads) {
+    const recent = await yt.playlistItems.list({ part: ["snippet"], playlistId: uploads, maxResults: 50 });
+    const duplicate = recent.data.items?.find((item) => item.snippet?.description?.includes(marker));
+    const existingId = duplicate?.snippet?.resourceId?.videoId;
+    if (existingId) {
+      videoId = existingId;
+      console.log(`[YouTube] idempotency match: reusing ${videoId}`);
+    } else if (args.publishAt) {
+      videoId = await uploadYouTube({
+        video: args.video,
+        meta: { ...metadata, categoryId: process.env.YT_CATEGORY_ID ?? "22", language: process.env.CONTENT_LANGUAGE ?? "en", madeForKids: false },
+        publishAt: args.publishAt, tokenJson: token, clientSecretJson: secret,
+      });
+    } else {
+      const response = await yt.videos.insert({
+        part: ["snippet", "status"],
+        requestBody: {
+          snippet: { title: metadata.title.slice(0, 100), description: metadata.description, tags: metadata.tags, categoryId: process.env.YT_CATEGORY_ID ?? "22" },
+          status: { privacyStatus: "public", selfDeclaredMadeForKids: false },
+        },
+        media: { body: fs.createReadStream(args.video) },
+      });
+      videoId = response.data.id ?? "";
+      if (!videoId) throw new Error("YouTube immediate upload returned no video ID");
+    }
   } else {
-    const yt = youtubeClient(token, secret);
-    const response = await yt.videos.insert({
-      part: ["snippet", "status"],
-      requestBody: {
-        snippet: { title: args.metadata.title.slice(0, 100), description: args.metadata.description, tags: args.metadata.tags, categoryId: process.env.YT_CATEGORY_ID ?? "22" },
-        status: { privacyStatus: "public", selfDeclaredMadeForKids: false },
-      },
-      media: { body: fs.createReadStream(args.video) },
-    });
-    videoId = response.data.id ?? "";
-    if (!videoId) throw new Error("YouTube immediate upload returned no video ID");
+    throw new Error("YouTube channel uploads playlist unavailable; refusing non-idempotent upload");
   }
-  await ytSetThumbnail(videoId, args.thumbnail);
+  await yt.thumbnails.set({ videoId, media: { body: fs.createReadStream(args.thumbnail) } });
   return { videoId, url: `https://www.youtube.com/watch?v=${videoId}`, publishAt: args.publishAt ?? null };
-}
-async function ytSetThumbnail(videoId: string, file: string) {
-  const yt = youtubeClient(process.env.YT_TOKEN_JSON, process.env.YT_CLIENT_SECRET_JSON);
-  await yt.thumbnails.set({ videoId, media: { body: fs.createReadStream(file) } });
 }
