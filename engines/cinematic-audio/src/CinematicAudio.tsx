@@ -31,7 +31,7 @@ export const CinematicAudio: React.FC<CinematicAudioProps> = (props) => {
   return <div style={{ width, height, backgroundColor: "#050711", overflow: "hidden" }}>
     <Img src={staticFile(props.posterSrc)} style={{
       position: "absolute", width: "100%", height: "100%", objectFit: "cover",
-      opacity: props.scenes.length ? 0 : 1,
+      opacity: 1,
       transform: `scale(${1.02 + (frame / Math.max(1, props.durationInFrames)) * 0.08})`,
     }} />
     {props.scenes.map((scene, index) => <Sequence key={index} from={scene.startFrame} durationInFrames={scene.durationFrames}>
