@@ -1,14 +1,22 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 
-type OvdJob = { id?: string; jobId?: string; status?: string; downloadUrl?: string; audioUrl?: string; outputUrl?: string; error?: string };
+type OvdJob = {
+  id?: string; jobId?: string; status?: string;
+  downloadUrl?: string; download_url?: string; audioUrl?: string; audio_url?: string;
+  outputUrl?: string; output_url?: string; token?: string; downloadToken?: string;
+  download_token?: string; error?: string;
+};
 const required = (key: string) => { const v = process.env[key]; if (!v) throw new Error(`Missing environment variable ${key}`); return v; };
 const sleep = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
 function authHeaders() {
-  const headers = new Headers();
+  const headers = new Headers({ accept: "application/json" });
   const token = process.env.OVD_API_TOKEN;
   if (token) headers.set(process.env.OVD_AUTH_HEADER ?? "Authorization", process.env.OVD_AUTH_SCHEME === "raw" ? token : `Bearer ${token}`);
   return headers;
+}
+function endpoint(pathOrUrl: string) {
+  return /^https?:\/\//i.test(pathOrUrl) ? pathOrUrl : new URL(pathOrUrl, required("OVD_BASE_URL")).toString();
 }
 async function request(url: string, init: RequestInit = {}) {
   const headers = new Headers(init.headers);
@@ -16,34 +24,46 @@ async function request(url: string, init: RequestInit = {}) {
   const response = await fetch(url, { ...init, headers, signal: AbortSignal.timeout(Number(process.env.OVD_REQUEST_TIMEOUT_MS ?? 30000)) });
   const text = await response.text();
   if (!response.ok) throw new Error(`OVD HTTP ${response.status}: ${text.slice(0, 500)}`);
-  try { return text ? JSON.parse(text) as Record<string, unknown> : {}; }
-  catch { throw new Error("OVD endpoint returned non-JSON response"); }
+  try { return text ? JSON.parse(text) as OvdJob : {}; }
+  catch {
+    if (text.trimStart().startsWith("<")) throw new Error("OVD returned HTML instead of JSON. Check that ovd.winplaybox.in /api/* routes to the backend service, not the frontend.");
+    throw new Error("OVD endpoint returned non-JSON response");
+  }
 }
 
-/** Adapter boundary for the existing OVD service. No downloader is implemented here. */
+/**
+ * Uses the deployed OVD API. Default contract: POST /api/extract {url}, then
+ * GET /api/download?token=<token>. Override paths only when the backend contract changes.
+ */
 export async function extractMp3(sourceUrl: string, jobDir: string): Promise<string> {
-  const startUrl = required("OVD_AUDIO_START_URL");
-  const method = process.env.OVD_AUDIO_START_METHOD ?? "POST";
+  const baseUrl = process.env.OVD_BASE_URL ?? "https://ovd.winplaybox.in";
+  const startPath = process.env.OVD_AUDIO_START_PATH ?? "/api/extract";
+  const startUrl = process.env.OVD_AUDIO_START_URL ?? endpoint(startPath);
   const start = await request(startUrl, {
-    method,
+    method: "POST",
     headers: { "content-type": "application/json" },
-    ...(method.toUpperCase() === "GET" ? {} : { body: JSON.stringify({ url: sourceUrl, format: "mp3", audioOnly: true }) }),
-  }) as OvdJob;
+    body: JSON.stringify({ url: sourceUrl }),
+  });
   let result = start;
   const jobId = String(start.jobId ?? start.id ?? "");
   const statusTemplate = process.env.OVD_AUDIO_STATUS_URL_TEMPLATE;
   const deadline = Date.now() + Number(process.env.OVD_POLL_TIMEOUT_MS ?? 20 * 60_000);
-  while (!result.downloadUrl && !result.audioUrl && !result.outputUrl && !["completed", "complete", "success", "succeeded"].includes(String(result.status ?? "").toLowerCase())) {
+  const hasDownload = (v: OvdJob) => v.downloadUrl ?? v.download_url ?? v.audioUrl ?? v.audio_url ?? v.outputUrl ?? v.output_url ?? v.token ?? v.downloadToken ?? v.download_token;
+  while (!hasDownload(result) && !["completed", "complete", "success", "succeeded"].includes(String(result.status ?? "").toLowerCase())) {
     if (["failed", "error", "cancelled"].includes(String(result.status ?? "").toLowerCase())) throw new Error(`OVD audio job failed: ${result.error ?? result.status}`);
-    if (!statusTemplate || !jobId) throw new Error("OVD start response has no audio URL; configure OVD_AUDIO_STATUS_URL_TEMPLATE and return jobId/id");
+    if (!statusTemplate || !jobId) throw new Error("OVD /api/extract did not return a download URL/token. Configure OVD_AUDIO_STATUS_URL_TEMPLATE if extraction is asynchronous.");
     if (Date.now() > deadline) throw new Error("OVD audio extraction timed out");
     await sleep(Number(process.env.OVD_POLL_INTERVAL_MS ?? 3000));
-    result = await request(statusTemplate.replace("{jobId}", encodeURIComponent(jobId))) as OvdJob;
+    result = await request(statusTemplate.replace("{jobId}", encodeURIComponent(jobId)));
   }
-  const direct = result.downloadUrl ?? result.audioUrl ?? result.outputUrl;
-  const url = direct ? String(direct) : process.env.OVD_AUDIO_DOWNLOAD_URL_TEMPLATE?.replace("{jobId}", encodeURIComponent(jobId));
-  if (!url) throw new Error("OVD completed without a downloadable MP3 URL");
-  const response = await fetch(url, { headers: authHeaders(), signal: AbortSignal.timeout(Number(process.env.OVD_DOWNLOAD_TIMEOUT_MS ?? 10 * 60_000)) });
+  const direct = result.downloadUrl ?? result.download_url ?? result.audioUrl ?? result.audio_url ?? result.outputUrl ?? result.output_url;
+  const token = result.token ?? result.downloadToken ?? result.download_token ?? process.env.OVD_DOWNLOAD_TOKEN;
+  const downloadPath = process.env.OVD_AUDIO_DOWNLOAD_PATH ?? "/api/download";
+  const downloadUrl = direct ? endpoint(String(direct)) : token
+    ? `${baseUrl.replace(/\/+$/, "")}${downloadPath.startsWith("/") ? downloadPath : `/${downloadPath}`}?token=${encodeURIComponent(String(token))}`
+    : process.env.OVD_AUDIO_DOWNLOAD_URL_TEMPLATE?.replace("{jobId}", encodeURIComponent(jobId));
+  if (!downloadUrl) throw new Error("OVD extraction completed without a token or downloadable MP3 URL");
+  const response = await fetch(downloadUrl, { headers: authHeaders(), signal: AbortSignal.timeout(Number(process.env.OVD_DOWNLOAD_TIMEOUT_MS ?? 10 * 60_000)) });
   if (!response.ok) throw new Error(`OVD MP3 download failed: HTTP ${response.status}`);
   await fs.mkdir(jobDir, { recursive: true });
   const target = path.join(jobDir, "source.mp3");
