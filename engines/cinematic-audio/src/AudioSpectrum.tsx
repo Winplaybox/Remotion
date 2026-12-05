@@ -12,8 +12,8 @@ export const AudioSpectrum: React.FC<{ src: string; vertical: boolean }> = ({ sr
     audioData,
     fps,
     frame,
-    numberOfSamples: vertical ? 44 : 64,
-    smoothing: 0.78,
+    numberOfSamples: vertical ? 32 : 64,
+    smoothing: true,
   });
   return (
     <div style={{
