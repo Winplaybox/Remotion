@@ -22,7 +22,7 @@ export async function publishVideo(args: { video: string; thumbnail: string; met
       videoId = await uploadYouTube({
         video: args.video,
         meta: { ...metadata, categoryId: process.env.YT_CATEGORY_ID ?? "22", language: process.env.CONTENT_LANGUAGE ?? "en", madeForKids: false },
-        publishAt: args.publishAt, tokenJson: token, clientSecretJson: secret,
+        publishAt: args.publishAt, tokenJson: token, clientSecretJson: secret, idempotencyKey: args.jobId,
       });
     } else {
       const response = await yt.videos.insert({
