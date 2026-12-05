@@ -1,6 +1,6 @@
 export interface SourceMetadata { title: string; description: string; tags: string[]; }
 export interface GeneratedMetadata extends SourceMetadata { overlay: string; scenes: { visualPrompt: string; caption: string }[]; }
-const clean = (value: string, max: number) => value.replace(/[\u0000-\u001f]/g, " ").replace(/\s+/g, " ").trim().slice(0, max);
+const clean = (value: string, max: number) => value.replace(/[\u0000-\u001f]/g, " ").replace(/\s+/g, " ").trim().slice(0, max);\nfunction normalizeTags(values: unknown[]) {\n  const tags: string[] = [];\n  let total = 0;\n  for (const value of values) {\n    const tag = clean(String(value), 100);\n    if (!tag || tags.length >= 30 || total + tag.length + (tags.length ? 1 : 0) > 500) continue;\n    tags.push(tag); total += tag.length + (tags.length > 1 ? 1 : 0);\n  }\n  return tags;\n}
 function parseJson(raw: string) {
   const text = raw.replace(/^```(?:json)?/i, "").replace(/```$/i, "").trim();
   return JSON.parse(text) as Record<string, unknown>;
@@ -28,8 +28,8 @@ export async function generateMetadata(source: SourceMetadata, aspect: "16:9" | 
     return {
       title: clean(String(data.title ?? source.title), 100),
       description: String(data.description ?? "").slice(0, 4900),
-      tags: (Array.isArray(data.tags) ? data.tags : source.tags).map(String).map((x) => clean(x, 100)).filter(Boolean).slice(0, 30),
-      overlay: clean(String(data.overlay ?? "WATCH THE STORY"), 50),
+      tags: normalizeTags(Array.isArray(data.tags) ? data.tags : source.tags),
+      overlay: clean(String(data.overlay ?? "WATCH THE STORY"), 50).split(/\\s+/).slice(0, 5).join(" "),
       scenes: scenes.slice(0, 8).map((s) => ({ visualPrompt: String(s.visualPrompt ?? ""), caption: clean(String(s.caption ?? ""), 90) })),
     };
   }
@@ -37,7 +37,7 @@ export async function generateMetadata(source: SourceMetadata, aspect: "16:9" | 
   return {
     title: title.length > 0 ? title : "A Story Worth Discovering",
     description: `Discover the story behind ${title || "this topic"}.\n\n${clean(source.description, 3500)}\n\nSubscribe for more videos.\n\n#documentary #storytelling`,
-    tags: source.tags.slice(0, 25),
+    tags: normalizeTags(source.tags),
     overlay: "THE STORY REVEALED",
     scenes: [
       { visualPrompt: `Cinematic establishing shot inspired by: ${title}. No text, logos or watermark.`, caption: "The bigger picture" },
