@@ -2,7 +2,7 @@ import fs from "node:fs";
 import { google } from "googleapis";
 import type { PostMeta } from "../../channels/channels";
 
-interface UploadArgs { video: string; meta: PostMeta; publishAt: string; tokenJson?: string | undefined; clientSecretJson?: string | undefined }
+interface UploadArgs { video: string; meta: PostMeta; publishAt: string; tokenJson?: string | undefined; clientSecretJson?: string | undefined; idempotencyKey?: string }
 
 /** Upload as private + scheduled publishAt, then read back to verify the schedule. Returns the video ID. */
 export function youtubeClient(tokenJson?: string, clientSecretJson?: string) {
@@ -29,7 +29,7 @@ function targetTime(publishAt: string): Date {
   return at.getTime() < Date.now() + 10 * 60_000 ? new Date(Date.now() + 15 * 60_000) : at;
 }
 
-export async function uploadYouTube({ video, meta, publishAt, tokenJson, clientSecretJson }: UploadArgs): Promise<string> {
+export async function uploadYouTube({ video, meta, publishAt, tokenJson, clientSecretJson, idempotencyKey }: UploadArgs): Promise<string> {
   const yt = youtubeClient(tokenJson, clientSecretJson);
 
   // Idempotent: if a video with this exact title is already on the channel (e.g. scheduled by a manual run), reuse it.
@@ -37,7 +37,8 @@ export async function uploadYouTube({ video, meta, publishAt, tokenJson, clientS
   const uploads = ch.data.items?.[0]?.contentDetails?.relatedPlaylists?.uploads;
   if (uploads) {
     const recent = await yt.playlistItems.list({ part: ["snippet"], playlistId: uploads, maxResults: 50 });
-    const dup = recent.data.items?.find((i) => i.snippet?.title === meta.title.slice(0, 100));
+    const marker = idempotencyKey ? `<!-- cinematic-pipeline:${idempotencyKey} -->` : undefined;
+    const dup = recent.data.items?.find((i) => marker ? i.snippet?.description?.includes(marker) : i.snippet?.title === meta.title.slice(0, 100));
     const dupId = dup?.snippet?.resourceId?.videoId;
     if (dupId) {
       // Still private and scheduled for a different time (e.g. queued for a later start date)? Move it to this slot.
