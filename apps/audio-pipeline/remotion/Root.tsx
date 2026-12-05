@@ -4,21 +4,26 @@ import { getAudioDurationInSeconds } from "@remotion/media-utils";
 import { CinematicAudio } from "../../../engines/cinematic-audio/src/CinematicAudio";
 import { dimensionsForAspect, type CinematicAudioProps } from "../../../engines/cinematic-audio/src/model";
 
-const calculateMetadata: CalculateMetadataFunction<CinematicAudioProps> = async ({ props }) => {
-  const seconds = await getAudioDurationInSeconds(staticFile(props.audioSrc));
+const calculateMetadata: CalculateMetadataFunction<Record<string, unknown>> = async ({ props }) => {
+  const typed = props as unknown as CinematicAudioProps;
+  const seconds = await getAudioDurationInSeconds(staticFile(typed.audioSrc));
   const durationInFrames = Math.max(1, Math.ceil(seconds * 30));
-  const framesPerScene = Math.ceil(durationInFrames / Math.max(1, props.scenes.length));
-  const scenes = props.scenes.map((scene, index) => ({
+  const framesPerScene = Math.ceil(durationInFrames / Math.max(1, typed.scenes.length));
+  const scenes = typed.scenes.map((scene, index) => ({
     ...scene,
     startFrame: index * framesPerScene,
     durationFrames: Math.max(1, Math.min(framesPerScene, durationInFrames - index * framesPerScene)),
   }));
-  return { durationInFrames, props: { ...props, scenes, durationInFrames }, ...dimensionsForAspect(props.aspect) };
+  return {
+    durationInFrames,
+    props: { ...typed, scenes, durationInFrames } as unknown as Record<string, unknown>,
+    ...dimensionsForAspect(typed.aspect),
+  };
 };
 
 export const Root: React.FC = () => <Composition
   id="CinematicAudio"
-  component={CinematicAudio}
+  component={CinematicAudio as unknown as React.FC<Record<string, unknown>>}
   width={1080}
   height={1920}
   fps={30}
