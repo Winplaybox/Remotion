@@ -18,8 +18,15 @@ async function main() {
         if (!urls.length) throw new Error("Provide url or urls");
         res.writeHead(202, { "content-type": "application/json" }).end(JSON.stringify({ accepted: urls.length }));
         for (const sourceUrl of urls) {
-          try { const job = await runPipeline({ sourceUrl, aspect: body.aspect, publishAt: body.publishAt, timezone: body.timezone }); console.log(`[job] ${job.id} ${job.status}`); }
-          catch (e) { console.error("[job] failed", e); }
+          try {
+            const job = await runPipeline({
+              sourceUrl,
+              ...(body.aspect ? { aspect: body.aspect } : {}),
+              ...(body.publishAt ? { publishAt: body.publishAt } : {}),
+              ...(body.timezone ? { timezone: body.timezone } : {}),
+            });
+            console.log(`[job] ${job.id} ${job.status}`);
+          } catch (e) { console.error("[job] failed", e); }
         }
       } catch (e) { res.writeHead(400).end(JSON.stringify({ error: (e as Error).message })); }
     });
@@ -33,7 +40,7 @@ async function main() {
   const publishAt = arg("publish-at");
   const timezone = arg("timezone") ?? "Asia/Kolkata";
   for (const sourceUrl of urls) {
-    const job = await runPipeline({ sourceUrl, aspect, publishAt, timezone });
+    const job = await runPipeline({ sourceUrl, aspect, ...(publishAt ? { publishAt } : {}), timezone });
     console.log(JSON.stringify({ id: job.id, status: job.status, youtube: job.youtube }, null, 2));
   }
 }
