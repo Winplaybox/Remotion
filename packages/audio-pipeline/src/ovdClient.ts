@@ -15,8 +15,8 @@ function authHeaders() {
   if (token) headers.set(process.env.OVD_AUTH_HEADER ?? "Authorization", process.env.OVD_AUTH_SCHEME === "raw" ? token : `Bearer ${token}`);
   return headers;
 }
-function endpoint(pathOrUrl: string) {
-  return /^https?:\/\//i.test(pathOrUrl) ? pathOrUrl : new URL(pathOrUrl, required("OVD_BASE_URL")).toString();
+function endpoint(pathOrUrl: string, baseUrl = process.env.OVD_BASE_URL ?? "https://ovd.winplaybox.in") {
+  return /^https?:\/\//i.test(pathOrUrl) ? pathOrUrl : new URL(pathOrUrl, baseUrl).toString();
 }
 async function request(url: string, init: RequestInit = {}) {
   const headers = new Headers(init.headers);
