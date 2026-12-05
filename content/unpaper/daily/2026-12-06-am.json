@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-06",
+  "slot": "am",
+  "id": "ep-2026-12-06-am-rbi-repo-hike",
+  "series": "Rule Badla",
+  "title": "50 bps jhatka! Aapki Home Loan EMI badhegi #shorts",
+  "sourceUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116",
+  "source": {
+    "title": "Monetary Policy Statement, 2026-27 Resolution of the Monetary Policy Committee December 2 to 4, 2026 (PR: 2026-2027/1638)",
+    "date": "04 Dec 2026",
+    "issuer": "Reserve Bank of India"
+  },
+  "script": {
+    "hook": {
+      "number": "+50 bps",
+      "line": "RBI Repo Rate 6.00% Par!",
+      "caption": "EMI aur FD dono badalne wale hain — kyunki RBI ne policy repo rate ko seedha 50 basis points badhakar 6.00% kar diya hai!",
+      "tts": "EMI और FD दोनों बदलने वाले हैं — क्योंकि RBI ने policy repo rate को सीधे 50 basis points बढ़ाकर 6.00 percent कर दिया है.",
+      "seconds": 4,
+      "proof": {
+        "source": "RBI PR 2026-2027/1638",
+        "page": "Para 2 · MPC",
+        "date": "04 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "RBI MPC Resolution (Dec 2–4, 2026)",
+      "issuer": "Reserve Bank of India · PR 1638",
+      "date": "04 Dec 2026",
+      "image": "daily/2026-12-06-am/doc-1.jpg",
+      "caption": "Official RBI Monetary Policy Statement (4 Dec 2026): Governor Sanjay Malhotra ki chairmanship mein 64th MPC meeting ke bade faisle.",
+      "tts": "यह 4 December 2026 का official RBI Monetary Policy Statement है, जिसमें Governor संजय मल्होत्रा की अध्यक्षता में 64th MPC बैठक के फैसले जारी हुए.",
+      "seconds": 6,
+      "proof": {
+        "source": "RBI PR 2026-2027/1638",
+        "page": "Para 1 · Header",
+        "date": "04 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Repo Rate 5.50% → 6.00% Immediate",
+        "page": "daily/2026-12-06-am/doc-1.jpg",
+        "box": [
+          0.0655,
+          0.2282,
+          0.8549,
+          0.0604
+        ],
+        "quote": "the MPC voted to increase the policy repo rate under the liquidity adjustment facility (LAF) by 50 bps to 6.00 per cent. Consequently, the standing deposit facility (SDF) rate stands adjusted at 5.75 per cent and the marginal standing facility (MSF) rate and the Bank Rate at 6.25 per cent.",
+        "decoded": "Repo 6.00%, SDF 5.75%, MSF aur Bank Rate 6.25% — turant laagu!",
+        "proof": {
+          "source": "RBI PR 2026-2027/1638",
+          "page": "Para 2 · LAF Rates",
+          "date": "04 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 1: Repo rate 50 bps badhkar 6.00% ho gaya, aur SDF 5.75% plus MSF 6.25% turant laagu. Par RBI ne itna bada hike achanak kyun kiya?",
+        "tts": "पहला point. Repo rate 50 bps बढ़कर 6.00 percent हो गया, और SDF 5.75 percent और MSF 6.25 percent तुरंत लागू. पर RBI ने इतना बड़ा hike अचानक क्यों किया?",
+        "seconds": 9
+      },
+      {
+        "title": "2 Saal Mein Pehli Baar 6% Paar!",
+        "page": "daily/2026-12-06-am/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.1198,
+          0.8629,
+          0.0414
+        ],
+        "quote": "Headline CPI inflation increased from 5.5 per cent in September to 6.1 per cent in October, exceeding the upper tolerance level for the first time in two years.",
+        "decoded": "Twist: Food inflation aur El Nino se CPI 6.1% — 2 saal baad 6% ceiling cross!",
+        "proof": {
+          "source": "RBI PR 2026-2027/1638",
+          "page": "Para 6 · CPI Inflation",
+          "date": "04 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! September mein 5.5% thi, par October mein CPI inflation 6.1% pahunch gayi — 2 saal mein pehli baar 6% limit paar!",
+        "tts": "यही सबसे बड़ा twist है! September में 5.5 percent थी, पर October में CPI inflation 6.1 percent पहुंच गई — 2 साल में पहली बार 6 percent की सीमा पार!",
+        "seconds": 10
+      },
+      {
+        "title": "5-1 Vote & 'Calibrated Tightening'",
+        "page": "daily/2026-12-06-am/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.2505,
+          0.8416,
+          0.0414
+        ],
+        "quote": "Headline inflation is now projected to remain above or close to 6 per cent over the next three quarters. The MPC also decided to continue with the stance of calibrated tightening.",
+        "decoded": "Q3 inflation 6.3% estimate; 5 members ne 50 bps aur 1 ne 25 bps hike manga",
+        "proof": {
+          "source": "RBI PR 2026-2027/1638",
+          "page": "Para 9–12 · Stance",
+          "date": "04 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 3: RBI ka estimate hai ki agle 3 quarters inflation 6% ke paas rahegi (Q3: 6.3%) — isliye 5-1 vote se 'calibrated tightening' stance barkarar rakha gaya.",
+        "tts": "तीसरा point. RBI का अनुमान है कि अगले 3 quarters inflation 6 percent के पास रहेगी — इसलिए 5-1 vote से calibrated tightening stance बरकरार रखा गया.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Repo-linked Home & Car Loan EMIs mehengi ho sakti hain",
+        "Nayi FD rates mein banks thoda boost de sakte hain",
+        "Aapki EMI badhi ya FD rate? Comment karo"
+      ],
+      "proof": {
+        "source": "RBI PR 2026-2027/1638",
+        "page": "Para 2 & 10 · Summary",
+        "date": "04 Dec 2026"
+      },
+      "prop": "rupee",
+      "caption": "Aap par asar: Agar aapka home ya personal loan repo rate se linked hai toh EMI ya tenure badh sakta hai — aur FD walon ko faayda ho sakta hai. Aapki EMI badhi ya FD rate? Comment karo!",
+      "tts": "आप पर असर. अगर आपका home या car loan repo rate से linked है तो EMI या tenure बढ़ सकता है, जबकि FD वालों को थोड़ा फायदा मिल सकता है. आपकी EMI बढ़ी या FD rate? Comment करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — kyunki ab aapki...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — क्योंकि अब आपकी...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Aapki Home Loan EMI badhi ya FD rate?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: ₹546 Cr aur 10 saal jail? SEBI ka bada action",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "50 bps jhatka! Aapki Home Loan EMI badhegi #shorts",
+    "description": "RBI Monetary Policy Committee (Dec 2-4, 2026) hiked the policy repo rate by 50 bps to 6.00% as Oct CPI inflation hit 6.1%, retaining calibrated tightening.\nOfficial RBI Source: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116\n#RBIMPC #RepoRate #HomeLoanEMI #InflationIndia #Unpaper",
+    "tags": [
+      "RBI repo rate hike December 2026",
+      "RBI MPC 6.00 percent",
+      "home loan EMI increase",
+      "CPI inflation 6.1 percent",
+      "FD interest rate India",
+      "RBI Monetary Policy Statement",
+      "Unpaper"
+    ],
+    "caption": "RBI ne policy repo rate 50 bps badhakar 6.00% kar diya! 🏦📈 Aapke Home Loan EMI aur FD par kya asar padega? RBI MPC Statement (4 Dec 2026) decoded.\n\nOfficial RBI Source: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116\n#RBIMPC #RepoRate #HomeLoanEMI #InflationIndia #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "EMI?"
+}

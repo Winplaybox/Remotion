@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-07",
+  "slot": "am",
+  "id": "ep-2026-12-07-am-sc-unclaimed-money",
+  "series": "Fine Print",
+  "title": "Bank mein aapke ₹39,264 Cr pade hain! SC order #shorts",
+  "sourceUrl": "https://www.sci.gov.in/view-pdf/?diary_no=69542022&type=j&order_date=2026-11-27&from=latest_judgements_order",
+  "source": {
+    "title": "Sucheta Dalal v. Union of India & Ors. (2026 INSC 1282 · W.P.(C) No. 185/2022)",
+    "date": "27 Nov 2026",
+    "issuer": "Supreme Court of India (Vikram Nath & R. Mahadevan, JJ.)"
+  },
+  "script": {
+    "hook": {
+      "number": "₹39,264 Cr",
+      "line": "Aapka Purana Paisa Kaise Milega?",
+      "caption": "purana paisa kisi bank ya share mein bina claim ke toh nahi pada — kyunki Supreme Court ne ₹39,264 crore+ unclaimed funds par bada judgment diya hai!",
+      "tts": "पुराना पैसा किसी bank या share में बिना claim के तो नहीं पड़ा — क्योंकि Supreme Court ने 39,264 करोड़ रुपये से ज़्यादा unclaimed funds पर बड़ा judgment दिया है.",
+      "seconds": 4,
+      "proof": {
+        "source": "SC · 2026 INSC 1282",
+        "page": "p.4 & p.26",
+        "date": "27 Nov 2026"
+      }
+    },
+    "doc": {
+      "name": "Sucheta Dalal v. Union of India",
+      "issuer": "Supreme Court · 2026 INSC 1282",
+      "date": "27 Nov 2026",
+      "image": "daily/2026-12-07-am/doc-1.jpg",
+      "caption": "Official SC Judgment (26 pages, 27 Nov 2026): Journalist Sucheta Dalal ki PIL par DEAF, IEPF aur SCWF mein pade karodon rupayon ka poora hisab.",
+      "tts": "यह 27 November 2026 का Supreme Court का 26 page का judgment है, जिसमें DEAF, IEPF और Senior Citizens Welfare Fund में पड़े unclaimed पैसों का पूरा हिसाब दर्ज है.",
+      "seconds": 6,
+      "proof": {
+        "source": "SC · 2026 INSC 1282",
+        "page": "Cover · p.1",
+        "date": "27 Nov 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "10 Saal Baad Bhi Haq Khatam Nahi",
+        "page": "daily/2026-12-07-am/doc-2.jpg",
+        "box": [
+          0.205,
+          0.597,
+          0.643,
+          0.2574
+        ],
+        "quote": "DEAF had accumulated approximately Rs. 39,264.25 crores (Rupees thirty-nine thousand two hundred and sixty-four crore and twenty-five lakh) as on 31.03.2021, as compared to Rs. 18,381 crores (Rupees eighteen thousand three hundred and eighty-one crore) as on 31.03.2019. Similarly, the amount lying with IEPF was stated to have increased to approximately Rs. 4,100 crores (Rupees four thousand one hundred crore) by 31.03.2020.",
+        "decoded": "DEAF mein ₹39,264 Cr aur IEPF mein ₹4,100 Cr — par aapka Art. 300A haq zinda rehta hai",
+        "proof": {
+          "source": "SC · 2026 INSC 1282",
+          "page": "p.4 & p.7 · Para 3.3 & 5",
+          "date": "27 Nov 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 1: 10 saal inactive rehne par paisa DEAF ya IEPF mein jaata hai, par aapka legal haq khatam NAHI hota! Par kya aapko har bank branch ke chakkar kaatne padenge?",
+        "tts": "पहला point. 10 साल inactive रहने पर पैसा DEAF या IEPF में जाता है, पर आपका कानूनी हक खत्म नहीं होता. पर क्या आपको हर bank branch के चक्कर काटने पड़ेंगे?",
+        "seconds": 9
+      },
+      {
+        "title": "UDGAM, MITRA & ₹6,453 Cr Wapas",
+        "page": "daily/2026-12-07-am/doc-3.jpg",
+        "box": [
+          0.1445,
+          0.2456,
+          0.703,
+          0.1402
+        ],
+        "quote": "The Department has also referred to the availability of existing digital mechanisms, including UDGAM for unclaimed bank deposits, Bima Bharosa for unclaimed insurance proceeds and MITRA for unclaimed mutual fund investments.",
+        "decoded": "Twist: UDGAM, Bima Bharosa & MITRA online portals — ₹6,453 Cr wapas mil chuke!",
+        "proof": {
+          "source": "SC · 2026 INSC 1282",
+          "page": "p.18 · Para 23–24",
+          "date": "27 Nov 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! Ghar baithe RBI ke UDGAM, SEBI MITRA aur Bima Bharosa portal par search karo — Apr 2026 tak ₹6,453 crore wapas mil chuke hain!",
+        "tts": "यही सबसे बड़ा twist है! घर बैठे RBI के UDGAM, SEBI MITRA और Bima Bharosa portal पर search करें — April 2026 तक 6,453 करोड़ रुपये लोगों को वापस मिल चुके हैं!",
+        "seconds": 10
+      },
+      {
+        "title": "4 Nominees & 15-Day Claim Rule",
+        "page": "daily/2026-12-07-am/doc-3.jpg",
+        "box": [
+          0.1445,
+          0.0993,
+          0.7031,
+          0.1402
+        ],
+        "quote": "settlement of death claims within fifteen days of receipt of complete documentation, simplified procedures for certain claims involving accounts without nomination up to Rs. 15 lakhs (Rupees fifteen lakh), and compensation in cases of delay.",
+        "decoded": "Ab 4 nominees add kar sakte ho + death claim 15 din mein (bina nominee ₹15L tak easy)",
+        "proof": {
+          "source": "SC · 2026 INSC 1282",
+          "page": "p.17–18 · Para 22",
+          "date": "27 Nov 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 3: Naye rule se bank accounts mein ab 4 nominees add ho sakte hain, death claim 15 din mein settle hoga aur ₹15 lakh tak bina nominee process aasaan hai!",
+        "tts": "तीसरा point. नए नियम से bank में 4 nominees जुड़ सकते हैं, death claim 15 दिन में settle होगा, और 15 लाख रुपये तक बिना nominee प्रक्रिया आसान है.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Parents/dada-dadi ke naam UDGAM, MITRA & Bima Bharosa pe search karo",
+        "Apne sabhi bank accounts aur demat mein nominee update rakho",
+        "Kya aapne kabhi UDGAM portal check kiya hai? Comment karo"
+      ],
+      "proof": {
+        "source": "SC · 2026 INSC 1282",
+        "page": "p.10–18 · Portals",
+        "date": "27 Nov 2026"
+      },
+      "prop": "rupee",
+      "caption": "Aap par asar: Aaj hi family ke purane accounts UDGAM aur MITRA par check karo aur har account mein nominee add karo. Kya aapne UDGAM check kiya hai? Family group mein share karo!",
+      "tts": "आप पर असर. आज ही अपने परिवार के पुराने खाते UDGAM और MITRA पर जांचें और हर खाते में nominee जोड़ें. क्या आपने कभी UDGAM चेक किया है? Family group में ज़रूर share करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — aur check karo kahin aapke ghar ka...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — और जांचो कहीं आपके घर का...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya aapne kabhi RBI UDGAM portal check kiya hai?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: Hinglish mein AI safety 43% fail!",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Bank mein aapke ₹39,264 Cr pade hain! SC order #shorts",
+    "description": "Supreme Court judgment in Sucheta Dalal v. UoI (2026 INSC 1282) details unclaimed funds (₹39,264 Cr in DEAF, ₹4,100 Cr in IEPF), UDGAM/MITRA/Bima Bharosa portals, 4 nominees & 15-day claims.\nOfficial SC Judgment: https://www.sci.gov.in/view-pdf/?diary_no=69542022&type=j&order_date=2026-11-27&from=latest_judgements_order\n#UnclaimedMoney #SupremeCourt #RBIUDGAM #BankDeposits #Unpaper",
+    "tags": [
+      "Sucheta Dalal Supreme Court",
+      "2026 INSC 1282",
+      "unclaimed bank deposits UDGAM",
+      "SEBI MITRA unclaimed mutual fund",
+      "RBI 4 nominees rule",
+      "DEAF IEPF India",
+      "Unpaper"
+    ],
+    "caption": "Banks aur shares mein karodon rupaye bina claim ke pade hain — par aapka haq kabhi khatam nahi hota! 🏦⚖️ Supreme Court (2026 INSC 1282) decoded.\n\nOfficial SC Judgment: https://www.sci.gov.in/view-pdf/?diary_no=69542022&type=j&order_date=2026-11-27&from=latest_judgements_order\n#UnclaimedMoney #SupremeCourt #RBIUDGAM #BankDeposits #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Check?"
+}
