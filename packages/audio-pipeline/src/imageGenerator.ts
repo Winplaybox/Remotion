@@ -1,6 +1,6 @@
 import fs from "node:fs/promises";
 import path from "node:path";
-import sharp from "sharp";
+import { execFileSync } from "node:child_process";
 
 async function generateImage(prompt: string, width: number, height: number): Promise<Buffer> {
   const endpoint = process.env.IMAGE_API_URL ?? "https://api.openai.com/v1/images/generations";
@@ -21,28 +21,39 @@ async function generateImage(prompt: string, width: number, height: number): Pro
   }
   throw new Error("Image provider returned neither b64_json nor url");
 }
-const escapeXml = (s: string) => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&apos;" })[c]!);
+function ffmpegPath(value: string) {
+  return value.replace(/\\/g, "/").replace(/:/g, "\\:").replace(/'/g, "\\'");
+}
 export async function generateAssets(scenes: { visualPrompt: string; caption: string }[], overlay: string, aspect: "16:9" | "9:16", dir: string) {
   const width = aspect === "16:9" ? 1920 : 1080;
   const height = aspect === "16:9" ? 1080 : 1920;
   await fs.mkdir(dir, { recursive: true });
   const poster = path.join(dir, "poster.png");
   const posterBuffer = await generateImage(`Create a premium cinematic key art image for this subject: ${scenes[0]?.visualPrompt}. Composition: ${aspect}, high detail, dramatic film lighting. Absolutely no typography, no letters, no logos, no watermarks, no borders.`, width, height);
-  await sharp(posterBuffer).resize(width, height, { fit: "cover" }).png().toFile(poster);
+  await fs.writeFile(poster, posterBuffer);
   const scenePaths: string[] = [];
   for (let i = 0; i < scenes.length; i++) {
     const buffer = await generateImage(`Original cinematic documentary scene, shot ${i + 1} of ${scenes.length}. ${scenes[i]!.visualPrompt}. Maintain coherent color grading and visual world. Aspect ratio ${aspect}. No text, letters, logos or watermark.`, width, height);
-    const file = path.join(dir, `scene-${String(i + 1).padStart(2, "0")}.jpg`);
-    await sharp(buffer).resize(width, height, { fit: "cover" }).jpeg({ quality: 92 }).toFile(file);
+    const file = path.join(dir, `scene-${String(i + 1).padStart(2, "0")}.png`);
+    await fs.writeFile(file, buffer);
     scenePaths.push(file);
   }
-  const thumbWidth = aspect === "16:9" ? 1280 : 1080;
-  const thumbHeight = aspect === "16:9" ? 720 : 1920;
-  const thumbBase = await sharp(posterBuffer).resize(thumbWidth, thumbHeight, { fit: "cover" }).jpeg().toBuffer();
-  const fontSize = aspect === "16:9" ? 84 : 100;
-  const y = aspect === "16:9" ? Math.round(thumbHeight * 0.79) : Math.round(thumbHeight * 0.75);
-  const overlaySvg = Buffer.from(`<svg width="${thumbWidth}" height="${thumbHeight}" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset="35%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity=".78"/></linearGradient></defs><rect width="100%" height="100%" fill="url(#shade)"/><text x="50%" y="${y}" text-anchor="middle" font-family="Arial, sans-serif" font-size="${fontSize}" font-weight="900" fill="#fff" stroke="#111" stroke-width="5" paint-order="stroke" letter-spacing="1">${escapeXml(overlay)}</text></svg>`);
+  const thumbWidth = aspect === "16:9" ? 1280 : 720;
+  const thumbHeight = aspect === "16:9" ? 720 : 1280;
+  const thumbBase = path.join(dir, "thumbnail-base.png");
+  await fs.writeFile(thumbBase, posterBuffer);
+  const headlineFile = path.join(dir, "thumbnail-headline.txt");
+  await fs.writeFile(headlineFile, overlay.replace(/[\r\n]/g, " ").slice(0, 70), "utf8");
+  const fontFile = process.env.THUMBNAIL_FONT_FILE;
+  const font = fontFile ? `fontfile='${ffmpegPath(fontFile)}'` : "font='Sans'";
+  const fontSize = aspect === "16:9" ? 76 : 72;
+  const y = aspect === "16:9" ? "h*0.79" : "h*0.78";
+  const filter = `scale=${thumbWidth}:${thumbHeight}:force_original_aspect_ratio=increase,crop=${thumbWidth}:${thumbHeight},drawtext=textfile='${ffmpegPath(headlineFile)}':expansion=none:${font}:fontcolor=white:fontsize=${fontSize}:borderw=4:bordercolor=black:shadowcolor=black@0.7:shadowx=2:shadowy=3:x=(w-text_w)/2:y=${y}:box=1:boxcolor=black@0.22:boxborderw=22`;
   const thumbnail = path.join(dir, "thumbnail.jpg");
-  await sharp(thumbBase).composite([{ input: overlaySvg }]).jpeg({ quality: 94 }).toFile(thumbnail);
+  execFileSync("ffmpeg", ["-y", "-v", "error", "-i", thumbBase, "-vf", filter, "-frames:v", "1", "-q:v", "4", thumbnail], { stdio: "pipe" });
+  const thumbStat = await fs.stat(thumbnail);
+  if (thumbStat.size > 2 * 1024 * 1024) throw new Error("Thumbnail exceeds YouTube's 2 MB upload limit");
+  await fs.rm(thumbBase, { force: true });
+  await fs.rm(headlineFile, { force: true });
   return { poster, scenes: scenePaths, thumbnail };
 }
