@@ -76,7 +76,8 @@ export async function runPipeline(input: { sourceUrl: string; aspect?: "16:9" | 
   const publicRoot = path.resolve("public/audio-pipeline", id);
   await fs.mkdir(root, { recursive: true });
   await fs.mkdir(publicRoot, { recursive: true });
-  const job: PipelineJob = { id, sourceUrl: input.sourceUrl, aspect, status: "pending", createdAt: new Date().toISOString(), updatedAt: new Date().toISOString(), ...(input.publishAt ? { publishAt: normalizePublishAt(input.publishAt, input.timezone) } : {}) };
+  const normalizedPublishAt = normalizePublishAt(input.publishAt, input.timezone);
+  const job: PipelineJob = { id, sourceUrl: input.sourceUrl, aspect, status: "pending", createdAt: new Date().toISOString(), updatedAt: new Date().toISOString(), ...(normalizedPublishAt ? { publishAt: normalizedPublishAt } : {}) };
   await saveJob(job);
   try {
     job.source = await retry("source-metadata", () => sourceMetadata(input.sourceUrl));
