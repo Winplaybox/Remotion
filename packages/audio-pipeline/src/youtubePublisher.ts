@@ -5,7 +5,11 @@ export interface PublishMetadata { title: string; description: string; tags: str
 export async function publishVideo(args: { video: string; thumbnail: string; metadata: PublishMetadata; jobId: string; publishAt?: string }) {
   const token = process.env.YT_TOKEN_JSON;
   const secret = process.env.YT_CLIENT_SECRET_JSON;
-  const marker = `\\u2063${Buffer.from(args.jobId).toString("hex").split("").map((n) => ({ "0": "\\u200b", "1": "\\u200c", "2": "\\u200d", "3": "\\u2060", "4": "\\u200b\\u200b", "5": "\\u200b\\u200c", "6": "\\u200b\\u200d", "7": "\\u200b\\u2060", "8": "\\u200c\\u200b", "9": "\\u200c\\u200c", a: "\\u200c\\u200d", b: "\\u200c\\u2060", c: "\\u200d\\u200b", d: "\\u200d\\u200c", e: "\\u200d\\u200d", f: "\\u200d\\u2060" } as Record<string, string>)[n] ?? "").join("")}\\u2063`;
+  const invisible = (n: number) => String.fromCharCode([0x200b, 0x200c, 0x200d, 0x2060][n]);
+  const marker = String.fromCharCode(0x2063) + Array.from(Buffer.from(args.jobId).toString("hex")).map((digit) => {
+    const value = Number.parseInt(digit, 16);
+    return invisible(value >> 2) + invisible(value & 3);
+  }).join("") + String.fromCharCode(0x2063);
   const metadata = { ...args.metadata, description: `${args.metadata.description}\n\n${marker}` };
   let videoId: string;
   const yt = youtubeClient(token, secret);
