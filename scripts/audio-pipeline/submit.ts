@@ -1,3 +1,4 @@
+import "dotenv/config";
 import fs from "node:fs/promises";
 import http from "node:http";
 import { runPipeline, normalizePublishAt } from "../../packages/audio-pipeline/src/pipelineOrchestrator";
