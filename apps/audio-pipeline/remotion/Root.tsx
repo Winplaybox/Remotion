@@ -1,14 +1,19 @@
 import React from "react";
-import { Composition, type CalculateMetadataFunction } from "remotion";
+import { Composition, type CalculateMetadataFunction, staticFile } from "remotion";
 import { getAudioDurationInSeconds } from "@remotion/media-utils";
-import { staticFile } from "remotion";
 import { CinematicAudio } from "../../../engines/cinematic-audio/src/CinematicAudio";
 import { dimensionsForAspect, type CinematicAudioProps } from "../../../engines/cinematic-audio/src/model";
 
 const calculateMetadata: CalculateMetadataFunction<CinematicAudioProps> = async ({ props }) => {
   const seconds = await getAudioDurationInSeconds(staticFile(props.audioSrc));
   const durationInFrames = Math.max(1, Math.ceil(seconds * 30));
-  return { durationInFrames, props: { ...props, durationInFrames }, ...dimensionsForAspect(props.aspect) };
+  const framesPerScene = Math.ceil(durationInFrames / Math.max(1, props.scenes.length));
+  const scenes = props.scenes.map((scene, index) => ({
+    ...scene,
+    startFrame: index * framesPerScene,
+    durationFrames: Math.max(1, Math.min(framesPerScene, durationInFrames - index * framesPerScene)),
+  }));
+  return { durationInFrames, props: { ...props, scenes, durationInFrames }, ...dimensionsForAspect(props.aspect) };
 };
 
 export const Root: React.FC = () => <Composition
