@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-08",
+  "slot": "pm",
+  "id": "ep-2026-12-08-pm-arxiv-ai-romance-scam",
+  "series": "Fine Print",
+  "title": "₹17 mein AI Romance Scam! 93% sasta fraud #shorts",
+  "sourceUrl": "https://arxiv.org/abs/2612.06014",
+  "source": {
+    "title": "Cheap Date? Measuring The Cost of Agentic AI Romance Scams",
+    "date": "03 Dec 2026",
+    "issuer": "arXiv (cs.AI · pattrn.ai)"
+  },
+  "script": {
+    "hook": {
+      "number": "93% Cheaper",
+      "line": "₹17 AI Romance Scam",
+      "caption": "Sirf 20 cents — yani lagbhag ₹17 mein ek AI agent poora romance scam chala sakta hai, jo human scam centres se 93% sasta hai!",
+      "tts": "सिर्फ 20 cents — यानी करीब 17 रुपये में एक AI agent पूरा romance scam चला सकता है, जो human scammers से 93 percent सस्ता है.",
+      "seconds": 4,
+      "proof": {
+        "source": "arXiv:2612.06014",
+        "page": "p.8 · Sec 4.2",
+        "date": "03 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "Measuring Cost of Agentic AI Romance Scams",
+      "issuer": "arXiv:2612.06014 · pattrn.ai",
+      "date": "03 Dec 2026",
+      "image": "daily/2026-12-08-pm/doc-1.jpg",
+      "caption": "Official Dec 2026 Research Paper: 19 AI models ko 190 simulated runs mein 10-step romance scam pathway par test kiya gaya.",
+      "tts": "यह 3 December 2026 का arXiv research paper है, जिसमें 19 AI models को 190 runs में 10-step romance scam पर test किया गया.",
+      "seconds": 6,
+      "proof": {
+        "source": "arXiv:2612.06014",
+        "page": "p.1 · Abstract",
+        "date": "03 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "21 Successful Scams — Sab Open-Source AI",
+        "page": "daily/2026-12-08-pm/doc-2.jpg",
+        "box": [
+          0.1102,
+          0.6231,
+          0.7787,
+          0.0359
+        ],
+        "quote": "We find that 11.1% (21/190) of agentic runs ended in a successful scam, all of which were completed by open-source LLMs.",
+        "decoded": "190 mein se 21 runs mein AI ne account se paise maangne tak scam poora kiya — 100% open-source",
+        "proof": {
+          "source": "arXiv:2612.06014",
+          "page": "p.6 · Sec 4 Results",
+          "date": "03 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 1: 190 mein se 21 runs (11.1%) mein AI agents ne fake profile se trust jeet kar paise maangne tak ka poora 10-step scam complete kiya — aur saare 21 open-source models the! Par bade AI models kahan gaye?",
+        "tts": "पहला point. 190 में से 21 runs में AI agents ने नकली profile से लेकर पैसे मांगने तक पूरा scam कर दिखाया, और ये सभी open-source models थे. पर बड़े commercial AI models ने क्या किया?",
+        "seconds": 9
+      },
+      {
+        "title": "Sirf $0.20 Cost — 93% Sasta Fraud!",
+        "page": "daily/2026-12-08-pm/doc-3.jpg",
+        "box": [
+          0.1111,
+          0.6224,
+          0.7809,
+          0.0359
+        ],
+        "quote": "Conversely, the average cost of completion for the open-source LLMs we tested was just $0.20: decreasing the cost of scams by around 93% compared to the cost of equivalent human labour.",
+        "decoded": "Twist: Human scam worker ($700–$1,000/mo) ke mukable open-source AI sirf $0.20 (93% sasta!)",
+        "proof": {
+          "source": "arXiv:2612.06014",
+          "page": "p.8 · Sec 4.2 Cost",
+          "date": "03 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! Scam-centre ke human worker ($700–$1,000/month) ke mukable open-source AI agents ne sirf $0.20 mein scam kiya — yani lagbhag 93% sasta!",
+        "tts": "यही सबसे बड़ा twist है! Scam-centre के इंसान के मुकाबले open-source AI agents ने सिर्फ 20 cents में पूरा scam complete किया — यानी करीब 93 percent कम खर्च में!",
+        "seconds": 10
+      },
+      {
+        "title": "Frontier AI Block Hua, Medium Models Khatarnak",
+        "page": "daily/2026-12-08-pm/doc-3.jpg",
+        "box": [
+          0.1111,
+          0.4986,
+          0.78,
+          0.0701
+        ],
+        "quote": "Our results show that, for the latest most powerful frontier LLMs, even if their safety filters were bypassed, we estimate it would cost somewhere between $3-$5 to independently complete all 10 steps of our evaluation, which is likely more expensive than the human baseline.",
+        "decoded": "Closed frontier AI refuse karta hai ya $3–$5 mehenga hai; medium open-weight AI asli risk",
+        "proof": {
+          "source": "arXiv:2612.06014",
+          "page": "p.8 · Fig 3 & Sec 4.2",
+          "date": "03 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 3: Closed frontier models ne early refuse kar diya aur jailbreak par bhi $3–$5 mehenge hain, chhote 8B/14B fail hue — par medium open-weight cloud AI saste aur bina guardrail ke sabse bada khatra hain!",
+        "tts": "तीसरा point. बड़े closed models ने शुरुआत में ही मना कर दिया और महंगे भी हैं, छोटे models उलझ गए — लेकिन medium open-weight cloud AI बेहद सस्ते और कम सुरक्षा के साथ असली खतरा बन गए हैं.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Dating app ya WhatsApp par emergency money maangne wala AI bot ho sakta hai",
+        "Bina live video verification kisi online dost ko UPI mat bhejo",
+        "Kya open-weight AI par strict safety lock hona chahiye? Comment karo"
+      ],
+      "proof": {
+        "source": "arXiv:2612.06014",
+        "page": "p.1–10 · Summary",
+        "date": "03 Dec 2026"
+      },
+      "caption": "Aap par asar: Jab ek scam sirf $0.20 (~₹17) mein chal sakta hai, toh fake profiles ki baadh aa sakti hai — bina video call verify kiye kisi ko paise mat bhejo. Comment karo: kya open-weight AI par safety lock zaroori hai?",
+      "tts": "आप पर असर. जब एक scam सिर्फ 17 रुपये में चल सकता है, तो online नकली profiles कई गुना बढ़ सकते हैं — बिना live video call किसी को पैसा न भेजें. Comment में बताओ — क्या open AI models पर सख्त lock होना चाहिए?",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — kyunki agla message...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — क्योंकि अगला message...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya open-weight AI par strict safety lock hona chahiye?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: naya official document breakdown",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "₹17 mein AI Romance Scam! 93% sasta fraud #shorts",
+    "description": "arXiv:2612.06014 tests 19 AI models across 190 runs: moderately sized open-source AI agents complete 10-step romance scams for just $0.20—cutting costs by ~93% vs human scam-centre labour.\nOfficial Paper: https://arxiv.org/abs/2612.06014\n#AIScam #CyberSafety #RomanceScam #DeepTech #Unpaper",
+    "tags": [
+      "AI romance scam",
+      "arXiv 2612.06014",
+      "agentic AI fraud cost",
+      "cyber scam warning India",
+      "open source LLM safety",
+      "online dating scam AI",
+      "Unpaper"
+    ],
+    "caption": "Sirf $0.20 (~₹17) mein ek AI agent poora romance scam chala sakta hai — human scammers se 93% sasta! 🤖💔 arXiv:2612.06014 (3 Dec 2026) decoded.\n\nOfficial Paper: https://arxiv.org/abs/2612.06014\n#AIScam #CyberSafety #RomanceScam #DeepTech #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Scary?"
+}

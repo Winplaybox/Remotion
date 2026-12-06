@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-08",
+  "slot": "am",
+  "id": "ep-2026-12-08-am-sc-ai-fake-cases",
+  "series": "Rule Badla",
+  "title": "Fake AI cases! SC ne court order cancel kiya #shorts",
+  "sourceUrl": "https://www.sci.gov.in/view-pdf/?diary_no=523382025&type=j&order_date=2026-07-02&from=latest_judgements_order",
+  "source": {
+    "title": "Pooja Ramesh Singh v. Jammu and Kashmir Bank Ltd. & Anr. (2026 INSC 668 · Civil Appeal No. 11950 of 2025)",
+    "date": "02 Jul 2026",
+    "issuer": "Supreme Court of India (P.S. Narasimha & Alok Aradhe, JJ.)"
+  },
+  "script": {
+    "hook": {
+      "number": "0 Tolerance",
+      "line": "Fake AI Cases in Court",
+      "caption": "Imagine karo: Tribunal ne khud AI se nakli Supreme Court cases nikaal kar faisla de diya — aur Supreme Court ne poora order hi cancel kar diya!",
+      "tts": "सोचिए, Tribunal ने खुद AI से नकली Supreme Court cases निकालकर फैसला सुना दिया — और Supreme Court ने पूरा order ही रद्द कर दिया!",
+      "seconds": 4,
+      "proof": {
+        "source": "SC · 2026 INSC 668",
+        "page": "p.1 & p.10 · Para 1, 16",
+        "date": "02 Jul 2026"
+      }
+    },
+    "doc": {
+      "name": "Pooja Ramesh Singh v. J&K Bank Ltd.",
+      "issuer": "Supreme Court of India · 2026 INSC 668",
+      "date": "02 Jul 2026",
+      "image": "daily/2026-12-08-am/doc-1.jpg",
+      "caption": "Official Supreme Court Judgment (11 pages, 2026 INSC 668): AI-hallucinated legal precedents par Bharat ki sabse badi warning.",
+      "tts": "यह Supreme Court का 11 page का official judgment है — 2026 INSC 668 — जिसमें courts में fake AI precedents पर सख्त फैसला आया है.",
+      "seconds": 6,
+      "proof": {
+        "source": "SC · 2026 INSC 668",
+        "page": "Cover · p.1",
+        "date": "02 Jul 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "NCLT & NCLAT Orders Set Aside",
+        "page": "daily/2026-12-08-am/doc-1.jpg",
+        "box": [
+          0.1143,
+          0.5025,
+          0.7781,
+          0.1423
+        ],
+        "quote": "For the reasons to follow, we have set aside the judgment of NCLT, as well as the judgment in appeal, to affirm and maintain the integrity of the adjudication and its processes.",
+        "decoded": "NCLT ne khud 6 fake/wrong AI citations use kiye, NCLAT chook gaya — dono orders radd",
+        "proof": {
+          "source": "SC · 2026 INSC 668",
+          "page": "p.1 & p.9–10 · Para 1, 15",
+          "date": "02 Jul 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 1: NCLT ne aise fake Supreme Court cases cite kiye jo vakilon ne diye hi nahi the — aur NCLAT ne bhi bina check kiye unhe pass kar diya. Par agar faisla sahi hota tab bhi kya order bachta?",
+        "tts": "पहला point. NCLT ने ऐसे नकली cases का हवाला दिया जो वकीलों ने दिए ही नहीं थे, और NCLAT ने भी उन्हें पकड़ नहीं पाया. पर अगर फैसला सही होता तब भी क्या order बचता?",
+        "seconds": 9
+      },
+      {
+        "title": "'Methyl Isocyanate' — No Decision in Law",
+        "page": "daily/2026-12-08-am/doc-2.jpg",
+        "box": [
+          0.1142,
+          0.2162,
+          0.7782,
+          0.2188
+        ],
+        "quote": "For us, i.e., for those in the province of adjudication and determination of disputes, this by-product of AI, i.e., the production of fake, non-existent, and hallucinated material and its utilisation as precedents in law, is like the release of methyl isocyanate in the province of law and justice: invisible, insidious, and catastrophic by the time anyone notices.",
+        "decoded": "Twist: Ek boond bhi fake AI = 'no decision in the eyes of the law' — sidha cancel!",
+        "proof": {
+          "source": "SC · 2026 INSC 668",
+          "page": "p.5 · Para 6–7",
+          "date": "02 Jul 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! Supreme Court ne fake AI cases ko 'methyl isocyanate' jaisa zeher kaha — agar faisle mein ek iota bhi fake AI ho, toh woh kanoon ki nazar mein zero hai!",
+        "tts": "यही सबसे बड़ा twist है! Supreme Court ने fake AI cases को methyl isocyanate गैस जैसा खतरनाक बताया — अगर फैसले में ज़रा भी fake AI हो, तो वह कानून की नज़र में कोई फैसला ही नहीं है!",
+        "seconds": 10
+      },
+      {
+        "title": "Bar Council Ko Disciplinary Action Order",
+        "page": "daily/2026-12-08-am/doc-3.jpg",
+        "box": [
+          0.1142,
+          0.3309,
+          0.7781,
+          0.1805
+        ],
+        "quote": "So far as the responsibility of the bar is concerned, we direct the Bar Council of India, being the apex statutory body, to constitute a committee and deliberate on this issue of members of the bar submitting such fake and hallucinated material before the Court as if they are precedents of law.",
+        "decoded": "AI fake cases dena misconduct — Bar Council of India naye rules & saza tay karega",
+        "proof": {
+          "source": "SC · 2026 INSC 668",
+          "page": "p.6 · Para 9",
+          "date": "02 Jul 2026"
+        },
+        "caption": "Point 3: Bina verify kiye AI precedents court mein dena ab professional misconduct hai — aur Bar Council of India ko committee bana kar strict guidelines aur disciplinary action tay karne ko kaha gaya hai!",
+        "tts": "तीसरा point. बिना check किए AI cases court में देना अब misconduct माना जाएगा, और Bar Council of India को committee बनाकर सख्त rules और disciplinary action तय करने का आदेश दिया गया है.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "AI se legal notice ya court reply banwao toh har citation verify karo",
+        "Human-in-the-loop aur verification har stage par mandatory hai",
+        "Kya courts mein AI tools par ban hona chahiye? Comment karo"
+      ],
+      "proof": {
+        "source": "SC · 2026 INSC 668",
+        "page": "p.1 & p.6 · Summary",
+        "date": "02 Jul 2026"
+      },
+      "prop": "rupee",
+      "caption": "Aap par asar: Agar aap ChatGPT ya kisi AI se legal notice, rental agreement ya case law nikaalte ho, toh asli judgment check kiye bina bharosa mat karo. Comment karo — kya courts mein AI ban hona chahiye?",
+      "tts": "आप पर असर. अगर आप AI से कोई legal notice या case ढूंढते हैं, तो असली source verify किए बिना भरोसा न करें. Comment में बताओ — क्या courts में AI के इस्तेमाल पर रोक लगनी चाहिए?",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — kyunki aajkal...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — क्योंकि आजकल...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya courts mein AI tools par ban hona chahiye?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: ₹17 mein AI Romance Scam! 93% sasta",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Fake AI cases! SC ne court order cancel kiya #shorts",
+    "description": "Supreme Court (2026 INSC 668) sets aside NCLT & NCLAT orders over AI-hallucinated fake precedents, calls it 'methyl isocyanate' for justice, and directs BCI to frame disciplinary rules.\nOfficial SC Judgment: https://www.sci.gov.in/view-pdf/?diary_no=523382025&type=j&order_date=2026-07-02&from=latest_judgements_order\n#SupremeCourt #AIHallucination #LegalTech #IndianLaw #Unpaper",
+    "tags": [
+      "Supreme Court fake AI cases",
+      "2026 INSC 668",
+      "Pooja Ramesh Singh JK Bank",
+      "AI hallucination court India",
+      "Bar Council of India AI rules",
+      "NCLT fake citations",
+      "Unpaper"
+    ],
+    "caption": "Tribunal ne khud AI se nakli Supreme Court cases cite kiye — aur Supreme Court ne dono orders cancel kar diye! ⚖️🤖 2026 INSC 668 decoded.\n\nOfficial SC Judgment: https://www.sci.gov.in/view-pdf/?diary_no=523382025&type=j&order_date=2026-07-02&from=latest_judgements_order\n#SupremeCourt #AIHallucination #LegalTech #IndianLaw #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Allowed?"
+}

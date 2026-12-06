@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-07",
+  "slot": "pm",
+  "id": "ep-2026-12-07-pm-sebi-sathe-academy",
+  "series": "Fine Print",
+  "title": "₹546 Cr & 10 yrs jail? SEBI ka bada action #shorts",
+  "sourceUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796382862222.pdf",
+  "source": {
+    "title": "Initiation of prosecution and cognizance of offence punishable under Section 24(2) of the SEBI Act, 1992 by the Special Court, Mumbai in the matter of SEBI v. Avadhut Sathe Trading Academy Pvt. Ltd. & Anr. (Special Case 1376/2026)",
+    "date": "04 Dec 2026",
+    "issuer": "Securities and Exchange Board of India (SEBI)"
+  },
+  "script": {
+    "hook": {
+      "number": "₹546 Cr",
+      "line": "10 Years Jail Risk: SEBI",
+      "caption": "Trading course bechne walon ke liye sabse bada jhatka — ₹546 Crore impound ke baad ab 10 saal jail tak ki saza ka criminal case khul gaya!",
+      "tts": "Trading course बेचने वालों के लिए सबसे बड़ा झटका — 546 करोड़ रुपये impound के बाद अब 10 साल तक की सज़ा का criminal case खुल गया है.",
+      "seconds": 4,
+      "proof": {
+        "source": "SEBI PR 80/2026",
+        "page": "p.1 · Special Case 1376",
+        "date": "04 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "SEBI v. Avadhut Sathe Trading Academy",
+      "issuer": "SEBI · PR No. 80/2026",
+      "date": "04 Dec 2026",
+      "image": "daily/2026-12-07-pm/doc-1.jpg",
+      "caption": "Official SEBI Press Release (4 Dec 2026): Mumbai ki Special Court ne Avadhut Sathe Trading Academy aur director ke khilaf cognizance liya.",
+      "tts": "यह 4 December 2026 की official SEBI press release है, जिसमें Mumbai की Special Court ने Avadhut Sathe Trading Academy के खिलाफ criminal cognizance लिया है.",
+      "seconds": 6,
+      "proof": {
+        "source": "SEBI PR 80/2026",
+        "page": "p.1 · Header",
+        "date": "04 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "₹546.16 Crore Impound Order",
+        "page": "daily/2026-12-07-pm/doc-1.jpg",
+        "box": [
+          0.1119,
+          0.7392,
+          0.7751,
+          0.1267
+        ],
+        "quote": "SEBI has passed an order dated 04.12.2025, under Sections 11(1), 11(4), 11(4A),11B and 11D of the SEBI Act, 1992, directing, inter-alia, impounding of INR 5,46,16,65,367/- (Rupees Five Hundred Forty-Six Crore Sixteen Lakh Sixty-Five Thousand Three Hundred Sixty-Seven) from Avadhut Sathe Trading Academy Pvt. Ltd. and its director Mr. Avadhut Dinkar Sathe.",
+        "decoded": "SEBI ne 4 Dec 2025 ko ₹546.16 Crore impound karne ka order diya tha",
+        "proof": {
+          "source": "SEBI PR 80/2026",
+          "page": "p.1 · Para 2",
+          "date": "04 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 1: SEBI ne 4 December 2025 ko Avadhut Sathe Trading Academy aur director Avadhut Dinkar Sathe se ₹546.16 Crore impound karne ka order diya. Par jab woh SAT aur Supreme Court gaye toh kya hua?",
+        "tts": "पहला point. SEBI ने 4 December 2025 को Avadhut Sathe Trading Academy और इसके director से 546 करोड़ 16 लाख रुपये impound करने का order दिया. पर जब वे SAT और Supreme Court गए तो क्या हुआ?",
+        "seconds": 9
+      },
+      {
+        "title": "SAT ₹100 Cr Order & SC Dismissal",
+        "page": "daily/2026-12-07-pm/doc-2.jpg",
+        "box": [
+          0.1112,
+          0.0609,
+          0.7761,
+          0.1788
+        ],
+        "quote": "The entities had challenged the abovementioned Order dated 04.12.2025 before Hon’ble Securities Appellate Tribunal (SAT), which, while modifying certain directions, vide order dated 22.01.2026 upheld the Order by directing them to deposit a sum of INR 1,00,00,00,000/- (Rupees One Hundred Crore) and restraining them from alienating the fixed assets. Thereafter, on appeal preferred by the entities against the Order of SAT, the Hon’ble Supreme Court of India vide order dated 16.03.2026 had dismissed the appeal with observation that SEBI would be entitled to enforce the Order.",
+        "decoded": "Twist: SAT ne ₹100 Cr deposit bola, Supreme Court ne March 2026 mein appeal kharij ki",
+        "proof": {
+          "source": "SEBI PR 80/2026",
+          "page": "p.2 · SAT & SC Orders",
+          "date": "04 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! SAT ne ₹100 Crore deposit aur assets na bechne ka order diya — aur 16 March 2026 ko Supreme Court ne unki appeal bhi kharij kar di!",
+        "tts": "यही सबसे बड़ा twist है! SAT ने 100 करोड़ रुपये जमा करने और assets न बेचने का आदेश दिया — और 16 March 2026 को Supreme Court ने भी उनकी appeal खारिज कर दी!",
+        "seconds": 10
+      },
+      {
+        "title": "Sec 24(2): 10 Saal Jail Ya ₹25 Cr Fine",
+        "page": "daily/2026-12-07-pm/doc-1.jpg",
+        "box": [
+          0.1119,
+          0.5301,
+          0.7751,
+          0.1004
+        ],
+        "quote": "The said offence is punishable under Section 24(2) of the SEBI Act, 1992 with an imprisonment for a term which shall not be less than one month but which may extend to ten years, or with fine, which may extend to twenty-five crore rupees or with both.",
+        "decoded": "Paisa jama na karne par Special Court cognizance — 10 saal jail ya ₹25 Cr fine tak saza",
+        "proof": {
+          "source": "SEBI PR 80/2026",
+          "page": "p.1 · Sec 24(2) Penalty",
+          "date": "04 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 3: Paisa deposit na karne par Mumbai Special Court ne Section 24(2) SEBI Act ke tahat criminal summons jari kiya — jisme 1 month se 10 saal jail, ₹25 Crore fine, ya dono ho sakte hain!",
+        "tts": "तीसरा point. पैसा जमा न करने पर Mumbai Special Court ने Section 24(2) SEBI Act के तहत criminal summons जारी किया — जिसमें 1 महीने से 10 साल तक की जेल, 25 करोड़ रुपये जुर्माना, या दोनों हो सकते हैं.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Kisi bhi paid trading course se pehle SEBI registration check karo",
+        "SEBI order todna ab sirf fine nahi, criminal jail case banta hai",
+        "Kya paid trading academies par strict ban hona chahiye? Comment karo"
+      ],
+      "proof": {
+        "source": "SEBI PR 80/2026",
+        "page": "p.1–2 · Summary",
+        "date": "04 Dec 2026"
+      },
+      "caption": "Aap par asar: Apne trading wale doston ko yeh video bhejo — kisi bhi 'guaranteed profit' course par paise lagane se pehle SEBI registration check karo. Comment karo: kya paid stock academies ban honi chahiye?",
+      "tts": "आप पर असर. अपने trading वाले दोस्तों को यह video ज़रूर भेजें — किसी भी course में पैसा लगाने से पहले SEBI registration check करें. Comment में बताओ — क्या paid trading academies पर सख्त ban लगना चाहिए?",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — kyunki stock market mein...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — क्योंकि stock market में...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Paid trading academies par strict ban hona chahiye?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: Fake AI cases! SC ne order cancel kiya",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "₹546 Cr & 10 yrs jail? SEBI ka bada action #shorts",
+    "description": "SEBI Special Court Mumbai takes criminal cognizance under Section 24(2) (up to 10 yrs jail / ₹25 Cr fine) against Avadhut Sathe Trading Academy after ₹546.16 Cr impound & SC appeal dismissal.\nOfficial SEBI Source: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796382862222.pdf\n#SEBI #AvadhutSathe #Finfluencer #StockMarketIndia #Unpaper",
+    "tags": [
+      "SEBI Avadhut Sathe",
+      "Avadhut Sathe Trading Academy",
+      "SEBI Section 24(2) prosecution",
+      "546 crore SEBI impound",
+      "finfluencer crackdown India",
+      "SEBI Special Court Mumbai",
+      "Unpaper"
+    ],
+    "caption": "₹546 Crore impound ke baad ab 10 saal jail tak ki saza ka criminal case! ⚖️📉 SEBI v. Avadhut Sathe Trading Academy (4 Dec 2026) decoded.\n\nOfficial SEBI Source: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796382862222.pdf\n#SEBI #AvadhutSathe #Finfluencer #StockMarketIndia #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Ban?"
+}
