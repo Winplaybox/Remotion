@@ -95,7 +95,10 @@ jobs:
       DATA_DIR: ${{ github.workspace }}/spectrum-data
       WORK_DIR: ${{ github.workspace }}/spectrum-work
       LLM_PROVIDER: gemini
-      IMAGE_PROVIDER: gemini
+      # commons = free Wikimedia Commons painting of the song's deity (no image quota/billing needed)
+      IMAGE_PROVIDER: ${{ vars.SPECTRUM_IMAGE_PROVIDER || 'commons' }}
+      CAPTIONS: "true"
+      WHISPER_MODEL: ${{ vars.SPECTRUM_WHISPER_MODEL || 'small' }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GEMINI_TEXT_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
       GEMINI_IMAGE_MODEL: ${{ vars.GEMINI_IMAGE_MODEL || 'gemini-2.5-flash-image' }}
@@ -125,6 +128,15 @@ jobs:
         with: { node-version: "20", cache: "npm" }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core
       - run: npm ci
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      # Pin av<18: PyAV 19.x dropped metadata_errors='ignore' from av.open(), breaking faster-whisper.
+      - run: python -m pip install --quiet "faster-whisper>=1.2.1" "av<18"
+      - name: Cache Whisper model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-${{ vars.SPECTRUM_WHISPER_MODEL || 'small' }}
       - name: Restore job state
         if: inputs.upload
         uses: actions/cache/restore@v4
@@ -166,5 +178,8 @@ jobs:
             ${{ github.workspace }}/spectrum-work/**/*.mp4
             ${{ github.workspace }}/spectrum-work/**/*.jpg
             ${{ github.workspace }}/spectrum-work/**/*.png
+            ${{ github.workspace }}/spectrum-work/**/captions.json
+            # job metadata: generated title/description (incl. the Commons artwork credit) and tags
+            ${{ github.workspace }}/spectrum-data/**/*.json
           if-no-files-found: ignore
           retention-days: 7
