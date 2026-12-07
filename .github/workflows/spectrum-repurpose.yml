@@ -146,12 +146,18 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
       # Pin av<18: PyAV 19.x dropped metadata_errors='ignore' from av.open(), breaking faster-whisper.
-      - run: python -m pip install --quiet "faster-whisper>=1.2.1" "av<18"
+      # rembg: free MindNest-style cut-out of plain-background deity paintings for the poster.
+      - run: python -m pip install --quiet "faster-whisper>=1.2.1" "av<18" "rembg[cpu]>=2.0.67"
       - name: Cache Whisper model
         uses: actions/cache@v4
         with:
           path: ~/.cache/huggingface
           key: whisper-${{ vars.SPECTRUM_WHISPER_MODEL || 'small' }}
+      - name: Cache rembg model
+        uses: actions/cache@v4
+        with:
+          path: ~/.rembg
+          key: rembg-isnet-general-use
       - name: Restore job state
         if: inputs.upload
         uses: actions/cache/restore@v4
