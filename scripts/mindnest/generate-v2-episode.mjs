@@ -18,7 +18,15 @@ import { fileURLToPath } from "node:url";
 import { legacySceneSources, LEGACY_KINDS } from "./legacy-scenes.mjs";
 import { nameProblems, NAME_LANGS as ALL_LANGS } from "./name-fit.mjs";
 import { titleProblems } from "./title-fit.mjs";
-import { formatGeminiFallbackError, geminiCandidates, geminiStatusAction } from "./gemini-fallback.mjs";
+import {
+  formatGeminiFallbackError,
+  geminiCandidates,
+  geminiRetryDelayMs,
+  isGeminiDailyLimit,
+  geminiStatusAction,
+  shouldRetryRound,
+  waitForGeminiRetry
+} from "./gemini-fallback.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
 const fablesPath = path.join(root, "content", "mindnest", "fables.ts");
@@ -85,35 +93,44 @@ const python = process.env.PYTHON || "python";
 async function geminiTextRequest(parts, generationConfig, label) {
   if (!geminiKeys.length) throw new Error("GEMINI_API_KEY or GEMINI_API_KEY_2 is required for Gemini text requests");
   const candidates = geminiCandidates(geminiModel, geminiFallbackModels, geminiKeys.map(({ keyIndex }) => keyIndex));
-  const failures = [];
-  for (const { model, keyIndex } of candidates) {
-    const key = geminiKeys.find((entry) => entry.keyIndex === keyIndex).key;
-    let res;
-    try {
-      res = await retryFetch(
-        `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(key)}`,
-        {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ contents: [{ role: "user", parts }], generationConfig })
-        },
-        label,
-        [500, 502, 503, 504]
-      );
-    } catch {
-      throw new Error(`Gemini request failed at ${model}/key#${keyIndex}: network error`);
+  for (let round = 1; round <= 3; round++) {
+    const failures = [];
+    for (const { model, keyIndex } of candidates) {
+      const key = geminiKeys.find((entry) => entry.keyIndex === keyIndex).key;
+      let res;
+      try {
+        res = await retryFetch(
+          `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(key)}`,
+          {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ contents: [{ role: "user", parts }], generationConfig })
+          },
+          label,
+          [500, 502, 503, 504]
+        );
+      } catch {
+        throw new Error(`Gemini request failed at ${model}/key#${keyIndex}: network error`);
+      }
+      if (res.ok) {
+        if (model !== geminiModel || keyIndex !== 1) console.log(`[mindnest:v2] Gemini fallback: ${model} key#${keyIndex}`);
+        return res;
+      }
+      if (geminiStatusAction(res.status) === "fallback") {
+        const daily = res.status === 429 && isGeminiDailyLimit(await res.text());
+        failures.push({ model, keyIndex, status: res.status, daily });
+        continue;
+      }
+      throw new Error(`Gemini request failed at ${model}/key#${keyIndex}: ${res.status}`);
     }
-    if (res.ok) {
-      if (model !== geminiModel || keyIndex !== 1) console.log(`[mindnest:v2] Gemini fallback: ${model} key#${keyIndex}`);
-      return res;
+    const retryRound = shouldRetryRound(failures);
+    if (round === 3 || !retryRound) {
+      throw new Error(formatGeminiFallbackError(failures));
     }
-    if (geminiStatusAction(res.status) === "fallback") {
-      failures.push({ model, keyIndex, status: res.status });
-      continue;
-    }
-    throw new Error(`Gemini request failed at ${model}/key#${keyIndex}: ${res.status}`);
+    const delayMs = geminiRetryDelayMs(round);
+    console.log(`[mindnest:v2] Gemini rate-limited; retrying all models in ${delayMs / 1000}s`);
+    await waitForGeminiRetry(round);
   }
-  throw new Error(formatGeminiFallbackError(failures));
 }
 
 function existingArtNumbers() {
