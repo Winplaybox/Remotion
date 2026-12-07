@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-02",
+  "slot": "pm",
+  "id": "ep-2026-12-02-pm-rbi-bop-nri",
+  "series": "Budget Decoded",
+  "title": "3 mahine mein $122.8B NRI paisa? RBI shock #shorts",
+  "sourceUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64095",
+  "source": {
+    "title": "Developments in India’s Balance of Payments during the Second Quarter (July-September) of 2026-27 (Press Release: 2026-2027/1616)",
+    "date": "01 Dec 2026",
+    "issuer": "Reserve Bank of India"
+  },
+  "script": {
+    "hook": {
+      "number": "$122.8B",
+      "line": "RBI BoP Q2 NRI Surge",
+      "caption": "Aaj ki RBI report mein ek chaukane wala number aaya hai — sirf 3 mahine mein NRI deposits $2.5B se seedha $122.8 billion pahunch gaye!",
+      "tts": "आज की RBI report में एक चौंकाने वाला number आया है — सिर्फ़ 3 महीने में NRI deposits 2.5 billion से सीधे 122.8 billion dollars पहुंच गए!",
+      "seconds": 4,
+      "proof": {
+        "source": "RBI PR 2026-2027/1616",
+        "page": "Key Features · Q2",
+        "date": "01 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "India Balance of Payments Q2:2026-27",
+      "issuer": "Reserve Bank of India · PR 1616",
+      "date": "01 Dec 2026",
+      "image": "daily/2026-12-02-pm/doc-1.jpg",
+      "caption": "Official RBI Press Release (01 Dec 2026): July–September 2026 quarter ke India Balance of Payments (BoP) ke preliminary numbers jari.",
+      "tts": "यह 1 December 2026 की official RBI press release है, जिसमें July से September 2026 quarter का India Balance of Payments data जारी हुआ है.",
+      "seconds": 6,
+      "proof": {
+        "source": "RBI PR 2026-2027/1616",
+        "page": "Header · 01 Dec 2026",
+        "date": "01 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Trade Deficit vs Remittances & Services",
+        "page": "daily/2026-12-02-pm/doc-1.jpg",
+        "box": [
+          0.0655,
+          0.2282,
+          0.8645,
+          0.0414
+        ],
+        "quote": "India’s current account deficit stood at US$ 19.2 billion (2.0 per cent of GDP) in Q2:2026-27 as compared to US$ 18.8 billion (2.1 per cent of GDP) in Q2:2025-26 ( Table 1 ).",
+        "decoded": "$88.6B goods deficit ko $53.9B services aur $39.3B remittances ne sambhala — CAD 2.0% GDP",
+        "proof": {
+          "source": "RBI PR 2026-2027/1616",
+          "page": "Bullet 1 · Table 1",
+          "date": "01 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 1: India ka goods trade deficit $88.6B tha, par $53.9B net services aur $39.3B NRI remittances ne Current Account Deficit ko 2.0% GDP par roka! Par asli tsunami kahan aaya?",
+        "tts": "पहला point. India का goods trade deficit 88.6 billion dollars था, पर 53.9 billion services और 39.3 billion remittances ने current account deficit को सिर्फ़ 2 percent पर रोक दिया. पर असली सुनामी कहाँ आई?",
+        "seconds": 9
+      },
+      {
+        "title": "NRI Deposits Jumped $2.5B → $122.8B",
+        "page": "daily/2026-12-02-pm/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.1198,
+          0.7961,
+          0.0414
+        ],
+        "quote": "Non-resident deposits (NRI deposits) recorded a net inflow of US$ 122.8 billion in Q2:2026-27 as compared to US$ 2.5 billion in Q2:2025-26.",
+        "decoded": "Twist: Pichle saal ke $2.5B ke muqable NRI deposits seedha $122.8 billion net inflow!",
+        "proof": {
+          "source": "RBI PR 2026-2027/1616",
+          "page": "Financial Account",
+          "date": "01 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! Pichle saal Q2 mein NRI deposits sirf $2.5 billion the — par Q2:2026-27 mein NRI deposits ne $122.8 billion ka net inflow record kiya!",
+        "tts": "यही सबसे बड़ा twist है! पिछले साल इसी तिमाही में NRI deposits सिर्फ़ 2.5 billion dollars थे — पर इस बार NRI deposits ने सीधे 122.8 billion dollars का net inflow दर्ज किया!",
+        "seconds": 10
+      },
+      {
+        "title": "Forex Reserves +$74.9B (BoP Basis)",
+        "page": "daily/2026-12-02-pm/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.2505,
+          0.8222,
+          0.0414
+        ],
+        "quote": "Foreign exchange reserves increased by US$ 74.9 billion (on a BoP basis) in Q2:2026-27 as against a depletion of US$ 10.9 billion in Q2:2025-26 ( Table 1 ).",
+        "decoded": "Pichle saal -$10.9B ghatne ke baad is baar Forex reserves +$74.9 billion badhe!",
+        "proof": {
+          "source": "RBI PR 2026-2027/1616",
+          "page": "Reserves · Table 1",
+          "date": "01 Dec 2026"
+        },
+        "caption": "Point 3: Nateeja yeh ki jahan pichle saal reserves $10.9 billion ghate the, is Q2 mein India ke Forex reserves BoP basis par $74.9 billion badh gaye — aur FDI bhi $6.1B par double hua!",
+        "tts": "तीसरा point. नतीजा यह कि जहाँ पिछले साल reserves 10.9 billion घटे थे, इस Q2 में India के forex reserves 74.9 billion dollars बढ़ गए — और net FDI भी 6.1 billion हो गया!",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Strong Forex reserves ($74.9B addition) se Rupee ko buffer",
+        "Overseas Indians ne Q2 mein $39.3B remittances bhi bheje",
+        "Itna bada NRI inflow kyun aaya? Comment mein batao"
+      ],
+      "proof": {
+        "source": "RBI PR 2026-2027/1616",
+        "page": "Q2:2026-27 Summary",
+        "date": "01 Dec 2026"
+      },
+      "prop": "rupee",
+      "caption": "Aap par asar: Bada Forex buffer import bills aur Rupee stability ke liye bada sahara hai. Aapke hisaab se NRIs itna paisa India mein kyun daal rahe hain? Comment karo aur share karo!",
+      "tts": "आप पर असर. बड़ा forex buffer तेल, import bills और रुपये की stability के लिए बड़ा सहारा है. आपके हिसाब से NRIs इतना पैसा India में क्यों भेज रहे हैं? Comment में बताओ और यह video share करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — kyunki...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — क्योंकि...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "NRIs itna paisa India mein kyun daal rahe hain?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: Purana MF folio hai? SEBI ka 6-month rule!",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "3 mahine mein $122.8B NRI paisa? RBI shock #shorts",
+    "description": "RBI Q2:2026-27 Balance of Payments (PR 2026-2027/1616) reports US$ 122.8B net NRI deposit inflows, US$ 39.3B remittances, US$ 19.2B CAD (2.0% GDP), and a US$ 74.9B forex reserves jump.\nOfficial RBI Source: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64095\n#RBIData #IndianEconomy #ForexReserves #NRI #Unpaper",
+    "tags": [
+      "RBI Balance of Payments 2026",
+      "NRI deposits India",
+      "India forex reserves 2026",
+      "RBI PR 1616",
+      "Indian economy shorts",
+      "remittances India",
+      "Unpaper"
+    ],
+    "caption": "Sirf 3 mahine mein NRI deposits $2.5B se $122.8 billion aur Forex reserves +$74.9B! 🇮🇳📈 RBI Q2:2026-27 Balance of Payments report decoded.\n\nOfficial RBI Source: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64095\n#RBIData #IndianEconomy #ForexReserves #NRI #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Boom?"
+}

@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-03",
+  "slot": "pm",
+  "id": "ep-2026-12-03-pm-arxiv-judge-ai",
+  "series": "Fine Print",
+  "title": "AI Judge vs 31 Human Judges: Kaun zyada fair? #shorts",
+  "sourceUrl": "https://arxiv.org/abs/2611.35187",
+  "source": {
+    "title": "Judge AI: A Case-Study of Large Language Models as Judges (Journal of Law and Empirical Analysis, 2026)",
+    "date": "25 Nov 2026",
+    "issuer": "arXiv (cs.AI · Eric A. Posner & Shivam Saran)"
+  },
+  "script": {
+    "hook": {
+      "number": "60% Gap",
+      "line": "AI vs 31 Federal Judges",
+      "caption": "Kya AI ek human judge se zyada strictly kanoon follow karta hai? 31 federal judges aur GPT-4o ke test ka result sabko chauka gaya!",
+      "tts": "क्या AI एक human judge से ज़्यादा strictly कानून follow करता है? 31 federal judges और GPT-4o के experiment का result सबको चौंका गया!",
+      "seconds": 4,
+      "proof": {
+        "source": "arXiv:2611.35187",
+        "page": "Abstract & Table 3",
+        "date": "25 Nov 2026"
+      }
+    },
+    "doc": {
+      "name": "Judge AI: Large Language Models as Judges",
+      "issuer": "arXiv:2611.35187 · Posner & Saran",
+      "date": "25 Nov 2026",
+      "image": "daily/2026-12-03-pm/doc-1.jpg",
+      "caption": "Research Study (25 Nov 2026): 31 U.S. federal judges par kiye gaye classic legal experiment ko GPT-4o par dobara test kiya gaya.",
+      "tts": "यह 25 November 2026 का arXiv research paper है, जिसमें 31 U.S. federal judges पर किए गए famous appeal experiment को GPT-4o पर दोहराया गया.",
+      "seconds": 6,
+      "proof": {
+        "source": "arXiv:2611.35187",
+        "page": "Cover · p.1",
+        "date": "25 Nov 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "GPT-4o vs 31 Federal Judges Experiment",
+        "page": "daily/2026-12-03-pm/doc-1.jpg",
+        "box": [
+          0.0954,
+          0.2775,
+          0.8301,
+          0.0315
+        ],
+        "quote": "By replicating a prior 2 x 2 factorial experiment conducted on 31 U.S. federal judges, we evaluate the judicial ability of OpenAI’s GPT-4o.",
+        "decoded": "Same war-crimes appeal case: precedent aur defendant sympathy badal kar AI test hua",
+        "proof": {
+          "source": "arXiv:2611.35187",
+          "page": "Abstract · p.1",
+          "date": "25 Nov 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 1: Researchers ne 31 federal judges wala exact appeal test GPT-4o ko diya — precedent aur defendant ki emotional story badal kar. Jab defendant sympathetic tha tab kya hua?",
+        "tts": "पहला point. Researchers ने 31 federal judges वाला exact appeal test GPT-4o को दिया — कभी precedent बदला, कभी emotional story. पर जब आरोपी sympathetic था तब क्या हुआ?",
+        "seconds": 9
+      },
+      {
+        "title": "Human Judges Bend, GPT Ignores Sympathy",
+        "page": "daily/2026-12-03-pm/doc-2.jpg",
+        "box": [
+          0.0745,
+          0.329,
+          0.4069,
+          0.0465
+        ],
+        "quote": "Here, a paradox emerges. While GPT consistently applies the law, the human judges do not. GPT performs more similarly to students than to judges.",
+        "decoded": "Twist: Sympathetic + P-Affirm case mein GPT human judges se 60% zyada strict raha!",
+        "proof": {
+          "source": "arXiv:2611.35187",
+          "page": "p.8 · Sec 4.1",
+          "date": "25 Nov 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! Human judges ne sympathetic defendant par narmi dikhai, par GPT-4o ne law students ki tarah bina emotion ke strict kanoon lagaya — 60% zyada affirm!",
+        "tts": "यही सबसे बड़ा twist है! Human judges ने sympathetic आरोपी पर नरमी दिखाई, पर GPT-4o ने law students की तरह बिना emotion के strict कानून लगाया — 60 percent ज़्यादा!",
+        "seconds": 10
+      },
+      {
+        "title": "50.6% Higher Affirmance in OLS Model",
+        "page": "daily/2026-12-03-pm/doc-3.jpg",
+        "box": [
+          0.0745,
+          0.4312,
+          0.4069,
+          0.0918
+        ],
+        "quote": "The probability of an affirmance increases by 50.6% in the OLS model, and the odds increase by 78 times and 36 times in the Logit and Exact Logistic models, respectively, when GPT replaces a judge.",
+        "decoded": "GPT ke aane se conviction affirm hone ki probability 50.6% badhi (p < 0.01)",
+        "proof": {
+          "source": "arXiv:2611.35187",
+          "page": "p.10 · Sec 4.2 & Table 3",
+          "date": "25 Nov 2026"
+        },
+        "caption": "Point 3: Regression data ke mutabik jab GPT judge ki jagah leta hai toh affirmance probability 50.6% badh jati hai — matlab robotic formalism bina bias ke hai, par empathy zero!",
+        "tts": "तीसरा point. Data के मुताबिक जब GPT judge की जगह लेता है तो सज़ा बरकरार रखने की probability 50.6 percent बढ़ जाती है — यानी zero bias, लेकिन zero empathy!",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "AI Judge kanoon 100% follow karta hai par empathy nahi rakhta",
+        "Human Judges insaani halaat dekhte hain par bias risk rehta hai",
+        "Apna case kise doge: AI Judge ya Human? Comment karo"
+      ],
+      "proof": {
+        "source": "arXiv:2611.35187",
+        "page": "p.1 & p.10–12",
+        "date": "25 Nov 2026"
+      },
+      "prop": "gavel",
+      "caption": "Aap par asar: Legal tech fast badh raha hai — ek taraf zero-bias rulebook, doosri taraf human judgment. Aap apna case kise doge: AI Judge ya Human Judge? Comment karo aur share karo!",
+      "tts": "आप पर असर. Courts में AI का debate तेज़ है — एक तरफ zero-bias rulebook, दूसरी तरफ human judgment. आप अपना case किसे दोगे: AI Judge या Human Judge? Comment करो और share करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — kyunki sabse bada sawal abhi bhi yahi hai...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — क्योंकि सबसे बड़ा सवाल अभी भी यही है...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Apna case kise doge: AI Judge ya Human Judge?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: naya official document breakdown",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "AI Judge vs 31 Human Judges: Kaun zyada fair? #shorts",
+    "description": "arXiv:2611.35187 (Posner & Saran, 2026) tests GPT-4o against 31 U.S. federal judges: GPT-4o follows precedent strictly and ignores sympathy (+60 pt gap in Sympathetic/P-Affirm, +50.6% OLS affirmance).\nOfficial Paper: https://arxiv.org/abs/2611.35187\n#JudgeAI #AILaw #LegalTech #GPT4o #Unpaper",
+    "tags": [
+      "Judge AI arXiv 2611.35187",
+      "AI judge vs human judge",
+      "GPT-4o legal study",
+      "Eric Posner Judge AI",
+      "AI in courts",
+      "legal tech AI",
+      "Unpaper"
+    ],
+    "caption": "31 Federal Judges vs GPT-4o! ⚖️🤖 Human judges ne emotional story par narmi dikhai, par AI ne 100% strict kanoon lagaya. Kaun behtar hai? arXiv:2611.35187 decoded.\n\nOfficial Paper: https://arxiv.org/abs/2611.35187\n#JudgeAI #AILaw #LegalTech #GPT4o #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "AI?"
+}
