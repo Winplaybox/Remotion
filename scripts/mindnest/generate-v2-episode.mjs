@@ -15,6 +15,8 @@ import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
+import { legacySceneSources, LEGACY_KINDS } from "./legacy-scenes.mjs";
+import { nameProblems, NAME_LANGS as ALL_LANGS } from "./name-fit.mjs";
 import { titleProblems } from "./title-fit.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
@@ -73,7 +75,6 @@ async function artToken() {
 const geminiModel = process.env.GEMINI_MODEL || "gemini-3.8-flash";
 const imageModel = process.env.GEMINI_IMAGE_MODEL || "gemini-2.5-flash-image";
 const python = process.env.PYTHON || "python";
-const ALL_LANGS = ["hi", "es", "ar", "de", "ja", "ko", "fil", "en", "pt", "fr", "vi"];
 
 function existingArtNumbers() {
   const src = fs.readFileSync(artPath, "utf8");
@@ -202,7 +203,67 @@ ${JSON.stringify(titles)}`;
   if (problems.length) throw new Error(`Generated titles still fail to fit after 3 repairs:\n  ${formatTitleProblems(problems)}`);
 }
 
-const LEGACY_KINDS = ["cheetah", "lion", "fox", "rabbit", "elephant", "monkey", "crow", "owl", "deer", "bear", "mouse", "turtle"];
+async function repairNames(text, castIds, characters, englishStory) {
+  let problems = nameProblems(text, castIds, characters);
+  for (let attempt = 1; problems.length && attempt <= 3; attempt++) {
+    const languages = [...new Set(problems.filter(({ label }) => label).map(({ lang }) => lang))];
+    if (!languages.length) break;
+    const requirements = Object.fromEntries(languages.map((lang) => [
+      lang,
+      problems.filter((problem) => problem.lang === lang).map(({ id, label }) => ({ id, label }))
+    ]));
+    const currentText = Object.fromEntries(languages.map((lang) => [lang, {
+      title: text[lang]?.title,
+      moral: text[lang]?.moral,
+      s: text[lang]?.s
+    }]));
+    const context = Array.isArray(englishStory) ? englishStory : [String(englishStory ?? "")];
+    const prompt = `Rewrite only the listed languages' title, moral, and four story lines in this MindNest fable. Preserve the original meaning and line counts: exactly 2 title lines, 2 moral lines, and 4 story lines. Each listed character's exact label must appear verbatim at least once in one of the four story lines (s); a mention in the title or moral does not count. Do not translate, change, or transliterate a listed label. A null label means no word is configured for that character in the language, so do not invent one. Keep each title line <= 16 characters, or <= 7 for ja and ko; keep the two moral lines concise for the existing moral card. Return only JSON in this shape: {"text":{"ja":{"title":["line1","line2"],"moral":["line1","line2"],"s":["s1","s2","s3","s4"]}}}. Include only the listed languages.
+
+Required character labels by language:
+${JSON.stringify(requirements)}
+
+English story context:
+${context.map((line, index) => `${index + 1}. ${line}`).join("\n")}
+
+Current language text:
+${JSON.stringify(currentText)}`;
+    console.log(`[mindnest:v2] name repair ${attempt}/3: ${languages.join(", ")}`);
+    const res = await retryFetch(`https://generativelanguage.googleapis.com/v1beta/models/${geminiModel}:generateContent?key=${geminiKey}`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        contents: [{ role: "user", parts: [{ text: prompt }] }],
+        generationConfig: { temperature: 0.2, maxOutputTokens: 8192, responseMimeType: "application/json" }
+      })
+    }, "Gemini name repair");
+    if (!res.ok) throw new Error(`Gemini name repair ${res.status}: ${await res.text()}`);
+    const data = await res.json();
+    const raw = (data.candidates?.[0]?.content?.parts || []).map((part) => part.text || "").join("\n");
+    const match = raw.match(/```json\s*([\s\S]*?)```/) || raw.match(/(\{[\s\S]*\})/);
+    if (!match) {
+      console.warn(`[mindnest:v2] name repair ${attempt}/3 returned no JSON`);
+    } else {
+      try {
+        const replacements = JSON.parse(match[1])?.text;
+        for (const lang of languages) {
+          const replacement = replacements?.[lang];
+          const validLines = (lines, count) =>
+            Array.isArray(lines) && lines.length === count && lines.every((line) => typeof line === "string" && line.trim());
+          if (!replacement || !validLines(replacement.title, 2) || !validLines(replacement.moral, 2) || !validLines(replacement.s, 4)) {
+            console.warn(`[mindnest:v2] name repair ${attempt}/3 returned invalid or missing text for ${lang}`);
+            continue;
+          }
+          text[lang] = { ...text[lang], title: replacement.title, moral: replacement.moral, s: replacement.s };
+        }
+      } catch (error) {
+        console.warn(`[mindnest:v2] name repair ${attempt}/3 returned invalid JSON: ${error.message}`);
+      }
+    }
+    problems = nameProblems(text, castIds, characters);
+  }
+}
+
 const STYLE = "Children's picture-book illustration in EXACTLY the same hand-painted storybook watercolor and gouache style as the reference images (soft warm brown colored-pencil outlines, rosy cheeks, big glossy expressive eyes, warm palette, cute rounded proportions). Keep every character's design IDENTICAL to its reference sheet. ";
 const CUT_TAIL = " Full bodies visible including feet and tails, nothing cropped. No butterfly or insect unless described. Background: perfectly plain flat solid pure white (#FFFFFF), no ground, no shadow, no scenery, no text, no characters other than those named.";
 
@@ -374,18 +435,11 @@ if im.width>w: x=(im.width-w)//2; im=im.crop((x,0,x+w,im.height))
 im.save(${JSON.stringify(outJpg)}, quality=86)`]);
 }
 
-/** Every language's script must name every cast member (same rule as tests/story-visual-v2.test.ts), else the run fails. */
+/** Every language's story lines must name every cast member, else the run fails. */
 function checkNames(text, castIds, characters) {
-  const problems = [];
-  for (const lang of ALL_LANGS) {
-    const all = JSON.stringify(text[lang]);
-    for (const id of castIds) {
-      const c = characters[id];
-      const label = c.words ? c.words[lang] : id === "butterfly" ? null : (c.names?.[lang] ?? c.name);
-      if (c.words && !label) problems.push(`${lang}: no word for ${id}`);
-      else if (label && !all.includes(label)) problems.push(`${lang}: script never says "${label}" (${id})`);
-    }
-  }
+  const problems = nameProblems(text, castIds, characters).map(({ lang, id, label }) =>
+    label ? `${lang}: script never says "${label}" (${id})` : `${lang}: no word for ${id}`
+  );
   if (problems.length) throw new Error(`Generated scripts don't name the cast:\n  ${problems.join("\n  ")}`);
 }
 
@@ -422,20 +476,14 @@ const PAGE_LOOK = [
   { bg: "bg-outro.jpg", particles: "fireflies", particleColor: "#FFD877", glow: "rgba(255,206,110,0.45)" }
 ];
 
-/** fables.ts with the new fable appended (legacy scenes star the same cast). Throws before any art is drawn. */
-function withFable(src, fable, characters) {
-  const kind = (id) => characters[id]?.legacyKind ?? (LEGACY_KINDS.includes(characters[id]?.species) ? characters[id].species : null);
-  const friends = fable.cast.filter((id) => id !== "chintu" && kind(id));
-  const F = (i, x, mood) => friends[i] ? `A(${JSON.stringify(kind(friends[i]))}, ${x}, 1600, { mood: "${mood}" })` : `RANI(${x}, 1560)`;
+/** fables.ts with the new fable appended (legacy scenes follow the art plan's page cast). */
+function withFable(src, fable, characters, pages) {
+  const scenes = legacySceneSources(pages, characters).map((scene) => `      ${scene}`).join(",\n");
   const block = `  ,{
     id: ${JSON.stringify(fable.id)},
     skies: [DAY, DAY, DUSK, DAY, DAY], night: [false, false, false, false, false],
     scenes: [
-      () => [...meadow(), CHINTU(320, 1580), ${F(0, 760, "happy")}],
-      () => [...meadow(), CHINTU(300, 1580, "proud"), ${F(friends.length > 1 ? 1 : 0, 790, "happy")}],
-      () => [...meadow(), CHINTU(300, 1580, "sad"), ${F(0, 790, "sad")}],
-      () => [...meadow(), CHINTU(300, 1580, "happy"), ${F(0, 790, "happy")}],
-      () => [...meadow(), CHINTU(280, 1600), ${F(0, 800, "happy")}, P("moralCard", 540, 1020, { depth: 0.8, at: 0.3, enter: "pop" }) as StoryLayer]
+${scenes}
     ],
     text: ${JSON.stringify(fable.text, null, 6).replace(/\n/g, "\n    ")}
   }`;
@@ -533,15 +581,24 @@ for (let k = 0; k < count; k++) {
     const generated = await generateViralFable(n, fableIds);
     fableId = generated.id.toLowerCase().replace(/[^a-z0-9-]+/g, "-");
     if (cast.fables[fableId]) throw new Error(`Fable id "${fableId}" already exists`);
-    const missingLangs = ALL_LANGS.filter((lang) => !generated.text?.[lang]?.s?.length);
-    if (missingLangs.length) throw new Error(`Generated fable is missing languages: ${missingLangs.join(", ")}`);
+    const missingLangs = ALL_LANGS.filter((lang) => {
+      const story = generated.text?.[lang]?.s;
+      return !Array.isArray(story) || story.length !== 4 || !story.every((line) => typeof line === "string" && line.trim());
+    });
+    if (missingLangs.length) throw new Error(`Generated fable is missing or malformed languages: ${missingLangs.join(", ")}`);
     await repairTitleFit(generated.text, generated.text.en?.s);
     const castIds = [...new Set(["chintu", ...(generated.cast || [])])];
     const fresh = (generated.newCharacters || []).filter((c) => castIds.includes(c.id) && !cast.characters[c.id]);
     const unknown = castIds.filter((id) => !cast.characters[id] && !fresh.some((c) => c.id === id));
     if (unknown.length) throw new Error(`Script cast has undefined characters: ${unknown.join(", ")}`);
     if (castIds.length < 2) throw new Error("Script must star Chintu plus at least one other animal");
-    checkNames(generated.text, castIds, { ...cast.characters, ...Object.fromEntries(fresh.map((c) => [c.id, c])) });
+    const characters = { ...cast.characters, ...Object.fromEntries(fresh.map((c) => [c.id, c])) };
+    for (let attempt = 0; attempt < 3; attempt++) {
+      await repairNames(generated.text, castIds, characters, generated.text.en?.s);
+      await repairTitleFit(generated.text, generated.text.en?.s);
+      if (!nameProblems(generated.text, castIds, characters).length) break;
+    }
+    checkNames(generated.text, castIds, characters);
     newFable = { id: fableId, text: generated.text, cast: castIds, fresh };
     story = generated.text.en?.s;
     if (!Array.isArray(story) || story.length !== 4) throw new Error("Generated fable needs 4 English story pages");
@@ -550,14 +607,15 @@ for (let k = 0; k < count; k++) {
   }
 
   const castIds = newFable ? newFable.cast : cast.fables[fableId];
-  const nextFables = newFable ? withFable(fs.readFileSync(fablesPath, "utf8"), newFable, { ...cast.characters, ...Object.fromEntries(newFable.fresh.map((c) => [c.id, c])) }) : null;
   if (!castIds) throw new Error(`Fable ${n} "${fableId}" has no cast in content/mindnest/cast.json — add the characters its script stars`);
   console.log(`[mindnest:v2] Fable #${n} (${fableId}) cast: ${castIds.join(", ")}`);
   if (dry) continue;
 
+  const planCharacters = { ...cast.characters, ...Object.fromEntries((newFable?.fresh ?? []).map((c) => [c.id, c])) };
+  const plan = await planArt(story, castIds, planCharacters);
+  const nextFables = newFable ? withFable(fs.readFileSync(fablesPath, "utf8"), newFable, planCharacters, plan.pages) : null;
   const tmpRefs = fs.mkdtempSync(path.join(root, ".mindnest-ref-"));
   try { for (const c of newFable?.fresh ?? []) await drawNewCharacter(c, cast, tmpRefs); } finally { fs.rmSync(tmpRefs, { recursive: true, force: true }); }
-  const plan = await planArt(story, castIds, cast.characters);
   const pages = await drawEpisode(n, castIds, plan, cast);
 
   if (nextFables) {
