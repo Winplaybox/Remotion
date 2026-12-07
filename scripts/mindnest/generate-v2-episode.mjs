@@ -581,8 +581,11 @@ for (let k = 0; k < count; k++) {
     const generated = await generateViralFable(n, fableIds);
     fableId = generated.id.toLowerCase().replace(/[^a-z0-9-]+/g, "-");
     if (cast.fables[fableId]) throw new Error(`Fable id "${fableId}" already exists`);
-    const missingLangs = ALL_LANGS.filter((lang) => !generated.text?.[lang]?.s?.length);
-    if (missingLangs.length) throw new Error(`Generated fable is missing languages: ${missingLangs.join(", ")}`);
+    const missingLangs = ALL_LANGS.filter((lang) => {
+      const story = generated.text?.[lang]?.s;
+      return !Array.isArray(story) || story.length !== 4 || !story.every((line) => typeof line === "string" && line.trim());
+    });
+    if (missingLangs.length) throw new Error(`Generated fable is missing or malformed languages: ${missingLangs.join(", ")}`);
     await repairTitleFit(generated.text, generated.text.en?.s);
     const castIds = [...new Set(["chintu", ...(generated.cast || [])])];
     const fresh = (generated.newCharacters || []).filter((c) => castIds.includes(c.id) && !cast.characters[c.id]);

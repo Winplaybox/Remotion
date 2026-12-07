@@ -49,6 +49,12 @@ describe("MindNest character name checks", () => {
     expect(runNameProblems(moralOnly, ["chintu"], characters)).toEqual(expected);
   });
 
+  it("flags a string story field without throwing", () => {
+    const text = Object.fromEntries(langs.map((lang) => [lang, { s: "Chintu appears here" }]));
+    const problems = runNameProblems(text, ["chintu"], { chintu: { name: "Chintu" } });
+    expect(problems).toEqual(langs.map((lang) => ({ lang, id: "chintu", label: "Chintu" })));
+  });
+
   it("ignores the unnamed butterfly", () => {
     expect(runNameProblems({}, ["butterfly"], {
       butterfly: { name: "Blue butterfly" }

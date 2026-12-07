@@ -3,7 +3,7 @@ export const NAME_LANGS = ["hi", "es", "ar", "de", "ja", "ko", "fil", "en", "pt"
 export function nameProblems(text, castIds, characters) {
   const problems = [];
   for (const lang of NAME_LANGS) {
-    const story = (text?.[lang]?.s ?? []).join("\n");
+    const story = Array.isArray(text?.[lang]?.s) ? text[lang].s.join("\n") : "";
     for (const id of castIds) {
       const character = characters[id];
       const label = character.words ? character.words[lang] : id === "butterfly" ? null : (character.names?.[lang] ?? character.name);
