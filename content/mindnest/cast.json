@@ -143,6 +143,19 @@
         "fr": "ours",
         "vi": "gấu"
       }
+    },
+    "tiku": {
+      "name": "Tiku",
+      "names": {
+        "hi": "टीकू",
+        "ar": "تيكو",
+        "ja": "ティク",
+        "ko": "티쿠"
+      },
+      "species": "turtle",
+      "legacyKind": "turtle",
+      "ref": "cast/tiku.webp",
+      "look": "Bright jade-green shell adorned with glowing moss and a yellow dandelion cap"
     }
   },
   "fables": {
@@ -175,6 +188,11 @@
       "chintu",
       "deer",
       "bear",
+      "rani"
+    ],
+    "chintu-and-the-quiet-path": [
+      "chintu",
+      "tiku",
       "rani"
     ]
   }
