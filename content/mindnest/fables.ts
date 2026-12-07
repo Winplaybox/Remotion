@@ -545,11 +545,11 @@ const FABLES: Fable[] = [
     id: "chintu-and-the-quiet-path",
     skies: [DAY, DAY, DUSK, DAY, DAY], night: [false, false, false, false, false],
     scenes: [
-      () => [...meadow(), CHINTU(320, 1580), A("turtle", 760, 1600, { mood: "happy" })],
-      () => [...meadow(), CHINTU(300, 1580, "proud"), A("cheetah", 790, 1600, { mood: "happy" })],
-      () => [...meadow(), CHINTU(300, 1580, "sad"), A("turtle", 790, 1600, { mood: "sad" })],
-      () => [...meadow(), CHINTU(300, 1580, "happy"), A("turtle", 790, 1600, { mood: "happy" })],
-      () => [...meadow(), CHINTU(280, 1600), A("turtle", 800, 1600, { mood: "happy" }), P("moralCard", 540, 1020, { depth: 0.8, at: 0.3, enter: "pop" }) as StoryLayer]
+      () => [...meadow(), CHINTU(320, 1580)],
+      () => [...meadow(), CHINTU(300, 1580, "proud")],
+      () => [...meadow(), A("turtle", 760, 1600, { mood: "sad" }), CHINTU(300, 1580, "sad")],
+      () => [...meadow(), CHINTU(300, 1580, "happy"), RANI(760, 1560)],
+      () => [...meadow(), CHINTU(280, 1600), RANI(620, 1560), A("turtle", 920, 1600, { mood: "happy" }), P("moralCard", 540, 1020, { depth: 0.8, at: 0.3, enter: "pop" }) as StoryLayer]
     ],
     text: {
           "hi": {
