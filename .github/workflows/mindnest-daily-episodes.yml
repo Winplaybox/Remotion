@@ -44,6 +44,19 @@ jobs:
         run: |
           npx tsc --noEmit
           npm test -- tests/story-visual-v2.test.ts tests/revived-channels.test.ts
+      - name: Preserve generated MindNest assets on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mindnest-generation-failure-${{ github.run_id }}
+          path: |
+            public/mindnest-v2/storybook-classic/
+            content/mindnest/
+            engines/story-visual-v2/src/episode/art.ts
+            .mindnest-art-*
+          retention-days: 7
+          if-no-files-found: ignore
+          include-hidden-files: true
       - name: Open PR if new episode was generated
         run: |
           if [ -z "$(git status --porcelain)" ]; then
