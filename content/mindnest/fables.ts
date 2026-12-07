@@ -541,6 +541,195 @@ const FABLES: Fable[] = [
         "Cậu chạy ngược trở lại. Cảm ơn chú Nai! Cảm ơn bác Gấu! Các bạn cười thật tươi, và lòng Chintu ấm áp vô cùng."] }
     }
   }
+  ,{
+    id: "chintu-and-the-quiet-path",
+    skies: [DAY, DAY, DUSK, DAY, DAY], night: [false, false, false, false, false],
+    scenes: [
+      () => [...meadow(), CHINTU(320, 1580), A("turtle", 760, 1600, { mood: "happy" })],
+      () => [...meadow(), CHINTU(300, 1580, "proud"), A("cheetah", 790, 1600, { mood: "happy" })],
+      () => [...meadow(), CHINTU(300, 1580, "sad"), A("turtle", 790, 1600, { mood: "sad" })],
+      () => [...meadow(), CHINTU(300, 1580, "happy"), A("turtle", 790, 1600, { mood: "happy" })],
+      () => [...meadow(), CHINTU(280, 1600), A("turtle", 800, 1600, { mood: "happy" }), P("moralCard", 540, 1020, { depth: 0.8, at: 0.3, enter: "pop" }) as StoryLayer]
+    ],
+    text: {
+          "hi": {
+                "title": [
+                      "चिंटू और",
+                      "धीमी आवाज़"
+                ],
+                "moral": [
+                      "शोर थमता है,",
+                      "तो राह दिखती है।"
+                ],
+                "s": [
+                      "सूरज ढलते ही चिंटू घने भूलभुलैया वाले जंगल में रास्ता भटक गया!",
+                      "वह घबराकर पागलों की तरह तेज़ दौड़ने लगा, पर हर मोड़ पर जंगल और घना होता गया।",
+                      "तभी पत्तों से नन्हा कछुआ टीकू फुसफुसाया, 'चिंटू रुको, आँखें मूँदो और ध्यान से सुनो!'",
+                      "चिंटू ने साँस थामी; उसे दूर बहते झरने की मीठी आवाज़ सुनाई दी और वह माँ रानी की गोद में पहुँच गया।"
+                ]
+          },
+          "en": {
+                "title": [
+                      "Chintu &",
+                      "The Quiet Path"
+                ],
+                "moral": [
+                      "Calm your mind,",
+                      "find your way."
+                ],
+                "s": [
+                      "Dusk was falling, and Chintu was completely lost inside the twisting maze woods!",
+                      "Panicking, he sprinted at full speed, but the rushing made every path look darker.",
+                      "Suddenly, tiny turtle Tiku whispered from the moss, 'Stop running, Chintu! Close your eyes and listen.'",
+                      "Chintu stood still as stone; in the silence, he heard the river's gentle song lead him home to mother Rani."
+                ]
+          },
+          "es": {
+                "title": [
+                      "Chintu y el",
+                      "Camino Silente"
+                ],
+                "moral": [
+                      "Guarda silencio,",
+                      "halla la senda."
+                ],
+                "s": [
+                      "¡Caía el atardecer y Chintu estaba totalmente perdido en el laberinto del bosque!",
+                      "Desesperado, corrió a toda prisa, pero la prisa solo confundía más cada sendero.",
+                      "De pronto, la tortuguita Tiku susurró: '¡Alto, Chintu! Cierra tus ojos y escucha.'",
+                      "Chintu se detuvo quieto; en la suave calma, oyó el arroyo que lo guió a los brazos de Rani."
+                ]
+          },
+          "ar": {
+                "title": [
+                      "شينتو",
+                      "والصوت الهادئ"
+                ],
+                "moral": [
+                      "في الهدوء،",
+                      "تجد طريقك."
+                ],
+                "s": [
+                      "حلّ الغسق ووجد شينتو نفسه تائهاً في غابة المتاهة الملتوية!",
+                      "انطلق يركض بهلع وبأقصى سرعته، لكن الاندفاع زاده ضياعاً في الظلال.",
+                      "فجأة، همست السلحفاة الصغيرة تيكو: 'توقف يا شينتو! أغمض عينيك وأنصت جلياً.'",
+                      "سكن شينتو تماماً، ووسط الهدوء سمع خرير النهر الذي قاده بأمان إلى حضن أمه راني."
+                ]
+          },
+          "de": {
+                "title": [
+                      "Chintu und",
+                      "der leise Pfad"
+                ],
+                "moral": [
+                      "In der Stille",
+                      "liegt der Weg."
+                ],
+                "s": [
+                      "Die Dämmerung brach ein, und Chintu hatte sich im dichten Labyrinth-Wald verirrt!",
+                      "Voller Panik rannte er blindlings los, doch die Hast machte alles nur noch dunkler.",
+                      "Plötzlich flüsterte die kleine Schildkröte Tiku: 'Halt an, Chintu! Schließe die Augen und lausche.'",
+                      "Chintu stand mucksmäuschenstill; im leisen Wind hörte er den heimatlichen Bach zu Mama Rani."
+                ]
+          },
+          "ja": {
+                "title": [
+                      "チントゥと",
+                      "しずかなみち"
+                ],
+                "moral": [
+                      "心を澄ませば、",
+                      "道は見つかる。"
+                ],
+                "s": [
+                      "夕暮れの迷いの森で、チントゥは帰り道を見失ってしまいました！",
+                      "あわてて全力で走れば走るほど、森の奥深くへと迷い込みます。",
+                      "その時、小さなカメのティクが「止まって、耳をすましてごらん」と囁きました。",
+                      "チントゥが静かに息をひそめると、母ラニの待つせせらぎの音が届きました。"
+                ]
+          },
+          "ko": {
+                "title": [
+                      "친투와",
+                      "비밀의 소리"
+                ],
+                "moral": [
+                      "마음을 멈추면",
+                      "길이 보여요."
+                ],
+                "s": [
+                      "해 질 녘, 친투는 끝없이 엉킨 미로 숲 한가운데서 길을 잃었어요!",
+                      "겁이 난 친투는 허둥지둥 내달렸지만, 뛸수록 숲은 어두워지기만 했습니다.",
+                      "그때 작은 거북이 티쿠가 속삭였어요. '친투야 멈춰봐, 눈을 감고 귀를 기울여.'",
+                      "친투가 숨을 죽이자, 고요 속에서 엄마 라니가 있는 강물 소리가 길을 열어주었습니다."
+                ]
+          },
+          "fil": {
+                "title": [
+                      "Si Chintu at",
+                      "Tahimik na Daan"
+                ],
+                "moral": [
+                      "Sa katahimikan,",
+                      "makikita daan."
+                ],
+                "s": [
+                      "Palubog na ang araw at naligaw si Chintu sa nakakalitong gubat!",
+                      "Sa takot niya, kumaripas siya ng takbo, ngunit lalo lang siyang napalayo.",
+                      "Biglang bumulong ang munting pagong na si Tiku, 'Tigil, Chintu! Ipikit ang mata at makinig.'",
+                      "Tumahimik si Chintu; sa payapang hangin, narinig niya ang ilog patungo kay Inang Rani."
+                ]
+          },
+          "vi": {
+                "title": [
+                      "Chintu và",
+                      "Lối Đi Lặng Yên"
+                ],
+                "moral": [
+                      "Tĩnh lặng tâm trí,",
+                      "tìm thấy lối ra."
+                ],
+                "s": [
+                      "Hoàng hôn buông xuống, Chintu hoàn toàn lạc lối giữa khu rừng mê cung quanh co!",
+                      "Cậu hoảng loạn lao nhanh hết sức, nhưng càng chạy gấp càng mất hút phương hướng.",
+                      "Bất chợt, chú rùa nhỏ Tiku khẽ thì thầm: 'Dừng lại Chintu, nhắm mắt lại và lắng nghe!'",
+                      "Chintu đứng yên bất động; trong tĩnh lặng, tiếng suối quen thuộc đã dẫn cậu về bên mẹ Rani."
+                ]
+          },
+          "pt": {
+                "title": [
+                      "Chintu e a",
+                      "Trilha Calma"
+                ],
+                "moral": [
+                      "Na calmaria,",
+                      "acha-se a rota."
+                ],
+                "s": [
+                      "O entardecer caía e Chintu se viu perdido no labirinto da floresta!",
+                      "Em pânico, ele disparou a correr, mas a pressa só o afastava ainda mais.",
+                      "De repente, a tartaruguinha Tiku sussurrou: 'Pare, Chintu! Feche os olhos e escute.'",
+                      "Chintu respirou fundo e parou; no silêncio suave, ouviu o riacho que o levou de volta a Rani."
+                ]
+          },
+          "fr": {
+                "title": [
+                      "Chintu et le",
+                      "Sentier Secret"
+                ],
+                "moral": [
+                      "Le calme venu,",
+                      "la voie apparaît."
+                ],
+                "s": [
+                      "Le crépuscule tombait et Chintu s'était perdu dans le labyrinthe des bois!",
+                      "Pris de panique, il s'élança au galop, mais sa hâte ne faisait que l'égarer.",
+                      "Soudain, la petite tortue Tiku chuchota : 'Arrête-toi, Chintu ! Ferme les yeux et écoute.'",
+                      "Chintu resta immobile ; dans le grand silence, le doux clapotis de la rivière le ramena vers Rani."
+                ]
+          }
+    }
+  }
 ];
 
 const PAL = { paper: "#FFF8EA", ink: "#2A2018", accent: "#E8553A", accent2: "#F6B93B", accent3: "#4BB37A" };
