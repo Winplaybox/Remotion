@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-09",
+  "slot": "pm",
+  "id": "ep-2026-12-09-pm-arxiv-ai-memory-bug",
+  "series": "Fine Print",
+  "title": "2.2% Accuracy! AI memory ka hidden bug #shorts",
+  "sourceUrl": "https://arxiv.org/abs/2612.06323",
+  "source": {
+    "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+    "date": "07 Dec 2026",
+    "issuer": "arXiv (cs.AI · Zarreen Reza)"
+  },
+  "script": {
+    "hook": {
+      "number": "2.2%–13.3%",
+      "line": "AI Coin Flip Se Haara?",
+      "caption": "Jab aap apni AI ko koi life update dete ho, toh 9 bade LLMs coin flip se bhi 4x buri tarah fail ho rahe hain — sirf 2.2% se 13.3% accuracy! Kyun?",
+      "tts": "जब आप अपनी AI को कोई life update देते हो, तो 9 बड़े LLMs coin flip से भी बुरी तरह fail हो रहे हैं — सिर्फ़ 2.2 से 13.3 percent accuracy! ऐसा क्यों?",
+      "seconds": 4,
+      "proof": {
+        "source": "arXiv:2612.06323",
+        "page": "Abstract · p.1",
+        "date": "07 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "arXiv:2612.06323 — Implicit Preference Failure",
+      "issuer": "arXiv cs.AI · 27,720 Test Items",
+      "date": "07 Dec 2026",
+      "image": "daily/2026-12-09-pm/doc-1.jpg",
+      "caption": "Research Paper (arXiv:2612.06323): 9 LLMs (Qwen3.5 & Gemma-3) ko 27,720 conversations par test kiya gaya ki kya woh implicit life changes samajhte hain.",
+      "tts": "यह arXiv:2612.06323 research paper है, जिसमें 9 LLMs को 27,720 items पर test किया गया कि क्या वे आपके implicit life updates समझते हैं.",
+      "seconds": 6,
+      "proof": {
+        "source": "arXiv:2612.06323",
+        "page": "Cover · p.1",
+        "date": "07 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "9 Models Fail Below 50% Coin Flip",
+        "page": "daily/2026-12-09-pm/doc-1.jpg",
+        "box": [
+          0.0655,
+          0.2075,
+          0.8495,
+          0.0604
+        ],
+        "quote": "Evaluating nine models on 27,720 items, we find that assistants honor explicitly declared revisions with near-perfect accuracy but barely recognize revisions implied by events, performing significantly below chance at 2.2 to 13.3%.",
+        "decoded": "Seedha bolne par ~100% pass, par situation se samajhne par 2.2%–13.3% par collapse!",
+        "proof": {
+          "source": "arXiv:2612.06323",
+          "page": "Abstract · p.1",
+          "date": "07 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 1: Aapne kaha 'Mujhe metro pasand hai', phir bola 'Metro strike par hai'. Explicit badlaav mein AI ~100% sahi hai, par is situation par 2.2%–13.3% par gir gaya! Par kya 'thinking mode' isse theek karta hai?",
+        "tts": "पहला point. मान लो आपने कहा 'मुझे metro पसंद है', फिर बताया 'Metro strike पर है'. Direct बोलने पर AI 100 percent सही है, पर situation समझाने पर 2.2 से 13.3 percent पर गिर गया! क्या thinking mode इसे ठीक करता है?",
+        "seconds": 9
+      },
+      {
+        "title": "36x Tokens Bhi Beasar — AI Khud Ko Ignore Karta Hai",
+        "page": "daily/2026-12-09-pm/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.1198,
+          0.8536,
+          0.0794
+        ],
+        "quote": "We demonstrate that this deficit is neither a long-context retrieval failure nor a bottleneck solvable by increased test-time computation. Blind-scored reasoning traces reveal a dissociation between stated reasoning and final choice where models that derive an event's consequence are no more likely to act on it than those that do not.",
+        "decoded": "Twist: 36x reasoning tokens se sirf +1.7 pts farq — AI sahi reason nikal kar bhi galat chun leta hai!",
+        "proof": {
+          "source": "arXiv:2612.06323",
+          "page": "p.1–2 · Fig 1",
+          "date": "07 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! 36x zyada reasoning tokens kharch karne par bhi sirf +1.7 points badhe! AI apni thinking mein sahi natija nikal leta hai, phir bhi purani baat par atka rehta hai!",
+        "tts": "यही सबसे बड़ा twist है! 36 गुना ज़्यादा reasoning tokens खर्च करने पर भी सिर्फ़ 1.7 points बढ़े! AI अपने thinking trace में सही नतीजा निकाल लेता है, फिर भी पुरानी बात पर अटका रहता है!",
+        "seconds": 10
+      },
+      {
+        "title": "Humans 93.3% vs Models 2.2%",
+        "page": "daily/2026-12-09-pm/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.2885,
+          0.8289,
+          0.0414
+        ],
+        "quote": "These implicit signals are nevertheless highly legible to humans, as annotators resolve them at 93.3% accuracy, maintaining 90.0% on strictly unambiguous subsets where model accuracy falls to 2.2%.",
+        "decoded": "Jahan insaan 93.3% sahi samajhte hain, wahan sabse saaf cases mein AI 2.2% par atka!",
+        "proof": {
+          "source": "arXiv:2612.06323",
+          "page": "Abstract · p.1",
+          "date": "07 Dec 2026"
+        },
+        "caption": "Point 3: Insaano ne wahi sawal 93.3% accuracy se solve kiye — aur sabse simple cases mein bhi AI 2.2% par fail raha kyunki 24% trace ke andar hi uska purana bias answer lock kar deta hai!",
+        "tts": "तीसरा point. इंसानों ने वही सवाल 93.3 percent accuracy से सही किए — जबकि सबसे आसान cases में भी AI 2.2 percent पर अटका रहा क्योंकि वह Turn 1 के rule को तोड़ नहीं पाता.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "AI agents se indirect hints par bharosa mat karo — change seedha likho",
+        "Purani saved memory ya system rule delete kiye bina AI naya context ignore karta hai",
+        "Kya aapka AI chatbot bhi purani baat pakad kar baitha rehta hai? Comment karo"
+      ],
+      "proof": {
+        "source": "arXiv:2612.06323",
+        "page": "p.1–3 · Findings",
+        "date": "07 Dec 2026"
+      },
+      "caption": "Aap par asar: ChatGPT ya AI agents use karte waqt jab situation badle toh explicitly likho — warna AI purani memory par hi chalta rahega! Kya aapne yeh bug notice kiya? Comment karo!",
+      "tts": "आप पर असर. AI agents use करते वक्त जब situation बदले तो साफ़-साफ़ लिखो — वरना AI पुरानी memory पर ही चलता रहेगा! क्या आपने यह bug notice किया? Comment करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — isliye agli baar yaad rakhna...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — इसलिए अगली बार याद रखना...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya aapka AI chatbot bhi purani baat pakad kar baitha rehta hai?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: naya official document breakdown",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "2.2% Accuracy! AI memory ka hidden bug #shorts",
+    "description": "arXiv:2612.06323 tests 9 LLMs across 27,720 items: humans resolve implicit life-event preference updates at 93.3%, while AI assistants collapse to 2.2%–13.3% even with 36x reasoning tokens.\nOfficial Paper: https://arxiv.org/abs/2612.06323\n#AIAgents #LLM #TechResearch #ArtificialIntelligence #Unpaper",
+    "tags": [
+      "AI memory bug arXiv 2612.06323",
+      "LLM implicit preference updates",
+      "why AI chatbots ignore context",
+      "AI reasoning tokens study",
+      "personalized AI agents fail",
+      "AI research India",
+      "Unpaper"
+    ],
+    "caption": "Humans: 93.3% ✅ vs 9 LLMs: 2.2%–13.3% ❌ New arXiv:2612.06323 study shows why AI agents fail to update when your situation changes — even with 36x reasoning!\n\nOfficial Paper: https://arxiv.org/abs/2612.06323\n#AIAgents #LLM #TechResearch #ArtificialIntelligence #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "NOTICED?"
+}
