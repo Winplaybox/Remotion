@@ -129,7 +129,7 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core
       - run: npm ci
       - uses: actions/setup-python@v5
-        with: { python-version: "3.11", cache: pip, cache-dependency-path: requirements.txt }
+        with: { python-version: "3.11" }
       # Pin av<18: PyAV 19.x dropped metadata_errors='ignore' from av.open(), breaking faster-whisper.
       - run: python -m pip install --quiet "faster-whisper>=1.2.1" "av<18"
       - name: Cache Whisper model
