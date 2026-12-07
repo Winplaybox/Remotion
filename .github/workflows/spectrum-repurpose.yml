@@ -5,8 +5,9 @@ name: Spectrum Repurpose (YouTube URL -> spectrum video)
 # A video URL makes one video; a channel URL makes all its videos + Shorts (Shorts render 9:16, videos 16:9).
 # Needs: secret SPECTRUM_PIPELINE_TOKEN (read access to winplaybox-YT/yt-spectrum-pipeline), plus the existing
 # GEMINI_API_KEY, OVD_WORKER_KEY, variable OVD_WORKER_URL and YT_TOKEN_<CHANNEL> (+ _CLIENT or YT_CLIENT_SECRET_JSON).
-# Job state (and in-flight renders) live in the Actions cache per channel: re-running the same URL resumes, retries
-# failed items, never uploads twice, and for channels continues with the next `limit` videos.
+# Upload runs keep job state (and in-flight renders) in the Actions cache per channel: re-running the same URL resumes, retries
+# failed items, never uploads twice, and for channels continues with the next `limit` videos. Render-only runs start
+# clean (no cache) and only need the YouTube token for channel/playlist URLs.
 on:
   workflow_dispatch:
     inputs:
@@ -104,13 +105,15 @@ jobs:
       HAS_PIPELINE_TOKEN: ${{ secrets.SPECTRUM_PIPELINE_TOKEN != '' }}
     steps:
       - name: Check secrets
+        env:
+          IN_UPLOAD: ${{ inputs.upload }}
         run: |
           missing=()
           [ "$HAS_PIPELINE_TOKEN" = "true" ] || missing+=("secret SPECTRUM_PIPELINE_TOKEN")
           [ -n "$GEMINI_API_KEY" ] || missing+=("secret GEMINI_API_KEY")
           [ -n "$OVD_WORKER_URL" ] || missing+=("variable OVD_WORKER_URL")
           [ -n "$OVD_WORKER_KEY" ] || missing+=("secret OVD_WORKER_KEY")
-          [ -n "$YT_TOKEN_JSON" ] || missing+=("secret YT_TOKEN_${{ inputs.channel }}")
+          [ "$IN_UPLOAD" != "true" ] || [ -n "$YT_TOKEN_JSON" ] || missing+=("secret YT_TOKEN_${{ inputs.channel }}")
           if [ ${#missing[@]} -gt 0 ]; then printf '::error::Missing %s\n' "${missing[@]}"; exit 1; fi
       - uses: actions/checkout@v4
         with:
@@ -123,13 +126,14 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core
       - run: npm ci
       - name: Restore job state
+        if: inputs.upload
         uses: actions/cache/restore@v4
         with:
           path: |
             ${{ github.workspace }}/spectrum-data
             ${{ github.workspace }}/spectrum-work
-          key: spectrum-${{ inputs.upload && 'jobs' || 'preview' }}-${{ inputs.channel }}-${{ github.run_id }}
-          restore-keys: spectrum-${{ inputs.upload && 'jobs' || 'preview' }}-${{ inputs.channel }}-
+          key: spectrum-jobs-${{ inputs.channel }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: spectrum-jobs-${{ inputs.channel }}-
       - name: Run pipeline
         env:
           IN_URL: ${{ inputs.url }}
@@ -146,13 +150,13 @@ jobs:
           [ "$IN_UPLOAD" = "true" ] || args+=(--no-upload)
           npm run pipeline -- "${args[@]}"
       - name: Save job state
-        if: always()
+        if: always() && inputs.upload
         uses: actions/cache/save@v4
         with:
           path: |
             ${{ github.workspace }}/spectrum-data
             ${{ github.workspace }}/spectrum-work
-          key: spectrum-${{ inputs.upload && 'jobs' || 'preview' }}-${{ inputs.channel }}-${{ github.run_id }}
+          key: spectrum-jobs-${{ inputs.channel }}-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Upload renders
         if: always() && !inputs.upload
         uses: actions/upload-artifact@v4
