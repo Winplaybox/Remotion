@@ -3,11 +3,13 @@
  * MindNest V2 Autopilot — generates the next MindNest V2 episode (Option B: Storybook Classic)
  * using the 5-Phase Viral Blueprint across all 8 active languages (hi, es, ar, de, ja, ko, fil, vi),
  * then draws that episode's OWN cast (content/mindnest/cast.json): an art plan from the script, bespoke plates,
- * one pose cut-out per character beat (Gemini image + reference sheets, rembg cut-out), a per-episode emblem,
+ * one pose cut-out per character beat (Cloudflare FLUX.2 klein by default or Gemini image, with rembg cut-out),
+ * a per-episode emblem,
  * and wires art.ts. Nothing is ever copied from another episode: any failure stops the run (no PR) instead.
  *
  * Usage:
  *   node scripts/mindnest/generate-v2-episode.mjs [--count 1] [--dry]
+ *   node scripts/mindnest/generate-v2-episode.mjs --art-smoke <outDir>
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -26,25 +28,47 @@ const args = process.argv.slice(2);
 const opt = (k, def) => (args.includes(k) ? args[args.indexOf(k) + 1] : def);
 const dry = args.includes("--dry");
 const count = Math.max(1, Number(opt("--count", "1")) || 1);
+const artSmoke = args.includes("--art-smoke") ? opt("--art-smoke", "") : null;
 
 const geminiKey = process.env.GEMINI_API_KEY;
+const imageBackend = process.env.MINDNEST_IMAGE_BACKEND || "cloudflare";
+const artUrl = process.env.MINDNEST_ART_URL || "https://mindnest-art.sagarsuthar530.workers.dev/generate";
+const fluxModel = process.env.MINDNEST_FLUX_MODEL || "@cf/black-forest-labs/flux-2-klein-4b";
+const fluxSheetModel = process.env.MINDNEST_FLUX_SHEET_MODEL || "@cf/black-forest-labs/flux-2-klein-9b";
 
-/** Gemini often answers 429/5xx under load ("high demand"); wait and retry instead of failing the day's episode. */
-async function geminiFetch(url, init, tries = 5) {
+/** Retry transient art/text API failures instead of failing the day's episode. */
+async function retryFetch(url, init, label, retryStatuses = [429, 500, 502, 503, 504], tries = 5) {
   for (let i = 1; ; i++) {
     let res;
     try {
       res = await fetch(url, init);
     } catch (e) {
       if (i >= tries) throw e;
-      console.warn(`Gemini request failed (${e.cause?.code || e.message})`);
+      console.warn(`${label} request failed (${e.cause?.code || e.message})`);
     }
-    if (res && (res.ok || i >= tries || ![429, 500, 502, 503, 504].includes(res.status))) return res;
+    if (res && (res.ok || i >= tries || !retryStatuses.includes(res.status))) return res;
     const wait = 15000 * 2 ** (i - 1);
-    console.warn(`Gemini ${res?.status ?? "network error"}, retry ${i}/${tries - 1} in ${wait / 1000}s`);
+    console.warn(`${label} ${res?.status ?? "network error"}, retry ${i}/${tries - 1} in ${wait / 1000}s`);
     await new Promise((r) => setTimeout(r, wait));
   }
 }
+
+async function artToken() {
+  if (process.env.MINDNEST_ART_KEY) return process.env.MINDNEST_ART_KEY;
+  const url = process.env.ACTIONS_ID_TOKEN_REQUEST_URL;
+  const requestToken = process.env.ACTIONS_ID_TOKEN_REQUEST_TOKEN;
+  if (url && requestToken) {
+    const res = await fetch(`${url}&audience=mindnest-art`, {
+      headers: { Authorization: `bearer ${requestToken}` }
+    });
+    if (!res.ok) throw new Error(`Cloudflare art OIDC token request ${res.status}: ${await res.text()}`);
+    const data = await res.json();
+    if (typeof data.value !== "string" || !data.value) throw new Error("Cloudflare art OIDC token response has no value");
+    return data.value;
+  }
+  throw new Error("Cloudflare art needs id-token: write permission or MINDNEST_ART_KEY");
+}
+
 const geminiModel = process.env.GEMINI_MODEL || "gemini-3.8-flash";
 const imageModel = process.env.GEMINI_IMAGE_MODEL || "gemini-2.5-flash-image";
 const python = process.env.PYTHON || "python";
@@ -102,11 +126,11 @@ Return ONLY valid JSON wrapped in \`\`\`json ... \`\`\`:
   // 11 languages of text need far more than 4096 tokens; a cut-off reply is invalid JSON, so ask for JSON mode and retry.
   let lastErr;
   for (let attempt = 1; attempt <= 3; attempt++) {
-    const res = await geminiFetch(`https://generativelanguage.googleapis.com/v1beta/models/${geminiModel}:generateContent?key=${geminiKey}`, {
+    const res = await retryFetch(`https://generativelanguage.googleapis.com/v1beta/models/${geminiModel}:generateContent?key=${geminiKey}`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ contents: [{ role: "user", parts: [{ text: prompt }] }], generationConfig: { temperature: 0.7, maxOutputTokens: 32768, responseMimeType: "application/json" } })
-    });
+    }, "Gemini");
     if (!res.ok) throw new Error(`Gemini API ${res.status}: ${await res.text()}`);
     const data = await res.json();
     const cand = data.candidates?.[0];
@@ -141,13 +165,13 @@ function englishStory(n) {
 }
 
 async function gemini(parts, generationConfig) {
-  if (!geminiKey) throw new Error("GEMINI_API_KEY is required to draw MindNest V2 art");
+  if (!geminiKey) throw new Error("GEMINI_API_KEY is required for Gemini requests");
   const model = generationConfig.responseModalities ? imageModel : geminiModel;
-  const res = await geminiFetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${geminiKey}`, {
+  const res = await retryFetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${geminiKey}`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ contents: [{ role: "user", parts }], generationConfig })
-  });
+  }, "Gemini");
   if (!res.ok) throw new Error(`Gemini ${model} ${res.status}: ${await res.text()}`);
   return (await res.json()).candidates?.[0]?.content?.parts ?? [];
 }
@@ -201,7 +225,71 @@ function validatePlan(plan, castIds) {
 const mime = (f) => (f.endsWith(".webp") ? "image/webp" : f.endsWith(".jpg") ? "image/jpeg" : "image/png");
 const refPath = (characters, id) => path.join(styleDir, characters[id].ref);
 
-async function drawImage(prompt, refs, outPng, aspectRatio) {
+async function drawCloudflareImage(prompt, refs, outPng, aspectRatio, model, opts = {}) {
+  if (refs.length > 4) throw new Error(`Cloudflare art supports at most 4 reference images; received ${refs.length}`);
+  if (prompt.length > 8000) throw new Error(`Cloudflare art prompt exceeds 8000 characters (${prompt.length})`);
+  const dimensions = aspectRatio === "1:1" ? [1024, 1024] : aspectRatio === "9:16" ? [768, 1376] : null;
+  if (!dimensions) throw new Error(`Unsupported Cloudflare art aspect ratio: ${aspectRatio}`);
+  const [width, height] = dimensions;
+  const token = await artToken();
+  const form = new FormData();
+  form.append("model", model || fluxModel);
+  form.append("prompt", prompt);
+  form.append("width", String(width));
+  form.append("height", String(height));
+  if (opts.seed != null) form.append("seed", String(opts.seed));
+
+  const refsDir = fs.mkdtempSync(path.join(path.dirname(outPng), ".flux-refs-"));
+  try {
+    const prepareRef = `from PIL import Image
+import sys
+im = Image.open(sys.argv[1]).convert("RGBA")
+white = Image.new("RGBA", im.size, (255, 255, 255, 255))
+im = Image.alpha_composite(white, im).convert("RGB")
+im.thumbnail((508, 508), Image.Resampling.LANCZOS)
+im.save(sys.argv[2], "PNG")`;
+    for (const [index, ref] of refs.entries()) {
+      const prepared = path.join(refsDir, `ref-${index}.png`);
+      execFileSync(python, ["-c", prepareRef, ref, prepared], { stdio: "inherit" });
+      form.append(`input_image_${index}`, new Blob([fs.readFileSync(prepared)], { type: "image/png" }), `ref-${index}.png`);
+    }
+
+    const endpoint = artUrl.replace(/\/+$/, "");
+    const url = endpoint.endsWith("/generate") ? endpoint : `${endpoint}/generate`;
+    const res = await retryFetch(
+      url,
+      { method: "POST", headers: { Authorization: `Bearer ${token}` }, body: form },
+      "Cloudflare art",
+      [500, 502, 503, 504]
+    );
+    const responseText = await res.text();
+    if (!res.ok) {
+      let detail = responseText;
+      try { detail = JSON.parse(responseText).error || responseText; } catch {}
+      throw new Error(`Cloudflare art ${res.status}: ${detail || "request failed"}`);
+    }
+    let data;
+    try {
+      data = JSON.parse(responseText);
+    } catch {
+      throw new Error("Cloudflare art response was not valid JSON");
+    }
+    if (typeof data.image !== "string") throw new Error(`Cloudflare art response has no image: ${data.error || "unknown error"}`);
+    const bytes = Buffer.from(data.image, "base64");
+    const isPng = bytes.subarray(0, 8).equals(Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]));
+    const isJpeg = bytes.length >= 3 && bytes[0] === 0xff && bytes[1] === 0xd8 && bytes[2] === 0xff;
+    if (!isPng && !isJpeg) throw new Error("Cloudflare art response image is not a PNG or JPEG");
+    fs.writeFileSync(outPng, bytes);
+  } finally {
+    fs.rmSync(refsDir, { recursive: true, force: true });
+  }
+}
+
+async function drawImage(prompt, refs, outPng, aspectRatio, opts = {}) {
+  if (imageBackend === "cloudflare") {
+    return drawCloudflareImage(prompt, refs, outPng, aspectRatio, opts.model || fluxModel, opts);
+  }
+  if (imageBackend !== "gemini") throw new Error(`Unsupported MINDNEST_IMAGE_BACKEND: ${imageBackend}`);
   const parts = [{ text: prompt }, ...refs.map((f) => ({ inlineData: { mimeType: mime(f), data: fs.readFileSync(f).toString("base64") } }))];
   const out = await gemini(parts, { responseModalities: ["IMAGE"], imageConfig: { aspectRatio } });
   const img = out.find((p) => p.inlineData?.data);
@@ -210,10 +298,14 @@ async function drawImage(prompt, refs, outPng, aspectRatio) {
 }
 
 async function drawCutout(desc, ids, characters, outWebp, tmp) {
-  const looks = ids.map((id) => `${characters[id].name} is ${characters[id].look}.`).join(" ");
   const refs = [...new Set(ids.map((id) => refPath(characters, id)))];
+  const looks = ids.map((id) => {
+    const refIndex = refs.indexOf(refPath(characters, id));
+    return `${characters[id].name}, ${characters[id].look}, drawn exactly like reference image ${refIndex}`;
+  }).join("; ");
+  const prompt = `${STYLE}Exactly ${ids.length} character${ids.length === 1 ? "" : "s"}, no others: ${looks}. ${desc}${CUT_TAIL}`;
   const png = path.join(tmp, `${path.basename(outWebp, ".webp")}.png`);
-  await drawImage(`${STYLE}${looks} ${desc}${CUT_TAIL}`, refs, png, "1:1");
+  await drawImage(prompt, refs, png, "1:1");
   execFileSync(python, [cutoutPy, png, outWebp], { stdio: "inherit" });
 }
 
@@ -247,7 +339,8 @@ async function drawNewCharacter(c, cast, tmp) {
   const rel = `cast/${c.id}.webp`;
   fs.mkdirSync(path.join(styleDir, "cast"), { recursive: true });
   const png = path.join(tmp, `ref-${c.id}.png`);
-  await drawImage(`${STYLE}Character design sheet: ${c.name}, ${c.look}, a ${c.species}. Standing, friendly smile, three-quarter view.${CUT_TAIL}`, [path.join(styleDir, "characters.png")], png, "1:1");
+  const prompt = `${STYLE}Character design sheet: ${c.name}, ${c.look}, a ${c.species}. Standing, friendly smile, three-quarter view, drawn in the same style as reference image 0, exactly one character.${CUT_TAIL}`;
+  await drawImage(prompt, [path.join(styleDir, "cast", "chintu.webp")], png, "1:1", { model: fluxSheetModel });
   execFileSync(python, [cutoutPy, png, path.join(styleDir, rel), "900"], { stdio: "inherit" });
   cast.characters[c.id] = { name: c.name, ...(c.names ? { names: c.names } : {}), species: c.species, legacyKind: LEGACY_KINDS.includes(c.species) ? c.species : null, ref: rel, look: c.look };
 }
@@ -350,6 +443,23 @@ async function drawEpisode(n, castIds, plan, cast) {
   } finally {
     fs.rmSync(tmp, { recursive: true, force: true });
   }
+}
+
+if (args.includes("--art-smoke")) {
+  if (!artSmoke) throw new Error("--art-smoke requires an output directory");
+  const outDir = path.resolve(artSmoke);
+  const cast = loadCast();
+  fs.mkdirSync(outDir, { recursive: true });
+  const tmp = fs.mkdtempSync(path.join(outDir, ".art-smoke-"));
+  try {
+    await drawPlate("a sunny forest clearing beside a small river with a wooden bridge", path.join(outDir, "plate.jpg"), tmp);
+    await drawCutout("Rani gently hugs Chintu, both smiling", ["chintu", "rani"], cast.characters, path.join(outDir, "chintu-rani.webp"), tmp);
+    await drawCutout("standing together, waving hello", ["chintu", "mimi"], cast.characters, path.join(outDir, "chintu-mimi.webp"), tmp);
+  } finally {
+    fs.rmSync(tmp, { recursive: true, force: true });
+  }
+  console.log(`[mindnest:art-smoke] wrote outputs to ${outDir}`);
+  process.exit(0);
 }
 
 const artNums = new Set(existingArtNumbers());

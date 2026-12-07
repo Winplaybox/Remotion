@@ -12,6 +12,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  id-token: write
 
 concurrency:
   group: mindnest-v2-episodes
@@ -26,6 +27,8 @@ jobs:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
       GEMINI_IMAGE_MODEL: ${{ vars.GEMINI_IMAGE_MODEL || 'gemini-2.5-flash-image' }}
+      MINDNEST_IMAGE_BACKEND: ${{ vars.MINDNEST_IMAGE_BACKEND || 'cloudflare' }}
+      MINDNEST_ART_URL: ${{ vars.MINDNEST_ART_URL || 'https://mindnest-art.sagarsuthar530.workers.dev/generate' }}
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4

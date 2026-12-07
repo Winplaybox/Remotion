@@ -4,7 +4,7 @@
       "name": "Chintu",
       "species": "cheetah cub",
       "legacyKind": "cheetah",
-      "ref": "characters.png",
+      "ref": "cast/chintu.webp",
       "look": "the SMALL cheetah cub from the reference sheet: golden fur with black spots, black tear lines, red scarf around his neck",
       "names": {
         "hi": "चिंटू",
@@ -17,7 +17,7 @@
       "name": "Rani",
       "species": "cheetah",
       "legacyKind": "cheetah",
-      "ref": "characters.png",
+      "ref": "cast/rani.webp",
       "look": "the grown-up mother cheetah from the reference sheet, no scarf",
       "names": {
         "hi": "रानी",
