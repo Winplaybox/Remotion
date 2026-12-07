@@ -218,7 +218,7 @@ async function repairNames(text, castIds, characters, englishStory) {
       s: text[lang]?.s
     }]));
     const context = Array.isArray(englishStory) ? englishStory : [String(englishStory ?? "")];
-    const prompt = `Rewrite only the listed languages' title, moral, and four story lines in this MindNest fable. Preserve the original meaning and line counts: exactly 2 title lines, 2 moral lines, and 4 story lines. Each listed character's exact label must appear at least once in that language's text; do not translate, change, or transliterate a listed label. A null label means no word is configured for that character in the language, so do not invent one. Keep each title line <= 16 characters, or <= 7 for ja and ko; keep the two moral lines concise for the existing moral card. Return only JSON in this shape: {"text":{"ja":{"title":["line1","line2"],"moral":["line1","line2"],"s":["s1","s2","s3","s4"]}}}. Include only the listed languages.
+    const prompt = `Rewrite only the listed languages' title, moral, and four story lines in this MindNest fable. Preserve the original meaning and line counts: exactly 2 title lines, 2 moral lines, and 4 story lines. Each listed character's exact label must appear verbatim at least once in one of the four story lines (s); a mention in the title or moral does not count. Do not translate, change, or transliterate a listed label. A null label means no word is configured for that character in the language, so do not invent one. Keep each title line <= 16 characters, or <= 7 for ja and ko; keep the two moral lines concise for the existing moral card. Return only JSON in this shape: {"text":{"ja":{"title":["line1","line2"],"moral":["line1","line2"],"s":["s1","s2","s3","s4"]}}}. Include only the listed languages.
 
 Required character labels by language:
 ${JSON.stringify(requirements)}
@@ -590,8 +590,11 @@ for (let k = 0; k < count; k++) {
     if (unknown.length) throw new Error(`Script cast has undefined characters: ${unknown.join(", ")}`);
     if (castIds.length < 2) throw new Error("Script must star Chintu plus at least one other animal");
     const characters = { ...cast.characters, ...Object.fromEntries(fresh.map((c) => [c.id, c])) };
-    await repairNames(generated.text, castIds, characters, generated.text.en?.s);
-    await repairTitleFit(generated.text, generated.text.en?.s);
+    for (let attempt = 0; attempt < 3; attempt++) {
+      await repairNames(generated.text, castIds, characters, generated.text.en?.s);
+      await repairTitleFit(generated.text, generated.text.en?.s);
+      if (!nameProblems(generated.text, castIds, characters).length) break;
+    }
     checkNames(generated.text, castIds, characters);
     newFable = { id: fableId, text: generated.text, cast: castIds, fresh };
     story = generated.text.en?.s;
