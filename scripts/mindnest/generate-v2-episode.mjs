@@ -15,6 +15,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
+import { titleProblems } from "./title-fit.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
 const fablesPath = path.join(root, "content", "mindnest", "fables.ts");
@@ -95,7 +96,7 @@ than the last episodes when possible). Reuse an existing character only if it tr
 
 Apply the 5-PHASE VIRAL BLUEPRINT internally before outputting JSON:
 - PHASE 1 (Outlier Angle): Pick a surprising, relatable dilemma (e.g. a glowing shortcut, an unexpected friendship, a secret test of honesty/courage/kindness).
-- PHASE 2 (CTR Packaging): Titles strictly <= 55 chars (2 short lines for the title card, e.g. ["चिंटू और", "जादुई पत्थर"]).
+- PHASE 2 (CTR Packaging): Each title is exactly 2 lines; every line is <= 16 characters including spaces (<= 7 characters for ja and ko), e.g. ["चिंटू और", "जादुई पत्थर"].
 - PHASE 3 (Retention & Pacing):
   - s[0] (0-3s Hook): Zero slow intro! Open immediately with a vivid, intriguing moment.
   - s[1]: Chintu's mistake or bold attempt.
@@ -145,6 +146,60 @@ Return ONLY valid JSON wrapped in \`\`\`json ... \`\`\`:
     }
   }
   throw lastErr;
+}
+
+function formatTitleProblems(problems) {
+  return problems.map((problem) => {
+    if (problem.max === 2) return `${problem.lang}: title has ${problem.length} lines; expected exactly 2`;
+    const line = problem.text.trim()
+      ? `line ${problem.line + 1} "${problem.text}" (${problem.length}/${problem.max} characters)`
+      : `line ${problem.line + 1} is empty`;
+    return `${problem.lang}: ${line}`;
+  }).join("\n  ");
+}
+
+async function repairTitleFit(text, englishStory) {
+  let problems = titleProblems(text);
+  for (let attempt = 1; problems.length && attempt <= 3; attempt++) {
+    const languages = [...new Set(problems.map(({ lang }) => lang))];
+    const titles = Object.fromEntries(languages.map((lang) => [lang, text[lang]?.title]));
+    const context = Array.isArray(englishStory) ? englishStory : [String(englishStory ?? "")];
+    const prompt = `Repair only these MindNest fable title pairs. Each title must be exactly 2 non-empty strings; every line must be <= 16 characters including spaces, or <= 7 characters for ja and ko. Preserve the same meaning. Keep any character names exactly as spelled in the current title pair and the language's text; do not add or transliterate names. Return only JSON in this shape: {"titles":{"lang":["line1","line2"]}}. Include only the listed languages.
+
+English story context:
+${context.map((line, index) => `${index + 1}. ${line}`).join("\n")}
+
+Current title pairs:
+${JSON.stringify(titles)}`;
+    console.log(`[mindnest:v2] title repair ${attempt}/3: ${languages.join(", ")}`);
+    const res = await retryFetch(`https://generativelanguage.googleapis.com/v1beta/models/${geminiModel}:generateContent?key=${geminiKey}`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        contents: [{ role: "user", parts: [{ text: prompt }] }],
+        generationConfig: { temperature: 0.2, maxOutputTokens: 4096, responseMimeType: "application/json" }
+      })
+    }, "Gemini title repair");
+    if (!res.ok) throw new Error(`Gemini title repair ${res.status}: ${await res.text()}`);
+    const data = await res.json();
+    const raw = (data.candidates?.[0]?.content?.parts || []).map((part) => part.text || "").join("\n");
+    const match = raw.match(/```json\s*([\s\S]*?)```/) || raw.match(/(\{[\s\S]*\})/);
+    if (match) {
+      try {
+        const repaired = JSON.parse(match[1]);
+        const replacements = repaired.titles ?? repaired;
+        for (const lang of languages) {
+          if (Array.isArray(replacements?.[lang]) && text[lang]) text[lang].title = replacements[lang];
+        }
+      } catch (error) {
+        console.warn(`[mindnest:v2] title repair ${attempt}/3 returned invalid JSON: ${error.message}`);
+      }
+    } else {
+      console.warn(`[mindnest:v2] title repair ${attempt}/3 returned no JSON`);
+    }
+    problems = titleProblems(text);
+  }
+  if (problems.length) throw new Error(`Generated titles still fail to fit after 3 repairs:\n  ${formatTitleProblems(problems)}`);
 }
 
 const LEGACY_KINDS = ["cheetah", "lion", "fox", "rabbit", "elephant", "monkey", "crow", "owl", "deer", "bear", "mouse", "turtle"];
@@ -480,6 +535,7 @@ for (let k = 0; k < count; k++) {
     if (cast.fables[fableId]) throw new Error(`Fable id "${fableId}" already exists`);
     const missingLangs = ALL_LANGS.filter((lang) => !generated.text?.[lang]?.s?.length);
     if (missingLangs.length) throw new Error(`Generated fable is missing languages: ${missingLangs.join(", ")}`);
+    await repairTitleFit(generated.text, generated.text.en?.s);
     const castIds = [...new Set(["chintu", ...(generated.cast || [])])];
     const fresh = (generated.newCharacters || []).filter((c) => castIds.includes(c.id) && !cast.characters[c.id]);
     const unknown = castIds.filter((id) => !cast.characters[id] && !fresh.some((c) => c.id === id));
