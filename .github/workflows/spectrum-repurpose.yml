@@ -3,7 +3,7 @@ name: Spectrum Repurpose (YouTube URL -> spectrum video)
 # Manual only. Runs winplaybox-YT/yt-spectrum-pipeline with this repo's existing channel secrets:
 # YouTube URL/channel -> MP3 via the OVD worker -> Gemini metadata + poster/thumbnail -> Remotion spectrum video -> upload/schedule.
 # A video URL makes one video; a channel URL makes all its videos + Shorts (Shorts render 9:16, videos 16:9).
-# Needs: secret SPECTRUM_PIPELINE_TOKEN (read access to winplaybox-YT/yt-spectrum-pipeline), plus the existing
+# Needs: read access to winplaybox-YT/yt-spectrum-pipeline (public repo, or secret SPECTRUM_PIPELINE_TOKEN), plus the existing
 # GEMINI_API_KEY, OVD_WORKER_KEY, variable OVD_WORKER_URL and YT_TOKEN_<CHANNEL> (+ _CLIENT or YT_CLIENT_SECRET_JSON).
 # Upload runs keep job state (and in-flight renders) in the Actions cache per channel: re-running the same URL resumes, retries
 # failed items, never uploads twice, and for channels continues with the next `limit` videos. Render-only runs start
@@ -102,14 +102,12 @@ jobs:
       YT_TOKEN_JSON: ${{ secrets[format('YT_TOKEN_{0}', inputs.channel)] }}
       YT_CLIENT_SECRET_JSON: ${{ secrets[format('YT_TOKEN_{0}_CLIENT', inputs.channel)] || secrets.YT_CLIENT_SECRET_JSON }}
       KEEP_ARTIFACTS: ${{ inputs.upload && 'false' || 'true' }}
-      HAS_PIPELINE_TOKEN: ${{ secrets.SPECTRUM_PIPELINE_TOKEN != '' }}
     steps:
       - name: Check secrets
         env:
           IN_UPLOAD: ${{ inputs.upload }}
         run: |
           missing=()
-          [ "$HAS_PIPELINE_TOKEN" = "true" ] || missing+=("secret SPECTRUM_PIPELINE_TOKEN")
           [ -n "$GEMINI_API_KEY" ] || missing+=("secret GEMINI_API_KEY")
           [ -n "$OVD_WORKER_URL" ] || missing+=("variable OVD_WORKER_URL")
           [ -n "$OVD_WORKER_KEY" ] || missing+=("secret OVD_WORKER_KEY")
@@ -119,7 +117,7 @@ jobs:
         with:
           repository: winplaybox-YT/yt-spectrum-pipeline
           ref: ${{ inputs.pipeline_ref }}
-          token: ${{ secrets.SPECTRUM_PIPELINE_TOKEN }}
+          token: ${{ secrets.SPECTRUM_PIPELINE_TOKEN || github.token }}
           persist-credentials: false
       - uses: actions/setup-node@v4
         with: { node-version: "20", cache: "npm" }
