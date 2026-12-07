@@ -581,7 +581,7 @@ const FABLES: Fable[] = [
                       "Dusk was falling, and Chintu was completely lost inside the twisting maze woods!",
                       "Panicking, he sprinted at full speed, but the rushing made every path look darker.",
                       "Suddenly, tiny turtle Tiku whispered from the moss, 'Stop running, Chintu! Close your eyes and listen.'",
-                      "Chintu stood still as stone; through the silence, he heard mother Rani's gentle river call him home."
+                      "Chintu stood still as stone; in the silence, he heard the river's gentle song lead him home to mother Rani."
                 ]
           },
           "es": {
