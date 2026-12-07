@@ -18,6 +18,7 @@ import { fileURLToPath } from "node:url";
 import { legacySceneSources, LEGACY_KINDS } from "./legacy-scenes.mjs";
 import { nameProblems, NAME_LANGS as ALL_LANGS } from "./name-fit.mjs";
 import { titleProblems } from "./title-fit.mjs";
+import { formatGeminiFallbackError, geminiCandidates, geminiStatusAction } from "./gemini-fallback.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
 const fablesPath = path.join(root, "content", "mindnest", "fables.ts");
@@ -34,6 +35,10 @@ const count = Math.max(1, Number(opt("--count", "1")) || 1);
 const artSmoke = args.includes("--art-smoke") ? opt("--art-smoke", "") : null;
 
 const geminiKey = process.env.GEMINI_API_KEY;
+const geminiKeys = [
+  { keyIndex: 1, key: geminiKey },
+  { keyIndex: 2, key: process.env.GEMINI_API_KEY_2 }
+].filter(({ key }) => typeof key === "string" && key.trim());
 const imageBackend = process.env.MINDNEST_IMAGE_BACKEND || "cloudflare";
 const artUrl = process.env.MINDNEST_ART_URL || "https://mindnest-art.sagarsuthar530.workers.dev/generate";
 const fluxModel = process.env.MINDNEST_FLUX_MODEL || "@cf/black-forest-labs/flux-2-klein-4b";
@@ -47,7 +52,7 @@ async function retryFetch(url, init, label, retryStatuses = [429, 500, 502, 503,
       res = await fetch(url, init);
     } catch (e) {
       if (i >= tries) throw e;
-      console.warn(`${label} request failed (${e.cause?.code || e.message})`);
+      console.warn(`${label} request failed (${e.cause?.code || "network error"})`);
     }
     if (res && (res.ok || i >= tries || !retryStatuses.includes(res.status))) return res;
     const wait = 15000 * 2 ** (i - 1);
@@ -73,8 +78,43 @@ async function artToken() {
 }
 
 const geminiModel = process.env.GEMINI_MODEL || "gemini-3.8-flash";
+const geminiFallbackModels = (process.env.GEMINI_FALLBACK_MODELS || "gemini-2.5-flash,gemini-2.5-flash-lite").split(",");
 const imageModel = process.env.GEMINI_IMAGE_MODEL || "gemini-2.5-flash-image";
 const python = process.env.PYTHON || "python";
+
+async function geminiTextRequest(parts, generationConfig, label) {
+  if (!geminiKeys.length) throw new Error("GEMINI_API_KEY or GEMINI_API_KEY_2 is required for Gemini text requests");
+  const candidates = geminiCandidates(geminiModel, geminiFallbackModels, geminiKeys.map(({ keyIndex }) => keyIndex));
+  const failures = [];
+  for (const { model, keyIndex } of candidates) {
+    const key = geminiKeys.find((entry) => entry.keyIndex === keyIndex).key;
+    let res;
+    try {
+      res = await retryFetch(
+        `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(key)}`,
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ contents: [{ role: "user", parts }], generationConfig })
+        },
+        label,
+        [500, 502, 503, 504]
+      );
+    } catch {
+      throw new Error(`Gemini request failed at ${model}/key#${keyIndex}: network error`);
+    }
+    if (res.ok) {
+      if (model !== geminiModel || keyIndex !== 1) console.log(`[mindnest:v2] Gemini fallback: ${model} key#${keyIndex}`);
+      return res;
+    }
+    if (geminiStatusAction(res.status) === "fallback") {
+      failures.push({ model, keyIndex, status: res.status });
+      continue;
+    }
+    throw new Error(`Gemini request failed at ${model}/key#${keyIndex}: ${res.status}`);
+  }
+  throw new Error(formatGeminiFallbackError(failures));
+}
 
 function existingArtNumbers() {
   const src = fs.readFileSync(artPath, "utf8");
@@ -89,7 +129,7 @@ function existingFableIds() {
 }
 
 async function generateViralFable(nextN, usedIds) {
-  if (!geminiKey) throw new Error("GEMINI_API_KEY is required to generate a new MindNest fable");
+  if (!geminiKeys.length) throw new Error("GEMINI_API_KEY or GEMINI_API_KEY_2 is required to generate a new MindNest fable");
   const prompt = `Act as a top 0.1% YouTube Strategist, Viral Scriptwriter, and Packaging Director for "MindNest Tales" (60-second animated bedtime fables starring Chintu the cheetah cub and his mother Rani).
 Create Fable #${nextN} — an ORIGINAL, high-curiosity, emotionally gripping animal fable (NOT repeating: ${usedIds.join(", ")}).
 Chintu is always in the story. Give him 1-2 OTHER animal characters that the story is really about (a different animal family
@@ -128,12 +168,11 @@ Return ONLY valid JSON wrapped in \`\`\`json ... \`\`\`:
   // 11 languages of text need far more than 4096 tokens; a cut-off reply is invalid JSON, so ask for JSON mode and retry.
   let lastErr;
   for (let attempt = 1; attempt <= 3; attempt++) {
-    const res = await retryFetch(`https://generativelanguage.googleapis.com/v1beta/models/${geminiModel}:generateContent?key=${geminiKey}`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ contents: [{ role: "user", parts: [{ text: prompt }] }], generationConfig: { temperature: 0.7, maxOutputTokens: 32768, responseMimeType: "application/json" } })
-    }, "Gemini");
-    if (!res.ok) throw new Error(`Gemini API ${res.status}: ${await res.text()}`);
+    const res = await geminiTextRequest(
+      [{ text: prompt }],
+      { temperature: 0.7, maxOutputTokens: 32768, responseMimeType: "application/json" },
+      "Gemini"
+    );
     const data = await res.json();
     const cand = data.candidates?.[0];
     const raw = (cand?.content?.parts || []).map((p) => p.text || "").join("\n");
@@ -173,15 +212,11 @@ ${context.map((line, index) => `${index + 1}. ${line}`).join("\n")}
 Current title pairs:
 ${JSON.stringify(titles)}`;
     console.log(`[mindnest:v2] title repair ${attempt}/3: ${languages.join(", ")}`);
-    const res = await retryFetch(`https://generativelanguage.googleapis.com/v1beta/models/${geminiModel}:generateContent?key=${geminiKey}`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        contents: [{ role: "user", parts: [{ text: prompt }] }],
-        generationConfig: { temperature: 0.2, maxOutputTokens: 4096, responseMimeType: "application/json" }
-      })
-    }, "Gemini title repair");
-    if (!res.ok) throw new Error(`Gemini title repair ${res.status}: ${await res.text()}`);
+    const res = await geminiTextRequest(
+      [{ text: prompt }],
+      { temperature: 0.2, maxOutputTokens: 4096, responseMimeType: "application/json" },
+      "Gemini title repair"
+    );
     const data = await res.json();
     const raw = (data.candidates?.[0]?.content?.parts || []).map((part) => part.text || "").join("\n");
     const match = raw.match(/```json\s*([\s\S]*?)```/) || raw.match(/(\{[\s\S]*\})/);
@@ -229,15 +264,11 @@ ${context.map((line, index) => `${index + 1}. ${line}`).join("\n")}
 Current language text:
 ${JSON.stringify(currentText)}`;
     console.log(`[mindnest:v2] name repair ${attempt}/3: ${languages.join(", ")}`);
-    const res = await retryFetch(`https://generativelanguage.googleapis.com/v1beta/models/${geminiModel}:generateContent?key=${geminiKey}`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        contents: [{ role: "user", parts: [{ text: prompt }] }],
-        generationConfig: { temperature: 0.2, maxOutputTokens: 8192, responseMimeType: "application/json" }
-      })
-    }, "Gemini name repair");
-    if (!res.ok) throw new Error(`Gemini name repair ${res.status}: ${await res.text()}`);
+    const res = await geminiTextRequest(
+      [{ text: prompt }],
+      { temperature: 0.2, maxOutputTokens: 8192, responseMimeType: "application/json" },
+      "Gemini name repair"
+    );
     const data = await res.json();
     const raw = (data.candidates?.[0]?.content?.parts || []).map((part) => part.text || "").join("\n");
     const match = raw.match(/```json\s*([\s\S]*?)```/) || raw.match(/(\{[\s\S]*\})/);
@@ -281,14 +312,18 @@ function englishStory(n) {
 }
 
 async function gemini(parts, generationConfig) {
-  if (!geminiKey) throw new Error("GEMINI_API_KEY is required for Gemini requests");
-  const model = generationConfig.responseModalities ? imageModel : geminiModel;
-  const res = await retryFetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${geminiKey}`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ contents: [{ role: "user", parts }], generationConfig })
-  }, "Gemini");
-  if (!res.ok) throw new Error(`Gemini ${model} ${res.status}: ${await res.text()}`);
+  let res;
+  if (generationConfig.responseModalities) {
+    if (!geminiKey) throw new Error("GEMINI_API_KEY is required for Gemini image requests");
+    res = await retryFetch(`https://generativelanguage.googleapis.com/v1beta/models/${imageModel}:generateContent?key=${geminiKey}`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ contents: [{ role: "user", parts }], generationConfig })
+    }, "Gemini");
+    if (!res.ok) throw new Error(`Gemini ${imageModel} ${res.status}: ${await res.text()}`);
+  } else {
+    res = await geminiTextRequest(parts, generationConfig, "Gemini");
+  }
   return (await res.json()).candidates?.[0]?.content?.parts ?? [];
 }
 
