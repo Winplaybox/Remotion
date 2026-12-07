@@ -10,7 +10,7 @@ export function geminiCandidates(primaryModel, fallbackModels = [], keyIndexes =
 }
 
 export function geminiStatusAction(status) {
-  return [429, 500, 503].includes(status) ? "fallback" : "throw";
+  return [404, 429, 500, 503].includes(status) ? "fallback" : "throw";
 }
 
 export function isGeminiDailyLimit(body) {
@@ -18,7 +18,7 @@ export function isGeminiDailyLimit(body) {
 }
 
 export function shouldRetryRound(failures) {
-  return failures.length > 0 && !failures.every(({ status, daily }) => status === 429 && daily);
+  return failures.some(({ status, daily }) => (status === 429 && !daily) || status >= 500);
 }
 
 export function geminiRetryDelayMs(round) {
