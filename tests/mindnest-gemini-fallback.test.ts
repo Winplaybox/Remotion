@@ -75,15 +75,15 @@ describe("MindNest Gemini fallback selection", () => {
     ]);
   });
 
-  it("falls through on 429 and after-retry 500/503, but throws on 400", () => {
+  it("falls through on 404, 429 and after-retry 500/503, but throws on 400", () => {
     const result = runGeminiFallback({
       primary: "gemini-primary",
       fallbacks: [],
       keyIndexes: [1],
-      statuses: [429, 400, 500, 503],
+      statuses: [404, 429, 400, 500, 503],
       failures: []
     });
-    expect(result.actions).toEqual(["fallback", "throw", "fallback", "fallback"]);
+    expect(result.actions).toEqual(["fallback", "fallback", "throw", "fallback", "fallback"]);
   });
 
   it("formats failed combinations without including key values", () => {
@@ -119,6 +119,24 @@ describe("MindNest Gemini fallback selection", () => {
     expect(result.retryDecisions).toEqual([false]);
   });
 
+  it("does not retry rounds containing only 404s and daily 429s", () => {
+    const result = runGeminiFallback({
+      primary: "gemini-primary",
+      fallbacks: [],
+      keyIndexes: [1],
+      statuses: [],
+      failures: [],
+      retryFailures: [
+        [{ model: "gemini-primary", keyIndex: 1, status: 404 }],
+        [
+          { model: "gemini-primary", keyIndex: 1, status: 429, daily: true },
+          { model: "gemini-fallback", keyIndex: 1, status: 404 }
+        ]
+      ]
+    });
+    expect(result.retryDecisions).toEqual([false, false]);
+  });
+
   it("recognizes daily quota errors without returning their body", () => {
     const result = runGeminiFallback({
       primary: "gemini-primary",
@@ -148,6 +166,27 @@ describe("MindNest Gemini fallback selection", () => {
           { model: "gemini-fallback", keyIndex: 1, status: 503, daily: false }
         ],
         [{ model: "gemini-primary", keyIndex: 1, status: 429, daily: false }]
+      ]
+    });
+    expect(result.retryDecisions).toEqual([true, true]);
+  });
+
+  it("retries rounds with temporary failures mixed with 404s", () => {
+    const result = runGeminiFallback({
+      primary: "gemini-primary",
+      fallbacks: [],
+      keyIndexes: [1],
+      statuses: [],
+      failures: [],
+      retryFailures: [
+        [
+          { model: "gemini-primary", keyIndex: 1, status: 404 },
+          { model: "gemini-primary", keyIndex: 1, status: 429, daily: false }
+        ],
+        [
+          { model: "gemini-primary", keyIndex: 1, status: 404 },
+          { model: "gemini-primary", keyIndex: 1, status: 503, daily: false }
+        ]
       ]
     });
     expect(result.retryDecisions).toEqual([true, true]);
