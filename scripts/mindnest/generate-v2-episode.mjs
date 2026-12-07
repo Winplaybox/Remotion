@@ -435,7 +435,7 @@ if im.width>w: x=(im.width-w)//2; im=im.crop((x,0,x+w,im.height))
 im.save(${JSON.stringify(outJpg)}, quality=86)`]);
 }
 
-/** Every language's script must name every cast member (same rule as tests/story-visual-v2.test.ts), else the run fails. */
+/** Every language's story lines must name every cast member, else the run fails. */
 function checkNames(text, castIds, characters) {
   const problems = nameProblems(text, castIds, characters).map(({ lang, id, label }) =>
     label ? `${lang}: script never says "${label}" (${id})` : `${lang}: no word for ${id}`

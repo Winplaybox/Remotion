@@ -34,6 +34,21 @@ describe("MindNest character name checks", () => {
     expect(problems).toEqual([{ lang: "ja", id: "chintu", label: "チントゥ" }]);
   });
 
+  it("requires the name in a story line, not only in the title or moral", () => {
+    const titleOnly = Object.fromEntries(langs.map((lang) => [
+      lang,
+      { title: ["Chintu", "and friends"], moral: ["A good lesson", "for everyone"], s: ["The forest was quiet."] }
+    ]));
+    const moralOnly = Object.fromEntries(langs.map((lang) => [
+      lang,
+      { title: ["A quiet", "path"], moral: ["Chintu learns", "to be patient"], s: ["The forest was quiet."] }
+    ]));
+    const characters = { chintu: { name: "Chintu" } };
+    const expected = langs.map((lang) => ({ lang, id: "chintu", label: "Chintu" }));
+    expect(runNameProblems(titleOnly, ["chintu"], characters)).toEqual(expected);
+    expect(runNameProblems(moralOnly, ["chintu"], characters)).toEqual(expected);
+  });
+
   it("ignores the unnamed butterfly", () => {
     expect(runNameProblems({}, ["butterfly"], {
       butterfly: { name: "Blue butterfly" }
