@@ -86,7 +86,7 @@ async function artToken() {
 }
 
 const geminiModel = process.env.GEMINI_MODEL || "gemini-3.8-flash";
-const geminiFallbackModels = (process.env.GEMINI_FALLBACK_MODELS || "gemini-3.7-flash,gemini-3.5-flash,gemini-flash-latest,gemini-2.5-flash").split(",");
+const geminiFallbackModels = (process.env.GEMINI_FALLBACK_MODELS || "gemini-3.7-flash,gemini-3.5-flash,gemini-flash-latest,gemini-3.5-flash-lite,gemini-3.1-flash-lite").split(",");
 const imageModel = process.env.GEMINI_IMAGE_MODEL || "gemini-2.5-flash-image";
 const python = process.env.PYTHON || "python";
 
