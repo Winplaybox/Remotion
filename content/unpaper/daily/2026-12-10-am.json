@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-10",
+  "slot": "am",
+  "id": "ep-2026-12-10-am-sc-cheque-date-void",
+  "series": "Fine Print",
+  "title": "Cheque pe date badli? ₹16.26L bhi doobega! #shorts",
+  "sourceUrl": "https://www.sci.gov.in/view-pdf/?diary_no=289032023&type=j&order_date=2026-12-07&from=latest_judgements_order",
+  "source": {
+    "title": "M/s. RMH Control System v. M/s. Indo Swiss Electricals and Enterprises (2026 INSC 1322 · Crl.A. No. 5465 of 2026)",
+    "date": "07 Dec 2026",
+    "issuer": "Supreme Court of India (Sandeep Mehta & Devendra Kumar Upadhyaya, JJ.)"
+  },
+  "script": {
+    "hook": {
+      "number": "₹16.26L Void",
+      "line": "SC Cheque Bounce Ruling",
+      "caption": "Cheque bounce hone par ₹16,26,189 ka case Supreme Court ne ek chhoti galti ki wajah se kharij kar diya — aur accused azaad ho gaya!",
+      "tts": "Cheque bounce होने पर 16 लाख 26 हज़ार रुपये का case Supreme Court ने एक छोटी गलती की वजह से खारिज कर दिया — और आरोपी बरी हो गया!",
+      "seconds": 4,
+      "proof": {
+        "source": "SC · 2026 INSC 1322",
+        "page": "p.17–18 · Para 35–36",
+        "date": "07 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "RMH Control System v. Indo Swiss Electricals",
+      "issuer": "Supreme Court of India · 2026 INSC 1322",
+      "date": "07 Dec 2026",
+      "image": "daily/2026-12-10-am/doc-1.jpg",
+      "caption": "Official SC Judgment (07 Dec 2026, 18 pages): Cheque ki validity aur date overwrite karne par Section 138 NI Act ka bada kanoon.",
+      "tts": "यह 7 December 2026 का Supreme Court का official judgment है, जिसमें Section 138 cheque bounce कानून पर बड़ा फैसला आया.",
+      "seconds": 6,
+      "proof": {
+        "source": "SC · 2026 INSC 1322",
+        "page": "Cover · p.1",
+        "date": "07 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "3-Month Mandatory Cheque Validity",
+        "page": "daily/2026-12-10-am/doc-2.jpg",
+        "box": [
+          0.2052,
+          0.3737,
+          0.6275,
+          0.2
+        ],
+        "quote": "Under proviso (a) to Section 138 of the NI Act, read with the Reserve Bank of India Notification dated 4th November, 2011 (effective from 1st April, 2012), a cheque is required to be presented to the bank within a period of three months from the date on which it is drawn, i.e., within the period of its validity.",
+        "decoded": "Cheque draw hone ke 3 months ke andar bank mein lagana mandatory hai",
+        "proof": {
+          "source": "SC · 2026 INSC 1322",
+          "page": "p.15 · Para 27",
+          "date": "07 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 1: RBI rule aur Section 138 ke tehat har cheque sirf 3 months valid hota hai — par yahan complainant ne 2 saal baad cheque bank mein kaise daal diya?",
+        "tts": "पहला point. RBI rule और Section 138 के तहत हर cheque सिर्फ़ 3 महीने valid होता है — पर यहाँ complainant ने 2 साल बाद cheque bank में कैसे डाल दिया?",
+        "seconds": 9
+      },
+      {
+        "title": "Altering Date Without Consent = Void",
+        "page": "daily/2026-12-10-am/doc-3.jpg",
+        "box": [
+          0.2052,
+          0.4615,
+          0.6275,
+          0.112
+        ],
+        "quote": "although a drawer may voluntarily revalidate a cheque, any material alteration of the date made without the consent of the drawer renders the instrument void as against the drawer.",
+        "decoded": "Twist: Drawer ki consent ke bina date badalna Section 87 mein poora cheque VOID kar deta hai!",
+        "proof": {
+          "source": "SC · 2026 INSC 1322",
+          "page": "p.16 · Para 30",
+          "date": "07 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! Complainant ne 3 Aug 2013 ki date kaat kar 9 Nov 2015 likh di — bina drawer ki consent ke date badalne se poora cheque hi VOID ho jata hai!",
+        "tts": "यही सबसे बड़ा twist है! Complainant ने 3 August 2013 की date काट कर 9 November 2015 लिख दी — बिना drawer की consent के date बदलने से पूरा cheque ही VOID हो जाता है!",
+        "seconds": 10
+      },
+      {
+        "title": "₹16.26 Lakh Conviction Overturned",
+        "page": "daily/2026-12-10-am/doc-4.jpg",
+        "box": [
+          0.2052,
+          0.6079,
+          0.6277,
+          0.2
+        ],
+        "quote": "In this case, we are convinced that the entire case of the respondent-complainant was based on false and made up allegations and the accused-appellant was not under a legally enforceable debt to the tune of Rs.16,26,189/- filled in the subject cheque making him liable for the offence under Section 138 of the NI Act.",
+        "decoded": "SC ne High Court ka faisla palta; ₹16,26,189 case kharij aur accused acquitted",
+        "proof": {
+          "source": "SC · 2026 INSC 1322",
+          "page": "p.17–18 · Para 35–36",
+          "date": "07 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 3: Supreme Court ne High Court ki saza radd kar di aur kaha ₹16,26,189 ka legally enforceable debt sabit nahi hua — accused poori tarah acquit!",
+        "tts": "तीसरा point. Supreme Court ने High Court की सज़ा रद्द कर दी और कहा 16 लाख 26 हज़ार रुपये का कानूनी कर्ज़ साबित नहीं हुआ — आरोपी पूरी तरह बरी!",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Purane cheque par khud date overwrite kabhi mat karo",
+        "3 months beet jayein toh drawer se naya cheque ya signed consent lo",
+        "Kya aapne kabhi post-dated cheque liya hai? Comment karo"
+      ],
+      "proof": {
+        "source": "SC · 2026 INSC 1322",
+        "page": "p.15–18 · Sec 87 & 138 NI Act",
+        "date": "07 Dec 2026"
+      },
+      "prop": "gavel",
+      "caption": "Aap par asar: Business ya udhaar mein purane cheque ki date khud mat badlo, warna paisa aur case dono doobenge! Kya aapne kabhi post-dated cheque liya hai? Comment karo aur share karo!",
+      "tts": "आप पर असर. Business या उधार में पुराने cheque की date खुद मत बदलो, वरना पैसा और case दोनों डूबेंगे! क्या आपने कभी post-dated cheque लिया है? Comment करो और share करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — kyunki ek chhoti si galti se...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — क्योंकि एक छोटी सी गलती से...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya aapne kabhi post-dated cheque liya hai?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: No Prompt > AI Optimizer? 97% vs 53% shock!",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Cheque pe date badli? ₹16.26L bhi doobega! #shorts",
+    "description": "Supreme Court (2026 INSC 1322, 07 Dec 2026) acquits accused in a ₹16,26,189 cheque bounce case, holding that unilaterally altering the date on a 3-month expired cheque without drawer consent renders it void under Section 87 & 138 NI Act.\nOfficial SC Judgment: https://www.sci.gov.in/view-pdf/?diary_no=289032023&type=j&order_date=2026-12-07&from=latest_judgements_order\n#SupremeCourt #ChequeBounce #Section138 #LegalAwareness #Unpaper",
+    "tags": [
+      "Supreme Court cheque bounce 2026",
+      "Section 138 NI Act cheque date",
+      "2026 INSC 1322",
+      "expired cheque revalidation India",
+      "Section 87 material alteration",
+      "cheque validity 3 months RBI",
+      "Unpaper"
+    ],
+    "caption": "Purane cheque par date overwrite ki toh ₹16.26 lakh ka case bhi kharij ho sakta hai! ⚖️🧾 Supreme Court ka 07 Dec 2026 judgment (2026 INSC 1322) decoded.\n\nOfficial SC Judgment: https://www.sci.gov.in/view-pdf/?diary_no=289032023&type=j&order_date=2026-12-07&from=latest_judgements_order\n#SupremeCourt #ChequeBounce #Section138 #LegalAwareness #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Fair?"
+}

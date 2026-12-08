@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-09",
+  "slot": "am",
+  "id": "ep-2026-12-09-am-rbi-loan-apr",
+  "series": "Rule Badla",
+  "title": "Bank loan ka ASLI rate ab dikhana hoga! #shorts",
+  "sourceUrl": "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5245",
+  "source": {
+    "title": "Draft - Reserve Bank of India (Commercial Banks - Responsible Business Conduct) Sixth Amendment Directions, 2026 (DoR.MCS.REC.No./01-01-032/2026-27)",
+    "date": "08 Dec 2026",
+    "issuer": "Reserve Bank of India (Department of Regulation)"
+  },
+  "script": {
+    "hook": {
+      "number": "APR Rule",
+      "line": "RBI Loan Rate & App Mandate",
+      "caption": "Bank bolta hai 'lowest loan rate', par aapki EMI mein asli rate aur hidden fees kitni judi — ab RBI woh sab public karwayega!",
+      "tts": "Bank बोलता है lowest loan rate, पर आपकी EMI में असली rate और hidden fees कितनी जुड़ी — अब RBI वह सब public करवाएगा!",
+      "seconds": 4,
+      "proof": {
+        "source": "RBI Draft Directions · Id=5245",
+        "page": "Para 53(1A)–(1B)",
+        "date": "08 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "RBI Loan Interest Rate Disclosure Draft",
+      "issuer": "Reserve Bank of India · DoR",
+      "date": "08 Dec 2026",
+      "image": "daily/2026-12-09-am/doc-1.jpg",
+      "caption": "Official RBI Draft Directions (08 Dec 2026): 9 types ke banks, NBFCs aur Digital Lending Apps ke liye naya interest-rate disclosure niyam.",
+      "tts": "यह 8 December 2026 की official RBI draft directions है, जो banks, NBFCs और loan apps के लिए interest rate और APR दिखाना ज़रूरी बनाती है.",
+      "seconds": 6,
+      "proof": {
+        "source": "RBI Draft Directions · Id=5245",
+        "page": "Para 1–3 · p.1",
+        "date": "08 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Benchmark, Reset & Spread in KFS",
+        "page": "daily/2026-12-09-am/doc-1.jpg",
+        "box": [
+          0.0655,
+          0.2282,
+          0.8664,
+          0.0794
+        ],
+        "quote": "A bank shall explicitly mention the interest rate applicable to a borrower in case of fixed rate loans and the benchmark, along with the frequency of its reset, and the spread used for determining the interest rate applicable to a borrower in case of floating rate loans, in the sanction or loan approval letter and KFS or MITC, as applicable, provided to the borrower.",
+        "decoded": "Sanction letter aur KFS mein fixed rate ya floating benchmark, reset aur spread likhna mandatory",
+        "proof": {
+          "source": "RBI Draft Directions · Id=5245",
+          "page": "Para 53(1A)",
+          "date": "08 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 1: Har sanction letter aur KFS mein bank ko fixed rate ya floating benchmark, reset frequency aur spread saaf likhna hoga! Par kya yeh niyam sirf branch tak hai ya loan apps par bhi?",
+        "tts": "पहला point. हर sanction letter और KFS में bank को fixed rate या floating benchmark, reset frequency और spread साफ लिखना होगा. पर क्या यह नियम सिर्फ़ branch तक है या loan apps पर भी?",
+        "seconds": 9
+      },
+      {
+        "title": "Loan Apps & Past-Quarter Actual APR",
+        "page": "daily/2026-12-09-am/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.1198,
+          0.8674,
+          0.0794
+        ],
+        "quote": "A bank shall display information relating to interest rates on all types of loans offered to individuals (including microfinance loans) and MSMEs as per the format given in Annex II(A1) on its website and mobile application, if available. Further, this information shall also be suitably made available to the customers on the Digital Lending Apps (DLAs) operated by the bank or its Lending Service Provider (LSP).",
+        "decoded": "Twist: Website, mobile app aur Digital Lending Apps ko pichhle quarter ka asli rate & APR dikhana hoga!",
+        "proof": {
+          "source": "RBI Draft Directions · Id=5245",
+          "page": "Para 53(1B) & Annex II(A1)",
+          "date": "08 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! Sirf 'starting at' rate nahi — bank website, mobile app aur Digital Lending Apps ko pichhle quarter ka ASLI min, max, weighted avg rate aur APR dikhana hoga!",
+        "tts": "यही सबसे बड़ा twist है! सिर्फ़ starting rate नहीं — bank website, mobile app और Digital Lending Apps को पिछले quarter का असली min, max, weighted average rate और APR दिखाना होगा!",
+        "seconds": 10
+      },
+      {
+        "title": "Effective 1 April 2027 (Feedback Open)",
+        "page": "daily/2026-12-09-am/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.2885,
+          0.4849,
+          0.0224
+        ],
+        "quote": "These Directions shall come into effect from April 1, 2027.",
+        "decoded": "1 April 2027 se laagu; public comments 29 December 2026 tak khule hain",
+        "proof": {
+          "source": "RBI Draft Directions · Id=5245",
+          "page": "Para 3(2) & PR 2026-2027/1672",
+          "date": "08 Dec 2026"
+        },
+        "prop": "house",
+        "caption": "Point 3: Home, Car, Gold, Education, Personal aur MSME sab loans is Annex II(A1) table mein aayenge! Public feedback 29 Dec 2026 tak khula hai aur niyam 1 April 2027 se laagu hoga.",
+        "tts": "तीसरा point. Home, Car, Gold, Education, Personal और MSME सभी loans इस table में आएंगे. Public feedback 29 December तक खुला है और नियम 1 April 2027 से लागू होगा.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Loan lene se pehle banks aur apps ka asli APR compare kar sakoge",
+        "29 Dec 2026 tak Connect 2 Regulate par apna feedback bhejo",
+        "Kya loan apps hidden fees chhupate hain? Comment karo"
+      ],
+      "proof": {
+        "source": "RBI PR 2026-2027/1672",
+        "page": "Para 3 · Annex II(A1)",
+        "date": "08 Dec 2026"
+      },
+      "prop": "rupee",
+      "caption": "Aap par asar: Ab loan lene se pehle asli APR aur weighted average rate compare karna aasaan hoga! Kya loan apps hidden fees chhupate hain? Comment karo aur share karo!",
+      "tts": "आप पर असर. अब loan लेने से पहले असली APR और weighted average rate compare करना आसान होगा. क्या loan apps hidden fees छुपाते हैं? Comment में लिखो और share करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — kyunki agli baar jab...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — क्योंकि अगली बार जब...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya loan apps hidden fees chhupate hain?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: WhatsApp pe ab scam chat khud PAUSE hoga!",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Bank loan ka ASLI rate ab dikhana hoga! #shorts",
+    "description": "RBI Draft Directions (08 Dec 2026, effective 1 April 2027) mandate banks & Digital Lending Apps to display fixed/floating benchmark, spread, reset frequency, APR & actual previous-quarter loan rates.\nOfficial RBI Source: https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5245\n#RBILoanRules #APR #HiddenCharges #HomeLoanIndia #Unpaper",
+    "tags": [
+      "RBI loan interest rate rules",
+      "RBI APR disclosure 2026",
+      "Digital Lending Apps RBI",
+      "home loan hidden charges",
+      "RBI draft directions Dec 2026",
+      "KFS loan rules India",
+      "Unpaper"
+    ],
+    "caption": "Ab banks aur Digital Lending Apps ko har loan ka ASLI interest rate aur APR dikhana hoga! 🏦📄 RBI ki 08 Dec 2026 Draft Directions decoded (feedback open till 29 Dec 2026).\n\nOfficial RBI Source: https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5245\n#RBILoanRules #APR #HiddenCharges #HomeLoanIndia #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Fair?"
+}

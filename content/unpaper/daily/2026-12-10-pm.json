@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-10",
+  "slot": "pm",
+  "id": "ep-2026-12-10-pm-arxiv-agent-skills",
+  "series": "Fine Print",
+  "title": "No Prompt > AI Optimizer? 97% vs 53% shock! #shorts",
+  "sourceUrl": "https://arxiv.org/abs/2612.08318",
+  "source": {
+    "title": "Do Agents Need Optimized Skills? Simple Rewriting Beats Agentic Optimizers for Coding Agents",
+    "date": "04 Dec 2026",
+    "issuer": "arXiv (cs.CL · Kasturi, Lumer, Sen & Subbiah, PwC U.S.)"
+  },
+  "script": {
+    "hook": {
+      "number": "97% vs 53%",
+      "line": "AI Skill Optimizer Myth",
+      "caption": "Developers AI coding agents ke liye mehenge skill optimizers chala rahe hain — par 375-run study mein bina skill wala agent 97% jeet gaya!",
+      "tts": "Developers AI coding agents के लिए महंगे skill optimizers चला रहे हैं — पर 375-run study में बिना skill वाला agent 97 percent जीत गया!",
+      "seconds": 4,
+      "proof": {
+        "source": "arXiv:2612.08318",
+        "page": "Abstract & Table 2",
+        "date": "04 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "Do Agents Need Optimized Skills?",
+      "issuer": "arXiv:2612.08318 · Kasturi et al.",
+      "date": "04 Dec 2026",
+      "image": "daily/2026-12-10-pm/doc-1.jpg",
+      "caption": "Research Paper (04 Dec 2026): GPT-5.5 coding agent par 3 agentic skill optimizers aur 2 simple prompt rewriters ka 375-run test.",
+      "tts": "यह 4 December 2026 का arXiv research paper है, जिसमें GPT-5.5 coding agent पर 3 agentic optimizers और 2 simple rewriters को 375 runs में test किया गया.",
+      "seconds": 6,
+      "proof": {
+        "source": "arXiv:2612.08318",
+        "page": "Cover · p.1",
+        "date": "04 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Simple Rewrite 93% vs Agentic 53%",
+        "page": "daily/2026-12-10-pm/doc-1.jpg",
+        "box": [
+          0.1409,
+          0.4743,
+          0.3244,
+          0.0734
+        ],
+        "quote": "The simple rewriters’ skills pass 93% and 83% of held-out tests, while each agentic optimizer passes 53% and removes the wrong rule in at most 50% of affected runs (vs. 95% for rewriters).",
+        "decoded": "Simple rewriters 93% & 83% pass; complex agentic optimizers sirf 53% par atke!",
+        "proof": {
+          "source": "arXiv:2612.08318",
+          "page": "Abstract · p.1",
+          "date": "04 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 1: Simple prompt rewrite se skills ne 93% aur 83% test pass kiye, par complex agentic optimizers sirf 53% par ruk gaye aur galat rule bhi aadhe cases mein hata nahi paaye! Par jab SAARI skills hata di gayin tab kya hua?",
+        "tts": "पहला point. Simple prompt rewrite ने 93 और 83 percent test pass किए, पर complex agentic optimizers सिर्फ़ 53 percent पर अटक गए और गलत rule भी आधे cases में हटा नहीं पाए. पर जब सारी skills हटा दी गईं तब क्या हुआ?",
+        "seconds": 9
+      },
+      {
+        "title": "No Skill Beats All at 97% (1.9 Min)",
+        "page": "daily/2026-12-10-pm/doc-3.jpg",
+        "box": [
+          0.1117,
+          0.6027,
+          0.3811,
+          0.0822
+        ],
+        "quote": "On our tasks the agent with no skill passes 97% of held-out tests at 1.9 minutes per run, which is why a skill should be optimized only for tasks the agent fails without one.",
+        "decoded": "Twist: Bina kisi skill ke agent 1.9 min mein 97% pass — jabki OPSD ne 28.1 min kharch kiye!",
+        "proof": {
+          "source": "arXiv:2612.08318",
+          "page": "p.6 · Sec 6.3 & Table 2",
+          "date": "04 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! Bina kisi skill ke agent sirf 1.9 minute mein 97% tests pass kar gaya — jabki OPSD optimizer ne 28.1 minutes kharch karke bhi sirf 53% score kiya!",
+        "tts": "यही सबसे बड़ा twist है! बिना किसी skill के agent सिर्फ़ 1.9 minute में 97 percent tests pass कर गया — जबकि OPSD optimizer ने 28.1 minutes खर्च करके भी सिर्फ़ 53 percent score किया!",
+        "seconds": 10
+      },
+      {
+        "title": "No Optimizer Beat No-Skill Baseline",
+        "page": "daily/2026-12-10-pm/doc-2.jpg",
+        "box": [
+          0.1123,
+          0.2372,
+          0.7753,
+          0.0309
+        ],
+        "quote": "Both simple rewriters pass more held-out tests than every agentic optimizer, and no final skill passes more than the agent with no skill.",
+        "decoded": "Koi bhi optimized skill no-skill baseline ko hara nahi paayi; GPT-5.1 sirf 15% raha",
+        "proof": {
+          "source": "arXiv:2612.08318",
+          "page": "p.5 · Table 2 & Abstract",
+          "date": "04 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 3: Table 2 ka verdict saaf hai — koi bhi optimized skill no-skill agent se aage nahi nikli, aur weak model GPT-5.1 sirf 15% pass hua, matlab optimizer base model ki kami nahi bhar sakta!",
+        "tts": "तीसरा point. Table 2 का verdict साफ है — कोई भी optimized skill no-skill agent से आगे नहीं निकली, और weak model GPT-5.1 सिर्फ़ 15 percent pass हुआ!",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Pehle AI agent ko bina extra SKILL.md ke test karein",
+        "Zaroorat ho toh simple rewrite karein, heavy search loop se bachein",
+        "Aap heavy agent skills use karte ho ya simple prompts? Comment karo"
+      ],
+      "proof": {
+        "source": "arXiv:2612.08318",
+        "page": "p.6 · Sec 6.3",
+        "date": "04 Dec 2026"
+      },
+      "prop": "chart",
+      "caption": "Aap par asar: Faltu complex prompt optimizers par time aur tokens mat jalao — pehle zero-skill test karo! Aap heavy skills use karte ho ya simple prompts? Comment karo aur tech doston ko share karo!",
+      "tts": "आप पर असर. फालतू complex prompt optimizers पर time और tokens मत जलाओ — पहले zero-skill test करो! आप heavy skills use करते हो या simple prompts? Comment करो और share करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — kyunki aaj bhi...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — क्योंकि आज भी...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Aap heavy skills use karte ho ya simple prompts?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: naya official document breakdown",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "No Prompt > AI Optimizer? 97% vs 53% shock! #shorts",
+    "description": "arXiv:2612.08318 (08 Dec 2026) tests 375 coding-agent runs on GPT-5.5: no-skill passes 97% (1.9 min), simple rewriters hit 93% & 83%, while complex agentic optimizers stall at 53% and take up to 28.1 min.\nOfficial Paper: https://arxiv.org/abs/2612.08318\n#AIAgents #CodingAI #PromptEngineering #arXiv #Unpaper",
+    "tags": [
+      "arXiv 2612.08318",
+      "AI coding agent skills",
+      "agentic optimizer vs simple rewrite",
+      "SKILL.md benchmark",
+      "prompt engineering AI agents",
+      "GPT-5.5 coding benchmark",
+      "Unpaper"
+    ],
+    "caption": "AI Coding Agents ke mehenge skill optimizers sirf 53% jeete — jabki BINA skill ke agent 97% pass kar gaya! 🤖⚡ arXiv:2612.08318 (08 Dec 2026) decoded.\n\nOfficial Paper: https://arxiv.org/abs/2612.08318\n#AIAgents #CodingAI #PromptEngineering #arXiv #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Overhyped?"
+}
