@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-09",
+  "slot": "pm",
+  "id": "ep-2026-12-09-pm-sebi-whatsapp-scam-alert",
+  "series": "Rule Badla",
+  "title": "WhatsApp pe ab scam chat khud PAUSE hoga! #shorts",
+  "sourceUrl": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-and-whatsapp-strengthen-collaboration-on-investment-scams-awareness-whatsapp-launches-scam-alert_106149.html",
+  "source": {
+    "title": "SEBI and WhatsApp strengthen collaboration on investment scams awareness; WhatsApp launches Scam Alert (PR No. 83/2026)",
+    "date": "08 Dec 2026",
+    "issuer": "Securities and Exchange Board of India (SEBI)"
+  },
+  "script": {
+    "hook": {
+      "number": "Scam Alert",
+      "line": "SEBI & WhatsApp Shield",
+      "caption": "Fake stock tips aur digital arrest wale unknown WhatsApp messages par ab chat khud PAUSE ho jayega — SEBI aur WhatsApp ne naya tool launch kiya!",
+      "tts": "Fake stock tips और digital arrest वाले unknown WhatsApp messages पर अब chat खुद PAUSE हो जाएगा — SEBI और WhatsApp ने नया tool launch किया है!",
+      "seconds": 4,
+      "proof": {
+        "source": "SEBI PR No. 83/2026",
+        "page": "Press Release · p.1",
+        "date": "08 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "SEBI & WhatsApp Scam Alert Launch",
+      "issuer": "SEBI · PR No. 83/2026",
+      "date": "08 Dec 2026",
+      "image": "daily/2026-12-09-pm/doc-1.jpg",
+      "caption": "Official SEBI Press Release (08 Dec 2026): Investment scams rokne ke liye WhatsApp ne SEBI ke inputs ke saath Scam Alert launch kiya.",
+      "tts": "यह 8 December 2026 की official SEBI press release है, जिसमें investment scams रोकने के लिए WhatsApp ने SEBI के साथ Scam Alert launch किया.",
+      "seconds": 6,
+      "proof": {
+        "source": "SEBI PR No. 83/2026",
+        "page": "Cover · p.1",
+        "date": "08 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Chat Pauses & Shows Sender Origin",
+        "page": "daily/2026-12-09-pm/doc-1.jpg",
+        "box": [
+          0.1143,
+          0.5683,
+          0.7769,
+          0.0946
+        ],
+        "quote": "Scam Alert will pause the chat and provide additional information, like where the sender is messaging you from, and any groups you have in common – giving people control of whether to block, report or mark it as a chat they want to continue having.",
+        "decoded": "Unknown sender par chat pause hoga; sender ki location aur common groups dikhenge",
+        "proof": {
+          "source": "SEBI PR No. 83/2026",
+          "page": "p.1 · Para 3",
+          "date": "08 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 1: Unknown number se suspicious scam pattern aate hi Scam Alert chat ko PAUSE karega aur sender kahan se message kar raha hai plus common groups dikhayega! Par kya yeh sabke phone mein apne aap ON hai?",
+        "tts": "पहला point. Unknown number से suspicious scam pattern आते ही Scam Alert chat को PAUSE करेगा और sender की location व common groups दिखाएगा. पर क्या यह सबके phone में अपने आप ON है?",
+        "seconds": 9
+      },
+      {
+        "title": "Optional On-Device Shield (E2EE Safe)",
+        "page": "daily/2026-12-09-pm/doc-1.jpg",
+        "box": [
+          0.1143,
+          0.7302,
+          0.7766,
+          0.0453
+        ],
+        "quote": "When turned on, Scam Alert runs entirely on your phone and your personal messages stay private and protected with end-to-end encryption.",
+        "decoded": "Twist: 100% phone par chalta hai bina encryption tode — par OPTIONAL hai, khud ON karna hoga!",
+        "proof": {
+          "source": "SEBI PR No. 83/2026",
+          "page": "p.1 · Para 4",
+          "date": "08 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! Yeh 100% aapke phone par chalta hai aur end-to-end encryption safe rehta hai — par yeh OPTIONAL feature hai, matlab khud ON karna padega!",
+        "tts": "यही सबसे बड़ा twist है! यह 100 percent आपके phone पर चलता है और end-to-end encryption safe रहता है — पर यह OPTIONAL feature है, मतलब खुद ON करना पड़ेगा!",
+        "seconds": 10
+      },
+      {
+        "title": "SEBI Warning & Scam Se Bacho",
+        "page": "daily/2026-12-09-pm/doc-2.jpg",
+        "box": [
+          0.1143,
+          0.3512,
+          0.7775,
+          0.0699
+        ],
+        "quote": "But it is an additional layer of protection, not a substitute for vigilance. My message to every investor is simple. Enable Scam Alert. Be wary of unsolicited investment messages.",
+        "decoded": "SEBI Chairman ki warning: sirf alert par bharosa mat karo; 'Scam Se Bacho' campaign bhi shuru",
+        "proof": {
+          "source": "SEBI PR No. 83/2026",
+          "page": "p.2 · Para 2–4",
+          "date": "08 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 3: SEBI Chairman Tuhin Kanta Pandey ne kaha yeh vigilance ka replacement nahi hai — saath hi SEBI, MIB, Prasar Bharati aur I4C ne 'Scam Se Bacho' awareness series bhi launch ki!",
+        "tts": "तीसरा point. SEBI Chairman Tuhin Kanta Pandey ने कहा कि यह सतर्कता का replacement नहीं है — साथ ही SEBI, MIB, Prasar Bharati और I4C ने Scam Se Bacho series भी शुरू की.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "WhatsApp settings mein Scam Alert aur group controls ON karein",
+        "Unsolicited stock tips aur guaranteed returns se door rahein",
+        "Kya aapko fake stock tip message aaye hain? Comment karo"
+      ],
+      "proof": {
+        "source": "SEBI PR No. 83/2026",
+        "page": "p.1–2 · Investor Advisory",
+        "date": "08 Dec 2026"
+      },
+      "prop": "chart",
+      "caption": "Aap par asar: Aaj hi apni aur parents ki WhatsApp privacy settings check karein! Kya aapko bhi fake stock tip WhatsApp par aaye hain? Comment karo aur family group mein share karo!",
+      "tts": "आप पर असर. आज ही अपनी और parents की WhatsApp privacy settings check करें. क्या आपको भी fake stock tip WhatsApp पर आए हैं? Comment में बताओ और family group में share करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — kyunki phone par aane wale...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — क्योंकि phone पर आने वाले...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya aapko fake stock tip WhatsApp par aaye hain?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: Cheque pe date badli? ₹16.26L bhi doobega!",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "WhatsApp pe ab scam chat khud PAUSE hoga! #shorts",
+    "description": "SEBI & WhatsApp (PR No. 83/2026, 08 Dec 2026) launch optional on-device 'Scam Alert' that pauses suspicious unknown chats, shows sender origin & common groups while preserving end-to-end encryption.\nOfficial SEBI Source: https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-and-whatsapp-strengthen-collaboration-on-investment-scams-awareness-whatsapp-launches-scam-alert_106149.html\n#SEBI #WhatsAppScamAlert #InvestmentScam #ScamSeBacho #Unpaper",
+    "tags": [
+      "SEBI WhatsApp Scam Alert",
+      "WhatsApp scam alert India",
+      "SEBI investment scam warning",
+      "Scam Se Bacho Meta SEBI",
+      "stock tip WhatsApp fraud",
+      "SEBI press release Dec 2026",
+      "Unpaper"
+    ],
+    "caption": "Unknown number se aane wale scam WhatsApp chats ab khud PAUSE honge! 🛡️📱 SEBI aur WhatsApp ka naya on-device Scam Alert launch (PR 83/2026) decoded.\n\nOfficial SEBI Source: https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-and-whatsapp-strengthen-collaboration-on-investment-scams-awareness-whatsapp-launches-scam-alert_106149.html\n#SEBI #WhatsAppScamAlert #InvestmentScam #ScamSeBacho #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Enabled?"
+}
