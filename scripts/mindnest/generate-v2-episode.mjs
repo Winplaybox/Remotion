@@ -18,6 +18,7 @@ import { fileURLToPath } from "node:url";
 import { legacySceneSources, LEGACY_KINDS } from "./legacy-scenes.mjs";
 import { nameProblems, NAME_LANGS as ALL_LANGS } from "./name-fit.mjs";
 import { titleProblems } from "./title-fit.mjs";
+import { scriptProblems } from "./script-checks.mjs";
 import {
   formatGeminiFallbackError,
   geminiCandidates,
@@ -147,10 +148,11 @@ function existingFableIds() {
 
 async function generateViralFable(nextN, usedIds) {
   if (!geminiKeys.length) throw new Error("GEMINI_API_KEY or GEMINI_API_KEY_2 is required to generate a new MindNest fable");
-  const prompt = `Act as a top 0.1% YouTube Strategist, Viral Scriptwriter, and Packaging Director for "MindNest Tales" (60-second animated bedtime fables starring Chintu the cheetah cub and his mother Rani).
+  const existingCast = loadCast();
+  let prompt = `Act as a top 0.1% YouTube Strategist, Viral Scriptwriter, and Packaging Director for "MindNest Tales" (60-second animated bedtime fables starring Chintu the cheetah cub and his mother Rani).
 Create Fable #${nextN} — an ORIGINAL, high-curiosity, emotionally gripping animal fable (NOT repeating: ${usedIds.join(", ")}).
 Chintu is always in the story. Give him 1-2 OTHER animal characters that the story is really about (a different animal family
-than the last episodes when possible). Reuse an existing character only if it truly fits: ${Object.entries(loadCast().characters).map(([id, c]) => `${id} (${c.name}, ${c.species})`).join("; ")}.
+than the last episodes when possible). Reuse an existing character only if it truly fits: ${Object.entries(existingCast.characters).map(([id, c]) => `${id} (${c.name}, ${c.species})`).join("; ")}.
 
 Apply the 5-PHASE VIRAL BLUEPRINT internally before outputting JSON:
 - PHASE 1 (Outlier Angle): Pick a surprising, relatable dilemma (e.g. a glowing shortcut, an unexpected friendship, a secret test of honesty/courage/kindness).
@@ -194,12 +196,25 @@ Return ONLY valid JSON wrapped in \`\`\`json ... \`\`\`:
     const cand = data.candidates?.[0];
     const raw = (cand?.content?.parts || []).map((p) => p.text || "").join("\n");
     const match = raw.match(/```json\s*([\s\S]*?)```/) || raw.match(/(\{[\s\S]*\})/);
+    let generated;
     try {
       if (!match) throw new Error("No JSON in Gemini response");
-      return JSON.parse(match[1]);
+      generated = JSON.parse(match[1]);
     } catch (e) {
       lastErr = new Error(`Gemini fable JSON attempt ${attempt} failed (finishReason ${cand?.finishReason}): ${e.message}`);
       console.warn(lastErr.message);
+      continue;
+    }
+    const problems = scriptProblems(generated, {
+      characters: existingCast.characters,
+      fableIds: Object.keys(existingCast.fables),
+      langs: ALL_LANGS
+    });
+    if (!problems.length) return generated;
+    lastErr = new Error(`Generated fable is invalid: ${problems.join("; ")}`);
+    console.warn(`[mindnest:v2] Script attempt ${attempt} invalid: ${problems.join("; ")}`);
+    if (attempt < 3) {
+      prompt += `\n\nYour previous answer was rejected for these problems; return a corrected full JSON:\n- ${problems.join("\n- ")}`;
     }
   }
   throw lastErr;
@@ -631,19 +646,16 @@ for (let k = 0; k < count; k++) {
 
   if (n > fableIds.length) {
     const generated = await generateViralFable(n, fableIds);
-    fableId = generated.id.toLowerCase().replace(/[^a-z0-9-]+/g, "-");
-    if (cast.fables[fableId]) throw new Error(`Fable id "${fableId}" already exists`);
-    const missingLangs = ALL_LANGS.filter((lang) => {
-      const story = generated.text?.[lang]?.s;
-      return !Array.isArray(story) || story.length !== 4 || !story.every((line) => typeof line === "string" && line.trim());
+    const problems = scriptProblems(generated, {
+      characters: cast.characters,
+      fableIds: Object.keys(cast.fables),
+      langs: ALL_LANGS
     });
-    if (missingLangs.length) throw new Error(`Generated fable is missing or malformed languages: ${missingLangs.join(", ")}`);
+    if (problems.length) throw new Error(`Generated fable is invalid: ${problems.join("; ")}`);
+    fableId = generated.id.toLowerCase().replace(/[^a-z0-9-]+/g, "-");
     await repairTitleFit(generated.text, generated.text.en?.s);
     const castIds = [...new Set(["chintu", ...(generated.cast || [])])];
     const fresh = (generated.newCharacters || []).filter((c) => castIds.includes(c.id) && !cast.characters[c.id]);
-    const unknown = castIds.filter((id) => !cast.characters[id] && !fresh.some((c) => c.id === id));
-    if (unknown.length) throw new Error(`Script cast has undefined characters: ${unknown.join(", ")}`);
-    if (castIds.length < 2) throw new Error("Script must star Chintu plus at least one other animal");
     const characters = { ...cast.characters, ...Object.fromEntries(fresh.map((c) => [c.id, c])) };
     for (let attempt = 0; attempt < 3; attempt++) {
       await repairNames(generated.text, castIds, characters, generated.text.en?.s);
