@@ -730,6 +730,195 @@ const FABLES: Fable[] = [
           }
     }
   }
+  ,{
+    id: "chintu-and-the-spiky-friend",
+    skies: [DAY, DAY, DUSK, DAY, DAY], night: [false, false, false, false, false],
+    scenes: [
+      () => [...meadow(), CHINTU(320, 1580)],
+      () => [...meadow(), CHINTU(300, 1580, "proud")],
+      () => [...meadow(), CHINTU(300, 1580, "sad")],
+      () => [...meadow(), CHINTU(300, 1580, "happy")],
+      () => [...meadow(), CHINTU(280, 1600), P("moralCard", 540, 1020, { depth: 0.8, at: 0.3, enter: "pop" }) as StoryLayer]
+    ],
+    text: {
+          "hi": {
+                "title": [
+                      "चिंटू और",
+                      "कांटेदार दोस्त"
+                ],
+                "moral": [
+                      "दिखावे पर मत जाओ,",
+                      "दिल की नरमी पहचानो।"
+                ],
+                "s": [
+                      "शाम ढलते ही चिंटू के पैरों के ठीक सामने एक अजीब काँटों भरी गेंद लुढ़क आई!",
+                      "चिंटू ने डरकर पंजा उठाया, तभी उस कांटेदार गोले में से छींकने की नन्हीं आवाज आई।",
+                      "लेकिन तभी काँटे खुले, और सामने था नन्हा पीकू, जो रात के अंधेरे में भटक गया था।",
+                      "चिंटू ने मुस्कुराकर पीकू को घर पहुंचाया; कांटे भले सख्त थे, पर दोस्त बहुत सच्चा था।"
+                ]
+          },
+          "en": {
+                "title": [
+                      "Chintu And",
+                      "The Spiky Pal"
+                ],
+                "moral": [
+                      "Never judge by looks,",
+                      "kindness lies within."
+                ],
+                "s": [
+                      "At dusk, a strange prickly ball rolled right across Chintu's path!",
+                      "Chintu raised his paw ready to strike, but suddenly heard a tiny sneeze inside.",
+                      "Then the spines softly uncurled, revealing Piku the little hedgehog, lost and scared.",
+                      "Chintu gently guided Piku home, learning that a rough shell can hide the softest heart."
+                ]
+          },
+          "es": {
+                "title": [
+                      "Chintu y el",
+                      "amigo espinoso"
+                ],
+                "moral": [
+                      "No juzgues la piel,",
+                      "mira el corazón."
+                ],
+                "s": [
+                      "¡Al atardecer, una extraña bola de espinas rodó frente a Chintu!",
+                      "Chintu levantó su garra asustado, pero de pronto oyó un diminuto estornudo.",
+                      "Pero entonces las espinas se abrieron: era el pequeño erizo Piku, perdido en la hierba.",
+                      "Chintu lo guio a casa, aprendiendo que tras las púas late el corazón más dulce."
+                ]
+          },
+          "ar": {
+                "title": [
+                      "شينتو و",
+                      "الصديق الشائك"
+                ],
+                "moral": [
+                      "لا تحكم بالظاهر،",
+                      "فالطيب في القلب."
+                ],
+                "s": [
+                      "مع غروب الشمس، تدحرجت كرة شوكية غريبة أمام شينتو مباشرة!",
+                      "رفع شينتو مخلبه حذرًا، وفجأة سمع عطسة صغيرة جدًا تخرج منها.",
+                      "لكن المفاجأة كانت حين تفتحت الأشواك، ليظهر القنفذ الصغير بيكو تائهًا وخائفًا.",
+                      "رافق شينتو بيكو إلى منزله، مدركًا أن القلوب الدافئة تختبئ أحيانًا خلف الأشواك."
+                ]
+          },
+          "de": {
+                "title": [
+                      "Chintu und",
+                      "der Stachelheld"
+                ],
+                "moral": [
+                      "Urteile nie nach außen,",
+                      "Güte wohnt im Herzen."
+                ],
+                "s": [
+                      "In der Abenddämmerung rollte ein seltsamer Stachelball direkt vor Chintus Pfoten!",
+                      "Erschrocken hob Chintu die Tatze, doch da erklang plötzlich ein leises Niesen.",
+                      "Doch dann entrollten sich die Stacheln: Es war der kleine Igel Piku, ganz verloren.",
+                      "Chintu brachte Piku sicher heim und sah, wie viel Wärme hinter spitzen Stacheln wohnt."
+                ]
+          },
+          "ja": {
+                "title": [
+                      "チントゥと",
+                      "トゲトゲの友"
+                ],
+                "moral": [
+                      "見た目で決めず、",
+                      "優しさを見つめよう。"
+                ],
+                "s": [
+                      "夕暮れの道に、トゲだらけの不思議な玉がコロコロ転がってきました！",
+                      "チントゥが身構えて前足を上げると、中から小さなくしゃみが聞こえました。",
+                      "するとトゲが開き、迷子になって震えるハリネズミのピクが顔を出しました。",
+                      "チントゥは優しく家まで送り、トゲの中に隠れた温かい心を知りました。"
+                ]
+          },
+          "ko": {
+                "title": [
+                      "친투와",
+                      "가시 친구"
+                ],
+                "moral": [
+                      "겉모습보다",
+                      "따뜻한 마음을 봐요."
+                ],
+                "s": [
+                      "해 질 녘, 친투의 발밑으로 뾰족한 가시 뭉치가 데굴데굴 굴러왔어요!",
+                      "친투가 깜짝 놀라 발을 들었을 때, 가시 속에서 작은 재채기 소리가 났어요.",
+                      "그때 가시가 스르륵 풀리며 길을 잃은 아기 고슴도치 피쿠가 나타났어요.",
+                      "친투는 피쿠를 집까지 바래다주며, 뾰족한 가시 속 따뜻한 다정함을 배웠답니다."
+                ]
+          },
+          "fil": {
+                "title": [
+                      "Chintu at ang",
+                      "Munting Tinik"
+                ],
+                "moral": [
+                      "Huwag sa anyo tumingin,",
+                      "kabutihan ang piliin."
+                ],
+                "s": [
+                      "Sa takipsilim, isang misteryosong matinik na bola ang gumulong sa harap ni Chintu!",
+                      "Itaas man ni Chintu ang kanyang paa, bigla siyang nakarinig ng munting bahing.",
+                      "Ngunit bumukas ang mga tinik: si Piku pala, isang munting parkupino na naliligaw.",
+                      "Inihatid ni Chintu si Piku pauwi, napagtantong sa likod ng tinik ay may pusong busilak."
+                ]
+          },
+          "vi": {
+                "title": [
+                      "Chintu và",
+                      "Bạn Nhím Gai"
+                ],
+                "moral": [
+                      "Đừng nhìn vẻ ngoài,",
+                      "hãy nhìn tấm lòng."
+                ],
+                "s": [
+                      "Lúc hoàng hôn, một quả cầu gai kỳ lạ bỗng lăn ngay trước chân Chintu!",
+                      "Chintu giơ vuốt phòng thủ, nhưng bất chợt nghe thấy một tiếng hắt hơi tí hon.",
+                      "Rồi lớp gai từ từ mở ra, lộ ra chú nhím nhỏ Piku đang run rẩy vì lạc đường.",
+                      "Chintu ân cần đưa Piku về tổ, hiểu rằng đằng sau lớp gai nhọn là trái tim ấm áp."
+                ]
+          },
+          "pt": {
+                "title": [
+                      "Chintu e o",
+                      "Amigo Espinhoso"
+                ],
+                "moral": [
+                      "Não julgue por fora,",
+                      "o bem vem de dentro."
+                ],
+                "s": [
+                      "Ao entardecer, uma estranha bola espinhosa rolou bem na frente de Chintu!",
+                      "Chintu ergueu a pata assustado, mas ouviu um espirro minúsculo vindo de dentro.",
+                      "Foi quando os espinhos se abriram, revelando Piku, o pequeno ouriço perdido.",
+                      "Chintu guiou Piku até sua casa, aprendendo que espinhos protegem um doce coração."
+                ]
+          },
+          "fr": {
+                "title": [
+                      "Chintu et",
+                      "l'ami piquant"
+                ],
+                "moral": [
+                      "Ne juge pas l'aspect,",
+                      "regarde le cœur."
+                ],
+                "s": [
+                      "Au crépuscule, une étrange boule piquante roula juste devant les pattes de Chintu !",
+                      "Chintu leva la patte pour bondir, mais entendit un tout petit éternuement.",
+                      "Soudain, les piquants s'ouvrirent : c'était Piku, le petit hérisson perdu dans la nuit.",
+                      "Chintu raccompagna Piku chez lui, découvrant qu'un cœur doux se cache sous les épines."
+                ]
+          }
+    }
+  }
 ];
 
 const PAL = { paper: "#FFF8EA", ink: "#2A2018", accent: "#E8553A", accent2: "#F6B93B", accent3: "#4BB37A" };
