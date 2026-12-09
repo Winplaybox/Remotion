@@ -156,6 +156,19 @@
       "legacyKind": "turtle",
       "ref": "cast/tiku.webp",
       "look": "Bright jade-green shell adorned with glowing moss and a yellow dandelion cap"
+    },
+    "piku": {
+      "name": "Piku",
+      "names": {
+        "hi": "पीकू",
+        "ar": "بيكو",
+        "ja": "ピク",
+        "ko": "피쿠"
+      },
+      "species": "hedgehog",
+      "legacyKind": null,
+      "ref": "cast/piku.webp",
+      "look": "Warm caramel quills with glowing tips and a tiny acorn cap"
     }
   },
   "fables": {
@@ -194,6 +207,10 @@
       "chintu",
       "tiku",
       "rani"
+    ],
+    "chintu-and-the-spiky-friend": [
+      "chintu",
+      "piku"
     ]
   }
 }
