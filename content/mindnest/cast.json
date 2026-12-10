@@ -156,6 +156,19 @@
       "legacyKind": "turtle",
       "ref": "cast/tiku.webp",
       "look": "Bright jade-green shell adorned with glowing moss and a yellow dandelion cap"
+    },
+    "titu": {
+      "name": "Titu",
+      "names": {
+        "hi": "टीटू",
+        "ar": "تيتو",
+        "ja": "ティトゥ",
+        "ko": "티투"
+      },
+      "species": "squirrel",
+      "legacyKind": null,
+      "ref": "cast/titu.webp",
+      "look": "Bright orange bushy tail with a tiny acorn satchel"
     }
   },
   "fables": {
@@ -194,6 +207,11 @@
       "chintu",
       "tiku",
       "rani"
+    ],
+    "chintu-and-the-real-strength": [
+      "chintu",
+      "rani",
+      "titu"
     ]
   }
 }
