@@ -730,6 +730,195 @@ const FABLES: Fable[] = [
           }
     }
   }
+  ,{
+    id: "chintu-and-the-real-strength",
+    skies: [DAY, DAY, DUSK, DAY, DAY], night: [false, false, false, false, false],
+    scenes: [
+      () => [...meadow(), CHINTU(320, 1580), RANI(760, 1560)],
+      () => [...meadow(), CHINTU(300, 1580, "proud")],
+      () => [...meadow(), CHINTU(300, 1580, "sad")],
+      () => [...meadow(), CHINTU(300, 1580, "happy"), RANI(760, 1560)],
+      () => [...meadow(), CHINTU(280, 1600), RANI(760, 1560), P("moralCard", 540, 1020, { depth: 0.8, at: 0.3, enter: "pop" }) as StoryLayer]
+    ],
+    text: {
+          "hi": {
+                "title": [
+                      "चिंटू और",
+                      "सच्ची ताकत"
+                ],
+                "moral": [
+                      "तुलना छोड़ो,",
+                      "खुद पर गर्व करो!"
+                ],
+                "s": [
+                      "\"वाह रानी माँ! टीटू कितनी ऊँची छलांग लगाता है!\" चिंटू ने पेड़ की चोटी पर फुदकती नन्हीं गिलहरी टीटू को देखकर कहा।",
+                      "चिंटू ने भी पेड़ पर चढ़ने की ज़िद की, पर भारी पंजों के कारण फिसलकर एक पतली डाल पर डर के मारे अटक गया।",
+                      "लेकिन तभी तेज़ हवा चली और टीटू के फलों की टोकरी उफनती नदी में गिरने लगी, \"मेरी सर्दियों की खुराक!\" टीटू रोया।",
+                      "चिंटू तुरंत पेड़ से नीचे कूदा, हवा से भी तेज़ दौड़कर डूबने से पहले टोकरी बचा ली। माँ रानी मुस्कुराई, \"सबकी अपनी अनोखी ताकत होती है, चिंटू!\""
+                ]
+          },
+          "es": {
+                "title": [
+                      "Chintu y la",
+                      "Fuerza Real"
+                ],
+                "moral": [
+                      "¡No te compares,",
+                      "sé tú mismo!"
+                ],
+                "s": [
+                      "\"¡Mira mamá, Titu vuela por las ramas!\" exclamó Chintu, viendo a la rápida ardilla saltar en lo alto.",
+                      "Chintu intentó trepar como él, pero resbaló y quedó atascado en una frágil rama, temblando de miedo.",
+                      "Pero de repente, un fuerte viento tiró la canasta de bellotas de Titu al río. \"¡Mi comida!\" gritó Titu.",
+                      "Chintu saltó al suelo, corrió más rápido que el viento y salvó la comida. Mamá Rani dijo: \"¡Cada uno tiene su propio talento!\""
+                ]
+          },
+          "ar": {
+                "title": [
+                      "شينتو و",
+                      "القوة الحقيقية"
+                ],
+                "moral": [
+                      "لا تقارن نفسك،",
+                      "كن فخوراً!"
+                ],
+                "s": [
+                      "\"أنظري يا أمي، تيتو يقفز كالطائر!\" قال شينتو وهو يشاهد السنجاب الصغير يقفز بين الأشجار العالية.",
+                      "حاول شينتو التسلق مثله، لكنه انزلق وعلق على غصن رفيع وهو يرتجف من الخوف.",
+                      "ولكن فجأة، هبت الرياح وأسقطت سلة جوز تيتو نحو النهر السريع! \"طعامي!\" صرخ تيتو.",
+                      "قفز شينتو فوراً وركض بأقصى سرعته لينقذ السلة قبل غرقها. ابتسمت الأم راني: \"لكل منا قوته الخاصة يا شينتو!\""
+                ]
+          },
+          "de": {
+                "title": [
+                      "Chintus",
+                      "wahre Stärke"
+                ],
+                "moral": [
+                      "Vergleiche nie,",
+                      "sei du selbst!"
+                ],
+                "s": [
+                      "\"Schau Mama, Titu springt so hoch!\" rief Chintu und beobachtete das kleine Eichhörnchen in den Baumkronen.",
+                      "Chintu wollte auch klettern, rutschte jedoch ab und hing voller Angst auf einem dünnen Ast fest.",
+                      "Doch plötzlich wehte ein Sturm und blies Tituss Vorratskorb in den reißenden Fluss! \"Mein Essen!\" schrie Titu.",
+                      "Chintu sprang herunter, rannte schneller als der Wind und rettete den Korb. Mama Rani lächelte: \"Jeder hat seine eigene Stärke!\""
+                ]
+          },
+          "ja": {
+                "title": [
+                      "チントゥと",
+                      "リスのひみつ"
+                ],
+                "moral": [
+                      "じぶんらしさを",
+                      "たいせつに"
+                ],
+                "s": [
+                      "「お母さん見て！ティトゥは飛ぶように登るよ！」チントゥは高所にいるリスを見上げました。",
+                      "チントゥも登ろうとしましたが、足を滑らせて細い枝の上で動けなくなってしまいました。",
+                      "でもその時！強い風が吹き、ティトゥの木の実の籠が川へ落ちそうになりました！",
+                      "チントゥは地上へ飛び降り、風より速く走って籠を救いました。母ラニは「誰にでも特別な力があるのよ」と微笑みました。"
+                ]
+          },
+          "ko": {
+                "title": [
+                      "친투와",
+                      "다람쥐 티투"
+                ],
+                "moral": [
+                      "나만의",
+                      "특별함"
+                ],
+                "s": [
+                      "\"엄마 보세요! 티투는 날아다녀요!\" 친투는 나무 위를 날쌔게 뛰는 다람쥐를 바라보았습니다.",
+                      "친투도 따라 올라갔지만, 발이 미끄러져 가느다란 가지 위에 갇혀 무서워했습니다.",
+                      "하지만 그때! 강풍이 불어 티투의 도토리 바구니가 강물로 떨어지기 시작했습니다!",
+                      "친투는 재빨리 내려와 바람보다 빠르게 달려 바구니를 구했습니다. 엄마 라니는 \"모두 자신만의 재능이 있단다\"라며 웃었습니다."
+                ]
+          },
+          "fil": {
+                "title": [
+                      "Ang Tunay na",
+                      "Lakas ni Chintu"
+                ],
+                "moral": [
+                      "Huwag Ikumpara,",
+                      "Maging Ikaw!"
+                ],
+                "s": [
+                      "\"Tingnan mo Inay, kay taas tumalon ni Titu!\" sabi ni Chintu habang pinapanood ang maliit na kalawiting sumasayaw sa mga sanga.",
+                      "Subalit nang subukang umakyat ni Chintu, nadulas siya at naipit sa manipis na sanga sa takot.",
+                      "Ngunit biglang humangin nang malakas at nahulog ang basket ng pagkain ni Titu patungo sa ilog!",
+                      "Mabilis na tumalon pababa si Chintu at tumakbo nang napakabilis upang iligtas ang pagkain. Ngumiti si Rani: \"Bawat isa ay may natatanging lakas!\""
+                ]
+          },
+          "vi": {
+                "title": [
+                      "Sức Mạnh Thật",
+                      "Của Chintu"
+                ],
+                "moral": [
+                      "Tự Tin Vào",
+                      "Chính Mình!"
+                ],
+                "s": [
+                      "\"Mẹ ơi nhìn kìa, Titu nhảy giỏi quá!\" Chintu reo lên khi thấy chú sóc nhỏ chuyền cành thắt nhanh.",
+                      "Chintu bắt chước leo lên nhưng bị trượt chân, mắc kẹt trên cành cây nhỏ trong sợ hãi.",
+                      "Thế nhưng một cơn gió mạnh thổi đến, làm rớt giỏ hạt của Titu xuống dòng sông trôi siết!",
+                      "Chintu lập tức nhảy xuống, lao nhanh như gió và cứu lấy giỏ hạt. Mẹ Rani mỉm cười: \"Mỗi người đều có sức mạnh riêng con ạ!\""
+                ]
+          },
+          "en": {
+                "title": [
+                      "Chintu's",
+                      "Real Strength"
+                ],
+                "moral": [
+                      "Stop Comparing,",
+                      "Be Yourself!"
+                ],
+                "s": [
+                      "\"Look Mama, Titu leaps so high!\" cheered Chintu, watching the little squirrel dance along high treetops.",
+                      "Chintu tried to climb just like Titu, but slipped and got stuck on a shaky branch, terrified.",
+                      "Suddenly, a sharp gust of wind blew Titu's winter nut basket straight toward the rushing river below!",
+                      "Chintu instantly leapt down, sprinted faster than the wind, and saved the basket. Rani smiled, \"Everyone has their own unique gift!\""
+                ]
+          },
+          "pt": {
+                "title": [
+                      "Chintu e a",
+                      "Força Real"
+                ],
+                "moral": [
+                      "Não se compare,",
+                      "seja você!"
+                ],
+                "s": [
+                      "\"Olhe mamãe, Titu pula tão alto!\" exclamou Chintu, observando o esquilo saltar nos galhos altos.",
+                      "Chintu tentou subir também, mas escorregou e ficou preso em um galho fino, morrendo de medo.",
+                      "Mas de repente, um vento forte derrubou a cesta de nozes de Titu em direção ao rio!",
+                      "Chintu saltou para o chão, correu mais rápido que o vento e salvou a comida. Mamãe Rani sorriu: \"Cada um tem seu talento único!\""
+                ]
+          },
+          "fr": {
+                "title": [
+                      "Chintu et la",
+                      "Vraie Force"
+                ],
+                "moral": [
+                      "Ne compare pas,",
+                      "sois toi-même!"
+                ],
+                "s": [
+                      "\"Regarde Maman, Titu saute si haut!\" s'écria Chintu en voyant le petit écureuil bondir sur les branches.",
+                      "Chintu tenta d'escalader lui aussi, mais glissa et se retrouva coincé sur une branche fragile, terrifié.",
+                      "Mais soudain, un grand coup de vent fit tomber le panier de noisettes de Titu vers la rivière!",
+                      "Chintu sauta à terre, courut plus vite que le vent et sauva le panier. Maman Rani sourit: \"Chacun a sa propre force!\""
+                ]
+          }
+    }
+  }
 ];
 
 const PAL = { paper: "#FFF8EA", ink: "#2A2018", accent: "#E8553A", accent2: "#F6B93B", accent3: "#4BB37A" };
