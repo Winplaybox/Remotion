@@ -730,6 +730,195 @@ const FABLES: Fable[] = [
           }
     }
   }
+  ,{
+    id: "chintu-and-the-little-quills",
+    skies: [DAY, DAY, DUSK, DAY, DAY], night: [false, false, false, false, false],
+    scenes: [
+      () => [...meadow(), CHINTU(320, 1580), RANI(760, 1560)],
+      () => [...meadow(), CHINTU(300, 1580, "proud"), RANI(760, 1560)],
+      () => [...meadow(), CHINTU(300, 1580, "sad")],
+      () => [...meadow(), CHINTU(300, 1580, "happy"), RANI(760, 1560)],
+      () => [...meadow(), CHINTU(280, 1600), RANI(760, 1560), P("moralCard", 540, 1020, { depth: 0.8, at: 0.3, enter: "pop" }) as StoryLayer]
+    ],
+    text: {
+          "hi": {
+                "title": [
+                      "चिंटू और",
+                      "छोटे काँटे"
+                ],
+                "moral": [
+                      "हर कोई",
+                      "खास होता है"
+                ],
+                "s": [
+                      "रात के अंधेरे में चिंटू और रानी रसीले नीले बेर ढूंढने जंगल में निकले।",
+                      "तेज़ भागते हुए वह कांटों की घनी झाड़ी में बुरी तरह अटक गया।",
+                      "लेकिन तभी छोटा कीकू अपनी पीठ के कांटों से रास्ता बनाते हुए वहां आया!",
+                      "चिंटू मुस्कुराया और समझा कि हर किसी के पास अपना एक अनोखा हुनर होता है।"
+                ]
+          },
+          "es": {
+                "title": [
+                      "Chintu y",
+                      "las Espinas"
+                ],
+                "moral": [
+                      "Todos tienen",
+                      "un don único"
+                ],
+                "s": [
+                      "En el bosque oscuro, Chintu y Rani corrían buscando dulces bayas azules.",
+                      "¡Por ir tan rápido, quedó atrapado entre espinas muy afiladas!",
+                      "¡De pronto, el pequeño erizo Kiku rodó entre las ronces y abrió un camino!",
+                      "Chintu sonrió al aprender que cada criatura posee un talento especial."
+                ]
+          },
+          "ar": {
+                "title": [
+                      "شينتو و",
+                      "الأشواك"
+                ],
+                "moral": [
+                      "لكل شخص",
+                      "موهبة خاصة"
+                ],
+                "s": [
+                      "ركض شينتو وراني في الغابة المظلمة يبحثان عن التوت الأزرق اللذيذ.",
+                      "ولكنه علق بين الأشواك الحادة ولم يستطع الخروج!",
+                      "فجأة، تدحرج القنفذ الصغير كيكو وفتح له طريقاً أماناً!",
+                      "ابتسم شينتو وتعلم أن لكل كائن ميزة فريدة تجعله مميزاً."
+                ]
+          },
+          "de": {
+                "title": [
+                      "Chintu und",
+                      "kleine Stacheln"
+                ],
+                "moral": [
+                      "Jeder ist",
+                      "einzigartig"
+                ],
+                "s": [
+                      "Im dunklen Wald liefen Chintu und Rani schnell, um süße blaue Beeren zu suchen.",
+                      "Doch vor lauter Eile blieb er in dichten Dornenbüschen stecken!",
+                      "Plötzlich rollte der kleine Igel Kiku durch die Dornen und befreite ihn!",
+                      "Chintu lächelte und lernte, dass jedes Tier eine eigene Stärke hat."
+                ]
+          },
+          "ja": {
+                "title": [
+                      "チントゥと",
+                      "ちいさなハリ"
+                ],
+                "moral": [
+                      "だれにも",
+                      "とくべつがある"
+                ],
+                "s": [
+                      "暗い森でチントゥとラニはあまい青い木の実を探して走っていました。",
+                      "ところが、トゲのやぶの中にはさまって動けなくなってしまいました！",
+                      "すると、ハリネズミのキクが体をまるめて道をひらいてくれました！",
+                      "チントゥはだれにでも自分だけの特別な力があると知りました。"
+                ]
+          },
+          "ko": {
+                "title": [
+                      "친투와",
+                      "작은 가시"
+                ],
+                "moral": [
+                      "모두는",
+                      "특별해요"
+                ],
+                "s": [
+                      "어두운 숲속에서 친투와 라니는 달콤한 파란 열매를 찾으러 달렸어요.",
+                      "하지만 너무 빨리 달리다 뾰족한 가시넝쿨에 갇히고 말았어요!",
+                      "그때 작은 고슴도치 키쿠가 몸을 굴려 가시를 헤치고 길을 열어주었어요!",
+                      "친투는 모두에게 자신만의 특별한 장점이 있음을 깨달았답니다."
+                ]
+          },
+          "fil": {
+                "title": [
+                      "Si Chintu at",
+                      "mga Tinik"
+                ],
+                "moral": [
+                      "Bawa't isa ay",
+                      "may natatangi"
+                ],
+                "s": [
+                      "Sa madilim na gubat, mabilis na tumakbo sina Chintu at Rani para maghanap ng prutas.",
+                      "Ngunit naipit siya sa gitna ng matatalas at makapal na tinik!",
+                      "Biglang gumulong ang maliit na si Kiku at nag-iwan ng ligtas na daan!",
+                      "Ngumiti si Chintu at natutunang may kanya-kanyang galing ang bawat isa."
+                ]
+          },
+          "vi": {
+                "title": [
+                      "Chintu và",
+                      "Gai Nhỏ"
+                ],
+                "moral": [
+                      "Mỗi người",
+                      "đều đặc biệt"
+                ],
+                "s": [
+                      "Trong khu rừng tối, Chintu và Rani chạy nhanh tìm những quả mộng xanh ngọt ngào.",
+                      "Nhưng vì quá vội, chú đã bị kẹt trong bụi gai sắc nhọn!",
+                      "Bất ngờ, chú nhím nhỏ Kiku lăn tròn qua rào gai để mở đường cứu Chintu!",
+                      "Chintu mỉm cười và hiểu rằng ai cũng có tài năng riêng đáng quý."
+                ]
+          },
+          "en": {
+                "title": [
+                      "Chintu &",
+                      "Little Quills"
+                ],
+                "moral": [
+                      "Everyone is",
+                      "special inside"
+                ],
+                "s": [
+                      "In the dark forest, Chintu and Rani ran fast looking for sweet blue berries.",
+                      "But rushing ahead, he got trapped inside a dense, sharp thorny bush!",
+                      "Suddenly, tiny Kiku the hedgehog rolled right through to clear a path!",
+                      "Chintu hugged Kiku, learning that every creature has a unique gift."
+                ]
+          },
+          "pt": {
+                "title": [
+                      "Chintu e",
+                      "os Espinhos"
+                ],
+                "moral": [
+                      "Cada um tem",
+                      "seu valor"
+                ],
+                "s": [
+                      "Na floresta escura, Chintu e Rani corriam rápido procurando frutinhas doces.",
+                      "Mas por estar com pressa, ficou preso em um arbusto cheio de espinhos!",
+                      "De repente, o pequeno porco-espinho Kiku rolou e abriu um caminho seguro!",
+                      "Chintu sorriu ao aprender que todos têm um talento especial e único."
+                ]
+          },
+          "fr": {
+                "title": [
+                      "Chintu et",
+                      "les Piquants"
+                ],
+                "moral": [
+                      "Chacun a",
+                      "un don unique"
+                ],
+                "s": [
+                      "Dans la forêt sombre, Chintu et Rani couraient vite pour chercher des baies bleues.",
+                      "Mais trop pressé, il s'est retrouvé coincé dans un buisson de ronces!",
+                      "Soudain, le petit hérisson Kiku a roulé à travers pour lui ouvrir la voie!",
+                      "Chintu a souri, comprenant que chaque animal possède sa propre force."
+                ]
+          }
+    }
+  }
 ];
 
 const PAL = { paper: "#FFF8EA", ink: "#2A2018", accent: "#E8553A", accent2: "#F6B93B", accent3: "#4BB37A" };

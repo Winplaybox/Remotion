@@ -156,6 +156,19 @@
       "legacyKind": "turtle",
       "ref": "cast/tiku.webp",
       "look": "Bright jade-green shell adorned with glowing moss and a yellow dandelion cap"
+    },
+    "kiku": {
+      "name": "Kiku",
+      "names": {
+        "hi": "कीकू",
+        "ar": "كيكو",
+        "ja": "キク",
+        "ko": "키쿠"
+      },
+      "species": "hedgehog",
+      "legacyKind": null,
+      "ref": "cast/kiku.webp",
+      "look": "Tiny round brown hedgehog with soft golden quills and big shiny eyes."
     }
   },
   "fables": {
@@ -193,6 +206,11 @@
     "chintu-and-the-quiet-path": [
       "chintu",
       "tiku",
+      "rani"
+    ],
+    "chintu-and-the-little-quills": [
+      "chintu",
+      "kiku",
       "rani"
     ]
   }
