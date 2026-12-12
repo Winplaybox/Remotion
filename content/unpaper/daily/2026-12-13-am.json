@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-13",
+  "slot": "am",
+  "id": "ep-2026-12-13-am-rbi-grievance-redress",
+  "series": "Rule Badla",
+  "title": "Bank ne complaint band ki? RBI ka naya rule #shorts",
+  "sourceUrl": "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5256",
+  "source": {
+    "title": "Draft - Reserve Bank of India (Commercial Banks - Responsible Business Conduct) Seventh Amendment Directions, 2026 (PR 2026-2027/1709)",
+    "date": "11 Dec 2026",
+    "issuer": "Reserve Bank of India (Department of Regulation)"
+  },
+  "script": {
+    "hook": {
+      "number": "30 Days",
+      "line": "RBI Bank Complaint Rule",
+      "caption": "Bank aapki complaint ko 'enquiry' bolkar silently band kar deta hai? Ab RBI ke naye rule se har bank ko 30 din mein jawab aur relief dena hoga!",
+      "tts": "Bank आपकी complaint को enquiry बोलकर silently बंद कर देता है? अब RBI के नए rule से हर bank को 30 दिन में जवाब और relief देना होगा!",
+      "seconds": 4,
+      "proof": {
+        "source": "RBI Draft Directions · Id=5256",
+        "page": "Para 4(2A) & 85ZZB",
+        "date": "11 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "RBI Internal Grievance Redress Draft",
+      "issuer": "Reserve Bank of India · DoR",
+      "date": "11 Dec 2026",
+      "image": "daily/2026-12-13-am/doc-1.jpg",
+      "caption": "Official RBI Draft Directions (11 Dec 2026): Commercial Banks, SFBs, Payments Banks, Co-op Banks aur NBFCs ke complaint handling par naya comprehensive rulebook.",
+      "tts": "यह 11 December 2026 की official RBI draft directions है, जो banks और NBFCs के complaint handling सिस्टम को पूरी तरह बदलने वाली है.",
+      "seconds": 6,
+      "proof": {
+        "source": "RBI Draft Directions · Id=5256",
+        "page": "Para 1–4 · p.1",
+        "date": "11 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "30-Day Hard Clock & No Misclassification",
+        "page": "daily/2026-12-13-am/doc-1.jpg",
+        "box": [
+          0.0655,
+          0.2282,
+          0.8599,
+          0.0794
+        ],
+        "quote": "Applicable timeline means the timeline prescribed by the Reserve Bank, National Payments Corporation of India (NPCI), card networks, or any other applicable regulatory framework for a specific category of complaint, and where no such specific timeline is prescribed, a period of 30 days from the date of receipt of the complaint by the bank.",
+        "decoded": "NPCI/card timeline ke alawa har bank complaint par 30 din ki limit — 'enquiry' bolkar taal nahi sakte",
+        "proof": {
+          "source": "RBI Draft Directions · Id=5256",
+          "page": "Para 4(2A) & 85ZQ",
+          "date": "11 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 1: Har bank complaint par 30 din ki hard limit hogi — aur Para 85ZQ ke mutabik bank complaint ko 'enquiry' ya 'feedback' bolkar chhupa nahi sakta! Par agar bank bina solve kiye ticket close kar de toh?",
+        "tts": "पहला point. हर bank complaint पर 30 दिन की hard limit होगी — और Para 85ZQ के मुताबिक bank आपकी complaint को enquiry या feedback बोलकर छुपा नहीं सकता. पर अगर bank बिना solve किए ticket close कर दे तो?",
+        "seconds": 9
+      },
+      {
+        "title": "No Premature Closure Before Relief",
+        "page": "daily/2026-12-13-am/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.1198,
+          0.8143,
+          0.0604
+        ],
+        "quote": "A bank shall close a complaint in its CMS or centralised complaint register, as applicable, only after communicating its decision to the complainant and implementing the relief or remedial measures specific to the complainant, wherever applicable.",
+        "decoded": "Twist: Decision bhejne aur relief/refund dene ke baad hi ticket CLOSE hoga + 15-day delay update!",
+        "proof": {
+          "source": "RBI Draft Directions · Id=5256",
+          "page": "Para 85ZZB(1) & 85ZW(2)",
+          "date": "11 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! Bank ticket tab tak CLOSE hi nahi kar sakta jab tak decision bhej kar aapka relief implement na ho — aur delay hone par har 15 din mein update dena mandatory hai!",
+        "tts": "यही सबसे बड़ा twist है! Bank complaint तब तक close ही नहीं कर सकता जब तक decision भेज कर आपका relief लागू न हो — और delay होने पर हर 15 दिन में update देना जरूरी होगा!",
+        "seconds": 10
+      },
+      {
+        "title": "Monthly Walk-In 'Grievance Redress Day'",
+        "page": "daily/2026-12-13-am/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.2695,
+          0.8672,
+          0.0604
+        ],
+        "quote": "A bank having physical branches shall designate at least one fixed day every month as 'Grievance Redress Day' to enable customers to interact with designated senior officials without prior appointment for redress of their grievances.",
+        "decoded": "Har mahine 1 fixed 'Grievance Redress Day' — bina appointment senior officer se seedha milo!",
+        "proof": {
+          "source": "RBI Draft Directions · Id=5256",
+          "page": "Para 85ZZK & 85ZM",
+          "date": "11 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 3: Har branch ko mahine mein kam se kam 1 din 'Grievance Redress Day' rakhna hoga jahan bina appointment senior officer se mil sakte ho — aur app/website homepage par 'Lodge a Complaint' link bhi!",
+        "tts": "तीसरा point. हर bank branch को महीने में कम से कम एक fixed दिन Grievance Redress Day रखना होगा जहाँ बिना appointment senior officer से मिल सकते हो — और website के homepage पर Lodge a Complaint बटन भी होगा!",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Bank silently ticket close ya 'query' tag nahi kar payega",
+        "Public comments 1 Jan 2027 tak Connect 2 Regulate par khule hain",
+        "Kya aapke bank ne complaint bina solve kiye band ki hai? Comment karo"
+      ],
+      "proof": {
+        "source": "RBI PR 2026-2027/1709",
+        "page": "Para 85ZJ–85ZZK",
+        "date": "11 Dec 2026"
+      },
+      "prop": "rupee",
+      "caption": "Aap par asar: Senior citizens aur rural customers ko assisted complaint help bhi milegi, aur public feedback 1 Jan 2027 tak khula hai! Kya aapke bank ne kabhi complaint bina solve kiye band ki hai? Comment mein likho aur share karo!",
+      "tts": "आप पर असर. Senior citizens और rural customers को branch में assisted help भी मिलेगी, और public feedback 1 January 2027 तक खुला है. क्या आपके bank ने कभी complaint बिना solve किए बंद की है? Comment में लिखो और share करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — kyunki agli baar jab...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — क्योंकि अगली बार जब...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya aapke bank ne complaint bina solve kiye band ki hai?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: 99.47% Bond Trades Outside Exchange! SEBI",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Bank ne complaint band ki? RBI ka naya rule #shorts",
+    "description": "RBI Draft Directions (11 Dec 2026, feedback open till 1 Jan 2027) ban premature closure & misclassification of bank complaints, set a 30-day cap with 15-day delay updates, and mandate a monthly walk-in Grievance Redress Day.\nOfficial RBI Source: https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5256\n#RBIRules #BankingIndia #CustomerRights #ComplaintRedress #Unpaper",
+    "tags": [
+      "RBI grievance redress rules 2026",
+      "bank complaint 30 day rule",
+      "RBI draft directions Dec 2026",
+      "bank complaint closed without solving",
+      "Grievance Redress Day RBI",
+      "RBI ombudsman rules India",
+      "Unpaper"
+    ],
+    "caption": "Bank ne complaint ko 'enquiry' bolkar band kar diya? 🏦📄 RBI ki 11 Dec 2026 Draft Directions mein 30-day rule, 15-day updates aur monthly Grievance Redress Day!\n\nOfficial RBI Source: https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5256\n#RBIRules #BankingIndia #CustomerRights #ComplaintRedress #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Fair?"
+}

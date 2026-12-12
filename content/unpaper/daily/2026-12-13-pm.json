@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-13",
+  "slot": "pm",
+  "id": "ep-2026-12-13-pm-sebi-oro-bond-rfq",
+  "series": "Fine Print",
+  "title": "99.47% Bond Trades Outside Exchange! SEBI #shorts",
+  "sourceUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/ORDER_1796980768.pdf",
+  "source": {
+    "title": "Final Order in the matter of Oro Financial Consultants Private Limited (QJA/BS/DDHS/DDHS-SEC-1/32899/2026-27)",
+    "date": "11 Dec 2026",
+    "issuer": "Securities and Exchange Board of India (SEBI)"
+  },
+  "script": {
+    "hook": {
+      "number": "99.47%",
+      "line": "SEBI Bond App Warning",
+      "caption": "Online Bond App par 5,304 mein se 5,276 trades exchange ke bahar settle hue! SEBI ke 38-page order ne sab khol diya!",
+      "tts": "Online Bond App पर 5,304 में से 5,276 trades exchange के बाहर settle हुए! SEBI के 38-page order ने पूरा सच खोल दिया!",
+      "seconds": 4,
+      "proof": {
+        "source": "SEBI Order · Dec 2026",
+        "page": "p.22 · Para 34–35",
+        "date": "11 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "SEBI Final Order: Oro Financial (InCred Money)",
+      "issuer": "SEBI · INZ000312534",
+      "date": "11 Dec 2026",
+      "image": "daily/2026-12-13-pm/doc-1.jpg",
+      "caption": "Official SEBI Final Order (11 Dec 2026, 38 pages): Online Bond Platform Oro Financial (tab InCred Money, baad mein BiddEasy) par investigation ki report.",
+      "tts": "यह 11 December 2026 का official SEBI order है, जिसमें Online Bond Platform Oro Financial Consultants की जांच के चौंकाने वाले नतीजे आए.",
+      "seconds": 6,
+      "proof": {
+        "source": "SEBI Order · Dec 2026",
+        "page": "Cover · p.1",
+        "date": "11 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Lookalike Name for Unregulated Products",
+        "page": "daily/2026-12-13-pm/doc-2.jpg",
+        "box": [
+          0.1612,
+          0.4,
+          0.747,
+          0.1436
+        ],
+        "quote": "The SCN alleged that Noticee 1 violated Clause 5.3.5 of Chapter XXI of the NCS Master Circular because Mvalu, an associate of Noticee 1 and one of the group companies of the InCred group, was utilising a name (“InCred Premier”) resembling that of the Online Bond Platform of Noticee 1 (“InCred Money”) and provided a range of financial products, including unlisted equity securities, which are not regulated by a financial sector regulator, viz. SEBI, RBI, IRDAI or PFRDA.",
+        "decoded": "Registered 'InCred Money' ke paas lookalike 'InCred Premier' par unregulated unlisted shares dikhaye gaye",
+        "proof": {
+          "source": "SEBI Order · Dec 2026",
+          "page": "p.15 · Para 15 & 84.1",
+          "date": "11 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 1: Registered Online Bond Platform 'InCred Money' ke paas ek associate ne milta-julta naam 'InCred Premier' use karke unregulated unlisted shares dikhaye! Par isse bhi bada jhatka bond trades mein mila...",
+        "tts": "पहला point. Registered Bond Platform InCred Money के साथ मिलते-जुलते नाम InCred Premier का इस्तेमाल करके unregulated unlisted shares दिखाए गए. पर इससे भी बड़ा झटका bond trades में निकला...",
+        "seconds": 9
+      },
+      {
+        "title": "99.47% Bond Trades Outside RFQ Exchange",
+        "page": "daily/2026-12-13-pm/doc-3.jpg",
+        "box": [
+          0.1612,
+          0.845,
+          0.7462,
+          0.0452
+        ],
+        "quote": "From the above, it is evident that 99.47% of the transactions in terms of number and 92.26% in terms of value executed on the Online Bond Platform of Noticee 1",
+        "decoded": "Twist: ₹129.51 Cr mein se ₹119.48 Cr (5,276/5,304 trades) Stock Exchange RFQ ke bahar hue!",
+        "proof": {
+          "source": "SEBI Order · Dec 2026",
+          "page": "p.22–23 · Para 34–35",
+          "date": "11 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! Aug 2023 se March 2024 ke beech 5,304 mein se 5,276 bond trades — yaani 99.47% orders (₹119.48 Cr) — exchange RFQ platform ke bahar OTC settle hue!",
+        "tts": "यही सबसे बड़ा twist है! August 2023 से March 2024 के बीच 5,304 में से 5,276 bond trades — यानी 99.47 percent orders और 119 करोड़ से ज़्यादा रकम — exchange RFQ platform के बाहर settle हुई!",
+        "seconds": 10
+      },
+      {
+        "title": "User Data Shared & Regulatory Censure",
+        "page": "daily/2026-12-13-pm/doc-4.jpg",
+        "box": [
+          0.1618,
+          0.6667,
+          0.7463,
+          0.0943
+        ],
+        "quote": "Sharing of information of the users of its Online Bond Platform with its holding company, Alpha Fintech Private Limited, which was offering products/securities not regulated by any financial sector regulator - Clause 5.3.8 of Chapter XXI of the NCS Master Circular.",
+        "decoded": "OBPP user data unregulated holding firm se share hua; baad mein BiddEasy shift aur SEBI censure",
+        "proof": {
+          "source": "SEBI Order · Dec 2026",
+          "page": "p.36 & p.38 · Para 84.3, 90",
+          "date": "11 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 3: Unified login se bond users ka data Alpha Fintech se share hua jo unregulated products bechti thi! Baad mein platform 'BiddEasy' aur NSE RFQ par shift hua, aur SEBI ne regulatory censure lagaya.",
+        "tts": "तीसरा point. Unified login से bond users का data holding company Alpha Fintech के साथ share हुआ जो unregulated products देती थी. बाद में platform BiddEasy पर shift हुआ और SEBI ने regulatory censure जारी किया.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Bond app par har trade exchange RFQ & clearing corp se route hona chahiye",
+        "Ek hi app ke 'unlisted equity' aur 'regulated bond' tabs mix mat karo",
+        "Kya aap online bond platforms par invest karte ho? Comment karo"
+      ],
+      "proof": {
+        "source": "SEBI Order · Dec 2026",
+        "page": "p.21–38 · Clause 5.3 & 3.4.1",
+        "date": "11 Dec 2026"
+      },
+      "prop": "rupee",
+      "caption": "Aap par asar: High-yield bond apps use karte waqt hamesha dekho ki trade exchange RFQ par route ho raha hai ya nahi! Kya aap online bond platforms par invest karte ho? Comment karo aur share karo!",
+      "tts": "आप पर असर. High-yield bond apps इस्तेमाल करते वक्त हमेशा check करें कि order exchange RFQ के ज़रिए route हो रहा है या नहीं. क्या आप online bond platforms पर invest करते हैं? Comment करो और share करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — kyunki parde ke peeche...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — क्योंकि पर्दे के पीछे...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya aap online bond platforms par invest karte ho?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: Purane Accident Claim Pe Extra Paisa! SC",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "99.47% Bond Trades Outside Exchange! SEBI #shorts",
+    "description": "SEBI Final Order (11 Dec 2026) censures Oro Financial Consultants (InCred Money OBPP, later BiddEasy) after finding 99.47% of bond trades (5,276 of 5,304 worth ₹119.48 Cr) settled outside exchange RFQ, lookalike branding, and user data sharing.\nOfficial SEBI Order: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/ORDER_1796980768.pdf\n#SEBIOrder #CorporateBonds #InCredMoney #RetailInvestors #Unpaper",
+    "tags": [
+      "SEBI Oro Financial order 2026",
+      "InCred Money SEBI order",
+      "Online Bond Platform Provider India",
+      "RFQ bond settlement SEBI",
+      "unregulated unlisted shares warning",
+      "BiddEasy SEBI",
+      "Unpaper"
+    ],
+    "caption": "Online Bond App par 99.47% trades exchange RFQ ke bahar! 📄⚖️ SEBI ka 11 Dec 2026 Final Order (Oro Financial / InCred Money) har bond investor ko padhna chahiye.\n\nOfficial SEBI Order: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/ORDER_1796980768.pdf\n#SEBIOrder #CorporateBonds #InCredMoney #RetailInvestors #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Safe?"
+}
