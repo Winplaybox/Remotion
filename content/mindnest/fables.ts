@@ -730,6 +730,195 @@ const FABLES: Fable[] = [
           }
     }
   }
+  ,{
+    id: "chintu-and-the-lost-bell",
+    skies: [DAY, DAY, DUSK, DAY, DAY], night: [false, false, false, false, false],
+    scenes: [
+      () => [...meadow(), CHINTU(320, 1580)],
+      () => [...meadow(), CHINTU(300, 1580, "proud")],
+      () => [...meadow(), CHINTU(300, 1580, "sad"), A("mouse", 760, 1600, { mood: "sad" })],
+      () => [...meadow(), A("mouse", 620, 1600, { mood: "happy" }), CHINTU(300, 1580, "happy"), RANI(920, 1560)],
+      () => [...meadow(), CHINTU(280, 1600), A("mouse", 620, 1600, { mood: "happy" }), RANI(920, 1560), P("moralCard", 540, 1020, { depth: 0.8, at: 0.3, enter: "pop" }) as StoryLayer]
+    ],
+    text: {
+          "hi": {
+                "title": [
+                      "चिंटू और",
+                      "खोया घुंघरू"
+                ],
+                "moral": [
+                      "आकार नहीं,",
+                      "हुनर मायने रखता।"
+                ],
+                "s": [
+                      "छन-छन! चिंटू का पसंदीदा चमकीला घुंघरू लुढ़ककर एक गहरी चट्टान की दरार में जा गिरा!",
+                      "चिंटू ने तेज़ दौड़ लगाई और अपने पंजे अंदर डाले, पर दरार बहुत पतली थी और उसके पंजे बहुत बड़े।",
+                      "लेकिन तभी अंधेरी दरार से दो नन्हीं चमकती आँखें झाँकने लगीं!",
+                      "अंदर से नन्हा चूहा चीकू घुंघरू लेकर निकला, और रानी और चिंटू समझ गए कि हर आकार का अपना जादू होता है।"
+                ]
+          },
+          "es": {
+                "title": [
+                      "Chintu y el",
+                      "cascabel"
+                ],
+                "moral": [
+                      "Cada tamaño",
+                      "tiene su magia."
+                ],
+                "s": [
+                      "¡Clin-clan! ¡El cascabel brillante de Chintu rodó directo a una grieta oscura y profunda!",
+                      "Chintu corrió e intentó alcanzarlo con sus garras, pero sus patas eran demasiado grandes.",
+                      "¡Pero de pronto, dos ojitos brillantes se asomaron desde la oscuridad de la grieta!",
+                      "El pequeño ratón Cheeku salió con el cascabel, demostrando a Rani y a Chintu que ser pequeño es un gran poder."
+                ]
+          },
+          "ar": {
+                "title": [
+                      "تشينتو و",
+                      "الجرس المفقود"
+                ],
+                "moral": [
+                      "لكل حجم",
+                      "قوته الخاصة."
+                ],
+                "s": [
+                      "رن الجرس الذهبي لـ تشينتو وتدحرج فجأة إلى شق صخري مظلم وعميق جداً!",
+                      "أسرع تشينتو وحاول إدخال مخالبه، لكن كفوفه كانت أضخم بكثير من الشق الصغير.",
+                      "ولكن فجأة، لمعت عينان صغيرتان تراقبان من داخل الظلام الدامس!",
+                      "خرج الفأر الصغير شيكو حاملاً الجرس، ليتعلم راني وتشينتو أن للصغار مواهب لا يملكها الكبار."
+                ]
+          },
+          "de": {
+                "title": [
+                      "Chintu und",
+                      "die Glocke"
+                ],
+                "moral": [
+                      "Jede Größe",
+                      "hat ihre Kraft."
+                ],
+                "s": [
+                      "Klingeling! Chintus goldene Lieblingsglocke rollte tief in eine dunkle Felsspalte!",
+                      "Chintu stürmte heran und kratzte mit den Pfoten, doch die Spalte war viel zu eng für ihn.",
+                      "Aber plötzlich funkelten zwei winzige, neugierige Augen tief im Schatten der Spalte!",
+                      "Mäuschen Cheeku schlüpfte mit der Glocke hervor und Rani und Chintu sahen, wie wertvoll Kleine sind."
+                ]
+          },
+          "ja": {
+                "title": [
+                      "きえたすずと",
+                      "ちいさなて"
+                ],
+                "moral": [
+                      "ちいさくても",
+                      "できること。"
+                ],
+                "s": [
+                      "チリン！チントゥの大事な金のすずが、いわのふかいすきまにおちてしまいました！",
+                      "チントゥはいっしょうけんめい手をのばしましたが、前あしがおおきすぎてとどきません。",
+                      "するととつぜん、くらいすきまのおくから、ピカッとふたつの光るめがあらわれました！",
+                      "ちいさなネズミのチークがすずをはこんでくれて、ラニとチントゥはだれにも得意があるとしりました。"
+                ]
+          },
+          "ko": {
+                "title": [
+                      "잃어버린 방울",
+                      "작은 영웅"
+                ],
+                "moral": [
+                      "작아도",
+                      "빛날 수 있어."
+                ],
+                "s": [
+                      "딸랑딸랑! 친투의 소중한 황금 방울이 깊고 어두운 바위틈 속으로 굴러떨어졌어요!",
+                      "친투가 잽싸게 앞발을 집어넣어 보았지만, 발이 너무 커서 닿지 않았어요.",
+                      "그런데 그때, 깊은 어둠 속에서 반짝이는 두 눈이 불쑥 나타났어요!",
+                      "작은 생쥐 치쿠가 방울을 들고 나왔고, 라니와 친투는 작아도 큰 힘이 될 수 있음을 배웠답니다."
+                ]
+          },
+          "fil": {
+                "title": [
+                      "Si Chintu at",
+                      "ang Kuliling"
+                ],
+                "moral": [
+                      "Bawat laki ay",
+                      "may galing."
+                ],
+                "s": [
+                      "Kling! Gumulong ang paboritong gintong kuliling ni Chintu sa isang madilim na bitak ng bato!",
+                      "Mabilis na dinukot ito ni Chintu, ngunit masyadong malaki ang kanyang mga paa.",
+                      "Ngunit biglang may dalawang maningning na munting mata ang sumilip mula sa dilim!",
+                      "Lumabas ang munting dagang si Cheeku bitbit ang kuliling, pinatunayan kina Rani at Chintu na may lakas ang maliliit."
+                ]
+          },
+          "vi": {
+                "title": [
+                      "Chintu và",
+                      "chiếc chuông"
+                ],
+                "moral": [
+                      "Dù lớn hay nhỏ,",
+                      "đều có tài riêng."
+                ],
+                "s": [
+                      "Keng keng! Chiếc chuông vàng yêu thích của Chintu lăn thẳng vào khe đá sâu thẳm!",
+                      "Chintu vội vàng dùng móng vuốt cào bới, nhưng bàn chân cậu quá to so với khe đá.",
+                      "Nhưng bất thình lình, hai đốm mắt nhỏ xíu lấp lánh nhìn ra từ bóng tối khe sâu!",
+                      "Chú chuột Cheeku bé nhỏ bước ra mang theo chiếc chuông, dạy Rani và Chintu bài học về sự nhỏ bé diệu kỳ."
+                ]
+          },
+          "en": {
+                "title": [
+                      "Chintu and",
+                      "the Lost Bell"
+                ],
+                "moral": [
+                      "Every size",
+                      "has its power."
+                ],
+                "s": [
+                      "Clink-clank! Chintu's shiny golden bell rolled straight into a narrow, dark crevice!",
+                      "Chintu sprinted over and dug with all his might, but his cheetah paws were far too big.",
+                      "Just then, two tiny glowing eyes blinked from the shadows deep inside the crack!",
+                      "Out trotted Cheeku the harvest mouse carrying the bell, showing Rani and Chintu that tiny is a superpower too."
+                ]
+          },
+          "pt": {
+                "title": [
+                      "Chintu e o",
+                      "guizo perdido"
+                ],
+                "moral": [
+                      "Todo tamanho",
+                      "tem seu valor."
+                ],
+                "s": [
+                      "Plim! O guizo dourado favorito de Chintu rolou para dentro de uma fenda escura na rocha!",
+                      "Chintu correu e tentou alcançá-lo com as patas, mas elas eram grandes demais para passar.",
+                      "Mas de repente, dois olhinhos brilhantes piscaram bem no fundo da escuridão!",
+                      "O pequeno ratinho Cheeku saiu trazendo o guizo, ensinando a Rani e a Chintu que ser pequeno também é incrível."
+                ]
+          },
+          "fr": {
+                "title": [
+                      "Chintu et",
+                      "le grelot"
+                ],
+                "moral": [
+                      "Chaque taille",
+                      "a sa magie."
+                ],
+                "s": [
+                      "Dring ! Le grelot doré de Chintu a roulé tout au fond d'une fissure rocheuse très étroite !",
+                      "Chintu s'est précipité pour gratter, mais ses pattes de guépard étaient bien trop larges.",
+                      "Mais soudain, deux tout petits yeux brillants ont scintillé au fond de l'ombre !",
+                      "La minuscule souris Cheeku en sortit avec le grelot, prouvant à Rani et Chintu que les petits ont de grands pouvoirs."
+                ]
+          }
+    }
+  }
 ];
 
 const PAL = { paper: "#FFF8EA", ink: "#2A2018", accent: "#E8553A", accent2: "#F6B93B", accent3: "#4BB37A" };
