@@ -156,6 +156,19 @@
       "legacyKind": "turtle",
       "ref": "cast/tiku.webp",
       "look": "Bright jade-green shell adorned with glowing moss and a yellow dandelion cap"
+    },
+    "cheeku": {
+      "name": "Cheeku",
+      "names": {
+        "hi": "चीकू",
+        "ar": "شيكو",
+        "ja": "チーク",
+        "ko": "치쿠"
+      },
+      "species": "mouse",
+      "legacyKind": "mouse",
+      "ref": "cast/cheeku.webp",
+      "look": "Tiny golden-brown field mouse wearing a cozy acorn shell hat."
     }
   },
   "fables": {
@@ -193,6 +206,11 @@
     "chintu-and-the-quiet-path": [
       "chintu",
       "tiku",
+      "rani"
+    ],
+    "chintu-and-the-lost-bell": [
+      "chintu",
+      "cheeku",
       "rani"
     ]
   }
