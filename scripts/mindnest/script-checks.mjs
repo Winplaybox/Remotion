@@ -71,3 +71,48 @@ export function scriptProblems(generated, options = {}) {
 
   return problems;
 }
+
+export function redrawProblems(items, options = {}) {
+  const { characters = {}, existingFiles = [] } = options ?? {};
+  const knownCharacters = isRecord(characters) ? characters : {};
+  const files = existingFiles instanceof Set
+    ? existingFiles
+    : new Set(Array.isArray(existingFiles) ? existingFiles : []);
+  const problems = [];
+
+  if (!Array.isArray(items)) return ["Redraw items must be an array"];
+  if (items.length < 1 || items.length > 8) {
+    problems.push("Redraw items must contain between 1 and 8 objects");
+  }
+
+  for (const [index, item] of items.entries()) {
+    const label = `Redraw item ${index + 1}`;
+    if (!isRecord(item)) {
+      problems.push(`${label} must be an object`);
+      continue;
+    }
+
+    if (typeof item.file !== "string" || !/^[a-z0-9-]+\.webp$/.test(item.file)) {
+      problems.push(`${label} file must match /^[a-z0-9-]+\\.webp$/`);
+    } else if (!files.has(item.file)) {
+      problems.push(`${label} file "${item.file}" does not exist in the selected fable`);
+    }
+
+    if (!Array.isArray(item.cast) || item.cast.length === 0) {
+      problems.push(`${label} cast must be a non-empty array of character ids`);
+    } else {
+      const unknown = item.cast.filter((id) => !nonEmptyString(id) || !Object.hasOwn(knownCharacters, id));
+      if (unknown.length) {
+        problems.push(`${label} cast has unknown character ids: ${unknown.map(String).join(", ")}`);
+      }
+    }
+
+    if (!nonEmptyString(item.desc)) {
+      problems.push(`${label} desc must be a non-empty string`);
+    } else if (item.desc.length > 1000) {
+      problems.push(`${label} desc must be at most 1000 characters`);
+    }
+  }
+
+  return problems;
+}

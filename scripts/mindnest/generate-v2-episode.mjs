@@ -18,7 +18,7 @@ import { fileURLToPath } from "node:url";
 import { legacySceneSources, LEGACY_KINDS } from "./legacy-scenes.mjs";
 import { nameProblems, NAME_LANGS as ALL_LANGS } from "./name-fit.mjs";
 import { titleProblems } from "./title-fit.mjs";
-import { scriptProblems } from "./script-checks.mjs";
+import { redrawProblems, scriptProblems } from "./script-checks.mjs";
 import {
   formatGeminiFallbackError,
   geminiCandidates,
@@ -40,6 +40,7 @@ const cutoutPy = path.join(root, "scripts", "mindnest", "cutout.py");
 const args = process.argv.slice(2);
 const opt = (k, def) => (args.includes(k) ? args[args.indexOf(k) + 1] : def);
 const dry = args.includes("--dry");
+const redrawMode = process.argv.includes("--redraw");
 const count = Math.max(1, Number(opt("--count", "1")) || 1);
 const artSmoke = args.includes("--art-smoke") ? opt("--art-smoke", "") : null;
 
@@ -328,6 +329,7 @@ ${JSON.stringify(currentText)}`;
 }
 
 const STYLE = "Children's picture-book illustration in EXACTLY the same hand-painted storybook watercolor and gouache style as the reference images (soft warm brown colored-pencil outlines, rosy cheeks, big glossy expressive eyes, warm palette, cute rounded proportions). Keep every character's design IDENTICAL to its reference sheet. ";
+const SHEET_STYLE = STYLE.replace("Keep every character's design IDENTICAL to its reference sheet. ", "") + "Use the reference images ONLY for the painting style (outlines, palette, shading, proportions); do not copy their characters, species, markings, clothing or accessories. ";
 const CUT_TAIL = " Full bodies visible including feet and tails, nothing cropped. No butterfly or insect unless described. Background: perfectly plain flat solid pure white (#FFFFFF), no ground, no shadow, no scenery, no text, no characters other than those named.";
 
 function loadCast() {
@@ -484,7 +486,10 @@ async function drawCutout(desc, ids, characters, outWebp, tmp) {
   const refs = [...new Set(ids.map((id) => refPath(characters, id)))];
   const looks = ids.map((id) => {
     const refIndex = refs.indexOf(refPath(characters, id));
-    return `${characters[id].name}, ${characters[id].look}, drawn exactly like reference image ${refIndex}`;
+    const chintuClothing = id === "chintu"
+      ? ", always wearing his red scarf exactly as in his reference and no other clothing, hat or accessory"
+      : "";
+    return `${characters[id].name}, ${characters[id].look}${chintuClothing}, drawn exactly like reference image ${refIndex}`;
   }).join("; ");
   const prompt = `${STYLE}Exactly ${ids.length} character${ids.length === 1 ? "" : "s"}, no others: ${looks}. ${desc}${CUT_TAIL}`;
   const png = path.join(tmp, `${path.basename(outWebp, ".webp")}.png`);
@@ -515,8 +520,8 @@ async function drawNewCharacter(c, cast, tmp) {
   const rel = `cast/${c.id}.webp`;
   fs.mkdirSync(path.join(styleDir, "cast"), { recursive: true });
   const png = path.join(tmp, `ref-${c.id}.png`);
-  const prompt = `${STYLE}Character design sheet: ${c.name}, ${c.look}, a ${c.species}. Standing, friendly smile, three-quarter view, drawn in the same style as reference image 0, exactly one character.${CUT_TAIL}`;
-  await drawImage(prompt, [path.join(styleDir, "cast", "chintu.webp")], png, "1:1", { model: fluxSheetModel });
+  const prompt = `${SHEET_STYLE}Character design sheet: ${c.name}, a ${c.species}: ${c.look}. Standing, friendly smile, three-quarter view, exactly one character. It is a ${c.species}, not a cheetah: no cheetah spots and no cheetah tail. It wears ONLY what the description names; no scarf, collar, hat, flower or clothing that is not named.${CUT_TAIL}`;
+  await drawImage(prompt, [path.join(styleDir, "cast", "tiku.webp"), path.join(fable1Dir, "bg-p1.jpg")], png, "1:1", { model: fluxSheetModel });
   execFileSync(python, [cutoutPy, png, path.join(styleDir, rel), "900"], { stdio: "inherit" });
   cast.characters[c.id] = { name: c.name, ...(c.names ? { names: c.names } : {}), species: c.species, legacyKind: LEGACY_KINDS.includes(c.species) ? c.species : null, ref: rel, look: c.look };
 }
@@ -613,6 +618,41 @@ async function drawEpisode(n, castIds, plan, cast) {
   } finally {
     fs.rmSync(tmp, { recursive: true, force: true });
   }
+}
+
+if (redrawMode) {
+  const fableInput = process.env.MINDNEST_REDRAW_FABLE ?? "";
+  const fable = Number(fableInput);
+  if (!/^[0-9]+$/.test(fableInput) || !Number.isSafeInteger(fable) || fable < 1) {
+    throw new Error("MINDNEST_REDRAW_FABLE must be an integer greater than or equal to 1");
+  }
+  let items;
+  try {
+    items = JSON.parse(process.env.MINDNEST_REDRAW_ITEMS ?? "");
+  } catch {
+    throw new Error("MINDNEST_REDRAW_ITEMS must be valid JSON");
+  }
+  const dir = path.join(styleDir, `fable-${fable}`);
+  if (!fs.existsSync(dir) || !fs.statSync(dir).isDirectory()) {
+    throw new Error(`Fable directory does not exist: fable-${fable}`);
+  }
+  const cast = loadCast();
+  const existingFiles = fs.readdirSync(dir, { withFileTypes: true })
+    .filter((entry) => entry.isFile())
+    .map((entry) => entry.name);
+  const problems = redrawProblems(items, { characters: cast.characters, existingFiles });
+  if (problems.length) throw new Error(problems.join("; "));
+
+  const tmp = fs.mkdtempSync(path.join(root, ".mindnest-redraw-"));
+  try {
+    for (const item of items) {
+      await drawCutout(item.desc, item.cast, cast.characters, path.join(dir, item.file), tmp);
+      console.log(`[mindnest:v2] redrew fable-${fable}/${item.file}`);
+    }
+  } finally {
+    fs.rmSync(tmp, { recursive: true, force: true });
+  }
+  process.exit(0);
 }
 
 if (args.includes("--art-smoke")) {
