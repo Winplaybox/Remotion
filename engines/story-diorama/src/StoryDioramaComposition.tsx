@@ -192,7 +192,7 @@ const Captions: React.FC<{ text: string; frame: number; fps: number; seconds: nu
   const pop = spring({ frame: frame - chunkStart, fps, config: { damping: 14, stiffness: 220 } });
   return (
     <div style={{ position: "absolute", left: 60, right: 60, top: 1585, display: "flex", justifyContent: "center" }}>
-      <div style={{ fontFamily: FONT.ui, fontWeight: 900, fontSize: 46, lineHeight: 1.15, color: pal.paper, textAlign: "center", background: "rgba(20,16,12,.72)", padding: "14px 26px", borderRadius: 14, borderBottom: `5px solid ${pal.accent2}`, transform: `scale(${0.9 + pop * 0.1})`, opacity: Math.min(1, pop * 1.4) }}>
+      <div style={{ fontFamily: FONT.ui, fontWeight: 900, fontSize: 46, lineHeight: 1.15, color: pal.paper, textAlign: "center", background: "rgba(20,16,12,.72)", padding: "14px 26px", borderRadius: 14, borderBottom: `5px solid ${pal.accent2}`, transform: `scale(${0.9 + pop * 0.1})` }}>
         {chunks[current]}
       </div>
     </div>
@@ -319,7 +319,7 @@ const PhotoCredit: React.FC<{ photos: Photo[] }> = ({ photos }) => {
 
 /* ---------- scene ---------- */
 
-const Scene: React.FC<{ scene: StoryScene; pal: Pal; tf: number; first: boolean; captions: boolean; headline?: boolean }> = ({ scene, pal, tf, first, captions, headline = true }) => {
+const Scene: React.FC<{ scene: StoryScene; pal: Pal; tf: number; first: boolean; headline?: boolean }> = ({ scene, pal, tf, first, headline = true }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const dur = scene.seconds * fps;
@@ -340,9 +340,18 @@ const Scene: React.FC<{ scene: StoryScene; pal: Pal; tf: number; first: boolean;
       </div>
       <div style={{ position: "absolute", top: 196, left: 62, right: 62, height: 2, background: base, opacity: 0.35 }} />
       {headline ? <Headline scene={scene} frame={frame} fps={fps} pal={pal} base={base} /> : null}
-      {captions ? <Captions text={scene.caption} frame={frame} fps={fps} seconds={scene.seconds} pal={pal} /> : null}
       {scene.photos ? <PhotoCredit photos={scene.photos} /> : null}
       {!first && wipe < 1 ? <div style={{ position: "absolute", left: 0, right: 0, top: `${(1 - wipe) * 100}%`, height: 14, background: pal.paper, boxShadow: "0 -8px 20px rgba(0,0,0,.4)" }} /> : null}
+    </AbsoluteFill>
+  );
+};
+
+const CaptionOverlay: React.FC<{ scene: StoryScene; pal: Pal }> = ({ scene, pal }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none" }}>
+      <Captions text={scene.caption} frame={frame} fps={fps} seconds={scene.seconds} pal={pal} />
     </AbsoluteFill>
   );
 };
@@ -353,6 +362,12 @@ const StyleLayer: React.FC<{ style?: string | undefined; children: React.ReactNo
 export const StoryDioramaComposition: React.FC<StoryDiorama> = (p) => {
   useBundledFonts();
   let cursor = 0;
+  const sceneFrames = p.scenes.map((scene, index) => {
+    const from = Math.round(cursor * FPS);
+    cursor += scene.seconds;
+    const len = Math.round(scene.seconds * FPS) + (index < p.scenes.length - 1 ? p.transitionFrames : 0);
+    return { scene, index, from, len };
+  });
   const AMBIENCE: Partial<Record<string, string>> = { rain: "sfx/rain_loop.mp3", embers: "sfx/fire_loop.mp3", bubbles: "sfx/water_loop.mp3" };
   const sfx: Sfx[] = [];
   let at = 0;
@@ -371,18 +386,20 @@ export const StoryDioramaComposition: React.FC<StoryDiorama> = (p) => {
     <AbsoluteFill style={{ background: "#111", filter: finish === "vhs" ? "saturate(.6) contrast(1.12) brightness(.95)" : undefined }}>
       <SoundBed music={p.music || undefined} musicVolume={finish === "vhs" ? 0.12 : 0.08} sfx={sfx} />
       <StyleLayer style={p.style}>
-      {p.scenes.map((scene, i) => {
-        const from = Math.round(cursor * FPS);
-        cursor += scene.seconds;
-        const len = Math.round(scene.seconds * FPS) + (i < p.scenes.length - 1 ? p.transitionFrames : 0);
+      {sceneFrames.map(({ scene, index, from, len }) => {
         return (
           <Sequence key={scene.id} from={from} durationInFrames={len} name={scene.id}>
-            <Scene scene={scene} pal={p.palette} tf={p.transitionFrames} first={i === 0} captions={p.showCaptions && !(p.ask && i === p.scenes.length - 1)} headline={!(p.ask && i === p.scenes.length - 1)} />
+            <Scene scene={scene} pal={p.palette} tf={p.transitionFrames} first={index === 0} headline={!(p.ask && index === p.scenes.length - 1)} />
             {scene.audio ? <Audio src={staticFile(scene.audio)} /> : null}
           </Sequence>
         );
       })}
       </StyleLayer>
+      {p.showCaptions ? sceneFrames.filter(({ index }) => !(p.ask && index === p.scenes.length - 1)).map(({ scene, from, len }) => (
+        <Sequence key={`${scene.id}-captions`} from={from} durationInFrames={len} name={`${scene.id}-captions`}>
+          <CaptionOverlay scene={scene} pal={p.palette} />
+        </Sequence>
+      )) : null}
       <SeriesHeader brand={p.brand} tag={p.tag} accent={p.tagAccent} pal={p.palette} />
       {p.ask ? <AskOutro from={Math.round(askAt * FPS)} a={p.ask} accent={p.palette.accent2} tapAt={followTapAt(p.ask)} /> : null}
       {finish === "vhs" ? <VhsFinish stamp={p.stamp ?? ""} /> : finish === "storybook" ? <StorybookFinish /> : finish === "rail" ? <RailFinish /> : <PaperFinish />}

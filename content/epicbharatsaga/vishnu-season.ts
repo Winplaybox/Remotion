@@ -97,11 +97,12 @@ function tracker(season: Season, local: number) {
 }
 
 /** Closing scene: what comes tomorrow + follow CTA. */
-function nextScene(season: Season, local: number, narration: string, caption: string, nextTitle: string): Scene {
+function nextScene(season: Season, local: number, narration: string, caption: string, nextTitle: string | string[]): Scene {
+  const titleLines = Array.isArray(nextTitle) ? nextTitle : [nextTitle];
   return {
-    id: "next", seconds: 5.5, location: `${season.name.replace(" SEASON", "")} · AAGE`, sky: NIGHT_SKY, particles: "stars",
+    id: "next", seconds: 5.5, location: `${season.name.replace(" SEASON", "")} · AAGE`, sky: NIGHT_SKY, tone: "light", particles: "stars",
     narration, caption,
-    headlines: [{ at: 0, lines: [{ text: `KAL: EP ${String(local + 1).padStart(2, "0")}` }, { text: nextTitle, tone: "accent3" }] }],
+    headlines: [{ at: 0, lines: [{ text: `KAL: EP ${String(local + 1).padStart(2, "0")}` }, ...titleLines.map((text) => ({ text, tone: "accent3" as const }))] }],
     layers: [tracker(season, local)]
   };
 }
@@ -1837,7 +1838,7 @@ const EPISODES: Record<number, Ep> = {
   29: {
     scenes: [
       {
-        id: "hook", seconds: 5, location: "HIMAVAN · SHAIL", sky: DAWN_SKY, particles: "petals",
+        id: "hook", seconds: 5, location: "HIMAVAN · SHAIL", sky: DAWN_SKY, tone: "dark", particles: "petals",
         narration: "नवदुर्गा की पहली कथा, पर्वतराज हिमवान की पुत्री से शुरू होती है।",
         caption: "Navdurga ki pehli katha, parvatraaj Himavan ki putri se shuru hoti hai.",
         headlines: [{ at: 0, lines: [{ text: "PEHLI SHAKTI" }, { text: "SHAILPUTRI", tone: "accent" }] }],
@@ -1849,10 +1850,10 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "punarjanm", seconds: 7, location: "HIMAVAN KA GHAR", sky: DAWN_SKY, particles: "none",
+        id: "punarjanm", seconds: 7, location: "HIMAVAN KA GHAR", sky: DAWN_SKY, tone: "dark", particles: "none",
         narration: "शिव पुराण की कथा में सती ने पुनर्जन्म लेकर हिमवान और मैना के घर पार्वती रूप लिया।",
         caption: "Shiv Puran ki katha mein Sati ne punarjanm lekar Himavan aur Maina ke ghar Parvati roop liya.",
-        headlines: [{ at: 0, lines: [{ text: "SATI SE PARVATI" }, { text: "NAYA AARAMBH", tone: "accent2" }] }],
+        headlines: [{ at: 0, lines: [{ text: "SATI SE PARVATI" }, { text: "NAYA AARAMBH", tone: "ink" }] }],
         layers: [
           P("mountain", 530, 1260, { depth: 0.15, data: { color: "#8E755F" } }),
           P("figure", 540, 1490, { depth: 0.65, at: 0.4, enter: "rise", data: { ...DEVI, item: "namaste" } }),
@@ -1860,7 +1861,7 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "naam", seconds: 6.5, location: "NAVDURGA KA PEHLA ROOP", sky: ["#F4D7A0", "#D98767"], particles: "petals",
+        id: "naam", seconds: 6.5, location: "NAVDURGA KA PEHLA ROOP", sky: ["#F4D7A0", "#D98767"], tone: "dark", particles: "petals",
         narration: "पर्वतों की पुत्री होने से उनका नाम शैलपुत्री पड़ा। लोक-परंपरा में नवरात्रि का पहला दिन उनसे जुड़ा है।",
         caption: "Parvaton ki putri hone se naam pada Shailputri. Lok-parampara mein Navratri ka pehla din unse juda hai.",
         headlines: [{ at: 0, lines: [{ text: "NAVRATRI KA DIN" }, { text: "LOK-MANYATA", tone: "accent" }] }],
@@ -1871,10 +1872,10 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "nandi", seconds: 7, location: "NANDI AUR TRISHUL", sky: DAWN_SKY, particles: "petals",
+        id: "nandi", seconds: 7, location: "NANDI AUR TRISHUL", sky: DAWN_SKY, tone: "dark", particles: "petals",
         narration: "लोक-चित्रों में माँ नंदी वृषभ पर विराजती हैं; उनके हाथ में त्रिशूल और कमल दिखते हैं।",
         caption: "Lok-chitron mein Maa Nandi vrishabh par virajti hain; haath mein trishul aur kamal dikhte hain.",
-        headlines: [{ at: 0, lines: [{ text: "NANDI KI SAWARI" }, { text: "TRISHUL AUR KAMAL", tone: "accent2" }] }],
+        headlines: [{ at: 0, lines: [{ text: "NANDI KI SAWARI" }, { text: "TRISHUL AUR KAMAL", tone: "ink" }] }],
         layers: [
           P("animal", 310, 1510, { depth: 0.65, scale: 0.6, data: { kind: "bull" } }),
           P("figure", 610, 1500, { depth: 0.7, at: 0.4, enter: "rise", data: { ...DEVI, item: "trishul" } }),
@@ -1882,7 +1883,7 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "aarambh", seconds: 6, location: "PARVAT KI STHIRTA", sky: FOREST_SKY, particles: "fireflies",
+        id: "aarambh", seconds: 6, location: "PARVAT KI STHIRTA", sky: FOREST_SKY, tone: "light", particles: "fireflies",
         narration: "शैलपुत्री का रूप हमें धरती-सा धैर्य और हर नये पथ पर स्थिर कदम याद दिलाता है।",
         caption: "Shailputri ka roop dharti-sa dhairya aur har naye path par sthir kadam yaad dilata hai.",
         headlines: [{ at: 0, lines: [{ text: "DHARTI SA DHAIRYA" }, { text: "STHIR KADAM", tone: "accent3" }] }],
@@ -1906,7 +1907,7 @@ const EPISODES: Record<number, Ep> = {
   30: {
     scenes: [
       {
-        id: "hook", seconds: 5, location: "TAPOVAN · BRAHMACHARINI", sky: FOREST_SKY, particles: "fireflies",
+        id: "hook", seconds: 5, location: "TAPOVAN · BRAHMACHARINI", sky: FOREST_SKY, tone: "light", particles: "fireflies",
         narration: "शिव को पाने के लिए राजकुमारी पार्वती ने कौन-सा मार्ग चुना? अटूट तपस्या।",
         caption: "Shiv ko paane ke liye Rajkumari Parvati ne kaunsa maarg chuna? Atut tapasya.",
         headlines: [{ at: 0, lines: [{ text: "EK SANKALP" }, { text: "BRAHMACHARINI", tone: "accent" }] }],
@@ -1917,7 +1918,7 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "tapasya", seconds: 7, location: "PARVATI KI SADHANA", sky: FOREST_SKY, particles: "fireflies",
+        id: "tapasya", seconds: 7, location: "PARVATI KI SADHANA", sky: FOREST_SKY, tone: "light", particles: "fireflies",
         narration: "शिव पुराण में पार्वती की साधना का वर्णन है; उन्होंने शिव को पाने के लिए तप का संकल्प लिया।",
         caption: "Shiv Puran mein Parvati ki sadhana ka varnan hai; unhone Shiv ke liye tap ka sankalp liya.",
         headlines: [{ at: 0, lines: [{ text: "SHIVA KI TAPASYA" }, { text: "ATUT SANKALP", tone: "accent2" }] }],
@@ -1928,7 +1929,7 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "sadhana", seconds: 6.5, location: "MAN KI EKAGRATA", sky: ["#254633", "#779267"], particles: "fireflies",
+        id: "sadhana", seconds: 6.5, location: "MAN KI EKAGRATA", sky: ["#254633", "#779267"], tone: "light", particles: "fireflies",
         narration: "दिन बीते, ऋतुएँ बदलीं, पर उनकी साधना का ध्येय नहीं बदला।",
         caption: "Din beete, rituen badli, par unki sadhana ka dhyey nahi badla.",
         headlines: [{ at: 0, lines: [{ text: "EK HI DHYEY" }, { text: "MAN KI EKAGRATA", tone: "accent3" }] }],
@@ -1939,7 +1940,7 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "chinh", seconds: 7, location: "JAPA AUR KAMANDALU", sky: DAWN_SKY, particles: "none",
+        id: "chinh", seconds: 7, location: "JAPA AUR KAMANDALU", sky: DAWN_SKY, tone: "dark", particles: "none",
         narration: "लोक-परंपरा में उनके हाथों की जपमाला और कमंडलु तप, संयम और साधना के चिह्न हैं।",
         caption: "Lok-parampara mein japamala aur kamandalu tapasya, sanyam aur sadhana ke chinh hain.",
         headlines: [{ at: 0, lines: [{ text: "JAPA AUR TAP" }, { text: "SANYAM", tone: "accent" }] }],
@@ -1950,7 +1951,7 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "dhairya", seconds: 6.5, location: "SAADGI KA BAL", sky: FOREST_SKY, particles: "fireflies",
+        id: "dhairya", seconds: 6.5, location: "SAADGI KA BAL", sky: FOREST_SKY, tone: "light", particles: "fireflies",
         narration: "उनका शांत रूप बताता है कि साधना का बल दिखावे में नहीं, मन की दृढ़ता में है।",
         caption: "Unka shaant roop batata hai ki sadhana ka bal dikhave mein nahi, man ki dridhata mein hai.",
         headlines: [{ at: 0, lines: [{ text: "SHAANT SANKALP" }, { text: "ANDAR KA BAL", tone: "accent2" }] }],
@@ -1973,7 +1974,7 @@ const EPISODES: Record<number, Ep> = {
   31: {
     scenes: [
       {
-        id: "hook", seconds: 5, location: "CHANDRAGHANTA", sky: ["#EAB980", "#8A5B72"], particles: "petals",
+        id: "hook", seconds: 5, location: "CHANDRAGHANTA", sky: ["#EAB980", "#8A5B72"], tone: "dark", particles: "petals",
         narration: "मस्तक पर घंटी-सा चंद्रचिह्न—नवदुर्गा का तीसरा रूप, माँ चंद्रघंटा।",
         caption: "Mastak par ghanti-sa chandra-chihn — Navdurga ka teesra roop, Maa Chandraghanta.",
         headlines: [{ at: 0, lines: [{ text: "CHANDRA KI GHANTI" }, { text: "CHANDRAGHANTA", tone: "accent" }] }],
@@ -1984,10 +1985,10 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "chinh", seconds: 6.5, location: "ARDHCHANDRA KA ROOP", sky: ["#E9C997", "#B77B73"], particles: "petals",
+        id: "chinh", seconds: 6.5, location: "ARDHCHANDRA KA ROOP", sky: ["#E9C997", "#B77B73"], tone: "dark", particles: "petals",
         narration: "लोक-मान्यता में उनके माथे का अर्धचंद्र घंटी-सा दमकता है, इसी से उनका नाम चंद्रघंटा पड़ा।",
         caption: "Lok-maanyata mein maathe ka ardhchandra ghanti-sa damakta hai, isi se naam Chandraghanta pada.",
-        headlines: [{ at: 0, lines: [{ text: "ARDHCHANDRA" }, { text: "GHANTI SA NAAD", tone: "accent2" }] }],
+        headlines: [{ at: 0, lines: [{ text: "ARDHCHANDRA" }, { text: "GHANTI SA NAAD", tone: "ink" }] }],
         layers: [
           P("moon", 540, 1060, { depth: 0.15, scale: 0.65 }),
           P("figure", 540, 1510, { depth: 0.65, at: 0.4, enter: "rise", data: { ...DEVI, item: "abhaya" } }),
@@ -1995,7 +1996,7 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "dashbhuja", seconds: 7, location: "DAS BHUJA", sky: FIRE_SKY, particles: "embers",
+        id: "dashbhuja", seconds: 7, location: "DAS BHUJA", sky: FIRE_SKY, tone: "light", particles: "embers",
         narration: "लोक-चित्रों में माँ दस भुजाओं वाली, सिंह या व्याघ्र पर आरूढ़ दिखाई देती हैं।",
         caption: "Lok-chitron mein Maa das bhujaon wali, singh ya vyaghra par aaruh dikhayi deti hain.",
         headlines: [{ at: 0, lines: [{ text: "DAS BHUJA" }, { text: "SAHAS KA ROOP", tone: "accent" }] }],
@@ -2006,7 +2007,7 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "sahas", seconds: 7, location: "GHANTI KA SANDESH", sky: ["#532C44", "#C37C50"], particles: "embers",
+        id: "sahas", seconds: 7, location: "GHANTI KA SANDESH", sky: ["#532C44", "#C37C50"], tone: "light", particles: "embers",
         narration: "उनका नाद कथा में सजगता और अन्याय के सामने निर्भय खड़े होने का साहस जगाता है।",
         caption: "Unka naad sajag rehne aur anyay ke saamne nirbhay khade hone ka sahas jagata hai.",
         headlines: [{ at: 0, lines: [{ text: "NIRBHAY RAHO" }, { text: "SAHAS JAGAO", tone: "accent2" }] }],
@@ -2017,10 +2018,10 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "daya", seconds: 6.5, location: "SHAKTI AUR KARUNA", sky: DAWN_SKY, particles: "petals",
+        id: "daya", seconds: 6.5, location: "SHAKTI AUR KARUNA", sky: DAWN_SKY, tone: "dark", particles: "petals",
         narration: "शक्ति का अर्थ केवल तेज नहीं; उसमें रक्षा, करुणा और सही समय पर सही कदम भी हैं।",
         caption: "Shakti ka arth sirf tej nahi; raksha, karuna aur sahi samay par sahi kadam bhi hai.",
-        headlines: [{ at: 0, lines: [{ text: "SHAKTI AUR DAYA" }, { text: "SAHI KADAM", tone: "accent3" }] }],
+        headlines: [{ at: 0, lines: [{ text: "SHAKTI AUR DAYA" }, { text: "SAHI KADAM", tone: "ink" }] }],
         layers: [
           P("figure", 540, 1500, { depth: 0.65, at: 0.4, enter: "rise", data: { ...DEVI, item: "namaste" } }),
           P("lotus", 540, 1570, { depth: 0.8, scale: 0.5 })
@@ -2040,7 +2041,7 @@ const EPISODES: Record<number, Ep> = {
   32: {
     scenes: [
       {
-        id: "hook", seconds: 5, location: "BRAHMAND KI MUSKAAN", sky: ["#F4B85E", "#C46954"], particles: "stars",
+        id: "hook", seconds: 5, location: "BRAHMAND KI MUSKAAN", sky: ["#F4B85E", "#C46954"], tone: "dark", particles: "stars",
         narration: "एक मुस्कान से ब्रह्मांड में उजाला—लोक-मान्यता में यह माँ कूष्माण्डा की सृष्टि-कथा है।",
         caption: "Ek muskaan se brahmand mein ujala — lok-maanyata mein Maa Kushmanda ki srishti-katha.",
         headlines: [{ at: 0, lines: [{ text: "EK MUSKAAN" }, { text: "ANANT SRIJAN", tone: "accent" }] }],
@@ -2051,10 +2052,10 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "srishti", seconds: 7, location: "ADISHAKTI KA TEJ", sky: DAWN_SKY, particles: "stars",
+        id: "srishti", seconds: 7, location: "ADISHAKTI KA TEJ", sky: DAWN_SKY, tone: "dark", particles: "stars",
         narration: "देवी भागवत पुराण में आदिशक्ति को जगत की सृजन-शक्ति और पालन का आधार कहा गया है।",
         caption: "Devi Bhagavat Puran mein Adishakti ko jagat ki srijan-shakti aur paalan ka aadhaar kaha gaya hai.",
-        headlines: [{ at: 0, lines: [{ text: "SRIJAN KI SHAKTI" }, { text: "ADISHAKTI", tone: "accent2" }] }],
+        headlines: [{ at: 0, lines: [{ text: "SRIJAN KI SHAKTI" }, { text: "ADISHAKTI", tone: "ink" }] }],
         layers: [
           P("sun", 540, 1090, { depth: 0.12, idle: "pulse", data: { color: "#FFF5CD" } }),
           P("figure", 540, 1490, { depth: 0.65, at: 0.4, enter: "rise", data: { ...DEVI, item: "namaste" } }),
@@ -2062,7 +2063,7 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "lok", seconds: 7, location: "SURAJ KE ANDAR", sky: ["#F6D48D", "#E58C58"], particles: "stars",
+        id: "lok", seconds: 7, location: "SURAJ KE ANDAR", sky: ["#F6D48D", "#E58C58"], tone: "dark", particles: "stars",
         narration: "लोक-मान्यता है कि उनकी मुस्कान से सृष्टि जागी और उनका निवास सूर्य-मंडल में है।",
         caption: "Lok-maanyata hai ki unki muskaan se srishti jaagi aur unka nivaas Surya-mandal mein hai.",
         headlines: [{ at: 0, lines: [{ text: "SURAJ KA ALOK" }, { text: "SRIJAN KI MUSKAAN", tone: "accent" }] }],
@@ -2073,7 +2074,7 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "jyoti", seconds: 6.5, location: "ANDHERE MEIN UJALA", sky: ["#392746", "#A25756"], particles: "stars",
+        id: "jyoti", seconds: 6.5, location: "ANDHERE MEIN UJALA", sky: ["#392746", "#A25756"], tone: "light", particles: "stars",
         narration: "उनकी कथा कहती है—जहाँ आशा की छोटी ज्योति हो, वहाँ सृजन का नया रास्ता खुल सकता है।",
         caption: "Unki katha kehti hai: jahan aasha ki chhoti jyoti ho, wahan naya raasta khul sakta hai.",
         headlines: [{ at: 0, lines: [{ text: "AASHA KI JYOTI" }, { text: "NAYA RAASTA", tone: "accent3" }] }],
@@ -2084,10 +2085,10 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "srishti-bhav", seconds: 6, location: "MUSKAAN KA BAL", sky: DAWN_SKY, particles: "petals",
+        id: "srishti-bhav", seconds: 6, location: "MUSKAAN KA BAL", sky: DAWN_SKY, tone: "dark", particles: "petals",
         narration: "कूष्माण्डा का स्मरण बताता है कि सृजन में उजास, धैर्य और आशा का भी स्थान है।",
         caption: "Kushmanda ka smaran batata hai ki srijan mein ujaas, dhairya aur aasha ka bhi sthaan hai.",
-        headlines: [{ at: 0, lines: [{ text: "UJAAS AUR AASHA" }, { text: "SRIJAN KA BAL", tone: "accent2" }] }],
+        headlines: [{ at: 0, lines: [{ text: "UJAAS AUR AASHA" }, { text: "SRIJAN KA BAL", tone: "ink" }] }],
         layers: [
           P("figure", 540, 1500, { depth: 0.65, at: 0.4, enter: "rise", data: { ...DEVI, item: "namaste" } }),
           P("lotus", 540, 1570, { depth: 0.8, scale: 0.55 })
@@ -2107,7 +2108,7 @@ const EPISODES: Record<number, Ep> = {
   33: {
     scenes: [
       {
-        id: "hook", seconds: 5, location: "SKANDAMATA", sky: ["#E8C786", "#9B7A68"], particles: "petals",
+        id: "hook", seconds: 5, location: "SKANDAMATA", sky: ["#E8C786", "#9B7A68"], tone: "dark", particles: "petals",
         narration: "गोद में बाल कार्तिकेय, पास में सिंह—माँ का ममतामय रूप है स्कंदमाता।",
         caption: "God mein baal Kartikeya, paas mein singh — Maa ka mamta-bhara roop hai Skandamata.",
         headlines: [{ at: 0, lines: [{ text: "MAA AUR SKANDA" }, { text: "SKANDAMATA", tone: "accent" }] }],
@@ -2119,10 +2120,10 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "skanda", seconds: 7, location: "SHIVA AUR PARVATI KE PUTRA", sky: DAWN_SKY, particles: "petals",
+        id: "skanda", seconds: 7, location: "SHIVA AUR PARVATI KE PUTRA", sky: DAWN_SKY, tone: "dark", particles: "petals",
         narration: "शिव पुराण की कथाओं में स्कंद, जिन्हें कार्तिकेय भी कहते हैं, शिव और पार्वती के पुत्र हैं।",
         caption: "Shiv Puran ki kathao mein Skanda, jinhe Kartikeya kehte hain, Shiv aur Parvati ke putra hain.",
-        headlines: [{ at: 0, lines: [{ text: "SKANDA KARTIKEYA" }, { text: "SHIVA-PARVATI", tone: "accent2" }] }],
+        headlines: [{ at: 0, lines: [{ text: "SKANDA KARTIKEYA" }, { text: "SHIVA-PARVATI", tone: "ink" }] }],
         layers: [
           P("figure", 380, 1490, { depth: 0.6, at: 0.4, enter: "rise", scale: 0.72, data: { ...SHIVA, item: "namaste" } }),
           P("figure", 600, 1490, { depth: 0.65, at: 0.5, enter: "rise", scale: 0.75, data: { ...DEVI, item: "namaste", pose: "seated" } }),
@@ -2130,7 +2131,7 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "roop", seconds: 7, location: "SINGH AUR KAMAL", sky: ["#E7D09B", "#B8846B"], particles: "petals",
+        id: "roop", seconds: 7, location: "SINGH AUR KAMAL", sky: ["#E7D09B", "#B8846B"], tone: "dark", particles: "petals",
         narration: "लोक-चित्रों में बाल स्कंद उनकी गोद में, माँ के साथ सिंह और कमल के चिह्न दिखाई देते हैं।",
         caption: "Lok-chitron mein baal Skanda god mein, aur Maa ke saath singh aur kamal dikhte hain.",
         headlines: [{ at: 0, lines: [{ text: "GOD MEIN SKANDA" }, { text: "SINGH AUR KAMAL", tone: "accent" }] }],
@@ -2142,7 +2143,7 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "mamta", seconds: 6.5, location: "MAMTA KI SHAKTI", sky: FOREST_SKY, particles: "petals",
+        id: "mamta", seconds: 6.5, location: "MAMTA KI SHAKTI", sky: FOREST_SKY, tone: "light", particles: "petals",
         narration: "माँ की ममता बालक को सुरक्षा देती है, और उसका साहस संसार की ओर बढ़ाता है।",
         caption: "Maa ki mamta bachche ko suraksha deti hai, aur uska sahas duniya ki ore badhata hai.",
         headlines: [{ at: 0, lines: [{ text: "MAMTA KA AANCHAL" }, { text: "SAHAS KI DISHA", tone: "accent3" }] }],
@@ -2153,10 +2154,10 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "raksha", seconds: 7, location: "KARUNA AUR BAL", sky: DAWN_SKY, particles: "petals",
+        id: "raksha", seconds: 7, location: "KARUNA AUR BAL", sky: DAWN_SKY, tone: "dark", particles: "petals",
         narration: "स्कंदमाता का रूप करुणा और शक्ति को साथ रखता है—स्नेह भी, निर्भयता भी।",
         caption: "Skandamata ka roop karuna aur shakti ko saath rakhta hai — sneh bhi, nirbhayta bhi.",
-        headlines: [{ at: 0, lines: [{ text: "SNEH AUR SHAKTI" }, { text: "DONO SAATH", tone: "accent2" }] }],
+        headlines: [{ at: 0, lines: [{ text: "SNEH AUR SHAKTI" }, { text: "DONO SAATH", tone: "ink" }] }],
         layers: [
           P("animal", 800, 1510, { depth: 0.65, scale: 0.45, data: { kind: "lion" } }),
           P("figure", 500, 1500, { depth: 0.65, at: 0.4, enter: "rise", scale: 0.78, data: { ...DEVI, item: "namaste", pose: "seated" } }),
@@ -2177,7 +2178,7 @@ const EPISODES: Record<number, Ep> = {
   34: {
     scenes: [
       {
-        id: "hook", seconds: 5, location: "KATYAYAN KA ASHRAM", sky: FOREST_SKY, particles: "petals",
+        id: "hook", seconds: 5, location: "KATYAYAN KA ASHRAM", sky: FOREST_SKY, tone: "light", particles: "petals",
         narration: "ऋषि कात्यायन के आश्रम में प्रकट हुईं माँ कात्यायनी—नवदुर्गा का छठा रूप।",
         caption: "Rishi Katyayan ke ashram mein prakat hui Maa Katyayani — Navdurga ka chhatha roop.",
         headlines: [{ at: 0, lines: [{ text: "RISHI KA ASHRAM" }, { text: "KATYAYANI", tone: "accent" }] }],
@@ -2188,10 +2189,10 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "janm", seconds: 7, location: "VAMANA PURAN KI KATHA", sky: DAWN_SKY, particles: "petals",
+        id: "janm", seconds: 7, location: "VAMANA PURAN KI KATHA", sky: DAWN_SKY, tone: "dark", particles: "petals",
         narration: "वामन पुराण की कथा-परंपरा में देवी कात्यायनी का जन्म ऋषि कात्यायन के आश्रम से जुड़ा है।",
         caption: "Vamana Puran ki katha-parampara mein Katyayani ka janm Rishi Katyayan ke ashram se juda hai.",
-        headlines: [{ at: 0, lines: [{ text: "ASHRAM MEIN JANM" }, { text: "KATYAYANI", tone: "accent2" }] }],
+        headlines: [{ at: 0, lines: [{ text: "ASHRAM MEIN JANM" }, { text: "KATYAYANI", tone: "ink" }] }],
         layers: [
           P("temple", 540, 1300, { depth: 0.2, scale: 0.85 }),
           P("figure", 540, 1500, { depth: 0.65, at: 0.4, enter: "rise", data: { ...DEVI, item: "namaste" } }),
@@ -2199,7 +2200,7 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "rishi", seconds: 6.5, location: "KATYAYAN KI BHAKTI", sky: FOREST_SKY, particles: "fireflies",
+        id: "rishi", seconds: 6.5, location: "KATYAYAN KI BHAKTI", sky: FOREST_SKY, tone: "light", particles: "fireflies",
         narration: "ऋषि ने देवी को श्रद्धा से पुकारा; आश्रम की कथा में उनका नाम कात्यायनी बनकर अमर हुआ।",
         caption: "Rishi ne Devi ko shraddha se pukara; ashram ki katha mein naam Katyayani amar hua.",
         headlines: [{ at: 0, lines: [{ text: "SHRADDHA KI PUKAR" }, { text: "DEVI KA PRAKATYA", tone: "accent" }] }],
@@ -2210,7 +2211,7 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "tej", seconds: 7, location: "DHARMA KI RAKSHA", sky: ["#B35748", "#E3A765"], particles: "embers",
+        id: "tej", seconds: 7, location: "DHARMA KI RAKSHA", sky: ["#B35748", "#E3A765"], tone: "light", particles: "embers",
         narration: "कात्यायनी का तेज अन्याय के सामने धर्म और निर्बल की रक्षा का संकल्प जगाता है।",
         caption: "Katyayani ka tej anyay ke saamne dharma aur nirbal ki raksha ka sankalp jagata hai.",
         headlines: [{ at: 0, lines: [{ text: "DHARMA KI RAKSHA" }, { text: "NIRBAL KA SAHARA", tone: "accent2" }] }],
@@ -2221,10 +2222,10 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "sankalp", seconds: 7, location: "SAHAS KA SANKALP", sky: DAWN_SKY, particles: "petals",
+        id: "sankalp", seconds: 7, location: "SAHAS KA SANKALP", sky: DAWN_SKY, tone: "dark", particles: "petals",
         narration: "उनकी कथा हमें सिखाती है—शक्ति का सही उपयोग दूसरों के अधिकार बचाने में है।",
         caption: "Unki katha sikhati hai: shakti ka sahi upyog doosron ke adhikar bachane mein hai.",
-        headlines: [{ at: 0, lines: [{ text: "SAHAS KA SANKALP" }, { text: "NYAY KE LIYE", tone: "accent3" }] }],
+        headlines: [{ at: 0, lines: [{ text: "SAHAS KA SANKALP" }, { text: "NYAY KE LIYE", tone: "ink" }] }],
         layers: [
           P("figure", 540, 1500, { depth: 0.65, at: 0.4, enter: "rise", data: { ...DEVI, item: "abhaya" } }),
           P("tree", 850, 1470, { depth: 0.25, scale: 0.9 })
@@ -2244,56 +2245,56 @@ const EPISODES: Record<number, Ep> = {
   35: {
     scenes: [
       {
-        id: "hook", seconds: 5, location: "KAALRATRI", sky: NIGHT_SKY, tone: "dark", particles: "stars",
+        id: "hook", seconds: 5, location: "KAALRATRI", sky: ["#1E1A3A", "#6B536F"], tone: "light", particles: "stars",
         narration: "अंधकार-सा रूप, पर भक्तों के लिए अभय—माँ कालरात्रि का यही अनोखा स्मरण है।",
         caption: "Andhkaar-sa roop, par bhakton ke liye abhay — Maa Kaalratri ka anokha smaran.",
         headlines: [{ at: 0, lines: [{ text: "RATRI KA ROOP" }, { text: "ABHAY KI MAA", tone: "accent" }] }],
         layers: [
-          P("figure", 540, 1490, { depth: 0.65, at: 0.4, enter: "rise", data: { ...DEVI, robe: "#2B2438", skin: "#523D53", head: "jata", glowEyes: true, item: "abhaya" } }),
+          P("figure", 540, 1490, { depth: 0.65, at: 0.4, enter: "rise", data: { ...DEVI, robe: "#2B2438", skin: "#523D53", head: "jata", glowEyes: true, halo: true, item: "abhaya" } }),
           P("moon", 790, 1120, { depth: 0.15, scale: 0.45 }),
           P("diya", 310, 1530, { depth: 0.75, at: 0.7 })
         ]
       },
       {
-        id: "ugra", seconds: 7, location: "NIRBHAYATA KI SHAKTI", sky: ["#211D35", "#573E59"], tone: "dark", particles: "embers",
+        id: "ugra", seconds: 7, location: "NIRBHAYATA KI SHAKTI", sky: ["#211D35", "#735D75"], tone: "light", particles: "embers",
         narration: "देवी कवच में कालरात्रि नवदुर्गा के नामों में आती हैं; लोक-मान्यता में उनका उग्र रूप भय हरता है।",
         caption: "Devi Kavach mein Kaalratri Navdurga ke naamon mein hain; lok-maanyata mein unka roop bhay hartaa hai.",
         headlines: [{ at: 0, lines: [{ text: "UGRA PAR DAYALU" }, { text: "BHAKTON KI RAKSHA", tone: "accent2" }] }],
         layers: [
-          P("figure", 540, 1490, { depth: 0.65, at: 0.4, enter: "rise", data: { ...DEVI, robe: "#2B2438", skin: "#523D53", head: "jata", item: "abhaya" } }),
+          P("figure", 540, 1490, { depth: 0.65, at: 0.4, enter: "rise", data: { ...DEVI, robe: "#2B2438", skin: "#523D53", head: "jata", halo: true, item: "abhaya" } }),
           P("firePillar", 810, 1370, { depth: 0.25, scale: 0.55 }),
           P("lotus", 300, 1570, { depth: 0.8, scale: 0.45 })
         ]
       },
       {
-        id: "andhkaar", seconds: 6.5, location: "ANDHERE MEIN SAHAS", sky: ["#27203B", "#423B55"], tone: "dark", particles: "stars",
+        id: "andhkaar", seconds: 6.5, location: "ANDHERE MEIN SAHAS", sky: ["#27203B", "#6F6078"], tone: "light", particles: "stars",
         narration: "कालरात्रि का नाम याद दिलाता है कि भय के बीच भी रक्षा और साहस की आशा बनी रहती है।",
         caption: "Kaalratri ka naam yaad dilata hai ki bhay ke beech bhi raksha aur sahas ki aasha rehti hai.",
         headlines: [{ at: 0, lines: [{ text: "ANDHERE MEIN" }, { text: "SAHAS KI AASHA", tone: "accent3" }] }],
         layers: [
-          P("figure", 540, 1490, { depth: 0.65, at: 0.4, enter: "rise", data: { ...DEVI, robe: "#30223B", skin: "#5A4259", head: "jata", item: "abhaya" } }),
+          P("figure", 540, 1490, { depth: 0.65, at: 0.4, enter: "rise", data: { ...DEVI, robe: "#30223B", skin: "#5A4259", head: "jata", halo: true, item: "abhaya" } }),
           P("diyaRow", 540, 1580, { depth: 0.8, scale: 0.7 }),
           P("moon", 800, 1120, { depth: 0.15, scale: 0.4 })
         ]
       },
       {
-        id: "raksha", seconds: 7, location: "DEVI MAHATMYA KI CHANDIKA", sky: FIRE_SKY, tone: "dark", particles: "embers",
+        id: "raksha", seconds: 7, location: "DEVI MAHATMYA KI CHANDIKA", sky: ["#2A1440", "#825B63"], tone: "light", particles: "embers",
         narration: "देवी माहात्म्य में चंडिका का तेज अधर्म को रोकता है; यह कथा निर्भय रक्षा का संदेश देती है।",
         caption: "Devi Mahatmya mein Chandika ka tej adharm ko rokta hai; katha nirbhay raksha ka sandesh deti hai.",
         headlines: [{ at: 0, lines: [{ text: "ADHARM RUKTA HAI" }, { text: "RAKSHA KA TEJ", tone: "accent" }] }],
         layers: [
-          P("figure", 560, 1490, { depth: 0.65, at: 0.4, enter: "rise", data: { ...DEVI, robe: "#34233D", skin: "#5A405B", head: "jata", item: "trishul" } }),
+          P("figure", 560, 1490, { depth: 0.65, at: 0.4, enter: "rise", data: { ...DEVI, robe: "#34233D", skin: "#5A405B", head: "jata", halo: true, item: "trishul" } }),
           P("firePillar", 290, 1390, { depth: 0.2, scale: 0.45 }),
           P("diya", 810, 1530, { depth: 0.75, at: 0.7 })
         ]
       },
       {
-        id: "asha", seconds: 7, location: "BHAY SE MUKTI", sky: ["#302344", "#9D654F"], particles: "fireflies",
+        id: "asha", seconds: 7, location: "BHAY SE MUKTI", sky: ["#302344", "#9D654F"], tone: "light", particles: "fireflies",
         narration: "उनका अभय-हस्त कहता है—डर को पहचानो, फिर धर्म के साथ आगे बढ़ो।",
         caption: "Unka abhaya-hast kehta hai: dar ko pehchaano, phir dharma ke saath aage badho.",
         headlines: [{ at: 0, lines: [{ text: "DAR KO PEHCHANO" }, { text: "AAGE BADHO", tone: "accent2" }] }],
         layers: [
-          P("figure", 540, 1490, { depth: 0.65, at: 0.4, enter: "rise", data: { ...DEVI, robe: "#34233D", skin: "#5A405B", head: "jata", item: "abhaya" } }),
+          P("figure", 540, 1490, { depth: 0.65, at: 0.4, enter: "rise", data: { ...DEVI, robe: "#34233D", skin: "#5A405B", head: "jata", halo: true, item: "abhaya" } }),
           P("lotus", 540, 1570, { depth: 0.8, scale: 0.48 })
         ]
       },
@@ -2311,18 +2312,18 @@ const EPISODES: Record<number, Ep> = {
   36: {
     scenes: [
       {
-        id: "hook", seconds: 5, location: "MAHAGAURI", sky: ["#DCE6E8", "#9FB6C5"], particles: "petals",
+        id: "hook", seconds: 5, location: "MAHAGAURI", sky: ["#A8CCDA", "#B2637E"], tone: "dark", particles: "petals",
         narration: "गंगा का निर्मल जल, श्वेत वृषभ और उजला रूप—लोक-परंपरा में यह माँ महागौरी की कथा है।",
         caption: "Ganga ka nirmal jal, shvet vrishabh aur ujla roop — lok-parampara mein Maa Mahagauri ki katha.",
         headlines: [{ at: 0, lines: [{ text: "UJLA ROOP" }, { text: "MAHAGAURI", tone: "accent" }] }],
         layers: [
-          P("animal", 280, 1510, { depth: 0.65, scale: 0.55, data: { kind: "bull", color: "#F1EEE7" } }),
+          P("animal", 280, 1510, { depth: 0.65, scale: 0.55, data: { kind: "bull", color: "#D0B68F" } }),
           P("figure", 620, 1490, { depth: 0.7, at: 0.4, enter: "rise", data: { ...DEVI, robe: "#F7F2E8", skin: "#F2E8D7", sash: "#D7C6A1", item: "abhaya" } }),
           P("lotus", 800, 1550, { depth: 0.8, scale: 0.48 })
         ]
       },
       {
-        id: "tap", seconds: 7, location: "PARVATI KI TAPASYA", sky: FOREST_SKY, particles: "fireflies",
+        id: "tap", seconds: 7, location: "PARVATI KI TAPASYA", sky: FOREST_SKY, tone: "light", particles: "fireflies",
         narration: "शिव पुराण में पार्वती की कठिन तपस्या का वर्णन है; उनका धैर्य वर्षों तक अडिग रहा।",
         caption: "Shiv Puran mein Parvati ki kathin tapasya ka varnan hai; unka dhairya varshon tak atal raha.",
         headlines: [{ at: 0, lines: [{ text: "TAP AUR DHAIRYA" }, { text: "ATAL SANKALP", tone: "accent2" }] }],
@@ -2333,7 +2334,7 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "ganga", seconds: 7, location: "GANGA JAL KI KATHA", sky: ["#D7E8E8", "#9BBDBF"], particles: "rain",
+        id: "ganga", seconds: 7, location: "GANGA JAL KI KATHA", sky: ["#A8CCDA", "#B2637E"], tone: "dark", particles: "rain",
         narration: "लोक-परंपरा की कथा है कि शिव ने गंगा-जल से पार्वती का स्नान कराया; उनका रूप महागौरी कहलाया।",
         caption: "Lok-parampara ki katha hai ki Shiv ne Ganga-jal se Parvati ko snan karaya; roop Mahagauri kehlaya.",
         headlines: [{ at: 0, lines: [{ text: "GANGA KA NIRMAL JAL" }, { text: "MAHAGAURI", tone: "accent" }] }],
@@ -2344,21 +2345,21 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "vrishabh", seconds: 6.5, location: "SHVET VRISHABH", sky: ["#E5ECEC", "#BACCD0"], particles: "petals",
+        id: "vrishabh", seconds: 6.5, location: "SHVET VRISHABH", sky: ["#A8CCDA", "#B2637E"], tone: "dark", particles: "petals",
         narration: "लोक-चित्रों में महागौरी श्वेत वृषभ पर विराजती हैं; शांति और निर्मलता उनके रूप में झलकती है।",
         caption: "Lok-chitron mein Mahagauri shvet vrishabh par virajti hain; shanti aur nirmalta unke roop mein jhalakti hai.",
-        headlines: [{ at: 0, lines: [{ text: "SHVET VRISHABH" }, { text: "SHANTI KA ROOP", tone: "accent3" }] }],
+        headlines: [{ at: 0, lines: [{ text: "SHVET VRISHABH" }, { text: "SHANTI KA ROOP", tone: "ink" }] }],
         layers: [
-          P("animal", 300, 1510, { depth: 0.65, scale: 0.55, data: { kind: "bull", color: "#F1EEE7" } }),
+          P("animal", 300, 1510, { depth: 0.65, scale: 0.55, data: { kind: "bull", color: "#DDC9A8" } }),
           P("figure", 620, 1490, { depth: 0.7, at: 0.4, enter: "rise", data: { ...DEVI, robe: "#F7F2E8", skin: "#F2E8D7", sash: "#D7C6A1", item: "namaste" } }),
           P("lotus", 820, 1550, { depth: 0.8, scale: 0.48 })
         ]
       },
       {
-        id: "nirmalta", seconds: 7, location: "MAN KI UJJWALTA", sky: ["#E8F0EB", "#B7CDBD"], particles: "petals",
+        id: "nirmalta", seconds: 7, location: "MAN KI UJJWALTA", sky: ["#A8CCDA", "#B2637E"], tone: "dark", particles: "petals",
         narration: "महागौरी का स्मरण बाहरी उजाले से अधिक, मन की करुणा और निर्मलता की ओर ले जाता है।",
         caption: "Mahagauri ka smaran baahari ujaale se zyada, man ki karuna aur nirmalta ki ore le jaata hai.",
-        headlines: [{ at: 0, lines: [{ text: "MAN KI NIRMALTA" }, { text: "KARUNA KA UJAAS", tone: "accent2" }] }],
+        headlines: [{ at: 0, lines: [{ text: "MAN KI NIRMALTA" }, { text: "KARUNA KA UJAAS", tone: "ink" }] }],
         layers: [
           P("figure", 540, 1500, { depth: 0.65, at: 0.4, enter: "rise", data: { ...DEVI, robe: "#F7F2E8", skin: "#F2E8D7", sash: "#D7C6A1", item: "abhaya" } }),
           P("lotus", 540, 1570, { depth: 0.8, scale: 0.55 })
@@ -2378,7 +2379,7 @@ const EPISODES: Record<number, Ep> = {
   37: {
     scenes: [
       {
-        id: "hook", seconds: 5, location: "SIDDHIDATRI", sky: ["#B9C9E2", "#796E9B"], particles: "stars",
+        id: "hook", seconds: 5, location: "SIDDHIDATRI", sky: ["#B9C9E2", "#796E9B"], tone: "dark", particles: "stars",
         narration: "कमल पर विराजतीं, साधकों को सिद्धि देने वाली—नवदुर्गा का नौवाँ रूप सिद्धिदात्री।",
         caption: "Kamal par virajti, sadhakon ko siddhi dene wali — Navdurga ka nauva roop Siddhidatri.",
         headlines: [{ at: 0, lines: [{ text: "SIDDHI KA VAR" }, { text: "SIDDHIDATRI", tone: "accent" }] }],
@@ -2389,10 +2390,10 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "siddhi", seconds: 7, location: "DEVI KI KRIPA", sky: ["#AEBAD9", "#8A78A2"], particles: "stars",
+        id: "siddhi", seconds: 7, location: "DEVI KI KRIPA", sky: ["#AEBAD9", "#8A78A2"], tone: "dark", particles: "stars",
         narration: "देवी भागवत पुराण में सिद्धियों का वर्णन आता है; भक्त मानते हैं कि देवी की कृपा से साधना फलती है।",
         caption: "Devi Bhagavat Puran mein siddhiyon ka varnan hai; bhakt maante hain Devi ki kripa se sadhana phalti hai.",
-        headlines: [{ at: 0, lines: [{ text: "SADHANA KA PHAL" }, { text: "DEVI KI KRIPA", tone: "accent2" }] }],
+        headlines: [{ at: 0, lines: [{ text: "SADHANA KA PHAL" }, { text: "DEVI KI KRIPA", tone: "ink" }] }],
         layers: [
           P("figure", 540, 1480, { depth: 0.65, at: 0.4, enter: "rise", data: { ...DEVI, item: "abhaya", pose: "seated" } }),
           P("lotus", 540, 1570, { depth: 0.8, scale: 0.65 }),
@@ -2400,7 +2401,7 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "var", seconds: 6.5, location: "SIDDHI AUR VINAMRATA", sky: DAWN_SKY, particles: "petals",
+        id: "var", seconds: 6.5, location: "SIDDHI AUR VINAMRATA", sky: DAWN_SKY, tone: "dark", particles: "petals",
         narration: "लोक-मान्यता में सिद्धिदात्री साधकों को सिद्धियाँ देती हैं; हर उपलब्धि के साथ विनम्रता भी जरूरी है।",
         caption: "Lok-maanyata mein Siddhidatri siddhiyaan deti hain; har uplabdhi ke saath vinamrata zaroori hai.",
         headlines: [{ at: 0, lines: [{ text: "SIDDHI KA SAATH" }, { text: "VINAMRATA", tone: "accent" }] }],
@@ -2410,10 +2411,10 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "siddhi-bhav", seconds: 7, location: "SADHANA AUR SEVA", sky: ["#E8D4A3", "#C59376"], particles: "petals",
+        id: "siddhi-bhav", seconds: 7, location: "SADHANA AUR SEVA", sky: ["#E8D4A3", "#C59376"], tone: "dark", particles: "petals",
         narration: "सच्ची सिद्धि वही है जो अहंकार न बढ़ाए, बल्कि ज्ञान और सेवा का मार्ग खोले।",
         caption: "Sachchi siddhi wahi hai jo ahankaar na badhaye, balki gyaan aur seva ka maarg khole.",
-        headlines: [{ at: 0, lines: [{ text: "GYAN AUR SEVA" }, { text: "SIDDHI KA ARTH", tone: "accent3" }] }],
+        headlines: [{ at: 0, lines: [{ text: "GYAN AUR SEVA" }, { text: "SIDDHI KA ARTH", tone: "ink" }] }],
         layers: [
           P("figure", 540, 1480, { depth: 0.65, at: 0.4, enter: "rise", data: { ...DEVI, item: "namaste", pose: "seated" } }),
           P("lotus", 540, 1570, { depth: 0.8, scale: 0.62 }),
@@ -2421,10 +2422,10 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "navroop", seconds: 7, location: "NAVDURGA KA SAAR", sky: DAWN_SKY, particles: "petals",
+        id: "navroop", seconds: 7, location: "NAVDURGA KA SAAR", sky: DAWN_SKY, tone: "dark", particles: "petals",
         narration: "शैलपुत्री से सिद्धिदात्री तक, नौ नाम शक्ति, भक्ति, धैर्य और करुणा की याद दिलाते हैं।",
         caption: "Shailputri se Siddhidatri tak, nau naam shakti, bhakti, dhairya aur karuna yaad dilate hain.",
-        headlines: [{ at: 0, lines: [{ text: "NAU NAAM" }, { text: "EK SHAKTI", tone: "accent2" }] }],
+        headlines: [{ at: 0, lines: [{ text: "NAU NAAM" }, { text: "EK SHAKTI", tone: "ink" }] }],
         layers: [tracker(D, 9), P("lotus", 540, 1570, { depth: 0.8, scale: 0.52 })]
       },
       {
@@ -2434,14 +2435,14 @@ const EPISODES: Record<number, Ep> = {
         headlines: [{ at: 0, lines: [{ text: "VINAMRATA RAKHO" }, { text: "GYAN BAANTO", tone: "accent" }] }],
         layers: [P("noteCard", 540, 1120, { depth: 0.7, at: 0.4, enter: "drop", data: { title: "SIDDHIDATRI SE SEEKHO:", items: ["SADHANA", "VINAMRATA", "SEVA"] } })]
       },
-      nextScene(D, 9, "कल सुनेंगे महिषासुर पर देवी की विजय की कथा—माँ महिषासुर मर्दिनी। फॉलो कीजिए, एपिक भारत सागा।", "Kal sunenge Mahishasur par Devi ki vijay-katha: Maa MAHISHASUR MARDINI. Follow kijiye Epic Bharat Saga.", "MAHISHASUR")
+      nextScene(D, 9, "कल सुनेंगे महिषासुर पर देवी की विजय की कथा—माँ महिषासुर मर्दिनी। फॉलो कीजिए, एपिक भारत सागा।", "Kal sunenge Mahishasur par Devi ki vijay-katha: Maa MAHISHASUR MARDINI. Follow kijiye Epic Bharat Saga.", ["MAHISHASUR", "MARDINI"])
     ]
   },
   // EP38 Mahishasura Mardini. Source: Devi Mahatmya, Markandeya Purana ch. 81–93 (Mahishasura's origin and defeat, Devī Māhātmyam ch. 2–3).
   38: {
     scenes: [
       {
-        id: "hook", seconds: 5, location: "MAHISHASUR MARDINI", sky: FIRE_SKY, particles: "embers",
+        id: "hook", seconds: 5, location: "MAHISHASUR MARDINI", sky: FIRE_SKY, tone: "light", particles: "embers",
         narration: "देवी माहात्म्य के दूसरे अध्याय में देवताओं के संयुक्त तेज से माँ महिषासुर मर्दिनी के प्राकट्य की कथा आती है।",
         caption: "Devi Mahatmya ke doosre adhyay mein sanyukt dev-tej se Maa Mahishasur Mardini ke prakatya ki katha hai.",
         headlines: [{ at: 0, lines: [{ text: "DEVON KA TEJ" }, { text: "MAHISHASUR MARDINI", tone: "accent" }] }],
@@ -2452,7 +2453,7 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "shastra", seconds: 7, location: "DEVON KE AAYUDH", sky: ["#54283B", "#D88750"], particles: "embers",
+        id: "shastra", seconds: 7, location: "DEVON KE AAYUDH", sky: ["#54283B", "#D88750"], tone: "light", particles: "embers",
         narration: "देवताओं ने अपने-अपने दिव्य शस्त्र अर्पित किए; सिंह देवी के साथ धर्म-रक्षा का प्रतीक बना।",
         caption: "Devtaon ne apne divya shastra arpit kiye; singh Devi ke saath dharma-raksha ka prateek bana.",
         headlines: [{ at: 0, lines: [{ text: "SHASTRA ARPAN" }, { text: "SINGH KI SAWARI", tone: "accent" }] }],
@@ -2463,7 +2464,7 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "yuddh", seconds: 7.5, location: "DEVI AUR MAHISHASUR", sky: FIRE_SKY, particles: "embers",
+        id: "yuddh", seconds: 7.5, location: "DEVI AUR MAHISHASUR", sky: FIRE_SKY, tone: "light", particles: "embers",
         narration: "तीसरे अध्याय में देवी और महिषासुर का संग्राम आता है; अंततः देवी ने महिषासुर का वध किया।",
         caption: "Teesre adhyay mein Devi aur Mahishasur ka sangram hai; ant mein Devi ne uska vadh kiya.",
         headlines: [{ at: 0, lines: [{ text: "DHARMA KA SANGRAM" }, { text: "ADHARM KA ANT", tone: "accent2" }] }],
@@ -2474,10 +2475,10 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "vijay", seconds: 7, location: "VIJAY AUR STUTI", sky: DAWN_SKY, particles: "petals",
+        id: "vijay", seconds: 7, location: "VIJAY AUR STUTI", sky: DAWN_SKY, tone: "dark", particles: "petals",
         narration: "विजय के बाद देवताओं ने देवी की स्तुति की; कथा साहस और धर्म की रक्षा का उत्सव बनी।",
         caption: "Vijay ke baad devtaon ne Devi ki stuti ki; katha sahas aur dharma-raksha ka utsav bani.",
-        headlines: [{ at: 0, lines: [{ text: "VIJAY KI STUTI" }, { text: "DHARMA KI JEET", tone: "accent3" }] }],
+        headlines: [{ at: 0, lines: [{ text: "VIJAY KI STUTI" }, { text: "DHARMA KI JEET", tone: "ink" }] }],
         layers: [
           P("figure", 540, 1490, { depth: 0.65, at: 0.4, enter: "rise", data: { ...DEVI, item: "abhaya" } }),
           P("lotus", 540, 1570, { depth: 0.8, scale: 0.6 }),
@@ -2492,7 +2493,7 @@ const EPISODES: Record<number, Ep> = {
         layers: [P("noteCard", 540, 1120, { depth: 0.7, at: 0.4, enter: "drop", data: { title: "DEVI SE SEEKHO:", items: ["SAHAS", "KARUNA", "DHARMA"] } })]
       },
       {
-        id: "next", seconds: 6, location: "DEVI SEASON · POORA", sky: NIGHT_SKY, particles: "stars",
+        id: "next", seconds: 6, location: "DEVI SEASON · POORA", sky: NIGHT_SKY, tone: "light", particles: "stars",
         narration: "देवी सीज़न पूरा हुआ। कल से हनुमान सीज़न की नई कथा। फॉलो कीजिए, एपिक भारत सागा।",
         caption: "Devi season poora hua! Kal se HANUMAN SEASON ki nayi katha. Follow kijiye Epic Bharat Saga.",
         headlines: [{ at: 0, lines: [{ text: "KAL SE NAYA:" }, { text: "HANUMAN SEASON", tone: "accent3" }] }],
