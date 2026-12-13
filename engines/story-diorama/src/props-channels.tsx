@@ -285,10 +285,10 @@ const Road: React.FC<PropCtx> = ({ lf, data }) => {
 
 /* ---------- MindNest animals ---------- */
 
-export const ANIMAL_KINDS = ["cheetah", "lion", "bull", "buffalo", "fox", "rabbit", "elephant", "monkey", "crow", "owl", "deer", "bear", "mouse", "turtle"] as const;
+export const ANIMAL_KINDS = ["cheetah", "lion", "fox", "rabbit", "elephant", "monkey", "crow", "owl", "deer", "bear", "mouse", "turtle"] as const;
 
 const BODY: Record<string, string> = {
-  cheetah: "#E8A93A", lion: "#D9963A", bull: "#D0B68F", buffalo: "#51433C", fox: "#E26A2C", rabbit: "#EDE6DC", elephant: "#9AA3AE", monkey: "#9A6A44",
+  cheetah: "#E8A93A", lion: "#D9963A", fox: "#E26A2C", rabbit: "#EDE6DC", elephant: "#9AA3AE", monkey: "#9A6A44",
   crow: "#2D2B33", owl: "#8C6A4A", deer: "#B9824E", bear: "#6E4B32", mouse: "#B7ADA6", turtle: "#5E9A4E"
 };
 
@@ -304,7 +304,7 @@ const Animal: React.FC<PropCtx> = ({ lf, data }) => {
   const s = data.small === true ? 0.68 : 1;
   const blink = lf % 110 < 4;
   const bird = kind === "crow" || kind === "owl";
-  const belly = kind === "rabbit" || kind === "mouse" ? "#FFF6EC" : kind === "crow" ? "#4A4752" : kind === "buffalo" ? "#7A6B5C" : "#F6E3C6";
+  const belly = kind === "rabbit" || kind === "mouse" ? "#FFF6EC" : kind === "crow" ? "#4A4752" : "#F6E3C6";
   const hy = bird ? -210 : -250;
   const eyeY = hy + (mood === "sleepy" ? 6 : 0);
   const mouth = mood === "sad" || mood === "scared"
@@ -338,9 +338,7 @@ const Animal: React.FC<PropCtx> = ({ lf, data }) => {
           {kind === "fox" ? <path d={`M -80 ${hy - 40} l 20 -90 l 50 60 Z M 80 ${hy - 40} l -20 -90 l -50 60 Z`} fill={c} /> : null}
           {kind === "owl" ? <path d={`M -70 ${hy - 50} l 10 -60 l 40 40 Z M 70 ${hy - 50} l -10 -60 l -40 40 Z`} fill={c} /> : null}
           {kind === "deer" ? <path d={`M -40 ${hy - 70} l -30 -90 m 12 36 l -40 -20 M 40 ${hy - 70} l 30 -90 m -12 36 l 40 -20`} stroke="#6E4A2A" strokeWidth={10} strokeLinecap="round" fill="none" /> : null}
-          {kind === "bull" ? <path d={`M -52 ${hy - 30} Q -102 ${hy - 88} -78 ${hy - 128} M 52 ${hy - 30} Q 102 ${hy - 88} 78 ${hy - 128}`} stroke="#8A6A4A" strokeWidth={14} strokeLinecap="round" fill="none" /> : null}
-          {kind === "buffalo" ? <path d={`M -52 ${hy - 36} Q -108 ${hy - 92} -156 ${hy - 68} M 52 ${hy - 36} Q 108 ${hy - 92} 156 ${hy - 68}`} stroke="#2A221C" strokeWidth={18} strokeLinecap="round" fill="none" /> : null}
-          {["cheetah", "lion", "bull", "buffalo", "bear", "monkey", "mouse", "deer"].includes(kind) ? [-62, 62].map((x) => <circle key={x} cx={x} cy={hy - 66} r={kind === "mouse" ? 44 : 26} fill={kind === "monkey" ? "#E7C29A" : c} />) : null}
+          {["cheetah", "lion", "bear", "monkey", "mouse", "deer"].includes(kind) ? [-62, 62].map((x) => <circle key={x} cx={x} cy={hy - 66} r={kind === "mouse" ? 44 : 26} fill={kind === "monkey" ? "#E7C29A" : c} />) : null}
           <circle cy={hy} r={bird ? 90 : 96} fill={c} />
           {kind === "monkey" ? <ellipse cy={hy + 16} rx={66} ry={60} fill="#E7C29A" /> : null}
           {kind === "owl" ? <><circle cx={-34} cy={hy - 6} r={34} fill="#F6E3C6" /><circle cx={34} cy={hy - 6} r={34} fill="#F6E3C6" /></> : null}

@@ -1844,9 +1844,8 @@ const EPISODES: Record<number, Ep> = {
         headlines: [{ at: 0, lines: [{ text: "PEHLI SHAKTI" }, { text: "SHAILPUTRI", tone: "accent" }] }],
         layers: [
           P("mountain", 540, 1210, { depth: 0.1, data: { color: "#94745C" } }),
-          P("animal", 260, 1510, { depth: 0.6, scale: 0.55, data: { kind: "bull" } }),
-          P("figure", 600, 1500, { depth: 0.7, at: 0.4, enter: "rise", data: { ...DEVI, item: "trishul" } }),
-          P("lotus", 770, 1550, { depth: 0.8, scale: 0.5 })
+          P("figure", 540, 1500, { depth: 0.7, at: 0.4, enter: "rise", data: { ...DEVI, item: "trishul" } }),
+          P("lotus", 760, 1550, { depth: 0.8, scale: 0.5 })
         ]
       },
       {
@@ -1877,9 +1876,8 @@ const EPISODES: Record<number, Ep> = {
         caption: "Lok-chitron mein Maa Nandi vrishabh par virajti hain; haath mein trishul aur kamal dikhte hain.",
         headlines: [{ at: 0, lines: [{ text: "NANDI KI SAWARI" }, { text: "TRISHUL AUR KAMAL", tone: "ink" }] }],
         layers: [
-          P("animal", 310, 1510, { depth: 0.65, scale: 0.6, data: { kind: "bull" } }),
-          P("figure", 610, 1500, { depth: 0.7, at: 0.4, enter: "rise", data: { ...DEVI, item: "trishul" } }),
-          P("lotus", 790, 1530, { depth: 0.8, scale: 0.55 })
+          P("figure", 540, 1500, { depth: 0.7, at: 0.4, enter: "rise", data: { ...DEVI, item: "trishul" } }),
+          P("lotus", 760, 1530, { depth: 0.8, scale: 0.55 })
         ]
       },
       {
@@ -2317,9 +2315,8 @@ const EPISODES: Record<number, Ep> = {
         caption: "Ganga ka nirmal jal, shvet vrishabh aur ujla roop — lok-parampara mein Maa Mahagauri ki katha.",
         headlines: [{ at: 0, lines: [{ text: "UJLA ROOP" }, { text: "MAHAGAURI", tone: "accent" }] }],
         layers: [
-          P("animal", 280, 1510, { depth: 0.65, scale: 0.55, data: { kind: "bull", color: "#D0B68F" } }),
-          P("figure", 620, 1490, { depth: 0.7, at: 0.4, enter: "rise", data: { ...DEVI, robe: "#F7F2E8", skin: "#F2E8D7", sash: "#D7C6A1", item: "abhaya" } }),
-          P("lotus", 800, 1550, { depth: 0.8, scale: 0.48 })
+          P("figure", 540, 1490, { depth: 0.7, at: 0.4, enter: "rise", data: { ...DEVI, robe: "#F7F2E8", skin: "#F2E8D7", sash: "#D7C6A1", item: "abhaya" } }),
+          P("lotus", 760, 1550, { depth: 0.8, scale: 0.48 })
         ]
       },
       {
@@ -2337,7 +2334,7 @@ const EPISODES: Record<number, Ep> = {
         id: "ganga", seconds: 7, location: "GANGA JAL KI KATHA", sky: ["#A8CCDA", "#B2637E"], tone: "dark", particles: "rain",
         narration: "लोक-परंपरा की कथा है कि शिव ने गंगा-जल से पार्वती का स्नान कराया; उनका रूप महागौरी कहलाया।",
         caption: "Lok-parampara ki katha hai ki Shiv ne Ganga-jal se Parvati ko snan karaya; roop Mahagauri kehlaya.",
-        headlines: [{ at: 0, lines: [{ text: "GANGA KA NIRMAL JAL" }, { text: "MAHAGAURI", tone: "accent" }] }],
+        headlines: [{ at: 0, lines: [{ text: "GANGA KA SNAN" }, { text: "MAHAGAURI", tone: "accent" }] }],
         layers: [
           P("water", 540, 1440, { depth: 0.2, scale: 1.1 }),
           P("figure", 330, 1490, { depth: 0.6, at: 0.35, enter: "rise", scale: 0.58, data: { ...SHIVA, item: "abhaya" } }),
@@ -2350,9 +2347,8 @@ const EPISODES: Record<number, Ep> = {
         caption: "Lok-chitron mein Mahagauri shvet vrishabh par virajti hain; shanti aur nirmalta unke roop mein jhalakti hai.",
         headlines: [{ at: 0, lines: [{ text: "SHVET VRISHABH" }, { text: "SHANTI KA ROOP", tone: "ink" }] }],
         layers: [
-          P("animal", 300, 1510, { depth: 0.65, scale: 0.55, data: { kind: "bull", color: "#DDC9A8" } }),
-          P("figure", 620, 1490, { depth: 0.7, at: 0.4, enter: "rise", data: { ...DEVI, robe: "#F7F2E8", skin: "#F2E8D7", sash: "#D7C6A1", item: "namaste" } }),
-          P("lotus", 820, 1550, { depth: 0.8, scale: 0.48 })
+          P("figure", 540, 1490, { depth: 0.7, at: 0.4, enter: "rise", data: { ...DEVI, robe: "#F7F2E8", skin: "#F2E8D7", sash: "#D7C6A1", item: "namaste" } }),
+          P("lotus", 760, 1550, { depth: 0.8, scale: 0.48 })
         ]
       },
       {
@@ -2445,7 +2441,7 @@ const EPISODES: Record<number, Ep> = {
         id: "hook", seconds: 5, location: "MAHISHASUR MARDINI", sky: FIRE_SKY, tone: "light", particles: "embers",
         narration: "देवी माहात्म्य के दूसरे अध्याय में देवताओं के संयुक्त तेज से माँ महिषासुर मर्दिनी के प्राकट्य की कथा आती है।",
         caption: "Devi Mahatmya ke doosre adhyay mein sanyukt dev-tej se Maa Mahishasur Mardini ke prakatya ki katha hai.",
-        headlines: [{ at: 0, lines: [{ text: "DEVON KA TEJ" }, { text: "MAHISHASUR MARDINI", tone: "accent" }] }],
+        headlines: [{ at: 0, lines: [{ text: "DEVON KA TEJ" }, { text: "MAHISHASUR", tone: "accent" }, { text: "MARDINI", tone: "accent" }] }],
         layers: [
           P("sun", 540, 1060, { depth: 0.12, idle: "pulse", data: { color: "#FFD98A" } }),
           P("figure", 540, 1480, { depth: 0.65, at: 0.4, enter: "rise", data: { ...DEVI, item: "trishul" } }),
@@ -2467,11 +2463,10 @@ const EPISODES: Record<number, Ep> = {
         id: "yuddh", seconds: 7.5, location: "DEVI AUR MAHISHASUR", sky: FIRE_SKY, tone: "light", particles: "embers",
         narration: "तीसरे अध्याय में देवी और महिषासुर का संग्राम आता है; अंततः देवी ने महिषासुर का वध किया।",
         caption: "Teesre adhyay mein Devi aur Mahishasur ka sangram hai; ant mein Devi ne uska vadh kiya.",
-        headlines: [{ at: 0, lines: [{ text: "DHARMA KA SANGRAM" }, { text: "ADHARM KA ANT", tone: "accent2" }] }],
+        headlines: [{ at: 0, lines: [{ text: "DHARMA KA RAN" }, { text: "ADHARM KA ANT", tone: "accent2" }] }],
         layers: [
-          P("animal", 260, 1510, { depth: 0.6, scale: 0.52, data: { kind: "buffalo", color: "#51433C", mood: "scared" } }),
-          P("animal", 810, 1510, { depth: 0.65, scale: 0.48, data: { kind: "lion" } }),
-          P("figure", 550, 1460, { depth: 0.75, at: 0.45, enter: "rise", data: { ...DEVI, item: "trishul" } })
+          P("animal", 760, 1510, { depth: 0.65, scale: 0.48, data: { kind: "lion" } }),
+          P("figure", 500, 1460, { depth: 0.75, at: 0.45, enter: "rise", data: { ...DEVI, item: "trishul" } })
         ]
       },
       {
