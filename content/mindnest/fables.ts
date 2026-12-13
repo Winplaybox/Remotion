@@ -919,6 +919,573 @@ const FABLES: Fable[] = [
           }
     }
   }
+  ,{
+    id: "chintu-and-the-real-strength",
+    skies: [DAY, DAY, DUSK, DAY, DAY], night: [false, false, false, false, false],
+    scenes: [
+      () => [...meadow(), CHINTU(320, 1580), RANI(760, 1560)],
+      () => [...meadow(), CHINTU(300, 1580, "proud")],
+      () => [...meadow(), CHINTU(300, 1580, "sad")],
+      () => [...meadow(), CHINTU(300, 1580, "happy"), RANI(760, 1560)],
+      () => [...meadow(), CHINTU(280, 1600), RANI(760, 1560), P("moralCard", 540, 1020, { depth: 0.8, at: 0.3, enter: "pop" }) as StoryLayer]
+    ],
+    text: {
+          "hi": {
+                "title": [
+                      "चिंटू और",
+                      "सच्ची ताकत"
+                ],
+                "moral": [
+                      "तुलना छोड़ो,",
+                      "खुद पर गर्व करो!"
+                ],
+                "s": [
+                      "\"वाह रानी माँ! टीटू कितनी ऊँची छलांग लगाता है!\" चिंटू ने पेड़ की चोटी पर फुदकती नन्हीं गिलहरी टीटू को देखकर कहा।",
+                      "चिंटू ने भी पेड़ पर चढ़ने की ज़िद की, पर भारी पंजों के कारण फिसलकर एक पतली डाल पर डर के मारे अटक गया।",
+                      "लेकिन तभी तेज़ हवा चली और टीटू के फलों की टोकरी उफनती नदी में गिरने लगी, \"मेरी सर्दियों की खुराक!\" टीटू रोया।",
+                      "चिंटू तुरंत पेड़ से नीचे कूदा, हवा से भी तेज़ दौड़कर डूबने से पहले टोकरी बचा ली। माँ रानी मुस्कुराई, \"सबकी अपनी अनोखी ताकत होती है, चिंटू!\""
+                ]
+          },
+          "es": {
+                "title": [
+                      "Chintu y la",
+                      "Fuerza Real"
+                ],
+                "moral": [
+                      "¡No te compares,",
+                      "sé tú mismo!"
+                ],
+                "s": [
+                      "\"¡Mira mamá, Titu vuela por las ramas!\" exclamó Chintu, viendo a la rápida ardilla saltar en lo alto.",
+                      "Chintu intentó trepar como él, pero resbaló y quedó atascado en una frágil rama, temblando de miedo.",
+                      "Pero de repente, un fuerte viento tiró la canasta de bellotas de Titu al río. \"¡Mi comida!\" gritó Titu.",
+                      "Chintu saltó al suelo, corrió más rápido que el viento y salvó la comida. Mamá Rani dijo: \"¡Cada uno tiene su propio talento!\""
+                ]
+          },
+          "ar": {
+                "title": [
+                      "شينتو و",
+                      "القوة الحقيقية"
+                ],
+                "moral": [
+                      "لا تقارن نفسك،",
+                      "كن فخوراً!"
+                ],
+                "s": [
+                      "\"أنظري يا أمي، تيتو يقفز كالطائر!\" قال شينتو وهو يشاهد السنجاب الصغير يقفز بين الأشجار العالية.",
+                      "حاول شينتو التسلق مثله، لكنه انزلق وعلق على غصن رفيع وهو يرتجف من الخوف.",
+                      "ولكن فجأة، هبت الرياح وأسقطت سلة جوز تيتو نحو النهر السريع! \"طعامي!\" صرخ تيتو.",
+                      "قفز شينتو فوراً وركض بأقصى سرعته لينقذ السلة قبل غرقها. ابتسمت الأم راني: \"لكل منا قوته الخاصة يا شينتو!\""
+                ]
+          },
+          "de": {
+                "title": [
+                      "Chintus",
+                      "wahre Stärke"
+                ],
+                "moral": [
+                      "Vergleiche nie,",
+                      "sei du selbst!"
+                ],
+                "s": [
+                      "\"Schau Mama, Titu springt so hoch!\" rief Chintu und beobachtete das kleine Eichhörnchen in den Baumkronen.",
+                      "Chintu wollte auch klettern, rutschte jedoch ab und hing voller Angst auf einem dünnen Ast fest.",
+                      "Doch plötzlich wehte ein Sturm und blies Tituss Vorratskorb in den reißenden Fluss! \"Mein Essen!\" schrie Titu.",
+                      "Chintu sprang herunter, rannte schneller als der Wind und rettete den Korb. Mama Rani lächelte: \"Jeder hat seine eigene Stärke!\""
+                ]
+          },
+          "ja": {
+                "title": [
+                      "チントゥと",
+                      "リスのひみつ"
+                ],
+                "moral": [
+                      "じぶんらしさを",
+                      "たいせつに"
+                ],
+                "s": [
+                      "「お母さん見て！ティトゥは飛ぶように登るよ！」チントゥは高所にいるリスを見上げました。",
+                      "チントゥも登ろうとしましたが、足を滑らせて細い枝の上で動けなくなってしまいました。",
+                      "でもその時！強い風が吹き、ティトゥの木の実の籠が川へ落ちそうになりました！",
+                      "チントゥは地上へ飛び降り、風より速く走って籠を救いました。母ラニは「誰にでも特別な力があるのよ」と微笑みました。"
+                ]
+          },
+          "ko": {
+                "title": [
+                      "친투와",
+                      "다람쥐 티투"
+                ],
+                "moral": [
+                      "나만의",
+                      "특별함"
+                ],
+                "s": [
+                      "\"엄마 보세요! 티투는 날아다녀요!\" 친투는 나무 위를 날쌔게 뛰는 다람쥐를 바라보았습니다.",
+                      "친투도 따라 올라갔지만, 발이 미끄러져 가느다란 가지 위에 갇혀 무서워했습니다.",
+                      "하지만 그때! 강풍이 불어 티투의 도토리 바구니가 강물로 떨어지기 시작했습니다!",
+                      "친투는 재빨리 내려와 바람보다 빠르게 달려 바구니를 구했습니다. 엄마 라니는 \"모두 자신만의 재능이 있단다\"라며 웃었습니다."
+                ]
+          },
+          "fil": {
+                "title": [
+                      "Ang Tunay na",
+                      "Lakas ni Chintu"
+                ],
+                "moral": [
+                      "Huwag Ikumpara,",
+                      "Maging Ikaw!"
+                ],
+                "s": [
+                      "\"Tingnan mo Inay, kay taas tumalon ni Titu!\" sabi ni Chintu habang pinapanood ang maliit na kalawiting sumasayaw sa mga sanga.",
+                      "Subalit nang subukang umakyat ni Chintu, nadulas siya at naipit sa manipis na sanga sa takot.",
+                      "Ngunit biglang humangin nang malakas at nahulog ang basket ng pagkain ni Titu patungo sa ilog!",
+                      "Mabilis na tumalon pababa si Chintu at tumakbo nang napakabilis upang iligtas ang pagkain. Ngumiti si Rani: \"Bawat isa ay may natatanging lakas!\""
+                ]
+          },
+          "vi": {
+                "title": [
+                      "Sức Mạnh Thật",
+                      "Của Chintu"
+                ],
+                "moral": [
+                      "Tự Tin Vào",
+                      "Chính Mình!"
+                ],
+                "s": [
+                      "\"Mẹ ơi nhìn kìa, Titu nhảy giỏi quá!\" Chintu reo lên khi thấy chú sóc nhỏ chuyền cành thắt nhanh.",
+                      "Chintu bắt chước leo lên nhưng bị trượt chân, mắc kẹt trên cành cây nhỏ trong sợ hãi.",
+                      "Thế nhưng một cơn gió mạnh thổi đến, làm rớt giỏ hạt của Titu xuống dòng sông trôi siết!",
+                      "Chintu lập tức nhảy xuống, lao nhanh như gió và cứu lấy giỏ hạt. Mẹ Rani mỉm cười: \"Mỗi người đều có sức mạnh riêng con ạ!\""
+                ]
+          },
+          "en": {
+                "title": [
+                      "Chintu's",
+                      "Real Strength"
+                ],
+                "moral": [
+                      "Stop Comparing,",
+                      "Be Yourself!"
+                ],
+                "s": [
+                      "\"Look Mama, Titu leaps so high!\" cheered Chintu, watching the little squirrel dance along high treetops.",
+                      "Chintu tried to climb just like Titu, but slipped and got stuck on a shaky branch, terrified.",
+                      "Suddenly, a sharp gust of wind blew Titu's winter nut basket straight toward the rushing river below!",
+                      "Chintu instantly leapt down, sprinted faster than the wind, and saved the basket. Rani smiled, \"Everyone has their own unique gift!\""
+                ]
+          },
+          "pt": {
+                "title": [
+                      "Chintu e a",
+                      "Força Real"
+                ],
+                "moral": [
+                      "Não se compare,",
+                      "seja você!"
+                ],
+                "s": [
+                      "\"Olhe mamãe, Titu pula tão alto!\" exclamou Chintu, observando o esquilo saltar nos galhos altos.",
+                      "Chintu tentou subir também, mas escorregou e ficou preso em um galho fino, morrendo de medo.",
+                      "Mas de repente, um vento forte derrubou a cesta de nozes de Titu em direção ao rio!",
+                      "Chintu saltou para o chão, correu mais rápido que o vento e salvou a comida. Mamãe Rani sorriu: \"Cada um tem seu talento único!\""
+                ]
+          },
+          "fr": {
+                "title": [
+                      "Chintu et la",
+                      "Vraie Force"
+                ],
+                "moral": [
+                      "Ne compare pas,",
+                      "sois toi-même!"
+                ],
+                "s": [
+                      "\"Regarde Maman, Titu saute si haut!\" s'écria Chintu en voyant le petit écureuil bondir sur les branches.",
+                      "Chintu tenta d'escalader lui aussi, mais glissa et se retrouva coincé sur une branche fragile, terrifié.",
+                      "Mais soudain, un grand coup de vent fit tomber le panier de noisettes de Titu vers la rivière!",
+                      "Chintu sauta à terre, courut plus vite que le vent et sauva le panier. Maman Rani sourit: \"Chacun a sa propre force!\""
+                ]
+          }
+    }
+  }
+  ,{
+    id: "chintu-and-the-little-quills",
+    skies: [DAY, DAY, DUSK, DAY, DAY], night: [false, false, false, false, false],
+    scenes: [
+      () => [...meadow(), CHINTU(320, 1580), RANI(760, 1560)],
+      () => [...meadow(), CHINTU(300, 1580, "proud"), RANI(760, 1560)],
+      () => [...meadow(), CHINTU(300, 1580, "sad")],
+      () => [...meadow(), CHINTU(300, 1580, "happy"), RANI(760, 1560)],
+      () => [...meadow(), CHINTU(280, 1600), RANI(760, 1560), P("moralCard", 540, 1020, { depth: 0.8, at: 0.3, enter: "pop" }) as StoryLayer]
+    ],
+    text: {
+          "hi": {
+                "title": [
+                      "चिंटू और",
+                      "छोटे काँटे"
+                ],
+                "moral": [
+                      "हर कोई",
+                      "खास होता है"
+                ],
+                "s": [
+                      "रात के अंधेरे में चिंटू और रानी रसीले नीले बेर ढूंढने जंगल में निकले।",
+                      "तेज़ भागते हुए वह कांटों की घनी झाड़ी में बुरी तरह अटक गया।",
+                      "लेकिन तभी छोटा कीकू अपनी पीठ के कांटों से रास्ता बनाते हुए वहां आया!",
+                      "चिंटू मुस्कुराया और समझा कि हर किसी के पास अपना एक अनोखा हुनर होता है।"
+                ]
+          },
+          "es": {
+                "title": [
+                      "Chintu y",
+                      "las Espinas"
+                ],
+                "moral": [
+                      "Todos tienen",
+                      "un don único"
+                ],
+                "s": [
+                      "En el bosque oscuro, Chintu y Rani corrían buscando dulces bayas azules.",
+                      "¡Por ir tan rápido, quedó atrapado entre espinas muy afiladas!",
+                      "¡De pronto, el pequeño erizo Kiku rodó entre las ronces y abrió un camino!",
+                      "Chintu sonrió al aprender que cada criatura posee un talento especial."
+                ]
+          },
+          "ar": {
+                "title": [
+                      "شينتو و",
+                      "الأشواك"
+                ],
+                "moral": [
+                      "لكل شخص",
+                      "موهبة خاصة"
+                ],
+                "s": [
+                      "ركض شينتو وراني في الغابة المظلمة يبحثان عن التوت الأزرق اللذيذ.",
+                      "ولكنه علق بين الأشواك الحادة ولم يستطع الخروج!",
+                      "فجأة، تدحرج القنفذ الصغير كيكو وفتح له طريقاً أماناً!",
+                      "ابتسم شينتو وتعلم أن لكل كائن ميزة فريدة تجعله مميزاً."
+                ]
+          },
+          "de": {
+                "title": [
+                      "Chintu und",
+                      "kleine Stacheln"
+                ],
+                "moral": [
+                      "Jeder ist",
+                      "einzigartig"
+                ],
+                "s": [
+                      "Im dunklen Wald liefen Chintu und Rani schnell, um süße blaue Beeren zu suchen.",
+                      "Doch vor lauter Eile blieb er in dichten Dornenbüschen stecken!",
+                      "Plötzlich rollte der kleine Igel Kiku durch die Dornen und befreite ihn!",
+                      "Chintu lächelte und lernte, dass jedes Tier eine eigene Stärke hat."
+                ]
+          },
+          "ja": {
+                "title": [
+                      "チントゥと",
+                      "ちいさなハリ"
+                ],
+                "moral": [
+                      "だれにも",
+                      "とくべつがある"
+                ],
+                "s": [
+                      "暗い森でチントゥとラニはあまい青い木の実を探して走っていました。",
+                      "ところが、トゲのやぶの中にはさまって動けなくなってしまいました！",
+                      "すると、ハリネズミのキクが体をまるめて道をひらいてくれました！",
+                      "チントゥはだれにでも自分だけの特別な力があると知りました。"
+                ]
+          },
+          "ko": {
+                "title": [
+                      "친투와",
+                      "작은 가시"
+                ],
+                "moral": [
+                      "모두는",
+                      "특별해요"
+                ],
+                "s": [
+                      "어두운 숲속에서 친투와 라니는 달콤한 파란 열매를 찾으러 달렸어요.",
+                      "하지만 너무 빨리 달리다 뾰족한 가시넝쿨에 갇히고 말았어요!",
+                      "그때 작은 고슴도치 키쿠가 몸을 굴려 가시를 헤치고 길을 열어주었어요!",
+                      "친투는 모두에게 자신만의 특별한 장점이 있음을 깨달았답니다."
+                ]
+          },
+          "fil": {
+                "title": [
+                      "Si Chintu at",
+                      "mga Tinik"
+                ],
+                "moral": [
+                      "Bawa't isa ay",
+                      "may natatangi"
+                ],
+                "s": [
+                      "Sa madilim na gubat, mabilis na tumakbo sina Chintu at Rani para maghanap ng prutas.",
+                      "Ngunit naipit siya sa gitna ng matatalas at makapal na tinik!",
+                      "Biglang gumulong ang maliit na si Kiku at nag-iwan ng ligtas na daan!",
+                      "Ngumiti si Chintu at natutunang may kanya-kanyang galing ang bawat isa."
+                ]
+          },
+          "vi": {
+                "title": [
+                      "Chintu và",
+                      "Gai Nhỏ"
+                ],
+                "moral": [
+                      "Mỗi người",
+                      "đều đặc biệt"
+                ],
+                "s": [
+                      "Trong khu rừng tối, Chintu và Rani chạy nhanh tìm những quả mộng xanh ngọt ngào.",
+                      "Nhưng vì quá vội, chú đã bị kẹt trong bụi gai sắc nhọn!",
+                      "Bất ngờ, chú nhím nhỏ Kiku lăn tròn qua rào gai để mở đường cứu Chintu!",
+                      "Chintu mỉm cười và hiểu rằng ai cũng có tài năng riêng đáng quý."
+                ]
+          },
+          "en": {
+                "title": [
+                      "Chintu &",
+                      "Little Quills"
+                ],
+                "moral": [
+                      "Everyone is",
+                      "special inside"
+                ],
+                "s": [
+                      "In the dark forest, Chintu and Rani ran fast looking for sweet blue berries.",
+                      "But rushing ahead, he got trapped inside a dense, sharp thorny bush!",
+                      "Suddenly, tiny Kiku the hedgehog rolled right through to clear a path!",
+                      "Chintu hugged Kiku, learning that every creature has a unique gift."
+                ]
+          },
+          "pt": {
+                "title": [
+                      "Chintu e",
+                      "os Espinhos"
+                ],
+                "moral": [
+                      "Cada um tem",
+                      "seu valor"
+                ],
+                "s": [
+                      "Na floresta escura, Chintu e Rani corriam rápido procurando frutinhas doces.",
+                      "Mas por estar com pressa, ficou preso em um arbusto cheio de espinhos!",
+                      "De repente, o pequeno porco-espinho Kiku rolou e abriu um caminho seguro!",
+                      "Chintu sorriu ao aprender que todos têm um talento especial e único."
+                ]
+          },
+          "fr": {
+                "title": [
+                      "Chintu et",
+                      "les Piquants"
+                ],
+                "moral": [
+                      "Chacun a",
+                      "un don unique"
+                ],
+                "s": [
+                      "Dans la forêt sombre, Chintu et Rani couraient vite pour chercher des baies bleues.",
+                      "Mais trop pressé, il s'est retrouvé coincé dans un buisson de ronces!",
+                      "Soudain, le petit hérisson Kiku a roulé à travers pour lui ouvrir la voie!",
+                      "Chintu a souri, comprenant que chaque animal possède sa propre force."
+                ]
+          }
+    }
+  }
+  ,{
+    id: "chintu-and-the-lost-bell",
+    skies: [DAY, DAY, DUSK, DAY, DAY], night: [false, false, false, false, false],
+    scenes: [
+      () => [...meadow(), CHINTU(320, 1580)],
+      () => [...meadow(), CHINTU(300, 1580, "proud")],
+      () => [...meadow(), CHINTU(300, 1580, "sad"), A("mouse", 760, 1600, { mood: "sad" })],
+      () => [...meadow(), A("mouse", 620, 1600, { mood: "happy" }), CHINTU(300, 1580, "happy"), RANI(920, 1560)],
+      () => [...meadow(), CHINTU(280, 1600), A("mouse", 620, 1600, { mood: "happy" }), RANI(920, 1560), P("moralCard", 540, 1020, { depth: 0.8, at: 0.3, enter: "pop" }) as StoryLayer]
+    ],
+    text: {
+          "hi": {
+                "title": [
+                      "चिंटू और",
+                      "खोया घुंघरू"
+                ],
+                "moral": [
+                      "आकार नहीं,",
+                      "हुनर मायने रखता।"
+                ],
+                "s": [
+                      "छन-छन! चिंटू का पसंदीदा चमकीला घुंघरू लुढ़ककर एक गहरी चट्टान की दरार में जा गिरा!",
+                      "चिंटू ने तेज़ दौड़ लगाई और अपने पंजे अंदर डाले, पर दरार बहुत पतली थी और उसके पंजे बहुत बड़े।",
+                      "लेकिन तभी अंधेरी दरार से दो नन्हीं चमकती आँखें झाँकने लगीं!",
+                      "अंदर से नन्हा चूहा चीकू घुंघरू लेकर निकला, और रानी और चिंटू समझ गए कि हर आकार का अपना जादू होता है।"
+                ]
+          },
+          "es": {
+                "title": [
+                      "Chintu y el",
+                      "cascabel"
+                ],
+                "moral": [
+                      "Cada tamaño",
+                      "tiene su magia."
+                ],
+                "s": [
+                      "¡Clin-clan! ¡El cascabel brillante de Chintu rodó directo a una grieta oscura y profunda!",
+                      "Chintu corrió e intentó alcanzarlo con sus garras, pero sus patas eran demasiado grandes.",
+                      "¡Pero de pronto, dos ojitos brillantes se asomaron desde la oscuridad de la grieta!",
+                      "El pequeño ratón Cheeku salió con el cascabel, demostrando a Rani y a Chintu que ser pequeño es un gran poder."
+                ]
+          },
+          "ar": {
+                "title": [
+                      "تشينتو و",
+                      "الجرس المفقود"
+                ],
+                "moral": [
+                      "لكل حجم",
+                      "قوته الخاصة."
+                ],
+                "s": [
+                      "رن الجرس الذهبي لـ تشينتو وتدحرج فجأة إلى شق صخري مظلم وعميق جداً!",
+                      "أسرع تشينتو وحاول إدخال مخالبه، لكن كفوفه كانت أضخم بكثير من الشق الصغير.",
+                      "ولكن فجأة، لمعت عينان صغيرتان تراقبان من داخل الظلام الدامس!",
+                      "خرج الفأر الصغير شيكو حاملاً الجرس، ليتعلم راني وتشينتو أن للصغار مواهب لا يملكها الكبار."
+                ]
+          },
+          "de": {
+                "title": [
+                      "Chintu und",
+                      "die Glocke"
+                ],
+                "moral": [
+                      "Jede Größe",
+                      "hat ihre Kraft."
+                ],
+                "s": [
+                      "Klingeling! Chintus goldene Lieblingsglocke rollte tief in eine dunkle Felsspalte!",
+                      "Chintu stürmte heran und kratzte mit den Pfoten, doch die Spalte war viel zu eng für ihn.",
+                      "Aber plötzlich funkelten zwei winzige, neugierige Augen tief im Schatten der Spalte!",
+                      "Mäuschen Cheeku schlüpfte mit der Glocke hervor und Rani und Chintu sahen, wie wertvoll Kleine sind."
+                ]
+          },
+          "ja": {
+                "title": [
+                      "きえたすずと",
+                      "ちいさなて"
+                ],
+                "moral": [
+                      "ちいさくても",
+                      "できること。"
+                ],
+                "s": [
+                      "チリン！チントゥの大事な金のすずが、いわのふかいすきまにおちてしまいました！",
+                      "チントゥはいっしょうけんめい手をのばしましたが、前あしがおおきすぎてとどきません。",
+                      "するととつぜん、くらいすきまのおくから、ピカッとふたつの光るめがあらわれました！",
+                      "ちいさなネズミのチークがすずをはこんでくれて、ラニとチントゥはだれにも得意があるとしりました。"
+                ]
+          },
+          "ko": {
+                "title": [
+                      "잃어버린 방울",
+                      "작은 영웅"
+                ],
+                "moral": [
+                      "작아도",
+                      "빛날 수 있어."
+                ],
+                "s": [
+                      "딸랑딸랑! 친투의 소중한 황금 방울이 깊고 어두운 바위틈 속으로 굴러떨어졌어요!",
+                      "친투가 잽싸게 앞발을 집어넣어 보았지만, 발이 너무 커서 닿지 않았어요.",
+                      "그런데 그때, 깊은 어둠 속에서 반짝이는 두 눈이 불쑥 나타났어요!",
+                      "작은 생쥐 치쿠가 방울을 들고 나왔고, 라니와 친투는 작아도 큰 힘이 될 수 있음을 배웠답니다."
+                ]
+          },
+          "fil": {
+                "title": [
+                      "Si Chintu at",
+                      "ang Kuliling"
+                ],
+                "moral": [
+                      "Bawat laki ay",
+                      "may galing."
+                ],
+                "s": [
+                      "Kling! Gumulong ang paboritong gintong kuliling ni Chintu sa isang madilim na bitak ng bato!",
+                      "Mabilis na dinukot ito ni Chintu, ngunit masyadong malaki ang kanyang mga paa.",
+                      "Ngunit biglang may dalawang maningning na munting mata ang sumilip mula sa dilim!",
+                      "Lumabas ang munting dagang si Cheeku bitbit ang kuliling, pinatunayan kina Rani at Chintu na may lakas ang maliliit."
+                ]
+          },
+          "vi": {
+                "title": [
+                      "Chintu và",
+                      "chiếc chuông"
+                ],
+                "moral": [
+                      "Dù lớn hay nhỏ,",
+                      "đều có tài riêng."
+                ],
+                "s": [
+                      "Keng keng! Chiếc chuông vàng yêu thích của Chintu lăn thẳng vào khe đá sâu thẳm!",
+                      "Chintu vội vàng dùng móng vuốt cào bới, nhưng bàn chân cậu quá to so với khe đá.",
+                      "Nhưng bất thình lình, hai đốm mắt nhỏ xíu lấp lánh nhìn ra từ bóng tối khe sâu!",
+                      "Chú chuột Cheeku bé nhỏ bước ra mang theo chiếc chuông, dạy Rani và Chintu bài học về sự nhỏ bé diệu kỳ."
+                ]
+          },
+          "en": {
+                "title": [
+                      "Chintu and",
+                      "the Lost Bell"
+                ],
+                "moral": [
+                      "Every size",
+                      "has its power."
+                ],
+                "s": [
+                      "Clink-clank! Chintu's shiny golden bell rolled straight into a narrow, dark crevice!",
+                      "Chintu sprinted over and dug with all his might, but his cheetah paws were far too big.",
+                      "Just then, two tiny glowing eyes blinked from the shadows deep inside the crack!",
+                      "Out trotted Cheeku the harvest mouse carrying the bell, showing Rani and Chintu that tiny is a superpower too."
+                ]
+          },
+          "pt": {
+                "title": [
+                      "Chintu e o",
+                      "guizo perdido"
+                ],
+                "moral": [
+                      "Todo tamanho",
+                      "tem seu valor."
+                ],
+                "s": [
+                      "Plim! O guizo dourado favorito de Chintu rolou para dentro de uma fenda escura na rocha!",
+                      "Chintu correu e tentou alcançá-lo com as patas, mas elas eram grandes demais para passar.",
+                      "Mas de repente, dois olhinhos brilhantes piscaram bem no fundo da escuridão!",
+                      "O pequeno ratinho Cheeku saiu trazendo o guizo, ensinando a Rani e a Chintu que ser pequeno também é incrível."
+                ]
+          },
+          "fr": {
+                "title": [
+                      "Chintu et",
+                      "le grelot"
+                ],
+                "moral": [
+                      "Chaque taille",
+                      "a sa magie."
+                ],
+                "s": [
+                      "Dring ! Le grelot doré de Chintu a roulé tout au fond d'une fissure rocheuse très étroite !",
+                      "Chintu s'est précipité pour gratter, mais ses pattes de guépard étaient bien trop larges.",
+                      "Mais soudain, deux tout petits yeux brillants ont scintillé au fond de l'ombre !",
+                      "La minuscule souris Cheeku en sortit avec le grelot, prouvant à Rani et Chintu que les petits ont de grands pouvoirs."
+                ]
+          }
+    }
+  }
 ];
 
 const PAL = { paper: "#FFF8EA", ink: "#2A2018", accent: "#E8553A", accent2: "#F6B93B", accent3: "#4BB37A" };

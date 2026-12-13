@@ -169,6 +169,45 @@
       "legacyKind": null,
       "ref": "cast/piku.webp",
       "look": "Spiky chestnut-brown quills with glowing golden tips, wearing a tiny green leaf hat."
+    },
+    "titu": {
+      "name": "Titu",
+      "names": {
+        "hi": "टीटू",
+        "ar": "تيتو",
+        "ja": "ティトゥ",
+        "ko": "티투"
+      },
+      "species": "squirrel",
+      "legacyKind": null,
+      "ref": "cast/titu.webp",
+      "look": "Bright orange bushy tail with a tiny acorn satchel"
+    },
+    "kiku": {
+      "name": "Kiku",
+      "names": {
+        "hi": "कीकू",
+        "ar": "كيكو",
+        "ja": "キク",
+        "ko": "키쿠"
+      },
+      "species": "hedgehog",
+      "legacyKind": null,
+      "ref": "cast/kiku.webp",
+      "look": "Tiny round brown hedgehog with soft golden quills and big shiny eyes."
+    },
+    "cheeku": {
+      "name": "Cheeku",
+      "names": {
+        "hi": "चीकू",
+        "ar": "شيكو",
+        "ja": "チーク",
+        "ko": "치쿠"
+      },
+      "species": "mouse",
+      "legacyKind": "mouse",
+      "ref": "cast/cheeku.webp",
+      "look": "Tiny golden-brown field mouse wearing a cozy acorn shell hat."
     }
   },
   "fables": {
@@ -211,6 +250,21 @@
     "chintu-and-the-spiky-friend": [
       "chintu",
       "piku"
+    ],
+    "chintu-and-the-real-strength": [
+      "chintu",
+      "rani",
+      "titu"
+    ],
+    "chintu-and-the-little-quills": [
+      "chintu",
+      "kiku",
+      "rani"
+    ],
+    "chintu-and-the-lost-bell": [
+      "chintu",
+      "cheeku",
+      "rani"
     ]
   }
 }
