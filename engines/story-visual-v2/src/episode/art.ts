@@ -416,8 +416,114 @@ const FABLE_9_STORYBOOK: EpisodeArt = {
   ]
 };
 
+/** Fable 10 "chintu-and-the-real-strength" — Storybook Classic V2 (auto-generated from the script's cast). */
+const FABLE_10_STORYBOOK: EpisodeArt = {
+  dir: "mindnest-v2/storybook-classic/fable-10",
+  title: { bg: "bg-p1.jpg", emblem: "emblem.webp" },
+  pages: [
+    { bg: "bg-p1.jpg", particles: "pollen", particleColor: "#FFE7A0",
+      actors: [
+        { src: "p1-1-chintu-rani.webp", cast: ["chintu","rani"], w: 560, x: 300, y: 1575, enter: "slide-left", idle: "breathe" },
+        { src: "p1-2-titu.webp", cast: ["titu"], w: 440, x: 785, y: 1575, enter: "slide-right", idle: "breathe" }
+      ] },
+    { bg: "bg-p2.jpg", particles: "petals", particleColor: "#F4A6C0",
+      actors: [
+        { src: "p2-1-chintu.webp", cast: ["chintu"], w: 440, x: 300, y: 1575, enter: "slide-left", idle: "breathe" },
+        { src: "p2-2-titu.webp", cast: ["titu"], w: 440, x: 785, y: 1575, enter: "slide-right", idle: "breathe" }
+      ] },
+    { bg: "bg-p3.jpg", particles: "leaves", particleColor: "#C9973E",
+      actors: [
+        { src: "p3-1-titu.webp", cast: ["titu"], w: 440, x: 300, y: 1575, enter: "slide-left", idle: "breathe" },
+        { src: "p3-2-chintu.webp", cast: ["chintu"], w: 440, x: 785, y: 1575, enter: "slide-right", idle: "breathe" }
+      ] },
+    { bg: "bg-p4.jpg", particles: "pollen", particleColor: "#FFF2C0",
+      actors: [
+        { src: "p4-1-chintu.webp", cast: ["chintu"], w: 440, x: 300, y: 1575, enter: "slide-left", idle: "breathe" },
+        { src: "p4-2-rani-titu.webp", cast: ["rani","titu"], w: 560, x: 785, y: 1575, enter: "slide-right", idle: "breathe" }
+      ] },
+    { bg: "bg-p5.jpg", particles: "petals", particleColor: "#FFC46B", glow: "rgba(255,196,110,0.55)",
+      actors: [
+        { src: "p5-1-chintu-titu-rani.webp", cast: ["chintu","titu","rani"], w: 860, x: 540, y: 1575, enter: "hop", idle: "breathe" }
+      ] },
+    { bg: "bg-outro.jpg", particles: "fireflies", particleColor: "#FFD877", glow: "rgba(255,206,110,0.45)",
+      actors: [
+        { src: "outro-1-chintu-rani-titu.webp", cast: ["chintu","rani","titu"], w: 860, x: 540, y: 1575, enter: "hop", idle: "wave" }
+      ] }
+  ]
+};
+
+/** Fable 11 "chintu-and-the-little-quills" — Storybook Classic V2 (auto-generated from the script's cast). */
+const FABLE_11_STORYBOOK: EpisodeArt = {
+  dir: "mindnest-v2/storybook-classic/fable-11",
+  title: { bg: "bg-p1.jpg", emblem: "emblem.webp" },
+  pages: [
+    { bg: "bg-p1.jpg", particles: "pollen", particleColor: "#FFE7A0",
+      actors: [
+        { src: "p1-1-chintu.webp", cast: ["chintu"], w: 440, x: 300, y: 1575, enter: "slide-left", idle: "breathe" },
+        { src: "p1-2-rani.webp", cast: ["rani"], w: 440, x: 785, y: 1575, enter: "slide-right", idle: "breathe" }
+      ] },
+    { bg: "bg-p2.jpg", particles: "petals", particleColor: "#F4A6C0",
+      actors: [
+        { src: "p2-1-chintu.webp", cast: ["chintu"], w: 440, x: 300, y: 1575, enter: "slide-left", idle: "sad" },
+        { src: "p2-2-rani.webp", cast: ["rani"], w: 440, x: 785, y: 1575, enter: "slide-right", idle: "breathe" }
+      ] },
+    { bg: "bg-p3.jpg", particles: "leaves", particleColor: "#C9973E",
+      actors: [
+        { src: "p3-1-kiku.webp", cast: ["kiku"], w: 440, x: 300, y: 1575, enter: "slide-left", idle: "breathe" },
+        { src: "p3-2-chintu.webp", cast: ["chintu"], w: 440, x: 785, y: 1575, enter: "slide-right", idle: "breathe" }
+      ] },
+    { bg: "bg-p4.jpg", particles: "pollen", particleColor: "#FFF2C0",
+      actors: [
+        { src: "p4-1-chintu-kiku.webp", cast: ["chintu","kiku"], w: 560, x: 300, y: 1575, enter: "slide-left", idle: "breathe" },
+        { src: "p4-2-rani.webp", cast: ["rani"], w: 440, x: 785, y: 1575, enter: "slide-right", idle: "breathe" }
+      ] },
+    { bg: "bg-p5.jpg", particles: "petals", particleColor: "#FFC46B", glow: "rgba(255,196,110,0.55)",
+      actors: [
+        { src: "p5-1-chintu-kiku-rani.webp", cast: ["chintu","kiku","rani"], w: 860, x: 540, y: 1575, enter: "hop", idle: "breathe" }
+      ] },
+    { bg: "bg-outro.jpg", particles: "fireflies", particleColor: "#FFD877", glow: "rgba(255,206,110,0.45)",
+      actors: [
+        { src: "outro-1-chintu-kiku-rani.webp", cast: ["chintu","kiku","rani"], w: 860, x: 540, y: 1575, enter: "hop", idle: "wave" }
+      ] }
+  ]
+};
+
+/** Fable 12 "chintu-and-the-lost-bell" — Storybook Classic V2 (auto-generated from the script's cast). */
+const FABLE_12_STORYBOOK: EpisodeArt = {
+  dir: "mindnest-v2/storybook-classic/fable-12",
+  title: { bg: "bg-p1.jpg", emblem: "emblem.webp" },
+  pages: [
+    { bg: "bg-p1.jpg", particles: "pollen", particleColor: "#FFE7A0",
+      actors: [
+        { src: "p1-1-chintu.webp", cast: ["chintu"], w: 600, x: 540, y: 1575, enter: "hop", idle: "breathe" }
+      ] },
+    { bg: "bg-p2.jpg", particles: "petals", particleColor: "#F4A6C0",
+      actors: [
+        { src: "p2-1-chintu.webp", cast: ["chintu"], w: 600, x: 540, y: 1575, enter: "hop", idle: "breathe" }
+      ] },
+    { bg: "bg-p3.jpg", particles: "leaves", particleColor: "#C9973E",
+      actors: [
+        { src: "p3-1-chintu.webp", cast: ["chintu"], w: 440, x: 300, y: 1575, enter: "slide-left", idle: "breathe" },
+        { src: "p3-2-cheeku.webp", cast: ["cheeku"], w: 440, x: 785, y: 1575, enter: "slide-right", idle: "breathe" }
+      ] },
+    { bg: "bg-p4.jpg", particles: "pollen", particleColor: "#FFF2C0",
+      actors: [
+        { src: "p4-1-cheeku.webp", cast: ["cheeku"], w: 440, x: 300, y: 1575, enter: "slide-left", idle: "breathe" },
+        { src: "p4-2-chintu-rani.webp", cast: ["chintu","rani"], w: 560, x: 785, y: 1575, enter: "slide-right", idle: "breathe" }
+      ] },
+    { bg: "bg-p5.jpg", particles: "petals", particleColor: "#FFC46B", glow: "rgba(255,196,110,0.55)",
+      actors: [
+        { src: "p5-1-chintu-cheeku-rani.webp", cast: ["chintu","cheeku","rani"], w: 860, x: 540, y: 1575, enter: "hop", idle: "breathe" }
+      ] },
+    { bg: "bg-outro.jpg", particles: "fireflies", particleColor: "#FFD877", glow: "rgba(255,206,110,0.45)",
+      actors: [
+        { src: "outro-1-chintu-cheeku-rani.webp", cast: ["chintu","cheeku","rani"], w: 860, x: 540, y: 1575, enter: "hop", idle: "wave" }
+      ] }
+  ]
+};
+
 const ART: Partial<Record<StoryStyleId, Record<number, EpisodeArt>>> = {
-  "storybook-classic": { 1: PATIENCE_STORYBOOK, 2: FABLE_2_STORYBOOK, 3: FABLE_3_STORYBOOK, 4: FABLE_4_STORYBOOK, 5: FABLE_5_STORYBOOK, 6: FABLE_6_STORYBOOK, 7: FABLE_7_STORYBOOK, 8: FABLE_8_STORYBOOK, 9: FABLE_9_STORYBOOK }
+  "storybook-classic": { 1: PATIENCE_STORYBOOK, 2: FABLE_2_STORYBOOK, 3: FABLE_3_STORYBOOK, 4: FABLE_4_STORYBOOK, 5: FABLE_5_STORYBOOK, 6: FABLE_6_STORYBOOK, 7: FABLE_7_STORYBOOK, 8: FABLE_8_STORYBOOK, 9: FABLE_9_STORYBOOK, 10: FABLE_10_STORYBOOK, 11: FABLE_11_STORYBOOK, 12: FABLE_12_STORYBOOK }
 };
 
 export function episodeArtFor(style: StoryStyleId, fable: number): EpisodeArt | null {
