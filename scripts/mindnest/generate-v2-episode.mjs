@@ -30,11 +30,12 @@ import {
 } from "./gemini-fallback.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
-const fablesPath = path.join(root, "content", "mindnest", "fables.ts");
-const artPath = path.join(root, "engines", "story-visual-v2", "src", "episode", "art.ts");
-const styleDir = path.join(root, "public", "mindnest-v2", "storybook-classic");
+const assetRoot = process.env.MINDNEST_ROOT ? path.resolve(process.env.MINDNEST_ROOT) : root;
+const fablesPath = path.join(assetRoot, "content", "mindnest", "fables.ts");
+const artPath = path.join(assetRoot, "engines", "story-visual-v2", "src", "episode", "art.ts");
+const styleDir = path.join(assetRoot, "public", "mindnest-v2", "storybook-classic");
 const fable1Dir = path.join(styleDir, "fable-1");
-const castPath = path.join(root, "content", "mindnest", "cast.json");
+const castPath = path.join(assetRoot, "content", "mindnest", "cast.json");
 const cutoutPy = path.join(root, "scripts", "mindnest", "cutout.py");
 
 const args = process.argv.slice(2);

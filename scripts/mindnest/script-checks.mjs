@@ -97,6 +97,10 @@ export function redrawProblems(items, options = {}) {
     } else if (!files.has(item.file)) {
       problems.push(`${label} file "${item.file}" does not exist in the selected fable`);
     }
+    const poseMatch = typeof item.file === "string"
+      ? /^(?:p\d+-\d+|outro-\d+)-(.+)\.webp$/.exec(item.file)
+      : null;
+    const poseIds = poseMatch ? poseMatch[1].split("-") : null;
 
     if (!Array.isArray(item.cast) || item.cast.length === 0) {
       problems.push(`${label} cast must be a non-empty array of character ids`);
@@ -104,6 +108,13 @@ export function redrawProblems(items, options = {}) {
       const unknown = item.cast.filter((id) => !nonEmptyString(id) || !Object.hasOwn(knownCharacters, id));
       if (unknown.length) {
         problems.push(`${label} cast has unknown character ids: ${unknown.map(String).join(", ")}`);
+      }
+      if (poseIds) {
+        const castIds = new Set(item.cast);
+        const filenameIds = new Set(poseIds);
+        if (castIds.size !== filenameIds.size || [...filenameIds].some((id) => !castIds.has(id))) {
+          problems.push(`${label} cast must match filename character ids: ${poseIds.join(", ")}`);
+        }
       }
     }
 

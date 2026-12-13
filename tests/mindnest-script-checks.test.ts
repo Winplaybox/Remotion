@@ -31,7 +31,7 @@ console.log(JSON.stringify(redrawProblems(input.items, {
     encoding: "utf8",
     env: {
       ...process.env,
-      REDRAW_INPUT: JSON.stringify({ items, existingFiles, characters: { chintu: {}, rani: {} } })
+      REDRAW_INPUT: JSON.stringify({ items, existingFiles, characters: { chintu: {}, rani: {}, piku: {}, titu: {} } })
     }
   });
   return JSON.parse(output) as string[];
@@ -127,6 +127,30 @@ describe("MindNest generated script checks", () => {
       cast: ["chintu"],
       desc: "Chintu waves from a riverbank"
     }])).toEqual([]);
+  });
+
+  it("rejects a cast that does not match the characters in a pose filename", () => {
+    expect(runRedrawProblems([{
+      file: "p1-1-piku.webp",
+      cast: ["chintu"],
+      desc: "Chintu waves"
+    }], ["p1-1-piku.webp"])).toContain("Redraw item 1 cast must match filename character ids: piku");
+  });
+
+  it("accepts pose characters in a different cast order", () => {
+    expect(runRedrawProblems([{
+      file: "p4-2-rani-titu.webp",
+      cast: ["titu", "rani"],
+      desc: "Rani and Titu wave"
+    }], ["p4-2-rani-titu.webp"])).toEqual([]);
+  });
+
+  it("accepts an emblem with any known cast ids", () => {
+    expect(runRedrawProblems([{
+      file: "emblem.webp",
+      cast: ["rani", "chintu"],
+      desc: "A storybook emblem with Chintu and Rani"
+    }], ["emblem.webp"])).toEqual([]);
   });
 
   it("rejects redraw filenames that are not simple webp basenames", () => {
