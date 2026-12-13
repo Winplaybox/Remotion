@@ -20,7 +20,11 @@ console.log(JSON.stringify(scriptProblems(input.generated, input)));`;
   return JSON.parse(output) as string[];
 }
 
-function runRedrawProblems(items: unknown, existingFiles = ["scene-1.webp"]): string[] {
+function runRedrawProblems(
+  items: unknown,
+  existingFiles = ["scene-1.webp"],
+  characters: Record<string, unknown> = { chintu: {}, rani: {}, piku: {}, titu: {} }
+): string[] {
   const probe = `import { redrawProblems } from "./scripts/mindnest/script-checks.mjs";
 const input = JSON.parse(process.env.REDRAW_INPUT);
 console.log(JSON.stringify(redrawProblems(input.items, {
@@ -31,7 +35,7 @@ console.log(JSON.stringify(redrawProblems(input.items, {
     encoding: "utf8",
     env: {
       ...process.env,
-      REDRAW_INPUT: JSON.stringify({ items, existingFiles, characters: { chintu: {}, rani: {}, piku: {}, titu: {} } })
+      REDRAW_INPUT: JSON.stringify({ items, existingFiles, characters })
     }
   });
   return JSON.parse(output) as string[];
@@ -134,15 +138,23 @@ describe("MindNest generated script checks", () => {
       file: "p1-1-piku.webp",
       cast: ["chintu"],
       desc: "Chintu waves"
-    }], ["p1-1-piku.webp"])).toContain("Redraw item 1 cast must match filename character ids: piku");
+    }], ["p1-1-piku.webp"])).toContain("Redraw item 1 cast must list the characters in the filename, in order: piku");
   });
 
-  it("accepts pose characters in a different cast order", () => {
+  it("rejects pose characters in the wrong cast order", () => {
     expect(runRedrawProblems([{
       file: "p4-2-rani-titu.webp",
       cast: ["titu", "rani"],
       desc: "Rani and Titu wave"
-    }], ["p4-2-rani-titu.webp"])).toEqual([]);
+    }], ["p4-2-rani-titu.webp"])).toContain("Redraw item 1 cast must list the characters in the filename, in order: rani-titu");
+  });
+
+  it("accepts hyphenated character ids in filename order", () => {
+    expect(runRedrawProblems([{
+      file: "p2-1-red-panda-chintu.webp",
+      cast: ["red-panda", "chintu"],
+      desc: "Red panda and Chintu wave"
+    }], ["p2-1-red-panda-chintu.webp"], { "red-panda": {}, chintu: {} })).toEqual([]);
   });
 
   it("accepts an emblem with any known cast ids", () => {

@@ -100,7 +100,7 @@ export function redrawProblems(items, options = {}) {
     const poseMatch = typeof item.file === "string"
       ? /^(?:p\d+-\d+|outro-\d+)-(.+)\.webp$/.exec(item.file)
       : null;
-    const poseIds = poseMatch ? poseMatch[1].split("-") : null;
+    const poseSuffix = poseMatch ? poseMatch[1] : null;
 
     if (!Array.isArray(item.cast) || item.cast.length === 0) {
       problems.push(`${label} cast must be a non-empty array of character ids`);
@@ -109,12 +109,8 @@ export function redrawProblems(items, options = {}) {
       if (unknown.length) {
         problems.push(`${label} cast has unknown character ids: ${unknown.map(String).join(", ")}`);
       }
-      if (poseIds) {
-        const castIds = new Set(item.cast);
-        const filenameIds = new Set(poseIds);
-        if (castIds.size !== filenameIds.size || [...filenameIds].some((id) => !castIds.has(id))) {
-          problems.push(`${label} cast must match filename character ids: ${poseIds.join(", ")}`);
-        }
+      if (poseSuffix && item.cast.join("-") !== poseSuffix) {
+        problems.push(`${label} cast must list the characters in the filename, in order: ${poseSuffix}`);
       }
     }
 
