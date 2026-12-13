@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-08",
+  "slot": "am",
+  "id": "ep-2026-12-08-am-sebi-spice-islands",
+  "series": "Fine Print",
+  "title": "₹47 se ₹549! Is 11x stock pump ka sach? #shorts",
+  "sourceUrl": "https://www.sebi.gov.in/enforcement/orders/dec-2026/ex-parte-interim-order-cum-show-cause-notice-in-the-matter-of-spice-islands-industries-limited_106115.html",
+  "source": {
+    "title": "Ex-Parte Interim Order-cum-Show Cause Notice in the matter of Spice Islands Industries Limited (WTM/KM/IVD-3/ID8/32899/2026-27)",
+    "date": "07 Dec 2026",
+    "issuer": "Securities and Exchange Board of India (SEBI)"
+  },
+  "script": {
+    "hook": {
+      "number": "₹47 → ₹549",
+      "line": "11x Pump Ka Secret?",
+      "caption": "Ek ₹47.95 ka share ek saal mein ₹549 pahunch gaya — 11x rally! Par SEBI ki Dec 7 report ne is pump ke peeche ka chaunkaane wala raaz khol diya!",
+      "tts": "एक ₹47.95 का share एक साल में ₹549 पहुँच गया — 11x rally! पर SEBI की 7 December की report ने इस pump के पीछे का चौंकाने वाला राज़ खोल दिया!",
+      "seconds": 4,
+      "proof": {
+        "source": "SEBI Interim Order",
+        "page": "p.5 · Para 4",
+        "date": "07 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "SEBI Ex-Parte Interim Order: Spice Islands",
+      "issuer": "SEBI · WTM/KM/IVD-3/ID8/32899/2026-27",
+      "date": "07 Dec 2026",
+      "image": "daily/2026-12-08-am/doc-1.jpg",
+      "caption": "Official SEBI Order (07 Dec 2026): 123-page investigation mein Spice Islands Industries ke preferential allotment, fund diversion aur price manipulation ka breakdown.",
+      "tts": "यह 7 December 2026 का 123-page official SEBI order है, जिसमें Spice Islands Industries के preferential allotment और price manipulation की जाँच हुई.",
+      "seconds": 6,
+      "proof": {
+        "source": "SEBI Interim Order",
+        "page": "Cover · p.1",
+        "date": "07 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "₹47.95 Se ₹549 Tak 11x Price Jump",
+        "page": "daily/2026-12-08-am/doc-1.jpg",
+        "box": [
+          0.0655,
+          0.2282,
+          0.8302,
+          0.0417
+        ],
+        "quote": "The price of the scrip has moved from ₹ 47.95 on July 01, 2025, reached a high of ₹ 549 on June 29, 2026 and closed at ₹ 482.6 on August 27, 2026.",
+        "decoded": "Quarterly profit ₹0.33–3.09 Cr ke beech, par share 11x bhaag kar ₹549 pahuncha",
+        "proof": {
+          "source": "SEBI Interim Order",
+          "page": "p.5 · Para 3–4",
+          "date": "07 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 1: July 2025 mein share ₹47.95 par tha aur June 2026 mein ₹549 hit kar gaya! Company ne 19.33 lakh warrants ₹45 mein allot kiye — par un investors ke paas paisa kahan se aaya?",
+        "tts": "पहला point. July 2025 में share ₹47.95 पर था और June 2026 में ₹549 hit कर गया. Company ने 19.33 lakh warrants ₹45 में allot किए — पर इन investors के पास पैसा कहाँ से आया?",
+        "seconds": 9
+      },
+      {
+        "title": "89.09% Warrant Money Company Ne Khud Diya",
+        "page": "daily/2026-12-08-am/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.1198,
+          0.8494,
+          0.0414
+        ],
+        "quote": "SIIL had, directly and indirectly, funded ₹ 85,74,974 to 10 preferential allottees, constituting 89.09% of their subscription amount payable at the time of allotment of the warrants.",
+        "decoded": "Twist: 24 mein se 20 allottees promoter-linked — company ne khud ₹85.75L fund kiye!",
+        "proof": {
+          "source": "SEBI Interim Order",
+          "page": "p.6 · Para 9–10",
+          "date": "07 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! SEBI ko mila ki 24 mein se 20 allottees promoter/KMP se jude the — aur company ne khud 89.09% yaani ₹85.75 lakh unke allotment ke liye fund kiye!",
+        "tts": "यही सबसे बड़ा twist है! SEBI को मिला कि 24 में से 20 allottees promoter और KMP से जुड़े थे — और company ने खुद 89.09 percent यानी ₹85.75 lakh उनके allotment के लिए fund किए!",
+        "seconds": 10
+      },
+      {
+        "title": "10 Entities Debarred & Share Cancel Notice",
+        "page": "daily/2026-12-08-am/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.2505,
+          0.8621,
+          0.0604
+        ],
+        "quote": "Noticees Nos. 2, 3, 4, 35, 36, 38, 39, 40, 43 and 44 are hereby debarred from accessing the securities market and are prohibited from buying, selling and otherwise dealing in the securities market, directly or indirectly, in any manner whatsoever;",
+        "decoded": "10 entities market se ban, 20 allottees par rok, dividend refund & share cancel notice",
+        "proof": {
+          "source": "SEBI Interim Order",
+          "page": "p.121–122 · Para 222–225",
+          "date": "07 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 3: SEBI ne 10 entities ko poore stock market se debar kar diya, 20 allottees ki trading roki, aur preferential shares cancel karne व dividend wapas karne ka show-cause notice diya!",
+        "tts": "तीसरा point. SEBI ने 10 entities को पूरे stock market से debar कर दिया, 20 allottees की trading रोकी, और shares cancel करने व dividend वापस करने का show-cause notice दिया.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "10x smallcap rally dekh kar blindly FOMO entry mat lo",
+        "Preferential allotment aur promoter-linked buyers zaroor check karo",
+        "Kya aap smallcap mein preferential issue check karte ho? Comment karo"
+      ],
+      "proof": {
+        "source": "SEBI Interim Order",
+        "page": "p.5–39 & p.121",
+        "date": "07 Dec 2026"
+      },
+      "caption": "Aap par asar: Sirf 11x price chart dekh kar retail investors aksar phas jaate hain! Kya aap kisi smallcap stock mein entry se pehle preferential allotment check karte ho? Comment karo!",
+      "tts": "आप पर असर. सिर्फ़ 11x price chart देख कर retail investors अक्सर फँस जाते हैं! क्या आप किसी smallcap stock में entry से पहले preferential allotment check करते हो? Comment करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — kyunki sabse mehenga sabak yahi hai ki...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — क्योंकि सबसे महँगा सबक यही है कि...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya aap smallcap mein entry se pehle preferential allotment check karte ho?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: Cheque bounce mein bina aaye saza? Supreme Court ka rule!",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "₹47 se ₹549! Is 11x stock pump ka sach? #shorts",
+    "description": "SEBI's 07 Dec 2026 Ex-Parte Interim Order in Spice Islands Industries Ltd. reveals how an 11x rally (₹47.95 to ₹549) overlapped with 89.09% company-funded warrant allotments and fund diversion.\nOfficial SEBI Order: https://www.sebi.gov.in/enforcement/orders/dec-2026/ex-parte-interim-order-cum-show-cause-notice-in-the-matter-of-spice-islands-industries-limited_106115.html\n#SEBIOrder #StockMarketIndia #SmallcapTrap #RetailInvestors #Unpaper",
+    "tags": [
+      "SEBI Spice Islands order",
+      "smallcap pump and dump India",
+      "preferential allotment fraud SEBI",
+      "stock market manipulation India",
+      "SEBI order December 2026",
+      "retail investor trap",
+      "Unpaper"
+    ],
+    "caption": "₹47.95 se ₹549 tak 11x stock jump — par SEBI ne pakda company ka hi funding khel! 📉⚠️ 10 entities market se debar.\n\nOfficial SEBI Order: https://www.sebi.gov.in/enforcement/orders/dec-2026/ex-parte-interim-order-cum-show-cause-notice-in-the-matter-of-spice-islands-industries-limited_106115.html\n#SEBIOrder #StockMarketIndia #SmallcapTrap #RetailInvestors #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "TRAPPED?"
+}

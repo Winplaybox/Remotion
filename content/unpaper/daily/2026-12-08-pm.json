@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-08",
+  "slot": "pm",
+  "id": "ep-2026-12-08-pm-sc-bnss-cheque-bounce",
+  "series": "Rule Badla",
+  "title": "Cheque bounce mein bina aaye saza? SC rule #shorts",
+  "sourceUrl": "https://indiankanoon.org/doc/122048358/",
+  "source": {
+    "title": "Sumarath Lal Meena v. State of Rajasthan (Criminal Appeal Nos. 5761-5762 of 2026, Justices Joymalya Bagchi & V. Mohana)",
+    "date": "30 Nov 2026",
+    "issuer": "Supreme Court of India"
+  },
+  "script": {
+    "hook": {
+      "number": "Sec 356 BNSS",
+      "line": "Bina Aaye Saza Illegal?",
+      "caption": "Cheque bounce case mein court bina accused ke aaye saza suna de — kya naye BNSS kanoon mein yeh valid hai? Supreme Court ne High Court tak ki galti pakad li!",
+      "tts": "Cheque bounce case में court बिना accused के आए सज़ा सुना दे — क्या नए BNSS कानून में यह valid है? Supreme Court ने High Court तक की गलती पकड़ ली!",
+      "seconds": 4,
+      "proof": {
+        "source": "Supreme Court Order",
+        "page": "Para 2 & 4",
+        "date": "30 Nov 2026"
+      }
+    },
+    "doc": {
+      "name": "SC Order: Sumarath Lal Meena v. State of Rajasthan",
+      "issuer": "Supreme Court · Crl. Appeal 5761-5762/2026",
+      "date": "30 Nov 2026",
+      "image": "daily/2026-12-08-pm/doc-1.jpg",
+      "caption": "Supreme Court Order (30 Nov 2026): Section 138 NI Act cheque bounce cases par naye BNSS Section 356 (trial in absentia) ki limit par bada faisla.",
+      "tts": "यह 30 November 2026 का Supreme Court order है, जिसमें cheque bounce cases पर नए BNSS Section 356 की सीमा तय की गई.",
+      "seconds": 6,
+      "proof": {
+        "source": "Supreme Court Order",
+        "page": "Order · p.1",
+        "date": "30 Nov 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Cheque Bounce Mein Trial In Absentia",
+        "page": "daily/2026-12-08-pm/doc-1.jpg",
+        "box": [
+          0.0655,
+          0.2282,
+          0.8047,
+          0.0414
+        ],
+        "quote": "As the accused had not made appearance, the trial court had invoked Section 356 of the Bharatiya Nagarik Suraksha Sanhita, 2023 (for short, 'BNSS') and tried and convicted him in absentia.",
+        "decoded": "Accused pesh nahi hua toh trial court ne Sec 356 BNSS laga kar bina aaye convict kiya",
+        "proof": {
+          "source": "Supreme Court Order",
+          "page": "Para 2 · p.1",
+          "date": "30 Nov 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 1: Rajasthan mein ek Section 138 cheque bounce accused court nahi aaya, toh trial court ne BNSS Section 356 laga kar uski gair-maujoodgi mein saza suna di! Par kya cheque bounce par yeh kanoon lagta hai?",
+        "tts": "पहला point. Rajasthan में एक Section 138 cheque bounce आरोपी court नहीं आया, तो trial court ने BNSS Section 356 लगा कर उसकी गैर-मौजूदगी में सज़ा सुना दी. पर क्या cheque bounce पर यह कानून लागू होता है?",
+        "seconds": 9
+      },
+      {
+        "title": "Sec 356 BNSS Cheque Bounce Par Laagu Nahi",
+        "page": "daily/2026-12-08-pm/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.1198,
+          0.8572,
+          0.0983
+        ],
+        "quote": "Having considered the materials on record, we are of the opinion that the appellant and the trial court had failed to take into consideration a vital aspect namely, non-applicability of Section 356 of BNSS to a prosecution under Section 138 of the NI Act as such offence carries a maximum punishment of two years and an absconder accused of such offence cannot be declared a 'proclaimed offender' in view of Section 84(4) BNSS.",
+        "decoded": "Twist: Sec 138 ki max saza 2 saal hai — Sec 84(4) BNSS mein proclaimed offender nahi ban sakte!",
+        "proof": {
+          "source": "Supreme Court Order",
+          "page": "Para 4 · p.2",
+          "date": "30 Nov 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! Supreme Court ne saaf kaha ki Section 138 ki max saza sirf 2 saal hai, isliye Section 84(4) BNSS mein accused 'proclaimed offender' nahi ban sakta — trial in absentia illegal hai!",
+        "tts": "यही सबसे बड़ा twist है! Supreme Court ने साफ़ कहा कि Section 138 की maximum सज़ा सिर्फ़ 2 साल है, इसलिए Section 84(4) BNSS में आरोपी proclaimed offender नहीं बन सकता — trial in absentia लागू ही नहीं होता!",
+        "seconds": 10
+      },
+      {
+        "title": "High Court Bhi Chooka, Judge Remarks Expunged",
+        "page": "daily/2026-12-08-pm/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.3075,
+          0.8428,
+          0.0604
+        ],
+        "quote": "However, such omission was not only missed by the trial court and the appellate court, but remained unnoticed by the High Court too. In such circumstances, we do not find any reason for recording of the impugned adverse observations against the appellant.",
+        "decoded": "High Court bhi yeh rule miss kar gaya — SC ne judge ke khilaf adverse remarks hataye",
+        "proof": {
+          "source": "Supreme Court Order",
+          "page": "Para 4 · p.2",
+          "date": "30 Nov 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 3: High Court ne appellate judge ko training ke liye bheja aur sakht remarks likhe the — par SC ne note kiya ki yeh galti khud High Court se bhi chhoot gayi, aur judge ke adverse remarks expunge kiye!",
+        "tts": "तीसरा point. High Court ने appellate judge पर सख्त remarks लिखे थे, पर Supreme Court ने note किया कि यह legal point खुद High Court से भी छूट गया था — इसलिए judge के खिलाफ adverse remarks हटा दिए गए.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "BNSS Sec 356 (trial in absentia) sirf grave proclaimed-offender cases mein",
+        "Sec 138 cheque bounce (max 2 yrs) par Sec 84(4) BNSS se yeh apply nahi hota",
+        "Kya cheque bounce cases mein fast-track saza honi chahiye? Comment karo"
+      ],
+      "proof": {
+        "source": "Supreme Court Order",
+        "page": "Para 4 · BNSS Sec 84(4) & 356",
+        "date": "30 Nov 2026"
+      },
+      "caption": "Aap par asar: Agar aap cheque bounce case lad rahe hain, toh jaaniye ki BNSS ka trial-in-absentia rule 2-year offences par nahi lagta! Kya cheque bounce mein saza aur strict honi chahiye? Comment karo!",
+      "tts": "आप पर असर. अगर आप cheque bounce case लड़ रहे हैं, तो जानिए कि BNSS का trial in absentia rule 2-year offences पर नहीं लगता! क्या cheque bounce में सज़ा और सख्त होनी चाहिए? Comment करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — kyunki naye kanoon ka rule kehta hai ki...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — क्योंकि नए कानून का rule कहता है कि...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya cheque bounce cases mein fast-track saza honi chahiye?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: ₹7,200 Cr highest bid cancel! Dharavi tender par SC verdict",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Cheque bounce mein bina aaye saza? SC rule #shorts",
+    "description": "Supreme Court in Sumarath Lal Meena v. State of Rajasthan (30 Nov 2026) clarified that BNSS Section 356 (trial in absentia) does NOT apply to Section 138 NI Act cheque bounce cases under Section 84(4) BNSS.\nOfficial Order: https://indiankanoon.org/doc/122048358/\n#SupremeCourtIndia #ChequeBounce #BNSS #IndianLaw #Unpaper",
+    "tags": [
+      "Supreme Court cheque bounce BNSS",
+      "Section 356 BNSS NI Act",
+      "Section 138 cheque bounce rule",
+      "Sumarath Lal Meena judgment",
+      "trial in absentia India",
+      "BNSS Section 84(4)",
+      "Unpaper"
+    ],
+    "caption": "Cheque bounce case mein bina accused ke aaye saza? ⚖️❌ Supreme Court ne clear kiya: 2-year max punishment wale Sec 138 cases par BNSS Sec 356 apply nahi hota!\n\nOfficial Order: https://indiankanoon.org/doc/122048358/\n#SupremeCourtIndia #ChequeBounce #BNSS #IndianLaw #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "FAIR?"
+}

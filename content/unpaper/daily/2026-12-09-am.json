@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-09",
+  "slot": "am",
+  "id": "ep-2026-12-09-am-sc-dharavi-tender",
+  "series": "Fine Print",
+  "title": "₹7,200 Cr highest bid cancel! SC ka rule #shorts",
+  "sourceUrl": "https://api.sci.gov.in/supremecourt/2025/10902/10902_2025_4_1501_76781_Judgement_04-Dec-2026.pdf",
+  "source": {
+    "title": "Seclink Technologies Corporation v. The State of Maharashtra & Ors. (2026 INSC 1316 · Civil Appeal @ SLP (C) No. 6090 of 2025)",
+    "date": "04 Dec 2026",
+    "issuer": "Supreme Court of India (Justices M.M. Sundresh & Prasanna B. Varale)"
+  },
+  "script": {
+    "hook": {
+      "number": "₹7,200 Cr",
+      "line": "Highest Bid = Zero Right?",
+      "caption": "Agar aap ₹7,200 Crore ki sabse badi boli jeet bhi jao, tab bhi kya sarkar tender cancel kar sakti hai? Dharavi Redevelopment par Supreme Court ka bada verdict!",
+      "tts": "अगर आप ₹7,200 Crore की सबसे बड़ी बोली जीत भी जाओ, तब भी क्या सरकार tender cancel कर सकती है? Dharavi Redevelopment पर Supreme Court का बड़ा verdict आया है!",
+      "seconds": 4,
+      "proof": {
+        "source": "2026 INSC 1316",
+        "page": "p.7 · Para 13",
+        "date": "04 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "Supreme Court Judgment: Dharavi Tender (2026 INSC 1316)",
+      "issuer": "Supreme Court · SLP (C) No. 6090/2025",
+      "date": "04 Dec 2026",
+      "image": "daily/2026-12-09-am/doc-1.jpg",
+      "caption": "Reportable Supreme Court Judgment (04 Dec 2026): 47-page faisle mein 2018 Dharavi tender cancel hone aur 2022 re-tender par kanooni rule saaf kiya gaya.",
+      "tts": "यह 4 December 2026 का 47-page reportable Supreme Court judgment है, जिसमें Dharavi tender cancellation को चुनौती दी गई थी.",
+      "seconds": 6,
+      "proof": {
+        "source": "2026 INSC 1316",
+        "page": "Cover · p.1",
+        "date": "04 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "₹7,200 Crore Highest Bid Cancel Hua",
+        "page": "daily/2026-12-09-am/doc-1.jpg",
+        "box": [
+          0.0655,
+          0.2282,
+          0.8107,
+          0.0414
+        ],
+        "quote": "Upon opening of the financial bid on 30.01.2019, the appellant emerged as the highest bidder. The appellant before us was found to have quoted the highest bid amount of Rs. 7,200 Crores.",
+        "decoded": "2018 Dharavi tender mein Seclink Rs. 7,200 Cr ke saath highest bidder tha",
+        "proof": {
+          "source": "2026 INSC 1316",
+          "page": "p.7 · Para 13",
+          "date": "04 Dec 2026"
+        },
+        "prop": "house",
+        "caption": "Point 1: Jan 2019 mein Seclink ne ₹7,200 Crore ki highest bid lagayi thi, par State ne 2018 tender cancel kar 2022 mein naya tender nikala! Highest bidder ke baawjood court ne appeal kyun kharij ki?",
+        "tts": "पहला point. January 2019 में Seclink ने ₹7,200 Crore की highest bid लगाई थी, पर State ने 2018 tender cancel कर 2022 में नया tender निकाला. Highest bidder होने के बावजूद court ने appeal क्यों खारिज की?",
+        "seconds": 9
+      },
+      {
+        "title": "Bina LoA Koi Concluded Contract Nahi",
+        "page": "daily/2026-12-09-am/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.1198,
+          0.8623,
+          0.0604
+        ],
+        "quote": "In a case where the LoA has not been issued, the power under clause 2.6, to accept or reject the bid, can always be exercised. Mere declaration of a successful bidder, by its own nature, cannot be a substitute for a concluded contract, which is borne out of an agreement between the parties.",
+        "decoded": "Twist: Letter of Award sign hone se pehle highest bidder ko bhi contract ka haq nahi!",
+        "proof": {
+          "source": "2026 INSC 1316",
+          "page": "p.6 · Para 11",
+          "date": "04 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! Supreme Court ne kaha ki sirf 'highest bidder' ghoshit hona contract nahi hai — jab tak Letter of Award (LoA) issue na ho, authority Clause 2.6 se bid reject kar sakti hai!",
+        "tts": "यही सबसे बड़ा twist है! Supreme Court ने कहा कि सिर्फ़ highest bidder घोषित होना contract नहीं है — जब तक Letter of Award issue न हो, authority Clause 2.6 से bid reject कर सकती है!",
+        "seconds": 10
+      },
+      {
+        "title": "Railway Land & ₹1,146 Cr Already Spent",
+        "page": "daily/2026-12-09-am/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.2695,
+          0.8087,
+          0.0604
+        ],
+        "quote": "Pursuant to the award of the subsequent tender, substantial work has already been completed. Accordingly, it is submitted that four buildings are at a reasonably developed stage and a sum of Rs.11,46,00,00,000/- (One Thousand One Hundred and Forty Six Crores) has been spent, as of yet.",
+        "decoded": "Railway land judne se scope badha; 2022 winner ₹1,146 Cr kharch aur 4 buildings bana chuka",
+        "proof": {
+          "source": "2026 INSC 1316",
+          "page": "p.31 · Para 32",
+          "date": "04 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 3: Court ne note kiya ki Railway land add hone se project badal gaya tha — aur 2022 tender ke baad ₹1,146 Crore kharch ho chuke hain, 4 buildings ready ho rahi hain, isliye appeal dismiss hui!",
+        "tts": "तीसरा point. Court ने note किया कि Railway land जुड़ने से project का scope बदल गया था — और 2022 tender के बाद ₹1,146 Crore खर्च हो चुके हैं, इसलिए Seclink की appeal dismiss कर दी गई.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Govt ya private tender mein highest/lowest bid sirf ek 'offer' hoti hai",
+        "Jab tak signed Letter of Award na mile, koi legal right nahi banta",
+        "Kya highest bid jeetne ke baad tender cancel hona sahi hai? Comment karo"
+      ],
+      "proof": {
+        "source": "2026 INSC 1316",
+        "page": "p.6, p.42–47",
+        "date": "04 Dec 2026"
+      },
+      "caption": "Aap par asar: Chahe business tender ho ya property deal, bina signed LoA koi right nahi banta! Kya highest bid ke baad tender cancel karna fair hai? Comment karo aur share karo!",
+      "tts": "आप पर असर. चाहे business tender हो या बड़ा contract, बिना signed LoA कोई legal right नहीं बनता! क्या highest bid के बाद tender cancel करना fair है? Comment करो और share करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — kyunki tender law ka sach kehta hai...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — क्योंकि tender law का सच कहता है...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya highest bid jeetne ke baad tender cancel hona sahi hai?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: 2.2% accuracy! AI chatbot aapki baat kyun bhoolta hai?",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "₹7,200 Cr highest bid cancel! SC ka rule #shorts",
+    "description": "Supreme Court in Seclink Technologies Corp. v. State of Maharashtra (2026 INSC 1316, 04 Dec 2026) upheld cancelling the 2018 ₹7,200 Cr Dharavi bid, ruling that a highest bidder gets no vested right without a signed LoA.\nOfficial Judgment: https://api.sci.gov.in/supremecourt/2025/10902/10902_2025_4_1501_76781_Judgement_04-Dec-2026.pdf\n#Dharavi #SupremeCourt #Adani #IndianLaw #Unpaper",
+    "tags": [
+      "Dharavi Supreme Court verdict",
+      "Seclink Technologies Adani",
+      "2026 INSC 1316",
+      "highest bidder no vested right",
+      "tender law India Supreme Court",
+      "Dharavi redevelopment news",
+      "Unpaper"
+    ],
+    "caption": "₹7,200 Crore highest bid cancel! ⚖️🏗️ Dharavi case mein Supreme Court ne clear kiya: bina signed Letter of Award (LoA) koi contract nahi banta.\n\nOfficial Judgment: https://api.sci.gov.in/supremecourt/2025/10902/10902_2025_4_1501_76781_Judgement_04-Dec-2026.pdf\n#Dharavi #SupremeCourt #Adani #IndianLaw #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "FAIR?"
+}
