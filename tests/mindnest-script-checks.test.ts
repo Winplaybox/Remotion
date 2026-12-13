@@ -20,6 +20,27 @@ console.log(JSON.stringify(scriptProblems(input.generated, input)));`;
   return JSON.parse(output) as string[];
 }
 
+function runRedrawProblems(
+  items: unknown,
+  existingFiles = ["scene-1.webp"],
+  characters: Record<string, unknown> = { chintu: {}, rani: {}, piku: {}, titu: {} }
+): string[] {
+  const probe = `import { redrawProblems } from "./scripts/mindnest/script-checks.mjs";
+const input = JSON.parse(process.env.REDRAW_INPUT);
+console.log(JSON.stringify(redrawProblems(input.items, {
+  characters: input.characters,
+  existingFiles: input.existingFiles
+})));`;
+  const output = execFileSync(process.execPath, ["--input-type=module", "-e", probe], {
+    encoding: "utf8",
+    env: {
+      ...process.env,
+      REDRAW_INPUT: JSON.stringify({ items, existingFiles, characters })
+    }
+  });
+  return JSON.parse(output) as string[];
+}
+
 function validText() {
   return Object.fromEntries(langs.map((lang) => [lang, {
     title: ["A little tale", "For tonight"],
@@ -102,5 +123,86 @@ describe("MindNest generated script checks", () => {
       langs
     });
     expect(problems).toContain('Fable id "chintu-and-the-echo" already exists — choose a new id');
+  });
+
+  it("accepts an item that targets an existing file and known character", () => {
+    expect(runRedrawProblems([{
+      file: "scene-1.webp",
+      cast: ["chintu"],
+      desc: "Chintu waves from a riverbank"
+    }])).toEqual([]);
+  });
+
+  it("rejects a cast that does not match the characters in a pose filename", () => {
+    expect(runRedrawProblems([{
+      file: "p1-1-piku.webp",
+      cast: ["chintu"],
+      desc: "Chintu waves"
+    }], ["p1-1-piku.webp"])).toContain("Redraw item 1 cast must list the characters in the filename, in order: piku");
+  });
+
+  it("rejects pose characters in the wrong cast order", () => {
+    expect(runRedrawProblems([{
+      file: "p4-2-rani-titu.webp",
+      cast: ["titu", "rani"],
+      desc: "Rani and Titu wave"
+    }], ["p4-2-rani-titu.webp"])).toContain("Redraw item 1 cast must list the characters in the filename, in order: rani-titu");
+  });
+
+  it("accepts hyphenated character ids in filename order", () => {
+    expect(runRedrawProblems([{
+      file: "p2-1-red-panda-chintu.webp",
+      cast: ["red-panda", "chintu"],
+      desc: "Red panda and Chintu wave"
+    }], ["p2-1-red-panda-chintu.webp"], { "red-panda": {}, chintu: {} })).toEqual([]);
+  });
+
+  it("accepts an emblem with any known cast ids", () => {
+    expect(runRedrawProblems([{
+      file: "emblem.webp",
+      cast: ["rani", "chintu"],
+      desc: "A storybook emblem with Chintu and Rani"
+    }], ["emblem.webp"])).toEqual([]);
+  });
+
+  it("rejects redraw filenames that are not simple webp basenames", () => {
+    expect(runRedrawProblems([{
+      file: "../x.webp",
+      cast: ["chintu"],
+      desc: "Chintu waves"
+    }])).toContain("Redraw item 1 file must match /^[a-z0-9-]+\\.webp$/");
+  });
+
+  it("rejects files that are not present in the selected fable", () => {
+    expect(runRedrawProblems([{
+      file: "missing.webp",
+      cast: ["chintu"],
+      desc: "Chintu waves"
+    }])).toContain('Redraw item 1 file "missing.webp" does not exist in the selected fable');
+  });
+
+  it("rejects unknown cast ids", () => {
+    expect(runRedrawProblems([{
+      file: "scene-1.webp",
+      cast: ["unknown"],
+      desc: "A character waves"
+    }])).toContain("Redraw item 1 cast has unknown character ids: unknown");
+  });
+
+  it("rejects an empty description", () => {
+    expect(runRedrawProblems([{
+      file: "scene-1.webp",
+      cast: ["chintu"],
+      desc: "   "
+    }])).toContain("Redraw item 1 desc must be a non-empty string");
+  });
+
+  it("rejects more than eight redraw items", () => {
+    const items = Array.from({ length: 9 }, () => ({
+      file: "scene-1.webp",
+      cast: ["chintu"],
+      desc: "Chintu waves"
+    }));
+    expect(runRedrawProblems(items)).toContain("Redraw items must contain between 1 and 8 objects");
   });
 });
