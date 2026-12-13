@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-14",
+  "slot": "pm",
+  "id": "ep-2026-12-14-pm-arxiv-doctwin-forgery",
+  "series": "Fine Print",
+  "title": "AI 1 in 3 Real Docs Ko Fake Bolta Hai! #shorts",
+  "sourceUrl": "https://arxiv.org/abs/2612.17277",
+  "source": {
+    "title": "DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection (arXiv:2612.17277)",
+    "date": "10 Dec 2026",
+    "issuer": "arXiv (cs.CV / cs.AI · UC Santa Barbara & Amazon)"
+  },
+  "script": {
+    "hook": {
+      "number": "1 in 3",
+      "line": "AI Fake Doc Test Shock",
+      "caption": "AI se bana fake bill ya document kya doosra AI pakad sakta hai? 12 top AI models ke test mein har 3 mein se 1 asli document par false alarm baja!",
+      "tts": "AI से बना fake bill या document क्या दूसरा AI पकड़ सकता है? 12 top AI models के test में हर 3 में से 1 असली document पर झूठा false alarm बज गया!",
+      "seconds": 4,
+      "proof": {
+        "source": "arXiv:2612.17277",
+        "page": "Abstract & Table 3",
+        "date": "10 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "DocTwin: Generative Document Forgery Study",
+      "issuer": "arXiv:2612.17277 · UCSB & Amazon",
+      "date": "10 Dec 2026",
+      "image": "daily/2026-12-14-pm/doc-1.jpg",
+      "caption": "Official arXiv Paper (10 Dec 2026): 32,000 train aur 7,600 test paired real-vs-forged receipts, invoices aur forms par 12 AI models ka forensic benchmark.",
+      "tts": "यह 10 December 2026 का arXiv research paper है, जिसमें 7,600 test pages पर 12 AI models को fake और असली documents पहचानने का test दिया गया.",
+      "seconds": 6,
+      "proof": {
+        "source": "arXiv:2612.17277",
+        "page": "Cover · p.1",
+        "date": "10 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Zero-Shot Vision Detectors Are Near Chance",
+        "page": "daily/2026-12-14-pm/doc-1.jpg",
+        "box": [
+          0.1116,
+          0.4013,
+          0.7791,
+          0.0509
+        ],
+        "quote": "Across twelve zero-shot models, generative document forgery is unsolved: vision detectors are near chance at the page level, and the strongest MLLM flags one genuine page in three.",
+        "decoded": "Same font mein ek number/date edit karne par zero-shot vision detectors coin-toss ke barabar rahe",
+        "proof": {
+          "source": "arXiv:2612.17277",
+          "page": "Abstract · p.1",
+          "date": "10 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 1: Generative AI ab receipt ya form ka ek amount ya date uske asli font mein badal deta hai — aur bina training ke vision detectors page level par sirf random chance par atke rahe! Par top LLM ka kya hua?",
+        "tts": "पहला point. Generative AI अब bill या form की एक date या रकम असली font में बदल देता है — और बिना training के vision detectors सिर्फ़ random guess पर अटक गए. पर सबसे बड़े AI model का क्या हुआ?",
+        "seconds": 9
+      },
+      {
+        "title": "Claude Opus 5 Flags 33% Genuine Pages",
+        "page": "daily/2026-12-14-pm/doc-2.jpg",
+        "box": [
+          0.0815,
+          0.6684,
+          0.8371,
+          0.0359
+        ],
+        "quote": "Only Claude Opus 5 separates forgeries from genuine pages, and it does so by flagging one genuine page in three (Fig. 5).",
+        "decoded": "Twist: Best zero-shot model Claude Opus 5 (0.77 AUC) ne 33% REAL documents ko fake bol diya!",
+        "proof": {
+          "source": "arXiv:2612.17277",
+          "page": "p.7–8 · Table 3 & Fig 5",
+          "date": "10 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! Best zero-shot model Claude Opus 5 (0.77 AUC) ne 33% genuine pages par false alarm baja diya — aur open model Qwen3-VL-8B sirf 41% edited fields pakad paya!",
+        "tts": "यही सबसे बड़ा twist है! Best zero-shot model Claude Opus 5 ने 33 percent असली documents को fake बता दिया — और open model Qwen3-VL-8B सिर्फ़ 41 percent edited fields ही ढूँढ पाया!",
+        "seconds": 10
+      },
+      {
+        "title": "Twin-Training Cuts False Alarms 5x (6%)",
+        "page": "daily/2026-12-14-pm/doc-3.jpg",
+        "box": [
+          0.0815,
+          0.4274,
+          0.8371,
+          0.0358
+        ],
+        "quote": "DocTwin-Det reaches an average AUC of 0.873 against 0.576 for the best zero-shot vision detector and 0.769 for Opus 5 (Table 3).",
+        "decoded": "Paired twins par training se detection 0.873 AUC hua aur false alarm 33% se gir kar 6.1% par!",
+        "proof": {
+          "source": "arXiv:2612.17277",
+          "page": "p.9 · Sec 4.3 & Table 3",
+          "date": "10 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 3: Jab ek compact detector ko DocTwin ke real+forged twins par train kiya gaya, toh AUC 0.873 pahuncha, false alarm 5x gir kar 6.1% hua, aur Qwen3-VL-8B localization 41% se 75.3% jump hua!",
+        "tts": "तीसरा point. जब detector को DocTwin के real और forged twins पर train किया गया, तो accuracy 0.873 AUC पहुँची, false alarm 5 गुना गिरकर 6.1 percent हुआ, और localization 75 percent तक जा पहुँचा!",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Sirf visual screenshot ya normal AI chatbot se document real/fake verify mat karo",
+        "Invoices, rent receipts aur KYC par cryptographic/official portal check zaroori hai",
+        "Kya aap AI document verification par bharosa karte ho? Comment karo"
+      ],
+      "proof": {
+        "source": "arXiv:2612.17277",
+        "page": "p.1 & p.7–9 · DocTwin-Bench",
+        "date": "10 Dec 2026"
+      },
+      "prop": "chart",
+      "caption": "Aap par asar: AI-forged bills aur receipts ka daur shuru ho chuka hai — hamesha official QR, DigiLocker ya portal se verify karo! Kya aap AI document check par trust karte ho? Comment karo aur share karo!",
+      "tts": "आप पर असर. AI-forged bills और receipts का दौर शुरू हो चुका है — हमेशा official QR, DigiLocker या portal से verify करें. क्या आप AI document verification पर भरोसा करते हैं? Comment करो और share करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — kyunki aaj ke zamane mein...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — क्योंकि आज के ज़माने में...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya aap AI document verification par bharosa karte ho?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: naya official document breakdown",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "AI 1 in 3 Real Docs Ko Fake Bolta Hai! #shorts",
+    "description": "arXiv:2612.17277 (DocTwin, UCSB & Amazon, 10 Dec 2026) tests 12 AI models on generative document forgery: zero-shot vision detectors are near chance and Claude Opus 5 flags 33% of genuine pages, while DocTwin training reaches 0.873 AUC at 6.1% false alarms.\nOfficial Paper: https://arxiv.org/abs/2612.17277\n#DocTwin #AIDeepfake #DocumentForgery #CyberSecurity #Unpaper",
+    "tags": [
+      "DocTwin arXiv 2612.17277",
+      "AI fake document detection",
+      "generative document forgery",
+      "Claude Opus 5 document test",
+      "fake receipt invoice AI",
+      "AI forensics benchmark",
+      "Unpaper"
+    ],
+    "caption": "AI ab bill aur receipt ka ek number exact font mein badal deta hai — aur 12 top AI models mein se best model 33% asli docs ko fake bol deta hai! 📄🤖 arXiv:2612.17277 (DocTwin) decoded.\n\nOfficial Paper: https://arxiv.org/abs/2612.17277\n#DocTwin #AIDeepfake #DocumentForgery #CyberSecurity #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Trust?"
+}

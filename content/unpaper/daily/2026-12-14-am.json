@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-14",
+  "slot": "am",
+  "id": "ep-2026-12-14-am-sc-accident-10pct-hike",
+  "series": "Fine Print",
+  "title": "Purane Accident Claim Pe Extra Paisa! SC #shorts",
+  "sourceUrl": "https://www.livelaw.in/pdf_upload/2026/12/11/507212025310176479judgement25-nov-2026-717103.pdf",
+  "source": {
+    "title": "Hasina Yasmin & Others v. National Insurance Co. Ltd. & Another (2026 INSC 1344 · SLP(C) No. 27285 of 2025)",
+    "date": "11 Dec 2026",
+    "issuer": "Supreme Court of India (3-Judge Bench: Nagarathna, Mahadevan & Sachdeva, JJ.)"
+  },
+  "script": {
+    "hook": {
+      "number": "+10% Hike",
+      "line": "SC Accident Claim Order",
+      "caption": "Motor accident claim case jeet chuke ho, par +10% enhancement nahi mila? Supreme Court ne purane cases mein bhi re-apply karne ki ijazat de di!",
+      "tts": "Motor accident claim case जीत चुके हो, पर 10 percent extra hike नहीं मिला? Supreme Court ने पुराने cases में भी re-apply करने की इजाज़त दे दी!",
+      "seconds": 4,
+      "proof": {
+        "source": "SC · 2026 INSC 1344",
+        "page": "p.10–14 · Para 8",
+        "date": "11 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "Hasina Yasmin v. National Insurance Co.",
+      "issuer": "Supreme Court of India · 2026 INSC 1344",
+      "date": "11 Dec 2026",
+      "image": "daily/2026-12-14-am/doc-1.jpg",
+      "caption": "Official SC 3-Judge Bench Judgment (2026 INSC 1344, signed 11 Dec 2026): 1998 cycle accident case par Pranay Sethi 10% hike rule hamesha ke liye clear.",
+      "tts": "यह Supreme Court की 3-Judge Bench का official judgment है, जिसने 1998 के एक accident claim से जुड़े 10 percent hike कानून को पूरे देश के लिए साफ कर दिया.",
+      "seconds": 6,
+      "proof": {
+        "source": "SC · 2026 INSC 1344",
+        "page": "Cover · p.1",
+        "date": "11 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Pranay Sethi +10% Compound Hike Every 3 Years",
+        "page": "daily/2026-12-14-am/doc-2.jpg",
+        "box": [
+          0.2314,
+          0.1734,
+          0.6879,
+          0.1412
+        ],
+        "quote": "For instance, if a case has been disposed of between 31.10.2020 and 30.10.2023 (both days included), the enhancement of compensation on conventional heads would be Rs.7,000/- as determined in Pranay Sethi.",
+        "decoded": "₹70,000 conventional heads (estate, consortium, funeral) par har 3 saal +10% compound badhotari",
+        "proof": {
+          "source": "SC · 2026 INSC 1344",
+          "page": "p.11 · Para 8 Table",
+          "date": "11 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 1: Pranay Sethi rule ke mutabik ₹70,000 ke conventional heads (estate, spousal consortium, funeral) par har 3 saal +10% compound hike milta hai — par date kaunsi count hogi, accident ki ya order ki?",
+        "tts": "पहला point. Pranay Sethi rule के तहत 70 हज़ार रुपये के conventional heads पर हर 3 साल में 10 percent compound hike मिलता है — पर date कौन सी गिनी जाएगी, accident की या फैसले की?",
+        "seconds": 9
+      },
+      {
+        "title": "Decision Date Governs — Now ₹93,170!",
+        "page": "daily/2026-12-14-am/doc-3.jpg",
+        "box": [
+          0.2314,
+          0.4014,
+          0.6877,
+          0.1805
+        ],
+        "quote": "For instance, if a case has been disposed of between 31.10.2026 and 30.10.2029, the enhancement of 10% compensation would be Rs.23,170/- as per the table given above and the total compensation on conventional heads would be Rs.93,170/-.",
+        "decoded": "Twist: Accident date nahi, DECISION DATE dekho! Oct 2026 ke baad decide cases par ₹93,170",
+        "proof": {
+          "source": "SC · 2026 INSC 1344",
+          "page": "p.13–14 · Para 8–9",
+          "date": "11 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! Supreme Court ne kaha accident chahe 1998 ka ho, hike DECISION DATE se milega — Oct 2026 ke baad decide cases mein ₹70,000 badh kar ₹93,170 ho jata hai!",
+        "tts": "यही सबसे बड़ा twist है! Supreme Court ने कहा accident चाहे 1998 का हो, hike फैसले की date से मिलेगा — और October 2026 के बाद निपटे cases में 70 हज़ार बढ़कर 93 हज़ार 170 रुपये हो जाता है!",
+        "seconds": 10
+      },
+      {
+        "title": "Disposed Post-Oct 2020 Cases Can Re-Apply",
+        "page": "daily/2026-12-14-am/doc-4.jpg",
+        "box": [
+          0.2314,
+          0.6704,
+          0.688,
+          0.2194
+        ],
+        "quote": "Where 10% of enhancement has not been applied with effect from 31.10.2020 onwards and the cases have been disposed of by the Tribunal, the High Court or this Court, we permit the claimants to make an application seeking an appropriate enhancement depending upon the date on which their cases were disposed of",
+        "decoded": "31 Oct 2020 ke baad bina 10% hike ke decide non-compromise cases mein claimants re-apply kar sakte hain!",
+        "proof": {
+          "source": "SC · 2026 INSC 1344",
+          "page": "p.10–12 · Para 8.II(ii)–(iii)",
+          "date": "11 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 3: Agar aapka case 31 Oct 2020 ke baad bina 10% hike ke decide hua (aur compromise/Lok Adalat settlement nahi tha), toh aap Tribunal ya High Court mein extra paisa maangne ke liye re-apply kar sakte ho!",
+        "tts": "तीसरा point. अगर आपका case 31 October 2020 के बाद बिना 10 percent hike के decide हुआ है और compromise से नहीं निपटा था, तो आप extra compensation के लिए दोबारा application दे सकते हैं!",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "31 Oct 2020 ke baad ke non-compromise MACT/HC orders check karo",
+        "Parent/sibling loss of love & affection (₹15k–₹40k) sirf pending cases mein",
+        "Kya accident claims mein quick relief milna chahiye? Comment karo"
+      ],
+      "proof": {
+        "source": "SC · 2026 INSC 1344",
+        "page": "p.10–16 · Para 8–13",
+        "date": "11 Dec 2026"
+      },
+      "prop": "gavel",
+      "caption": "Aap par asar: Yeh video kisi accident victim family ke kaam aa sakta hai — unhe apna post-2020 award check karne bolo! Kya motor accident claims fast settle hone chahiye? Comment karo aur share karo!",
+      "tts": "आप पर असर. यह जानकारी किसी भी accident पीड़ित परिवार के काम आ सकती है — अपना post-2020 claim award ज़रूर check करें. क्या accident claims जल्दी settle होने चाहिए? Comment करो और share करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — kyunki agar aap bhi...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — क्योंकि अगर आप भी...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya accident claims mein quick relief milna chahiye?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: AI 1 in 3 Real Docs Ko Fake Bolta Hai!",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Purane Accident Claim Pe Extra Paisa! SC #shorts",
+    "description": "Supreme Court 3-Judge Bench (2026 INSC 1344, Hasina Yasmin v. National Insurance) rules that Pranay Sethi's 10% every-3-years hike applies by decision date (reaching ₹93,170 from Oct 2026) and lets post-31 Oct 2020 claimants re-apply.\nOfficial SC Judgment PDF: https://www.livelaw.in/pdf_upload/2026/12/11/507212025310176479judgement25-nov-2026-717103.pdf\n#SupremeCourt #MotorAccidentClaim #PranaySethi #LegalRights #Unpaper",
+    "tags": [
+      "Supreme Court motor accident claim 2026",
+      "Hasina Yasmin National Insurance",
+      "Pranay Sethi 10 percent hike",
+      "2026 INSC 1344",
+      "MACT compensation enhancement India",
+      "road accident claim re-apply",
+      "Unpaper"
+    ],
+    "caption": "Purane motor accident claim mein +10% hike nahi mila tha? ⚖️🧾 Supreme Court ke 3-Judge Bench order (2026 INSC 1344) ne post-Oct 2020 cases mein re-apply karne ki ijazat de di!\n\nOfficial SC Judgment PDF: https://www.livelaw.in/pdf_upload/2026/12/11/507212025310176479judgement25-nov-2026-717103.pdf\n#SupremeCourt #MotorAccidentClaim #PranaySethi #LegalRights #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Just?"
+}
