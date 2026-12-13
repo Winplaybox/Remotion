@@ -730,6 +730,195 @@ const FABLES: Fable[] = [
           }
     }
   }
+  ,{
+    id: "chintu-and-the-spiky-friend",
+    skies: [DAY, DAY, DUSK, DAY, DAY], night: [false, false, false, false, false],
+    scenes: [
+      () => [...meadow(), CHINTU(320, 1580)],
+      () => [...meadow(), CHINTU(300, 1580, "proud")],
+      () => [...meadow(), CHINTU(300, 1580, "sad")],
+      () => [...meadow(), CHINTU(300, 1580, "happy")],
+      () => [...meadow(), CHINTU(280, 1600), P("moralCard", 540, 1020, { depth: 0.8, at: 0.3, enter: "pop" }) as StoryLayer]
+    ],
+    text: {
+          "hi": {
+                "title": [
+                      "चिंटू और",
+                      "कांटेदार पीकू"
+                ],
+                "moral": [
+                      "हर अनोखापन",
+                      "एक ताक़त है।"
+                ],
+                "s": [
+                      "जंगल के किनारे चिंटू को रोता हुआ नन्हा साही पीकू मिला, जिसके कांटे देखकर सब भाग जाते थे।",
+                      "चिंटू ने कहा, 'तुम्हारे कांटे बहुत अजीब हैं!' और वह अकेले आगे घने जंगल में दौड़ गया।",
+                      "लेकिन तभी चिंटू का पैर जहरीली कंटीली बेलों में ऐसा उलझा कि हिलना भी नामुमकिन हो गया!",
+                      "पीकू ने अपने सख्त कांटों से सारी बेलें काट दीं; चिंटू मुस्कुराया और उसे प्यार से गले लगाया।"
+                ]
+          },
+          "es": {
+                "title": [
+                      "Chintu y",
+                      "las espinas"
+                ],
+                "moral": [
+                      "Ser diferente es",
+                      "nuestro poder."
+                ],
+                "s": [
+                      "En el bosque, Chintu vio llorar a Piku el puercoespín; todos huían de sus filosas púas.",
+                      "Chintu dijo: '¡Tus púas dan miedo!' y corrió solo hacia la espesura sin mirar atrás.",
+                      "¡Pero de repente, Chintu quedó atrapado entre lianas venenosas y no podía soltarse!",
+                      "Piku cortó las zarzas con sus fuertes púas; Chintu sonrió y le dio las gracias de corazón."
+                ]
+          },
+          "ar": {
+                "title": [
+                      "شينتو",
+                      "والصغير بيكو"
+                ],
+                "moral": [
+                      "اختلافنا هو سر",
+                      "قوتنا الحقيقية."
+                ],
+                "s": [
+                      "في طرف الغابة، رأى شينتو القنفذ الصغير بيكو يبكي لأن الجميع يخافون من أشواكه.",
+                      "قال شينتو: 'أشواكك غريبة ومخيفة!' وانطلق يجري بمفرده نحو الأشجار الكثيفة.",
+                      "لكن فجأة، تعثر شينتو وعلق في شباك من العليق الشائك ولم يستطع الحراك تماماً!",
+                      "أسرع بيكو واستخدم أشواكه القوية ليقطع الأغصان وينقذه، فاعتذر شينتو وصارا صديقين."
+                ]
+          },
+          "de": {
+                "title": [
+                      "Chintu und",
+                      "Stachel-Piku"
+                ],
+                "moral": [
+                      "Anders sein ist",
+                      "eine Stärke."
+                ],
+                "s": [
+                      "Am Waldrand fand Chintu das Stachelschwein Piku weinend, weil alle vor ihm wegliefen.",
+                      "Chintu rief: 'Deine Stacheln sind seltsam!' und rannte stolz allein in den tiefen Wald.",
+                      "Doch plötzlich verfing sich Chintu in dornigen Ranken und kam nicht mehr vom Fleck!",
+                      "Piku schnitt die Ranken mit seinen harten Stacheln durch; Chintu dankte ihm voller Freude."
+                ]
+          },
+          "ja": {
+                "title": [
+                      "チントゥと",
+                      "ハリネズミ"
+                ],
+                "moral": [
+                      "ちがいは",
+                      "すてきな力。"
+                ],
+                "s": [
+                      "森のすみに、トゲを怖がられて泣いているヤマアラシのピクがいました。",
+                      "チントゥは「チクチクしてへんだよ！」と言い、一人で走って行ってしまいます。",
+                      "ところが突然、チントゥの足がトゲだらけのツルにからまり動けなくなりました！",
+                      "ピクが強いトゲでツルをサッと断ち切り、チントゥは笑顔で「ありがとう」と伝えました。"
+                ]
+          },
+          "ko": {
+                "title": [
+                      "친투와",
+                      "가시 친구"
+                ],
+                "moral": [
+                      "다름은 멋진",
+                      "힘이란다."
+                ],
+                "s": [
+                      "숲 가장자리에서 친투는 뾰족한 가시 때문에 친구가 없어 우는 피쿠를 보았어요.",
+                      "친투는 '네 가시는 너무 무서워!'라며 혼자 깊은 숲속으로 쌩 달려갔지요.",
+                      "하지만 바로 그때, 친투의 발이 질긴 가시덤불에 칭칭 감겨 꼼짝 못 하게 되었어요!",
+                      "피쿠가 단단한 가시로 덤불을 싹둑 잘라 구해주었고, 둘은 다정한 친구가 되었답니다."
+                ]
+          },
+          "fil": {
+                "title": [
+                      "Si Chintu at",
+                      "si Piku"
+                ],
+                "moral": [
+                      "Ang kaibahan ay",
+                      "tunay na galing."
+                ],
+                "s": [
+                      "Nakita ni Chintu si Piku na umiiyak dahil iniiwasan ito dahil sa kanyang mga tinik.",
+                      "Sabi ni Chintu, 'Kakatakot ang tinik mo!' at patakbo siyang lumayo sa gitna ng gubat.",
+                      "Ngunit biglang naipit ang paa ni Chintu sa mga makamandag na baging at hindi makagalaw!",
+                      "Ginamit ni Piku ang matitigas na tinik para putulin ang baging; ngumiti si Chintu nang buong puso."
+                ]
+          },
+          "vi": {
+                "title": [
+                      "Chintu và",
+                      "bạn nhím Piku"
+                ],
+                "moral": [
+                      "Sự khác biệt là",
+                      "sức mạnh riêng."
+                ],
+                "s": [
+                      "Bên bìa rừng, Chintu thấy nhím Piku khóc vì ai cũng sợ những chiếc gai nhọn của cậu.",
+                      "Chintu nói: 'Gai của cậu kỳ quá!' rồi một mình chạy thẳng vào khu rừng rậm rạp.",
+                      "Nhưng bất ngờ, chân Chintu bị dây leo có gai quấn chặt, không tài nào nhúc nhích được!",
+                      "Piku dùng bộ gai sắc bén cắt đứt dây gai cứu bạn; Chintu mỉm cười và ôm chặt lấy Piku."
+                ]
+          },
+          "en": {
+                "title": [
+                      "Chintu and",
+                      "Piku's Spikes"
+                ],
+                "moral": [
+                      "Our differences",
+                      "are our gifts."
+                ],
+                "s": [
+                      "By the forest edge, Chintu found little Piku crying because everyone feared his sharp quills.",
+                      "Chintu teased, 'Your spikes look so strange!' and sprinted into the woods alone.",
+                      "Suddenly, Chintu's paws got tangled tightly in thorny wild vines—he couldn't move!",
+                      "Piku rushed over and sliced the thick vines with his sturdy quills, earning Chintu's warmest hug."
+                ]
+          },
+          "pt": {
+                "title": [
+                      "Chintu e",
+                      "os espinhos"
+                ],
+                "moral": [
+                      "A diferença é",
+                      "nossa força."
+                ],
+                "s": [
+                      "Na borda da mata, Chintu viu o porco-espinho Piku chorando porque todos fugiam dele.",
+                      "Chintu disse: 'Seus espinhos são esquisitos!' e correu sozinho para a mata densa.",
+                      "Mas de repente, Chintu ficou preso em cipós cheios de espinhos venenosos sem conseguir sair!",
+                      "Piku usou seus espinhos fortes para cortar os cipós; Chintu sorriu e agradeceu de coração."
+                ]
+          },
+          "fr": {
+                "title": [
+                      "Chintu et",
+                      "les piquants"
+                ],
+                "moral": [
+                      "Nos différences",
+                      "font notre force."
+                ],
+                "s": [
+                      "À l'orée du bois, Chintu vit Piku le porc-épic pleurer car tout le monde fuyait ses piquants.",
+                      "Chintu lança: 'Tes épines font peur!' et fila seul et fier au fond de la forêt.",
+                      "Mais soudain, les pattes de Chintu se prirent dans des ronces denses, impossible de bouger!",
+                      "Piku trancha les lianes d'un coup de piquants solides; Chintu lui sourit, plein de gratitude."
+                ]
+          }
+    }
+  }
 ];
 
 const PAL = { paper: "#FFF8EA", ink: "#2A2018", accent: "#E8553A", accent2: "#F6B93B", accent3: "#4BB37A" };
