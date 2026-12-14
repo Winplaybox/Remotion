@@ -522,8 +522,44 @@ const FABLE_12_STORYBOOK: EpisodeArt = {
   ]
 };
 
+
+/** Fable 13 "chintu-and-the-heavy-stone" — Storybook Classic V2 (auto-generated from the script's cast). */
+const FABLE_13_STORYBOOK: EpisodeArt = {
+  dir: "mindnest-v2/storybook-classic/fable-13",
+  title: { bg: "bg-p1.jpg", emblem: "emblem.webp" },
+  pages: [
+    { bg: "bg-p1.jpg", particles: "pollen", particleColor: "#FFE7A0",
+      actors: [
+        { src: "p1-1-olu.webp", cast: ["olu"], w: 440, x: 300, y: 1575, enter: "slide-left", idle: "breathe" },
+        { src: "p1-2-chintu.webp", cast: ["chintu"], w: 440, x: 785, y: 1575, enter: "slide-right", idle: "breathe" }
+      ] },
+    { bg: "bg-p2.jpg", particles: "petals", particleColor: "#F4A6C0",
+      actors: [
+        { src: "p2-1-chintu.webp", cast: ["chintu"], w: 600, x: 540, y: 1575, enter: "hop", idle: "breathe" }
+      ] },
+    { bg: "bg-p3.jpg", particles: "leaves", particleColor: "#C9973E",
+      actors: [
+        { src: "p3-1-chintu.webp", cast: ["chintu"], w: 600, x: 540, y: 1575, enter: "hop", idle: "sad" }
+      ] },
+    { bg: "bg-p4.jpg", particles: "pollen", particleColor: "#FFF2C0",
+      actors: [
+        { src: "p4-1-rani.webp", cast: ["rani"], w: 440, x: 300, y: 1575, enter: "slide-left", idle: "breathe" },
+        { src: "p4-2-chintu.webp", cast: ["chintu"], w: 440, x: 785, y: 1575, enter: "slide-right", idle: "breathe" }
+      ] },
+    { bg: "bg-p5.jpg", particles: "petals", particleColor: "#FFC46B", glow: "rgba(255,196,110,0.55)",
+      actors: [
+        { src: "p5-1-chintu-olu.webp", cast: ["chintu","olu"], w: 560, x: 300, y: 1575, enter: "slide-left", idle: "breathe" },
+        { src: "p5-2-rani.webp", cast: ["rani"], w: 440, x: 785, y: 1575, enter: "slide-right", idle: "breathe" }
+      ] },
+    { bg: "bg-outro.jpg", particles: "fireflies", particleColor: "#FFD877", glow: "rgba(255,206,110,0.45)",
+      actors: [
+        { src: "outro-1-chintu-rani-olu.webp", cast: ["chintu","rani","olu"], w: 860, x: 540, y: 1575, enter: "hop", idle: "wave" }
+      ] }
+  ]
+};
+
 const ART: Partial<Record<StoryStyleId, Record<number, EpisodeArt>>> = {
-  "storybook-classic": { 1: PATIENCE_STORYBOOK, 2: FABLE_2_STORYBOOK, 3: FABLE_3_STORYBOOK, 4: FABLE_4_STORYBOOK, 5: FABLE_5_STORYBOOK, 6: FABLE_6_STORYBOOK, 7: FABLE_7_STORYBOOK, 8: FABLE_8_STORYBOOK, 9: FABLE_9_STORYBOOK, 10: FABLE_10_STORYBOOK, 11: FABLE_11_STORYBOOK, 12: FABLE_12_STORYBOOK }
+  "storybook-classic": { 1: PATIENCE_STORYBOOK, 2: FABLE_2_STORYBOOK, 3: FABLE_3_STORYBOOK, 4: FABLE_4_STORYBOOK, 5: FABLE_5_STORYBOOK, 6: FABLE_6_STORYBOOK, 7: FABLE_7_STORYBOOK, 8: FABLE_8_STORYBOOK, 9: FABLE_9_STORYBOOK, 10: FABLE_10_STORYBOOK, 11: FABLE_11_STORYBOOK, 12: FABLE_12_STORYBOOK, 13: FABLE_13_STORYBOOK }
 };
 
 export function episodeArtFor(style: StoryStyleId, fable: number): EpisodeArt | null {
