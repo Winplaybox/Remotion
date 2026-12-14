@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>HORIZON 2094 â€” Race Results</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "error-container": "#93000a",
+            "outline-variant": "#3b494b",
+            "on-primary-fixed": "#002022",
+            "on-tertiary-container": "#7d5800",
+            "surface-tint": "#00dbe9",
+            "on-surface": "#e1e2eb",
+            "surface-bright": "#373940",
+            "error": "#ffb4ab",
+            "on-secondary-fixed-variant": "#8e004c",
+            "on-error-container": "#ffdad6",
+            "on-tertiary": "#412d00",
+            "surface-container-lowest": "#0c0e14",
+            "inverse-primary": "#006970",
+            "secondary-container": "#e1037d",
+            "tertiary": "#fff4e8",
+            "on-error": "#690005",
+            "tertiary-fixed-dim": "#ffba20",
+            "on-surface-variant": "#b9cacb",
+            "on-tertiary-fixed-variant": "#5e4200",
+            "on-background": "#e1e2eb",
+            "primary": "#dbfcff",
+            "on-tertiary-fixed": "#271900",
+            "surface-dim": "#11131a",
+            "surface-container-highest": "#33353c",
+            "background": "#11131a",
+            "on-primary": "#00363a",
+            "primary-fixed": "#7df4ff",
+            "surface-container-low": "#191b22",
+            "inverse-surface": "#e1e2eb",
+            "outline": "#849495",
+            "inverse-on-surface": "#2e3037",
+            "primary-container": "#00f0ff",
+            "primary-fixed-dim": "#00dbe9",
+            "secondary-fixed-dim": "#ffb0c9",
+            "tertiary-container": "#ffd386",
+            "surface": "#11131a",
+            "on-primary-fixed-variant": "#004f54",
+            "surface-container": "#1d1f26",
+            "secondary-fixed": "#ffd9e3",
+            "surface-container-high": "#282a31",
+            "tertiary-fixed": "#ffdea8",
+            "on-secondary-container": "#fffbff",
+            "secondary": "#ffb0c9",
+            "on-primary-container": "#006970",
+            "on-secondary-fixed": "#3e001e",
+            "on-secondary": "#640034",
+            "surface-variant": "#33353c"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-sm": "0.5rem",
+            "space-md": "0.75rem",
+            "space-xl": "1.5rem",
+            "margin": "1rem",
+            "gutter": "0.75rem",
+            "space-lg": "1rem",
+            "space-xs": "0.25rem"
+          },
+          "fontFamily": {
+            "label-md": ["JetBrains Mono"],
+            "body-md": ["Inter"],
+            "headline-md": ["Space Grotesk"],
+            "headline-sm": ["Space Grotesk"],
+            "label-sm": ["JetBrains Mono"],
+            "body-lg": ["Inter"],
+            "body-sm": ["Inter"],
+            "label-lg": ["JetBrains Mono"],
+            "headline-lg": ["Space Grotesk"],
+            "headline-lg-mobile": ["Space Grotesk"]
+          },
+          "fontSize": {
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-md": ["24px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "headline-sm": ["18px", { "lineHeight": "22px", "letterSpacing": "0em", "fontWeight": "600" }],
+            "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.1em", "fontWeight": "600" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "18px", "letterSpacing": "0.08em", "fontWeight": "700" }],
+            "headline-lg": ["40px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .scanlines {
+      background: repeating-linear-gradient(
+        to bottom,
+        rgba(255, 255, 255, 0) 0px,
+        rgba(255, 255, 255, 0) 1px,
+        rgba(0, 0, 0, 0.25) 2px,
+        rgba(0, 0, 0, 0.25) 3px
+      );
+      opacity: 0.08;
+    }
+    .chamfer-card {
+      clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 0 100%);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md text-body-md min-h-screen flex flex-col relative overflow-x-hidden antialiased selection:bg-primary-container selection:text-on-primary-fixed">
+<!-- Subtle CRT/VHS Scanline Overlay -->
+<div class="pointer-events-none fixed inset-0 z-40 scanlines"></div>
+<!-- Ambient Neon Glows -->
+<div class="pointer-events-none fixed -top-24 -left-24 w-72 h-72 rounded-full bg-primary-container/10 blur-3xl"></div>
+<div class="pointer-events-none fixed bottom-20 -right-24 w-72 h-72 rounded-full bg-secondary-container/10 blur-3xl"></div>
+<!-- TopAppBar (Shared Component Anchor) -->
+<header class="sticky top-0 z-30 w-full bg-surface-container-low/85 backdrop-blur-md">
+<div class="flex justify-between items-center w-full px-4 py-2.5 max-w-md mx-auto">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded overflow-hidden border border-primary-container/50 bg-surface-container-lowest shrink-0">
+<img class="w-full h-full object-cover" data-alt="A close-up 90s anime cyberpunk street racer portrait wearing a sleek dark visor helmet with glowing electric cyan HUD reflections, set against a deep graphite night background with subtle neon magenta rim lighting and sharp cel-shaded lines." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYiVo_BlqrWu-XquNfQhlhyH8UGKSDiI0ctN6thP763cVodvoC3ZYfJvuFI1u3xoi0dN1KKlPCxEzMRDTpkquj1pwlp_lRk_Lt-VeNNmu13nfAEC6_0gr6sR5KXa9ftMdox3J12zPsIU2seMe9XhkZrL9lwS41R06zUOY5U25X0cGB02Z2wuxXyWHHk4dlOwV29tIWaQUwYgpmxdWwIcqyfa4jTzs-3Knxe8ebCbCT19xAtgBkKgopSOU9tS2Mrg"/>
+</div>
+<span class="text-headline-sm font-headline-sm font-bold text-primary tracking-wider">HORIZON 2094</span>
+</div>
+<div class="flex items-center gap-1.5 px-2.5 py-1 rounded bg-surface-container-high/80 border border-outline-variant/50">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-primary">LVL 18</span>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 w-full max-w-md mx-auto px-4 pt-3 pb-6 flex flex-col gap-4 relative z-10">
+<!-- 1) Header: RUN COMPLETE // MUMBAI SEA-LINK + NEW PERSONAL RECORD badge -->
+<section class="flex flex-col gap-2">
+<div class="flex items-center justify-between gap-2">
+<span class="font-label-sm text-label-sm text-primary-container tracking-widest">RUN COMPLETE // MUMBAI SEA-LINK</span>
+</div>
+<div class="inline-flex items-center self-start gap-1.5 px-2.5 py-1 rounded bg-tertiary-container/15 border border-tertiary-container/40">
+<span class="material-symbols-outlined text-tertiary-container text-sm" style="font-variation-settings: 'FILL' 1;">emoji_events</span>
+<span class="font-label-sm text-label-sm text-tertiary-container">NEW PERSONAL RECORD</span>
+</div>
+</section>
+<!-- 2) Final Score Hero Readout -->
+<section class="relative chamfer-card bg-surface-container/80 backdrop-blur-md border border-primary-container/30 p-4 flex flex-col items-center text-center shadow-[0_0_24px_rgba(0,240,255,0.08)]">
+<span class="font-label-sm text-label-sm text-on-surface-variant mb-1">FINAL SCORE</span>
+<div class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface tabular-nums tracking-tight text-4xl font-bold">
+        142,680
+      </div>
+<div class="mt-2.5 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-container/10 border border-primary-container/40">
+<span class="material-symbols-outlined text-primary-container text-xs" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-sm text-label-sm text-primary-container">96.4% CLEAN DRIVE</span>
+</div>
+</section>
+<!-- 3) Exact Score Breakdown Card -->
+<section class="chamfer-card bg-surface-container/75 backdrop-blur-md border border-outline-variant/50 p-4">
+<div class="flex items-center justify-between mb-3 pb-2 border-b border-outline-variant/30">
+<span class="font-label-md text-label-md text-on-surface-variant">SCORE BREAKDOWN</span>
+<span class="font-label-sm text-label-sm text-primary-container">SECTOR 04</span>
+</div>
+<div class="flex flex-col gap-2.5">
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Distance (D)</span>
+<span class="font-label-md text-label-md text-on-surface tabular-nums">+64,200</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Near Misses (N)</span>
+<span class="font-label-md text-label-md text-on-surface tabular-nums">+38,500</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Combo &amp; Drift (C)</span>
+<span class="font-label-md text-label-md text-on-surface tabular-nums">+22,400</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Speed Reward (R)</span>
+<span class="font-label-md text-label-md text-on-surface tabular-nums">+14,580</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Mission Bonus (M)</span>
+<span class="font-label-md text-label-md text-tertiary-container tabular-nums">+8,000</span>
+</div>
+<div class="flex items-center justify-between pt-2 border-t border-outline-variant/30">
+<span class="font-body-sm text-body-sm text-error">Collision Penalties (P)</span>
+<span class="font-label-md text-label-md text-error tabular-nums">-5,000</span>
+</div>
+</div>
+</section>
+<!-- 4) Run Telemetry Grid -->
+<section class="grid grid-cols-3 gap-2.5">
+<div class="bg-surface-container-low/90 border border-outline-variant/40 rounded-lg p-3 flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant">DISTANCE</span>
+<span class="font-label-lg text-label-lg text-on-surface tabular-nums">6.4 KM</span>
+</div>
+<div class="bg-surface-container-low/90 border border-outline-variant/40 rounded-lg p-3 flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant">TOP SPEED</span>
+<span class="font-label-lg text-label-lg text-primary-container tabular-nums">268 KM/H</span>
+</div>
+<div class="bg-surface-container-low/90 border border-outline-variant/40 rounded-lg p-3 flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant">NEAR MISSES</span>
+<span class="font-label-lg text-label-lg text-on-surface tabular-nums">19</span>
+</div>
+<div class="col-span-3 grid grid-cols-2 gap-2.5">
+<div class="bg-surface-container-low/90 border border-outline-variant/40 rounded-lg p-3 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">DRIVER XP</span>
+<span class="font-label-lg text-label-lg text-primary-fixed tabular-nums">+840</span>
+</div>
+<div class="bg-surface-container-low/90 border border-outline-variant/40 rounded-lg p-3 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">CREDITS</span>
+<span class="font-label-lg text-label-lg text-tertiary-container tabular-nums">+1,420</span>
+</div>
+</div>
+</section>
+<!-- 5) Action Buttons -->
+<section class="mt-auto pt-2 flex flex-col gap-2.5">
+<button class="w-full py-3.5 px-6 bg-primary-container text-on-primary-fixed font-label-lg text-label-lg rounded -skew-x-6 flex items-center justify-center gap-2 shadow-[0_0_16px_rgba(0,240,255,0.35)] active:scale-95 transition-transform duration-150" type="button">
+<span class="skew-x-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">replay</span>
+<span>RACE AGAIN</span>
+</span>
+</button>
+<div class="grid grid-cols-2 gap-2.5">
+<button class="py-3 px-4 bg-surface-container-low border border-outline-variant text-on-surface font-label-md text-label-md rounded -skew-x-6 flex items-center justify-center gap-1.5 hover:border-primary-container/60 active:scale-95 transition-all duration-150" type="button">
+<span class="skew-x-6 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-base text-primary-container">directions_car</span>
+<span>GARAGE</span>
+</span>
+</button>
+<button class="py-3 px-4 bg-surface-container-low border border-outline-variant text-on-surface font-label-md text-label-md rounded -skew-x-6 flex items-center justify-center gap-1.5 hover:border-primary-container/60 active:scale-95 transition-all duration-150" type="button">
+<span class="skew-x-6 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-base text-tertiary-container">military_tech</span>
+<span>CAREER</span>
+</span>
+</button>
+</div>
+</section>
+</main>
+</body></html>

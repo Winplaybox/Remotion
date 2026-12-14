@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>HORIZON 2094 â€” WORLD SECTORS</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-dim": "#11131a",
+            "on-secondary-container": "#fffbff",
+            "primary": "#dbfcff",
+            "tertiary": "#fff4e8",
+            "inverse-surface": "#e1e2eb",
+            "tertiary-fixed-dim": "#ffba20",
+            "inverse-on-surface": "#2e3037",
+            "tertiary-fixed": "#ffdea8",
+            "primary-container": "#00f0ff",
+            "secondary-fixed-dim": "#ffb0c9",
+            "surface-bright": "#373940",
+            "on-secondary-fixed-variant": "#8e004c",
+            "on-error": "#690005",
+            "primary-fixed": "#7df4ff",
+            "error-container": "#93000a",
+            "on-tertiary": "#412d00",
+            "on-surface-variant": "#b9cacb",
+            "surface-tint": "#00dbe9",
+            "inverse-primary": "#006970",
+            "on-primary": "#00363a",
+            "surface-container-high": "#282a31",
+            "on-secondary": "#640034",
+            "outline-variant": "#3b494b",
+            "on-tertiary-container": "#7d5800",
+            "secondary-container": "#e1037d",
+            "on-tertiary-fixed-variant": "#5e4200",
+            "surface-variant": "#33353c",
+            "secondary-fixed": "#ffd9e3",
+            "primary-fixed-dim": "#00dbe9",
+            "surface-container-highest": "#33353c",
+            "surface-container-low": "#191b22",
+            "on-background": "#e1e2eb",
+            "on-primary-container": "#006970",
+            "on-primary-fixed": "#002022",
+            "on-surface": "#e1e2eb",
+            "tertiary-container": "#ffd386",
+            "on-error-container": "#ffdad6",
+            "background": "#11131a",
+            "on-secondary-fixed": "#3e001e",
+            "outline": "#849495",
+            "surface-container": "#1d1f26",
+            "on-tertiary-fixed": "#271900",
+            "error": "#ffb4ab",
+            "surface": "#11131a",
+            "on-primary-fixed-variant": "#004f54",
+            "surface-container-lowest": "#0c0e14",
+            "secondary": "#ffb0c9"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xs": "0.25rem",
+            "margin": "1rem",
+            "gutter": "0.75rem",
+            "space-xl": "1.5rem",
+            "space-md": "0.75rem",
+            "space-sm": "0.5rem",
+            "space-lg": "1rem"
+          },
+          "fontFamily": {
+            "label-md": ["JetBrains Mono"],
+            "body-md": ["Inter"],
+            "headline-md": ["Space Grotesk"],
+            "headline-lg": ["Space Grotesk"],
+            "label-sm": ["JetBrains Mono"],
+            "label-lg": ["JetBrains Mono"],
+            "headline-lg-mobile": ["Space Grotesk"],
+            "headline-sm": ["Space Grotesk"],
+            "body-sm": ["Inter"],
+            "body-lg": ["Inter"]
+          },
+          "fontSize": {
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-md": ["24px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "headline-lg": ["40px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.1em", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "18px", "letterSpacing": "0.08em", "fontWeight": "700" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-sm": ["18px", { "lineHeight": "22px", "letterSpacing": "0em", "fontWeight": "600" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .vhs-scanlines {
+      background: repeating-linear-gradient(
+        to bottom,
+        transparent 0px,
+        transparent 2px,
+        rgba(0, 240, 255, 0.03) 2px,
+        rgba(0, 240, 255, 0.03) 4px
+      );
+    }
+    .skew-tactical {
+      transform: skewX(-10deg);
+    }
+    .unskew-tactical {
+      transform: skewX(10deg);
+    }
+    .chamfer-card {
+      clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 0 100%);
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-dim text-on-surface font-body-md text-body-md min-h-screen flex flex-col relative selection:bg-primary-container selection:text-on-primary-fixed">
+<!-- VHS Scanline Overlay -->
+<div class="vhs-scanlines fixed inset-0 pointer-events-none z-50"></div>
+<!-- TopAppBar -->
+<header class="sticky top-0 z-40 w-full bg-surface-container/85 dark:bg-surface-container-low/85 backdrop-blur-md flex justify-between items-center px-4 py-2">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-lg overflow-hidden border border-primary-container/60 bg-surface-container-lowest shrink-0">
+<img class="w-full h-full object-cover" data-alt="A 90s anime cyberpunk street racer portrait wearing a sleek visor helmet with glowing cyan neon reflections, set against a dark midnight Tokyo expressway backdrop, cel-shaded retro OVA aesthetic, high-contrast lighting with electric cyan and magenta accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCP0Nl06WhByXeiMWGqoSUqohWraV_lYs266RbCv8MxzsW0D0yyn0iGiiNWl9IfUxb9M9n0tl0hgJsaou3xKkOv9HWs6hbOh0FcbeD2gIqFdCRBmiY0MbnZm3R11QiYl_TYvRGKGDVzKeRXf0tde6oIFlDsyEQ_lagfyDcJ2DFZnzhtC4gg4W-PN6x2LeQdNfIxjoCZ9ooISTWXNuj7BEWwPi1VqlrbNlS0g9j0KwHlzHG1lprRVbpBEXak8RH-AQ"/>
+</div>
+<span class="text-headline-sm font-headline-sm font-bold text-primary-container dark:text-primary tracking-wider">HORIZON 2094</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="px-2.5 py-1 bg-surface-container-high border border-primary-container/40 rounded skew-tactical">
+<span class="block unskew-tactical font-label-sm text-label-sm text-primary-container">LVL 18</span>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 w-full max-w-3xl mx-auto px-4 pt-4 pb-28 space-y-4">
+<!-- Page Title & Telemetry Header -->
+<section class="space-y-3">
+<div class="flex items-end justify-between">
+<div>
+<div class="flex items-center gap-1.5 mb-1">
+<span class="w-2 h-2 bg-primary-container inline-block"></span>
+<span class="font-label-sm text-label-sm text-primary-container tracking-widest">GLOBAL TELEMETRY // SECTOR SELECT</span>
+</div>
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface tracking-tight">WORLD SECTORS</h1>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-container-high px-2 py-1 rounded border border-outline-variant">9 ACTIVE</span>
+</div>
+<!-- Horizontal Scrollable Country Filter Chips -->
+<div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-1 -mx-4 px-4" id="country-filters">
+<button class="filter-chip shrink-0 px-3 py-1.5 skew-tactical bg-primary-container text-on-primary-fixed font-label-md text-label-md transition-all active:scale-95" data-country="ALL">
+<span class="block unskew-tactical">ALL (8)</span>
+</button>
+<button class="filter-chip shrink-0 px-3 py-1.5 skew-tactical bg-surface-container-low text-on-surface-variant border border-outline-variant hover:border-primary-container hover:text-on-surface font-label-md text-label-md transition-all active:scale-95" data-country="JP">
+<span class="block unskew-tactical">JAPAN</span>
+</button>
+<button class="filter-chip shrink-0 px-3 py-1.5 skew-tactical bg-surface-container-low text-on-surface-variant border border-outline-variant hover:border-primary-container hover:text-on-surface font-label-md text-label-md transition-all active:scale-95" data-country="IN">
+<span class="block unskew-tactical">INDIA</span>
+</button>
+<button class="filter-chip shrink-0 px-3 py-1.5 skew-tactical bg-surface-container-low text-on-surface-variant border border-outline-variant hover:border-primary-container hover:text-on-surface font-label-md text-label-md transition-all active:scale-95" data-country="AE">
+<span class="block unskew-tactical">UAE</span>
+</button>
+<button class="filter-chip shrink-0 px-3 py-1.5 skew-tactical bg-surface-container-low text-on-surface-variant border border-outline-variant hover:border-primary-container hover:text-on-surface font-label-md text-label-md transition-all active:scale-95" data-country="US">
+<span class="block unskew-tactical">USA</span>
+</button>
+<button class="filter-chip shrink-0 px-3 py-1.5 skew-tactical bg-surface-container-low text-on-surface-variant border border-outline-variant hover:border-primary-container hover:text-on-surface font-label-md text-label-md transition-all active:scale-95" data-country="GB">
+<span class="block unskew-tactical">UK</span>
+</button>
+<button class="filter-chip shrink-0 px-3 py-1.5 skew-tactical bg-surface-container-low text-on-surface-variant border border-outline-variant hover:border-primary-container hover:text-on-surface font-label-md text-label-md transition-all active:scale-95" data-country="KR">
+<span class="block unskew-tactical">KOREA</span>
+</button>
+<button class="filter-chip shrink-0 px-3 py-1.5 skew-tactical bg-surface-container-low text-on-surface-variant border border-outline-variant hover:border-primary-container hover:text-on-surface font-label-md text-label-md transition-all active:scale-95" data-country="DE">
+<span class="block unskew-tactical">GERMANY</span>
+</button>
+<button class="filter-chip shrink-0 px-3 py-1.5 skew-tactical bg-surface-container-low text-on-surface-variant border border-outline-variant hover:border-primary-container hover:text-on-surface font-label-md text-label-md transition-all active:scale-95" data-country="FR">
+<span class="block unskew-tactical">FRANCE</span>
+</button>
+</div>
+</section>
+<!-- Vertical List of Futuristic City Cards -->
+<section class="space-y-3" id="city-list">
+<!-- 1. Tokyo Shuto 2094 -->
+<article class="city-card chamfer-card bg-surface-container-low/90 backdrop-blur-md border border-primary-container/25 hover:border-primary-container p-4 transition-all" data-country="JP">
+<div class="flex items-start justify-between gap-3">
+<div class="space-y-1.5 flex-1">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 bg-primary-container/15 text-primary-container border-l-2 border-primary-container">JP</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">35.6762Â° N, 139.6503Â° E</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Tokyo Shuto 2094</h2>
+<p class="font-label-sm text-label-sm text-on-surface-variant">JP â€¢ LHT â€¢ KM/H â€¢ Rain</p>
+</div>
+<!-- Weather Badge -->
+<div class="flex items-center gap-1 px-2 py-1 bg-surface-container-high rounded border border-outline-variant shrink-0">
+<span class="material-symbols-outlined text-primary-container text-sm">rainy</span>
+<span class="font-label-sm text-label-sm text-primary">RAIN</span>
+</div>
+</div>
+<div class="mt-3 pt-3 border-t border-outline-variant/40 flex items-center justify-between gap-3">
+<!-- Mini LHT 3-Lane Road Schematic -->
+<div class="flex items-center gap-2.5">
+<div class="flex items-center bg-surface-container-lowest border border-outline-variant rounded px-1.5 py-1 gap-1" title="Left-Hand Traffic (3-Lane)">
+<span class="w-1 h-4 bg-primary-container rounded-full"></span>
+<span class="w-1 h-4 bg-primary-container/50 rounded-full"></span>
+<span class="w-1 h-4 bg-outline-variant rounded-full"></span>
+<span class="font-label-sm text-label-sm text-primary-container ml-1">LHT</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">3-LANE</span>
+</div>
+<!-- CTA -->
+<button class="skew-tactical bg-primary-container hover:bg-primary text-on-primary-fixed px-4 py-2 font-label-md text-label-md transition-all active:scale-95">
+<span class="block unskew-tactical">PREVIEW 3D / RACE</span>
+</button>
+</div>
+</article>
+<!-- 2. Mumbai Sea-Link 2094 -->
+<article class="city-card chamfer-card bg-surface-container-low/90 backdrop-blur-md border border-primary-container/25 hover:border-primary-container p-4 transition-all" data-country="IN">
+<div class="flex items-start justify-between gap-3">
+<div class="space-y-1.5 flex-1">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 bg-primary-container/15 text-primary-container border-l-2 border-primary-container">IN</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">19.0330Â° N, 72.8150Â° E</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Mumbai Sea-Link 2094</h2>
+<p class="font-label-sm text-label-sm text-on-surface-variant">IN â€¢ LHT â€¢ KM/H â€¢ Monsoon â€¢ Cable Pylons</p>
+</div>
+<div class="flex items-center gap-1 px-2 py-1 bg-surface-container-high rounded border border-outline-variant shrink-0">
+<span class="material-symbols-outlined text-primary-container text-sm">thunderstorm</span>
+<span class="font-label-sm text-label-sm text-primary">MONSOON</span>
+</div>
+</div>
+<div class="mt-3 pt-3 border-t border-outline-variant/40 flex items-center justify-between gap-3">
+<div class="flex items-center gap-2.5">
+<div class="flex items-center bg-surface-container-lowest border border-outline-variant rounded px-1.5 py-1 gap-1" title="Left-Hand Traffic (3-Lane)">
+<span class="w-1 h-4 bg-primary-container rounded-full"></span>
+<span class="w-1 h-4 bg-primary-container/50 rounded-full"></span>
+<span class="w-1 h-4 bg-outline-variant rounded-full"></span>
+<span class="font-label-sm text-label-sm text-primary-container ml-1">LHT</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">3-LANE</span>
+</div>
+<button class="skew-tactical bg-primary-container hover:bg-primary text-on-primary-fixed px-4 py-2 font-label-md text-label-md transition-all active:scale-95">
+<span class="block unskew-tactical">PREVIEW 3D / RACE</span>
+</button>
+</div>
+</article>
+<!-- 3. Bengaluru Sky-Deck 2094 -->
+<article class="city-card chamfer-card bg-surface-container-low/90 backdrop-blur-md border border-primary-container/25 hover:border-primary-container p-4 transition-all" data-country="IN">
+<div class="flex items-start justify-between gap-3">
+<div class="space-y-1.5 flex-1">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 bg-primary-container/15 text-primary-container border-l-2 border-primary-container">IN</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">12.9716Â° N, 77.5946Â° E</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Bengaluru Sky-Deck 2094</h2>
+<p class="font-label-sm text-label-sm text-on-surface-variant">IN â€¢ LHT â€¢ KM/H</p>
+</div>
+<div class="flex items-center gap-1 px-2 py-1 bg-surface-container-high rounded border border-outline-variant shrink-0">
+<span class="material-symbols-outlined text-primary-container text-sm">nights_stay</span>
+<span class="font-label-sm text-label-sm text-primary">CLEAR</span>
+</div>
+</div>
+<div class="mt-3 pt-3 border-t border-outline-variant/40 flex items-center justify-between gap-3">
+<div class="flex items-center gap-2.5">
+<div class="flex items-center bg-surface-container-lowest border border-outline-variant rounded px-1.5 py-1 gap-1" title="Left-Hand Traffic (3-Lane)">
+<span class="w-1 h-4 bg-primary-container rounded-full"></span>
+<span class="w-1 h-4 bg-primary-container/50 rounded-full"></span>
+<span class="w-1 h-4 bg-outline-variant rounded-full"></span>
+<span class="font-label-sm text-label-sm text-primary-container ml-1">LHT</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">3-LANE</span>
+</div>
+<button class="skew-tactical bg-primary-container hover:bg-primary text-on-primary-fixed px-4 py-2 font-label-md text-label-md transition-all active:scale-95">
+<span class="block unskew-tactical">PREVIEW 3D / RACE</span>
+</button>
+</div>
+</article>
+<!-- 4. Dubai Sheikh Zayed 2094 -->
+<article class="city-card chamfer-card bg-surface-container-low/90 backdrop-blur-md border border-primary-container/25 hover:border-primary-container p-4 transition-all" data-country="AE">
+<div class="flex items-start justify-between gap-3">
+<div class="space-y-1.5 flex-1">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 bg-secondary-container/20 text-secondary border-l-2 border-secondary-container">AE</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">25.2048Â° N, 55.2708Â° E</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Dubai Sheikh Zayed 2094</h2>
+<p class="font-label-sm text-label-sm text-on-surface-variant">AE â€¢ RHT â€¢ KM/H â€¢ Desert Dusk</p>
+</div>
+<div class="flex items-center gap-1 px-2 py-1 bg-surface-container-high rounded border border-outline-variant shrink-0">
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-sm">wb_twilight</span>
+<span class="font-label-sm text-label-sm text-tertiary">DUSK</span>
+</div>
+</div>
+<div class="mt-3 pt-3 border-t border-outline-variant/40 flex items-center justify-between gap-3">
+<div class="flex items-center gap-2.5">
+<div class="flex items-center bg-surface-container-lowest border border-outline-variant rounded px-1.5 py-1 gap-1" title="Right-Hand Traffic (3-Lane)">
+<span class="font-label-sm text-label-sm text-secondary mr-1">RHT</span>
+<span class="w-1 h-4 bg-outline-variant rounded-full"></span>
+<span class="w-1 h-4 bg-secondary-container/60 rounded-full"></span>
+<span class="w-1 h-4 bg-secondary-container rounded-full"></span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">3-LANE</span>
+</div>
+<button class="skew-tactical bg-primary-container hover:bg-primary text-on-primary-fixed px-4 py-2 font-label-md text-label-md transition-all active:scale-95">
+<span class="block unskew-tactical">PREVIEW 3D / RACE</span>
+</button>
+</div>
+</article>
+<!-- 5. New York FDR 2094 -->
+<article class="city-card chamfer-card bg-surface-container-low/90 backdrop-blur-md border border-primary-container/25 hover:border-primary-container p-4 transition-all" data-country="US">
+<div class="flex items-start justify-between gap-3">
+<div class="space-y-1.5 flex-1">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 bg-secondary-container/20 text-secondary border-l-2 border-secondary-container">US</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">40.7128Â° N, 74.0060Â° W</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">New York FDR 2094</h2>
+<p class="font-label-sm text-label-sm text-on-surface-variant">US â€¢ RHT â€¢ MPH â€¢ Yellow Cyber-Cabs</p>
+</div>
+<div class="flex items-center gap-1 px-2 py-1 bg-surface-container-high rounded border border-outline-variant shrink-0">
+<span class="material-symbols-outlined text-primary-container text-sm">foggy</span>
+<span class="font-label-sm text-label-sm text-primary">NEON FOG</span>
+</div>
+</div>
+<div class="mt-3 pt-3 border-t border-outline-variant/40 flex items-center justify-between gap-3">
+<div class="flex items-center gap-2.5">
+<div class="flex items-center bg-surface-container-lowest border border-outline-variant rounded px-1.5 py-1 gap-1" title="Right-Hand Traffic (3-Lane)">
+<span class="font-label-sm text-label-sm text-secondary mr-1">RHT</span>
+<span class="w-1 h-4 bg-outline-variant rounded-full"></span>
+<span class="w-1 h-4 bg-secondary-container/60 rounded-full"></span>
+<span class="w-1 h-4 bg-secondary-container rounded-full"></span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">3-LANE</span>
+</div>
+<button class="skew-tactical bg-primary-container hover:bg-primary text-on-primary-fixed px-4 py-2 font-label-md text-label-md transition-all active:scale-95">
+<span class="block unskew-tactical">PREVIEW 3D / RACE</span>
+</button>
+</div>
+</article>
+<!-- 6. London Thames 2094 -->
+<article class="city-card chamfer-card bg-surface-container-low/90 backdrop-blur-md border border-primary-container/25 hover:border-primary-container p-4 transition-all" data-country="GB">
+<div class="flex items-start justify-between gap-3">
+<div class="space-y-1.5 flex-1">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 bg-primary-container/15 text-primary-container border-l-2 border-primary-container">GB</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">51.5074Â° N, 0.1278Â° W</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">London Thames 2094</h2>
+<p class="font-label-sm text-label-sm text-on-surface-variant">GB â€¢ LHT â€¢ MPH â€¢ Double-Decker Buses</p>
+</div>
+<div class="flex items-center gap-1 px-2 py-1 bg-surface-container-high rounded border border-outline-variant shrink-0">
+<span class="material-symbols-outlined text-primary-container text-sm">rainy</span>
+<span class="font-label-sm text-label-sm text-primary">DRIZZLE</span>
+</div>
+</div>
+<div class="mt-3 pt-3 border-t border-outline-variant/40 flex items-center justify-between gap-3">
+<div class="flex items-center gap-2.5">
+<div class="flex items-center bg-surface-container-lowest border border-outline-variant rounded px-1.5 py-1 gap-1" title="Left-Hand Traffic (3-Lane)">
+<span class="w-1 h-4 bg-primary-container rounded-full"></span>
+<span class="w-1 h-4 bg-primary-container/50 rounded-full"></span>
+<span class="w-1 h-4 bg-outline-variant rounded-full"></span>
+<span class="font-label-sm text-label-sm text-primary-container ml-1">LHT</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">3-LANE</span>
+</div>
+<button class="skew-tactical bg-primary-container hover:bg-primary text-on-primary-fixed px-4 py-2 font-label-md text-label-md transition-all active:scale-95">
+<span class="block unskew-tactical">PREVIEW 3D / RACE</span>
+</button>
+</div>
+</article>
+<!-- 7. Seoul Gangnam 2094 -->
+<article class="city-card chamfer-card bg-surface-container-low/90 backdrop-blur-md border border-primary-container/25 hover:border-primary-container p-4 transition-all" data-country="KR">
+<div class="flex items-start justify-between gap-3">
+<div class="space-y-1.5 flex-1">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 bg-secondary-container/20 text-secondary border-l-2 border-secondary-container">KR</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">37.4979Â° N, 127.0276Â° E</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Seoul Gangnam 2094</h2>
+<p class="font-label-sm text-label-sm text-on-surface-variant">KR â€¢ RHT â€¢ KM/H</p>
+</div>
+<div class="flex items-center gap-1 px-2 py-1 bg-surface-container-high rounded border border-outline-variant shrink-0">
+<span class="material-symbols-outlined text-primary-container text-sm">nights_stay</span>
+<span class="font-label-sm text-label-sm text-primary">NIGHT</span>
+</div>
+</div>
+<div class="mt-3 pt-3 border-t border-outline-variant/40 flex items-center justify-between gap-3">
+<div class="flex items-center gap-2.5">
+<div class="flex items-center bg-surface-container-lowest border border-outline-variant rounded px-1.5 py-1 gap-1" title="Right-Hand Traffic (3-Lane)">
+<span class="font-label-sm text-label-sm text-secondary mr-1">RHT</span>
+<span class="w-1 h-4 bg-outline-variant rounded-full"></span>
+<span class="w-1 h-4 bg-secondary-container/60 rounded-full"></span>
+<span class="w-1 h-4 bg-secondary-container rounded-full"></span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">3-LANE</span>
+</div>
+<button class="skew-tactical bg-primary-container hover:bg-primary text-on-primary-fixed px-4 py-2 font-label-md text-label-md transition-all active:scale-95">
+<span class="block unskew-tactical">PREVIEW 3D / RACE</span>
+</button>
+</div>
+</article>
+<!-- 8. Munich Autobahn 2094 -->
+<article class="city-card chamfer-card bg-surface-container-low/90 backdrop-blur-md border border-primary-container/25 hover:border-primary-container p-4 transition-all" data-country="DE">
+<div class="flex items-start justify-between gap-3">
+<div class="space-y-1.5 flex-1">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 bg-secondary-container/20 text-secondary border-l-2 border-secondary-container">DE</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">48.1351Â° N, 11.5820Â° E</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Munich Autobahn 2094</h2>
+<p class="font-label-sm text-label-sm text-on-surface-variant">DE â€¢ RHT â€¢ KM/H â€¢ No Limit</p>
+</div>
+<div class="flex items-center gap-1 px-2 py-1 bg-surface-container-high rounded border border-outline-variant shrink-0">
+<span class="material-symbols-outlined text-primary-container text-sm">speed</span>
+<span class="font-label-sm text-label-sm text-primary">DRY</span>
+</div>
+</div>
+<div class="mt-3 pt-3 border-t border-outline-variant/40 flex items-center justify-between gap-3">
+<div class="flex items-center gap-2.5">
+<div class="flex items-center bg-surface-container-lowest border border-outline-variant rounded px-1.5 py-1 gap-1" title="Right-Hand Traffic (3-Lane)">
+<span class="font-label-sm text-label-sm text-secondary mr-1">RHT</span>
+<span class="w-1 h-4 bg-outline-variant rounded-full"></span>
+<span class="w-1 h-4 bg-secondary-container/60 rounded-full"></span>
+<span class="w-1 h-4 bg-secondary-container rounded-full"></span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">3-LANE</span>
+</div>
+<button class="skew-tactical bg-primary-container hover:bg-primary text-on-primary-fixed px-4 py-2 font-label-md text-label-md transition-all active:scale-95">
+<span class="block unskew-tactical">PREVIEW 3D / RACE</span>
+</button>
+</div>
+</article>
+<!-- 9. Paris Etoile 2094 -->
+<article class="city-card chamfer-card bg-surface-container-low/90 backdrop-blur-md border border-primary-container/25 hover:border-primary-container p-4 transition-all" data-country="FR">
+<div class="flex items-start justify-between gap-3">
+<div class="space-y-1.5 flex-1">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 bg-secondary-container/20 text-secondary border-l-2 border-secondary-container">FR</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">48.8738Â° N, 2.2950Â° E</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Paris Etoile 2094</h2>
+<p class="font-label-sm text-label-sm text-on-surface-variant">FR â€¢ RHT â€¢ KM/H</p>
+</div>
+<div class="flex items-center gap-1 px-2 py-1 bg-surface-container-high rounded border border-outline-variant shrink-0">
+<span class="material-symbols-outlined text-primary-container text-sm">nights_stay</span>
+<span class="font-label-sm text-label-sm text-primary">CLEAR</span>
+</div>
+</div>
+<div class="mt-3 pt-3 border-t border-outline-variant/40 flex items-center justify-between gap-3">
+<div class="flex items-center gap-2.5">
+<div class="flex items-center bg-surface-container-lowest border border-outline-variant rounded px-1.5 py-1 gap-1" title="Right-Hand Traffic (3-Lane)">
+<span class="font-label-sm text-label-sm text-secondary mr-1">RHT</span>
+<span class="w-1 h-4 bg-outline-variant rounded-full"></span>
+<span class="w-1 h-4 bg-secondary-container/60 rounded-full"></span>
+<span class="w-1 h-4 bg-secondary-container rounded-full"></span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">3-LANE</span>
+</div>
+<button class="skew-tactical bg-primary-container hover:bg-primary text-on-primary-fixed px-4 py-2 font-label-md text-label-md transition-all active:scale-95">
+<span class="block unskew-tactical">PREVIEW 3D / RACE</span>
+</button>
+</div>
+</article>
+</section>
+<!-- Footer Note above BottomNavBar -->
+<footer class="pt-4 pb-2 flex flex-col sm:flex-row items-center justify-between gap-3 border-t border-outline-variant/40">
+<div class="flex items-center gap-2 text-center sm:text-left">
+<span class="material-symbols-outlined text-primary-container text-base">verified</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">YouTube Playables Certified + Google Play Games Sync Ready</span>
+</div>
+<button class="skew-tactical bg-surface-container-low border border-primary-container text-primary-container hover:bg-primary-container hover:text-on-primary-fixed px-3.5 py-1.5 font-label-md text-label-md transition-all active:scale-95 shrink-0">
+<span class="block unskew-tactical">+ Request New City</span>
+</button>
+</footer>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 py-2 bg-surface-container/90 dark:bg-surface-container-lowest/90 backdrop-blur-md">
+<a class="flex flex-col items-center justify-center bg-primary-container dark:bg-primary-container text-on-primary-container dark:text-on-primary-container rounded-lg px-3 py-1.5 transition-all duration-150 active:scale-95" href="#">
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">sports_motorsports</span>
+<span class="font-label-sm text-label-sm mt-0.5">Drive Now</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface rounded-lg px-3 py-1.5 transition-all duration-150 active:scale-95" href="#">
+<span class="material-symbols-outlined text-xl">leaderboard</span>
+<span class="font-label-sm text-label-sm mt-0.5">Top 100</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface rounded-lg px-3 py-1.5 transition-all duration-150 active:scale-95" href="#">
+<span class="material-symbols-outlined text-xl">directions_car</span>
+<span class="font-label-sm text-label-sm mt-0.5">Garage</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface rounded-lg px-3 py-1.5 transition-all duration-150 active:scale-95" href="#">
+<span class="material-symbols-outlined text-xl">campaign</span>
+<span class="font-label-sm text-label-sm mt-0.5">Feedback</span>
+</a>
+</nav>
+<script>
+    const chips = document.querySelectorAll('.filter-chip');
+    const cards = document.querySelectorAll('.city-card');
+
+    chips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        const selected = chip.getAttribute('data-country');
+
+        chips.forEach(c => {
+          c.classList.remove('bg-primary-container', 'text-on-primary-fixed');
+          c.classList.add('bg-surface-container-low', 'text-on-surface-variant', 'border', 'border-outline-variant');
+        });
+        chip.classList.remove('bg-surface-container-low', 'text-on-surface-variant', 'border', 'border-outline-variant');
+        chip.classList.add('bg-primary-container', 'text-on-primary-fixed');
+
+        cards.forEach(card => {
+          if (selected === 'ALL' || card.getAttribute('data-country') === selected) {
+            card.style.display = 'block';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+  </script>
+</body></html>
