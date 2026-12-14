@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-15",
+  "slot": "am",
+  "id": "ep-2026-12-15-am-rbi-ai-accountability",
+  "series": "Rule Badla",
+  "title": "AI ne Loan Reject Kiya? RBI ka Naya Rule! #shorts",
+  "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0",
+  "source": {
+    "title": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026 (RBI/2026-27/327)",
+    "date": "10 Dec 2026",
+    "issuer": "Reserve Bank of India (FinTech Department)"
+  },
+  "script": {
+    "hook": {
+      "number": "7 Sutras",
+      "line": "RBI Bank AI Rulebook",
+      "caption": "Bank ke AI chatbot ne loan reject kiya ya galat jawab diya? RBI ke naye AI rules mein ab bank 'algorithm ki galti' bolkar bach nahi sakta!",
+      "tts": "Bank के AI chatbot ने loan reject किया या गलत जवाब दिया? RBI के नए AI rules में अब bank algorithm की गलती बोलकर बच नहीं सकता!",
+      "seconds": 4,
+      "proof": {
+        "source": "RBI · RAAI Guidance",
+        "page": "Para 15(5) & 152",
+        "date": "10 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "RBI Responsible AI Guidance, 2026",
+      "issuer": "Reserve Bank of India · RBI/2026-27/327",
+      "date": "10 Dec 2026",
+      "image": "daily/2026-12-15-am/doc-1.jpg",
+      "caption": "Official RBI Guidance (10 Dec 2026): Banks, NBFCs, FinTechs aur third-party AI vendors par lagoo naya 'Seven Sutras' AI governance framework.",
+      "tts": "यह 10 December 2026 की official RBI AI guidance है, जो देश के सभी banks, NBFCs और FinTech apps पर लागू होती है.",
+      "seconds": 6,
+      "proof": {
+        "source": "RBI · RAAI Guidance",
+        "page": "Overview · p.1",
+        "date": "10 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Banks Cannot Transfer Blame to AI",
+        "page": "daily/2026-12-15-am/doc-1.jpg",
+        "box": [0.0655, 0.2282, 0.8476, 0.0604],
+        "quote": "Accountability for AI-enabled decisions and outcomes should be clearly assigned. Accountability should not be transferred to an AI system or its underlying algorithm, and reliance on a third party should not dilute the responsibility of the Entity deploying the AI.",
+        "decoded": "AI model ya third-party vendor ki galti par bhi 100% zimmedari bank/NBFC ki hi hogi",
+        "proof": {
+          "source": "RBI · RAAI Guidance",
+          "page": "Guidance I · Para 15(5)",
+          "date": "10 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 1: Sutra 5 ke mutabik bank kisi AI model ya third-party vendor par ilzaam nahi daal sakta — har AI faisle ki zimmedari bank ki hogi! Par agar AI aapka loan reject kar de toh aap kya kar sakte ho?",
+        "tts": "पहला point. Sutra 5 के मुताबिक bank किसी AI model या third-party vendor पर इल्ज़ाम नहीं डाल सकता — हर AI फैसले की जिम्मेदारी bank की होगी. पर अगर AI आपका loan reject कर दे तो आप क्या कर सकते हैं?",
+        "seconds": 9
+      },
+      {
+        "title": "Right to Human Review & AI Override",
+        "page": "daily/2026-12-15-am/doc-2.jpg",
+        "box": [0.0655, 0.1198, 0.8091, 0.0414],
+        "quote": "Customer escalation should be supported by personnel with sufficient authority and information to review and, where appropriate, correct or override an AI-assisted outcome.",
+        "decoded": "Twist: Non-AI human channel maango — aur escalation officer ke paas AI ko OVERRIDE karne ki power honi chahiye!",
+        "proof": {
+          "source": "RBI · RAAI Guidance",
+          "page": "Guidance VIII · Para 151–152",
+          "date": "10 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! Para 151–152 ke tahat aapko non-AI human channel maangne ka haq hai — aur escalation officer ke paas AI ke decision ko badalne ya override karne ki full authority honi chahiye!",
+        "tts": "यही सबसे बड़ा twist है! Para 151 और 152 के तहत आपको non-AI human channel मांगने का हक है — और escalation officer के पास AI के फैसले को बदलने या override करने की पूरी power होनी चाहिए!",
+        "seconds": 10
+      },
+      {
+        "title": "Mandatory AI Disclosure & Explanation",
+        "page": "daily/2026-12-15-am/doc-2.jpg",
+        "box": [0.0655, 0.2505, 0.7754, 0.0414],
+        "quote": "Where AI materially influences a decision that affects a customer, the Entity should provide an understandable explanation of the principal factors underlying the outcome.",
+        "decoded": "Chat mein AI hai toh batana zaroori hai + loan/claim rejection ke principal factors samjhana hoga",
+        "proof": {
+          "source": "RBI · RAAI Guidance",
+          "page": "Guidance VIII · Para 149–150",
+          "date": "10 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 3: Bank ko clearly batana hoga ki aap AI se chat kar rahe ho (Para 149) — aur agar AI ne aapke against decision diya, toh uske principal reasons samjhane honge, GenAI hallucination ki bharpaai bhi bank karega!",
+        "tts": "तीसरा point. Bank को साफ बताना होगा कि आप AI से बात कर रहे हैं — और अगर AI ने आपके खिलाफ फैसला दिया, तो उसके मुख्य कारण समझाने होंगे, और GenAI hallucination की भरपाई भी bank को ही करनी होगी!",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "AI loan/card rejection par principal factors + human review zaroor maango",
+        "Customer data AI training ke liye bina permitted consent use nahi ho sakta",
+        "Kya kabhi bank AI chatbot ne aapko pareshan kiya hai? Comment karo"
+      ],
+      "proof": {
+        "source": "RBI · RAAI Guidance",
+        "page": "Guidance VIII · Para 149–154",
+        "date": "10 Dec 2026"
+      },
+      "prop": "rupee",
+      "caption": "Aap par asar: Agli baar bank app mein AI bot aaye toh seedha human escalation aur decision override maango — aur consent ke bina AI training mana hai! Kya kabhi bank chatbot ne aapko pareshan kiya hai? Comment karo aur share karo!",
+      "tts": "आप पर असर. अगली बार bank app में AI bot अटके तो सीधा human escalation और decision override मांगें — और consent के बिना आपका data AI training में use नहीं हो सकता. क्या कभी bank chatbot ने आपको परेशान किया है? Comment करो और share करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — kyunki agli baar jab...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — क्योंकि अगली बार जब...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya kabhi bank AI chatbot ne aapko pareshan kiya hai?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: 5 Saal Purana Demat FREEZE? SEBI Naya Rule",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "AI ne Loan Reject Kiya? RBI ka Naya Rule! #shorts",
+    "description": "RBI's RAAI Guidance (10 Dec 2026, RBI/2026-27/327) holds banks & FinTechs 100% accountable for AI decisions, mandates AI disclosure and clear rejection reasons, and gives customers a right to non-AI human review & override.\nOfficial RBI Source: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0\n#RBIRules #BankingAI #ConsumerRights #FinTechIndia #Unpaper",
+    "tags": [
+      "RBI AI guidance 2026",
+      "RBI RAAI framework banks",
+      "AI loan rejection India",
+      "bank chatbot customer rights",
+      "RBI Seven Sutras AI",
+      "human override AI banking",
+      "Unpaper"
+    ],
+    "caption": "Bank ab 'algorithm ki galti' bolkar nahi bach sakta! 🏦🤖 RBI ki 10 Dec 2026 RAAI Guidance mein AI disclosure, rejection explanation aur human override ka haq.\n\nOfficial RBI Source: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0\n#RBIRules #BankingAI #ConsumerRights #FinTechIndia #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Fair?"
+}

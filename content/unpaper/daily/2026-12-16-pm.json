@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-16",
+  "slot": "pm",
+  "id": "ep-2026-12-16-pm-arxiv-ai-detector-bias",
+  "series": "Fine Print",
+  "title": "Best Writing = AI Cheat? Detector Bias! #shorts",
+  "sourceUrl": "https://arxiv.org/abs/2612.17477",
+  "source": {
+    "title": "When High Accuracy Misleads: Unequal False-Positive Risk and Bias in AI-Text Detection (arXiv:2612.17477)",
+    "date": "14 Dec 2026",
+    "issuer": "arXiv (cs.CL · Univ. of Hertfordshire & James Cook Univ.)"
+  },
+  "script": {
+    "hook": {
+      "number": "5.6x Risk",
+      "line": "AI Detector Bias Exposed",
+      "caption": "Agar aapki English writing bahut polished hai, toh AI detector aapke asli kaam ko 5.6x zyada 'ChatGPT' bolkar falsely flag kar sakta hai!",
+      "tts": "अगर आपकी English writing बहुत polished है, तो AI detector आपके असली काम को 5.6 गुना ज़्यादा ChatGPT बताकर falsely flag कर सकता है!",
+      "seconds": 4,
+      "proof": {
+        "source": "arXiv:2612.17477",
+        "page": "Abstract & Table 3",
+        "date": "14 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "PROBE: AI-Text Detector Bias Study",
+      "issuer": "arXiv:2612.17477 · cs.CL",
+      "date": "14 Dec 2026",
+      "image": "daily/2026-12-16-pm/doc-1.jpg",
+      "caption": "Official arXiv Paper (2612.17477): 44,861 student assignments aur 15 topics par PROBE audit ne dikhaya ki '98% accurate' AI detectors kin students ko galat fasate hain.",
+      "tts": "यह arXiv research paper 44,861 student assignments पर test किया गया, जिसने दिखाया कि 98 percent accurate दिखने वाले AI detectors किस तरह असली writers को गलत फंसाते हैं.",
+      "seconds": 6,
+      "proof": {
+        "source": "arXiv:2612.17477",
+        "page": "Cover · p.1",
+        "date": "14 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Top-Graded Human Writing Flagged 5.6x More",
+        "page": "daily/2026-12-16-pm/doc-1.jpg",
+        "box": [
+          0.2285,
+          0.5075,
+          0.5443,
+          0.0578
+        ],
+        "quote": "False-positive rates on authentic writing then rise at every step, from 0.92% at grade 1 to 5.18% at grade 6, a 5.6-fold difference. The most highly graded writing carries the greatest risk of being wrongly flagged.",
+        "decoded": "Grade 1 par 0.92% false alarm, par top Grade 6 human writing par 5.18% — seedha 5.6x zyada risk!",
+        "proof": {
+          "source": "arXiv:2612.17477",
+          "page": "Abstract · p.1 & Table 3",
+          "date": "14 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 1: 44,861 assignments mein jaise-jaise grade badha, false positive har step par badha — Grade 1 par 0.92% se Grade 6 par 5.18% (5.6x)! Par detectors top students ko hi kyun pakadte hain?",
+        "tts": "पहला point. 44,861 assignments में जैसे-जैसे grade बढ़ा, असली काम पर false alarm हर step पर बढ़ा — Grade 1 पर 0.92 percent से Grade 6 पर 5.18 percent. पर detectors अच्छे writers को ही क्यों पकड़ते हैं?",
+        "seconds": 9
+      },
+      {
+        "title": "Detectors Confuse Formal Polish With AI",
+        "page": "daily/2026-12-16-pm/doc-2.jpg",
+        "box": [
+          0.1699,
+          0.6359,
+          0.6601,
+          0.0439
+        ],
+        "quote": "generated assignments here carry formal discourse markers at roughly four times the rate of student assignments, 7.78 per thousand words against 1.92. A detector could learn formal polish as evidence of generation, and would then flag the students who write most formally",
+        "decoded": "Twist: AI mein formal markers 4x zyada (7.78 vs 1.92) — toh detector formal English ko hi AI samajh leta hai!",
+        "proof": {
+          "source": "arXiv:2612.17477",
+          "page": "p.6 · Sec 5.2 & Fig 2",
+          "date": "14 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! AI text mein formal markers 7.78 per 1,000 words the vs students ke 1.92 — isliye detector ne 'formal polish' ko AI samajh liya aur strong writers ko flag kar diya!",
+        "tts": "यही सबसे बड़ा twist है! AI text में formal markers 7.78 per 1,000 words थे, जबकि students में 1.92 — इसलिए detector ने formal polish को ही AI समझ लिया और सबसे अच्छे writers को गलत flag कर दिया!",
+        "seconds": 10
+      },
+      {
+        "title": "Simple Word-Counter Beats 98% Transformers",
+        "page": "daily/2026-12-16-pm/doc-3.jpg",
+        "box": [
+          0.1699,
+          0.6053,
+          0.6604,
+          0.0438
+        ],
+        "quote": "Refitted on each fold’s training portion and scored on the same held-out topic, it averages 98.88%, above both encoders, and is the better of the two on 9 of 15 folds against DeBERTa and 8 of 15 against RoBERTa",
+        "decoded": "98.11% DeBERTa aur 98.18% RoBERTa ko ek dumb word-frequency counter (98.88%) ne hara diya!",
+        "proof": {
+          "source": "arXiv:2612.17477",
+          "page": "p.7 · Sec 5.3 & Table 4",
+          "date": "14 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 3: Shocking — jo word-frequency control authorship samajhta hi nahi, usne 98.88% score karke fine-tuned DeBERTa (98.11%) aur RoBERTa (98.18%) ko 9/15 aur 8/15 topics par peeche chhod diya!",
+        "tts": "तीसरा point. चौंकाने वाली बात यह है कि एक simple word-frequency counter ने 98.88 percent score करके DeBERTa और RoBERTa दोनों AI detectors को ज़्यादातर unseen topics पर पीछे छोड़ दिया!",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Students & writers: Apna Google Docs version history aur rough drafts hamesha save rakho",
+        "Colleges aur HR ko sirf AI detector percentage par kisi par cheating ka tag nahi lagana chahiye",
+        "Kya kabhi aapke asli kaam ko AI detector ne flag kiya hai? Comment karo"
+      ],
+      "proof": {
+        "source": "arXiv:2612.17477",
+        "page": "p.1 & p.6–7 · Sec 5–6",
+        "date": "14 Dec 2026"
+      },
+      "prop": "chart",
+      "caption": "Aap par asar: Agar aap acchi English likhte ho toh bina version-history ke aapka asli assignment bhi AI flag ho sakta hai! Kya kabhi aapke real work ko AI detector ne flag kiya hai? Comment karo aur share karo!",
+      "tts": "आप पर असर. अगर आप अच्छी English लिखते हैं तो अपना writing draft और Google Docs version history जरूर save रखें — वरना 98 percent accurate AI detector भी गलती कर सकता है. क्या आपके काम को कभी AI detector ने flag किया है? Comment करो और share करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — kyunki yaad rakho...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — क्योंकि याद रखो...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya kabhi aapke asli kaam ko AI detector ne flag kiya hai?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: naya official document breakdown",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Best Writing = AI Cheat? Detector Bias! #shorts",
+    "description": "arXiv:2612.17477 (PROBE study, 44,861 assignments) shows AI-text detectors falsely flag top-graded authentic student writing 5.6x more often (5.18% vs 0.92%) by confusing formal polish with AI, while a word-frequency baseline (98.88%) beats both DeBERTa and RoBERTa.\nOfficial Paper: https://arxiv.org/abs/2612.17477\n#AIDetector #StudentsIndia #AcademicAI #arXiv #Unpaper",
+    "tags": [
+      "AI text detector bias 2026",
+      "false positive AI detector students",
+      "arXiv 2612.17477 PROBE",
+      "ChatGPT detector wrong accusation",
+      "formal writing flagged as AI",
+      "Turnitin AI detection accuracy",
+      "Unpaper"
+    ],
+    "caption": "Achhi English likhna ab aapke khilaaf ja sakta hai! 📄🤖 44,861 student assignments par arXiv:2612.17477 study: top-graded asli writing 5.6x zyada AI flag hoti hai!\n\nOfficial Paper: https://arxiv.org/abs/2612.17477\n#AIDetector #StudentsIndia #AcademicAI #arXiv #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Fair?"
+}

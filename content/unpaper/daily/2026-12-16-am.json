@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-16",
+  "slot": "am",
+  "id": "ep-2026-12-16-am-sc-bank-pension-updation",
+  "series": "Rule Badla",
+  "title": "Bank Pensioners Ki 33 Saal Baad Jeet! SC #shorts",
+  "sourceUrl": "https://www.livelaw.in/pdf_upload/2026/12/12/429520162026-12-11-717205.pdf",
+  "source": {
+    "title": "M.C. Singla & Ors. v. Union of India & Ors. (2026 INSC 1345 · Civil Appeal No. 7993 of 2023)",
+    "date": "11 Dec 2026",
+    "issuer": "Supreme Court of India (Bench: Vikram Nath & Sandeep Mehta, JJ.)"
+  },
+  "script": {
+    "hook": {
+      "number": "3 Months",
+      "line": "SC Bank Pension Order",
+      "caption": "Bank pensioners ki 33 saal ki ladai khatam! Supreme Court ne sabhi public sector banks ko 3 mahine mein pension update aur 2019 se arrears dene ka order de diya!",
+      "tts": "Bank pensioners की 33 साल की लड़ाई खत्म! Supreme Court ने सभी public sector banks को 3 महीने में pension update और 2019 से arrears देने का order दे दिया!",
+      "seconds": 4,
+      "proof": {
+        "source": "SC · 2026 INSC 1345",
+        "page": "p.52 · Para 45–46",
+        "date": "11 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "M.C. Singla v. Union of India",
+      "issuer": "Supreme Court of India · 2026 INSC 1345",
+      "date": "11 Dec 2026",
+      "image": "daily/2026-12-16-am/doc-1.jpg",
+      "caption": "Official SC Judgment (11 Dec 2026, 53 pages): 1993 Bipartite Settlement ke तहत PSU bank retirees ko RBI-pattern pension updation par historic verdict.",
+      "tts": "यह 11 December 2026 का Supreme Court का 53-page official judgment है, जिसने 1993 के bipartite settlement पर bank pensioners के हक को पक्का किया.",
+      "seconds": 6,
+      "proof": {
+        "source": "SC · 2026 INSC 1345",
+        "page": "Cover · p.1",
+        "date": "11 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "1993 Settlement Still Binds Banks",
+        "page": "daily/2026-12-16-am/doc-2.jpg",
+        "box": [
+          0.2078,
+          0.4759,
+          0.6281,
+          0.1402
+        ],
+        "quote": "In the absence of any such termination or subsequent mutual modification of the agreed formula, the respondent-Banks could not unilaterally resile from their commitment to provide pension updation on the lines of the RBI Pension Scheme.",
+        "decoded": "1995 Regulations mein likhna bhoolne ka bahana kharij — 1993 ka RBI-pattern wada abhi bhi binding hai!",
+        "proof": {
+          "source": "SC · 2026 INSC 1345",
+          "page": "p.50 · Para 42(iv)",
+          "date": "11 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 1: Banks kehte the 1995 Pension Regulations mein formula nahi likha — SC ne kaha 29 Oct 1993 ka settlement aur 1994 minutes bina mutual cancel kiye banks mukar nahi sakte! Par kya yeh sirf case karne walon ko milega?",
+        "tts": "पहला point. Banks कहते थे 1995 regulations में formula नहीं लिखा — पर Supreme Court ने कहा 1993 का bipartite settlement बिना legal termination के banks एकतरफा खत्म नहीं कर सकते. पर क्या यह फायदा सिर्फ case लड़ने वालों को मिलेगा?",
+        "seconds": 9
+      },
+      {
+        "title": "ALL 1993 IBA Member-Banks Covered",
+        "page": "daily/2026-12-16-am/doc-3.jpg",
+        "box": [
+          0.16,
+          0.6414,
+          0.6758,
+          0.1987
+        ],
+        "quote": "The benefit of pension updation recognised in this judgment, at par with that extended to retirees of the RBI and the Central Government, shall enure to the benefit of eligible retirees of all banks that were members of the Indian Banks’ Association at the time when the negotiations were undertaken and the Bipartite Settlement dated 29th October, 1993, was entered into.",
+        "decoded": "Twist: Sirf PNB petitioners nahi — 1993 ke SABHI IBA member-banks ke eligible retirees ko faayda!",
+        "proof": {
+          "source": "SC · 2026 INSC 1345",
+          "page": "p.52 · Para 46",
+          "date": "11 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! Supreme Court ne clear kiya ki chahe aapka bank is case mein alag party na raha ho, 1993 ke sabhi IBA member-banks ke eligible retirees ko RBI-pattern pension updation milega!",
+        "tts": "यही सबसे बड़ा twist है! Supreme Court ने साफ कहा कि चाहे आपका bank case में अलग से party न रहा हो, 1993 के सभी IBA member banks के eligible retirees को RBI के बराबर pension updation मिलेगा!",
+        "seconds": 10
+      },
+      {
+        "title": "3-Month Deadline & 2019 Arrears",
+        "page": "daily/2026-12-16-am/doc-3.jpg",
+        "box": [
+          0.16,
+          0.3976,
+          0.676,
+          0.228
+        ],
+        "quote": "The revised pension and consequential arrears shall be computed and disbursed to the eligible appellants with effect from 1st March, 2019. No arrears shall be payable for the period expressly waived by the appellants. The necessary exercise shall be completed within a period of three months from the date of pronouncement of this judgment.",
+        "decoded": "1 March 2019 se revised pension & arrears + 'Retirees spent force nahi hain' — 3 mahine mein apply karo!",
+        "proof": {
+          "source": "SC · 2026 INSC 1345",
+          "page": "p.48 & p.52 · Para 41, 45",
+          "date": "11 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 3: SC ne kaha 'Retired employees spent force nahi hain' — aur Section 19 ke tahat 3 mahine mein rules update karke 1 March 2019 se revised pension aur arrears disburse karne ka hukm diya!",
+        "tts": "तीसरा point. Court ने सख्त टिप्पणी की कि retired employees कोई spent force नहीं हैं — और 3 महीने के अंदर rules update करके 1 March 2019 से revised pension और arrears देने का आदेश दिया!",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Apne family ke PSU bank retirees ki 1993 IBA pension eligibility check karo",
+        "March 2027 tak 3-month compliance window aur 1 Mar 2019 se arrears",
+        "Kya senior citizens ki pension inflation ke saath auto-update honi chahiye? Comment karo"
+      ],
+      "proof": {
+        "source": "SC · 2026 INSC 1345",
+        "page": "p.48–53 · Para 41–47",
+        "date": "11 Dec 2026"
+      },
+      "prop": "rupee",
+      "caption": "Aap par asar: Yeh video har PSU bank pensioner parivar tak pahunchao taaki woh March 2027 ki 3-month timeline track kar sakein! Kya pension inflation ke saath auto-update honi chahiye? Comment karo aur share karo!",
+      "tts": "आप पर असर. यह जानकारी हर PSU bank pensioner परिवार तक पहुँचाएं ताकि वे 3 महीने की implementation timeline track कर सकें. क्या pension inflation के साथ अपने-आप update होनी चाहिए? Comment करो और share करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — kyunki aaj ke baad...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — क्योंकि आज के बाद...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya pension inflation ke saath auto-update honi chahiye?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: Best Writing = AI Cheat? Detector Bias!",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Bank Pensioners Ki 33 Saal Baad Jeet! SC #shorts",
+    "description": "Supreme Court (2026 INSC 1345, M.C. Singla v. Union of India, 11 Dec 2026) directs PSU banks to implement RBI-pattern pension updation for all 1993 IBA member-bank retirees within 3 months with arrears from 1 March 2019.\nOfficial SC Judgment PDF: https://www.livelaw.in/pdf_upload/2026/12/12/429520162026-12-11-717205.pdf\n#SupremeCourt #BankPensioners #PSUBanks #2026INSC1345 #Unpaper",
+    "tags": [
+      "Supreme Court bank pension updation 2026",
+      "MC Singla Union of India 2026 INSC 1345",
+      "PSU bank retirees arrears March 2019",
+      "IBA 1993 bipartite settlement pension",
+      "RBI pattern bank pension update",
+      "PNB retirees Supreme Court",
+      "Unpaper"
+    ],
+    "caption": "PSU bank pensioners ki 33 saal baad historic jeet! ⚖️🏦 Supreme Court (2026 INSC 1345) ne sabhi 1993 IBA member-banks ko 3 mahine mein RBI-pattern pension updation aur 1 March 2019 se arrears dene ka order diya!\n\nOfficial SC PDF: https://www.livelaw.in/pdf_upload/2026/12/12/429520162026-12-11-717205.pdf\n#SupremeCourt #BankPensioners #PSUBanks #2026INSC1345 #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Just?"
+}

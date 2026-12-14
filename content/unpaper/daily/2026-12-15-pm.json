@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-15",
+  "slot": "pm",
+  "id": "ep-2026-12-15-pm-sebi-dormant-demat",
+  "series": "Rule Badla",
+  "title": "5 Saal Purana Demat FREEZE? SEBI Naya Rule #shorts",
+  "sourceUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797255400013.pdf",
+  "source": {
+    "title": "Consultation Paper on Enhanced Safeguards for Dormant Demat Accounts and Harmonisation of Dormancy Criteria for Demat and Trading Accounts",
+    "date": "14 Dec 2026",
+    "issuer": "Securities and Exchange Board of India (SEBI · MRD)"
+  },
+  "script": {
+    "hook": {
+      "number": "5 Yrs Freeze",
+      "line": "SEBI Demat Account Rule",
+      "caption": "Purana Demat account khol kar bhool gaye ho? SEBI ke naye proposal mein 5 saal inactive rehne par debit FREEZE aur 7 saal mein account BAND!",
+      "tts": "पुराना Demat account खोल कर भूल गए हो? SEBI के नए proposal में 5 साल inactive रहने पर debit FREEZE और 7 साल में account बंद हो सकता है!",
+      "seconds": 4,
+      "proof": {
+        "source": "SEBI Paper · Dec 2026",
+        "page": "p.6–7 · Para 5.2–5.3",
+        "date": "14 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "SEBI Dormant Demat Consultation",
+      "issuer": "SEBI · Market Regulation Dept.",
+      "date": "14 Dec 2026",
+      "image": "daily/2026-12-15-pm/doc-1.jpg",
+      "caption": "Official SEBI Consultation Paper (14 Dec 2026, 9 pages): 11% Demat accounts 7+ saal se zero-balance dormant — ab fraud aur AMC rokne ke naye rules.",
+      "tts": "यह 14 December 2026 का official SEBI consultation paper है, जिसमें लंबे समय से पड़े dormant Demat accounts पर बड़े बदलाव प्रस्तावित हैं.",
+      "seconds": 6,
+      "proof": {
+        "source": "SEBI Paper · Dec 2026",
+        "page": "Cover · p.1",
+        "date": "14 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Dormant Limit Extended: 12 to 24 Months",
+        "page": "daily/2026-12-15-pm/doc-2.jpg",
+        "box": [
+          0.1737,
+          0.7137,
+          0.7156,
+          0.0411
+        ],
+        "quote": "An inactive/dormant demat account refers to a demat account where no transaction has taken place for a continuous period of 24 months.",
+        "decoded": "12 mahine ki jagah ab 24 mahine baad Demat dormant — IPO bid, MF SIP aur KYC update bhi active count honge!",
+        "proof": {
+          "source": "SEBI Paper · Dec 2026",
+          "page": "p.4–5 · Para 5.1.1–5.1.2",
+          "date": "14 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 1: Achhi khabar — Demat dormancy 12 se badh kar 24 mahine hogi, aur IPO bid, Mutual Fund SIP ya KYC update se bhi account active rahega! Par agar 5 saal tak koi activity na ho toh kya hoga?",
+        "tts": "पहला point. अच्छी खबर यह है कि Demat dormancy 12 से बढ़कर 24 महीने होगी, और IPO bid, Mutual Fund SIP या KYC update से भी account active रहेगा. पर अगर 5 साल तक कोई activity न हो तो क्या होगा?",
+        "seconds": 9
+      },
+      {
+        "title": "5-Year Debit Freeze (Active UCC Exempt)",
+        "page": "daily/2026-12-15-pm/doc-3.jpg",
+        "box": [
+          0.1747,
+          0.2491,
+          0.7156,
+          0.0779
+        ],
+        "quote": "Where a demat account has remained dormant (as per the definition proposed in para 5. 1 above) for a continuous period of three years from classification as dormant i.e. five years from the last transaction/activity, debits in such account shall be frozen. Credits in the account shall continue to be allowed.",
+        "decoded": "Twist: 5 saal inactive = shares nikalne (DEBIT) par freeze! Credits chalu, par linked trading active ho toh bachaav",
+        "proof": {
+          "source": "SEBI Paper · Dec 2026",
+          "page": "p.6 · Para 5.2.1 & 5.2.4",
+          "date": "14 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! 5 saal inactivity par Demat mein DEBIT freeze lagega — dividends/bonus aate rahenge, par unfreeze ke liye IPV/VIPV KYC lagega (jab tak koi linked trading UCC active na ho)!",
+        "tts": "यही सबसे बड़ा twist है! 5 साल inactivity पर Demat में DEBIT freeze लगेगा — credits आते रहेंगे, पर shares निकालने के लिए video KYC करना होगा, जब तक कोई linked trading account active न हो!",
+        "seconds": 10
+      },
+      {
+        "title": "7-Year Zero-Balance Accounts Closed",
+        "page": "daily/2026-12-15-pm/doc-4.jpg",
+        "box": [
+          0.1747,
+          0.8451,
+          0.7153,
+          0.0587
+        ],
+        "quote": "A demat account with no transactions/activities and zero balance for a continuous period of seven years i.e. five years of continuous classification as dormant as per definition proposed in para 5.2. above, shall be closed",
+        "decoded": "7 saal zero-balance + no UCC mapped (3% accounts) = pre-intimation ke baad annual closure!",
+        "proof": {
+          "source": "SEBI Paper · Dec 2026",
+          "page": "p.7 · Para 5.3.1",
+          "date": "14 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 3: Jin accounts mein 7 saal se zero balance hai aur koi trading UCC mapped nahi (kul 3% accounts), unhe prior notice ke baad har saal band kiya jayega — taaki fake KYC/mule fraud aur pending AMC na badhe!",
+        "tts": "तीसरा point. जिन accounts में 7 साल से zero balance है और कोई trading UCC linked नहीं है, उन्हें prior notice के बाद बंद कर दिया जाएगा — ताकि mule account fraud और बेकार AMC charges न बढ़ें!",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Apne extra/purane Demat accounts check karo — unpaid AMC future mein atka sakti hai",
+        "Ek active trading UCC, MF SIP ya KRA KYC update account ko freeze se bachayega",
+        "Aapke paas kitne Demat accounts hain? Comment karo (feedback 4 Jan 2027 tak)"
+      ],
+      "proof": {
+        "source": "SEBI Paper · Dec 2026",
+        "page": "p.4 & p.9 · Para 3.5 & 6.2",
+        "date": "14 Dec 2026"
+      },
+      "prop": "rupee",
+      "caption": "Aap par asar: Yeh SEBI consultation paper hai aur 4 Jan 2027 tak public comments khule hain — apne bekaar Demat accounts par pending AMC aur nominee abhi check karo! Aapke paas kitne Demat accounts hain? Comment karo!",
+      "tts": "आप पर असर. यह SEBI consultation paper है जिस पर 4 January 2027 तक public feedback खुला है — अपने पुराने Demat accounts पर AMC और nominee जरूर check करें. आपके पास कितने Demat accounts हैं? Comment करो और share करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — kyunki agar aap bhi...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — क्योंकि अगर आप भी...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Aapke paas kitne Demat accounts hain?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: Bank Pensioners Ki 33 Saal Baad Jeet! SC",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "5 Saal Purana Demat FREEZE? SEBI Naya Rule #shorts",
+    "description": "SEBI Consultation Paper (14 Dec 2026, comments till 4 Jan 2027) proposes extending Demat dormancy from 12 to 24 months, freezing debits after 5 years of inactivity (unless a linked UCC is active), and closing 7-year zero-balance accounts.\nOfficial SEBI PDF: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797255400013.pdf\n#SEBI #DematAccount #StockMarketIndia #RetailInvestors #Unpaper",
+    "tags": [
+      "SEBI dormant demat account 2026",
+      "demat account 5 year debit freeze",
+      "zero balance demat closure SEBI",
+      "demat dormancy 24 months",
+      "NSDL CDSL dormant account",
+      "stock market India investors",
+      "Unpaper"
+    ],
+    "caption": "Purana Demat account khol kar bhool gaye ho? 📊📄 SEBI ka 14 Dec 2026 proposal: 24-month dormancy, 5 saal mein debit freeze aur 7 saal mein zero-balance closure!\n\nOfficial SEBI PDF: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797255400013.pdf\n#SEBI #DematAccount #StockMarketIndia #RetailInvestors #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Fair?"
+}
