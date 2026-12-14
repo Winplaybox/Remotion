@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>HORIZON 2094 â€” Driver Career</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-surface-variant": "#b9cacb",
+            "inverse-primary": "#006970",
+            "primary": "#dbfcff",
+            "on-secondary": "#640034",
+            "on-tertiary": "#412d00",
+            "error-container": "#93000a",
+            "on-tertiary-container": "#7d5800",
+            "surface-container-lowest": "#0c0e14",
+            "on-background": "#e1e2eb",
+            "inverse-on-surface": "#2e3037",
+            "on-surface": "#e1e2eb",
+            "on-primary-fixed": "#002022",
+            "on-error": "#690005",
+            "tertiary-fixed-dim": "#ffba20",
+            "on-secondary-fixed": "#3e001e",
+            "primary-fixed": "#7df4ff",
+            "primary-container": "#00f0ff",
+            "surface-container-low": "#191b22",
+            "secondary-container": "#e1037d",
+            "on-tertiary-fixed": "#271900",
+            "surface-tint": "#00dbe9",
+            "on-primary": "#00363a",
+            "on-primary-fixed-variant": "#004f54",
+            "surface-container": "#1d1f26",
+            "secondary": "#ffb0c9",
+            "tertiary-container": "#ffd386",
+            "inverse-surface": "#e1e2eb",
+            "surface-dim": "#11131a",
+            "outline": "#849495",
+            "tertiary": "#fff4e8",
+            "surface-container-highest": "#33353c",
+            "surface-variant": "#33353c",
+            "outline-variant": "#3b494b",
+            "on-tertiary-fixed-variant": "#5e4200",
+            "background": "#11131a",
+            "on-primary-container": "#006970",
+            "tertiary-fixed": "#ffdea8",
+            "on-secondary-fixed-variant": "#8e004c",
+            "error": "#ffb4ab",
+            "on-error-container": "#ffdad6",
+            "surface-bright": "#373940",
+            "on-secondary-container": "#fffbff",
+            "primary-fixed-dim": "#00dbe9",
+            "surface": "#11131a",
+            "secondary-fixed": "#ffd9e3",
+            "secondary-fixed-dim": "#ffb0c9",
+            "surface-container-high": "#282a31"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xl": "1.5rem",
+            "space-lg": "1rem",
+            "space-md": "0.75rem",
+            "gutter": "0.75rem",
+            "space-xs": "0.25rem",
+            "space-sm": "0.5rem",
+            "margin": "1rem"
+          },
+          "fontFamily": {
+            "headline-md": ["Space Grotesk"],
+            "label-sm": ["JetBrains Mono"],
+            "body-sm": ["Inter"],
+            "body-lg": ["Inter"],
+            "headline-sm": ["Space Grotesk"],
+            "label-md": ["JetBrains Mono"],
+            "body-md": ["Inter"],
+            "headline-lg-mobile": ["Space Grotesk"],
+            "label-lg": ["JetBrains Mono"],
+            "headline-lg": ["Space Grotesk"]
+          },
+          "fontSize": {
+            "headline-md": ["24px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.1em", "fontWeight": "600" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-sm": ["18px", { "lineHeight": "22px", "letterSpacing": "0em", "fontWeight": "600" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-lg": ["14px", { "lineHeight": "18px", "letterSpacing": "0.08em", "fontWeight": "700" }],
+            "headline-lg": ["40px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .scanline-overlay {
+      background: repeating-linear-gradient(
+        to bottom,
+        rgba(255, 255, 255, 0) 0px,
+        rgba(255, 255, 255, 0) 1px,
+        rgba(0, 240, 255, 0.03) 2px,
+        rgba(0, 0, 0, 0.04) 3px
+      );
+    }
+    .skew-tactical {
+      transform: skewX(-8deg);
+    }
+    .unskew-tactical {
+      transform: skewX(8deg);
+    }
+    .chamfer-card {
+      clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 0 100%);
+    }
+    .glow-cyan {
+      box-shadow: 0 0 12px rgba(0, 240, 255, 0.25);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-dim text-on-surface font-body-md text-body-md min-h-screen pb-24 selection:bg-primary-container selection:text-on-primary-container relative overflow-x-hidden">
+<!-- Subtle CRT / VHS Scanline Overlay -->
+<div class="pointer-events-none fixed inset-0 z-50 scanline-overlay"></div>
+<!-- TopAppBar -->
+<header class="sticky top-0 left-0 w-full z-40 bg-surface-container/85 dark:bg-surface-container-low/85 backdrop-blur-md shadow-md">
+<div class="max-w-5xl mx-auto flex justify-between items-center w-full px-4 py-2">
+<div class="flex items-center gap-3">
+<div class="relative w-9 h-9 rounded-lg overflow-hidden ring-1 ring-primary-container/60 glow-cyan shrink-0">
+<img class="w-full h-full object-cover" data-alt="Cyberpunk street racer portrait wearing a sleek matte-black futuristic racing helmet with glowing electric cyan visor reflections and subtle magenta neon rim lighting, 90s anime OVA cel-shaded aesthetic against a dark Tokyo expressway night background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBI64jNjVl7qPj_UxXQdOjgBMVCiH9X2NNIZd41UvvmBir0EzSWrLoYqyqp86K6UD0yd-mSVt-RsRKexi3gPw78IXOw2trMj7I4mdw14ZvoBwJxJNheuhAI-OG2TVU_9kVF3LBSCEVQjA4BFhnlbeafEzoeUFVyGBeyqTD3oRmUMjTPgyfCWB9zTVxCJ0opgA1j7HdpHKCxi45FAmdzxu49sYT32WzJJs0MYgyxaWP1k4HF6PzlV0WNLYAJyscj0g"/>
+</div>
+<span class="font-headline-sm text-headline-sm font-bold text-primary-container dark:text-primary tracking-wider">HORIZON 2094</span>
+</div>
+<!-- Desktop Nav Cluster (Hidden on Mobile) -->
+<nav class="hidden md:flex items-center gap-2">
+<a class="px-3 py-1.5 rounded-lg font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-150" href="#">Drive Now</a>
+<a class="px-3 py-1.5 rounded-lg font-label-sm text-label-sm text-primary-container font-bold bg-primary-container/10 transition-all duration-150" href="#">Top 100</a>
+<a class="px-3 py-1.5 rounded-lg font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-150" href="#">Garage</a>
+<a class="px-3 py-1.5 rounded-lg font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-150" href="#">Feedback</a>
+</nav>
+<div class="flex items-center gap-2">
+<div class="skew-tactical bg-primary-container/15 border border-primary-container/50 px-3 py-1 rounded">
+<span class="unskew-tactical block font-label-sm text-label-sm text-primary-container font-bold">LVL 18</span>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="max-w-5xl mx-auto px-4 pt-5 space-y-5 relative z-10">
+<!-- 1. Driver Profile Header -->
+<section class="chamfer-card bg-surface-container-low/85 backdrop-blur-md border border-outline-variant/60 p-4 md:p-5 relative overflow-hidden">
+<div class="absolute top-0 left-0 w-1 h-full bg-primary-container"></div>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+<div class="flex items-center gap-3.5">
+<div class="w-14 h-14 rounded-lg overflow-hidden border border-primary-container/70 glow-cyan shrink-0 bg-surface-container-lowest">
+<img class="w-full h-full object-cover" data-alt="Close-up cyberpunk driver avatar in a high-tech cockpit, wearing a tactical racing suit with glowing cyan telemetry strips and a reflective visor showing neon highway lights, crisp 90s anime style, deep graphite and electric cyan palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1es-Pr_SOK0BsnIUrnGBHxBSkG98hEIDyE3O6pqNhPnAanxmMJmQ12WOL5SG0mroxMt-Mc3D0SmVm_VxsKDR3DF2Hl9_CmijM19R3702v8RKB02H-l--UryYYSjEisupEiDs98PjAgiKZPz-t6nWcz3IqGltDWLTQ99JvZj-cyWiw_am6IAUfNe2qs17V-nC0JQ-GlRfczhtyE8CEqRIa6lbPwWaeNCvdlsY68s1M_FrBIOCSXpD1pOLuHYEO1A"/>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<h1 class="font-headline-lg-mobile md:font-headline-md text-headline-lg-mobile md:text-headline-md text-on-surface tracking-tight">RUNNER_2094</h1>
+<span class="px-2 py-0.5 bg-tertiary-fixed-dim/15 border-l-2 border-tertiary-fixed-dim font-label-sm text-label-sm text-tertiary-fixed-dim">S+ CLASS</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Tokyo Expressway Division â€¢ Season 04</p>
+</div>
+</div>
+<!-- Level 18 XP Progress -->
+<div class="w-full sm:w-64 bg-surface-container-lowest/90 border border-outline-variant/50 rounded-lg p-3">
+<div class="flex justify-between items-center mb-1.5">
+<span class="font-label-sm text-label-sm text-primary-container">LEVEL 18 XP</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">14,200 / 18,000</span>
+</div>
+<div class="w-full h-2 bg-surface-container-highest rounded-sm overflow-hidden flex gap-0.5 p-0.5">
+<div class="h-full bg-primary-container rounded-sm glow-cyan" style="width: 79%;"></div>
+</div>
+</div>
+</div>
+<!-- Key Telemetry Stats -->
+<div class="grid grid-cols-3 gap-2.5 mt-4 pt-4 border-t border-outline-variant/40">
+<div class="bg-surface-container-lowest/80 border border-outline-variant/40 rounded-lg p-2.5 md:p-3">
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Total Distance</span>
+<span class="block font-headline-sm md:font-headline-md text-headline-sm md:text-headline-md text-primary mt-1 tabular-nums">1,428.6 KM</span>
+</div>
+<div class="bg-surface-container-lowest/80 border border-outline-variant/40 rounded-lg p-2.5 md:p-3">
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Clean Drive Avg</span>
+<span class="block font-headline-sm md:font-headline-md text-headline-sm md:text-headline-md text-primary-container mt-1 tabular-nums">95.8%</span>
+</div>
+<div class="bg-surface-container-lowest/80 border border-outline-variant/40 rounded-lg p-2.5 md:p-3">
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Best Score</span>
+<span class="block font-headline-sm md:font-headline-md text-headline-sm md:text-headline-md text-tertiary-fixed-dim mt-1 tabular-nums">142,680</span>
+</div>
+</div>
+</section>
+<!-- 2. Tab Toggle + YouTube Playables Sync Badge -->
+<section class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+<div class="inline-flex bg-surface-container-low/90 border border-outline-variant/60 p-1 rounded-lg" role="tablist">
+<button class="tab-btn px-3.5 py-1.5 rounded font-label-md text-label-md bg-primary-container text-on-primary-container transition-all duration-150" data-tab="career" type="button">Career Stats</button>
+<button class="tab-btn px-3.5 py-1.5 rounded font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all duration-150" data-tab="achievements" type="button">Achievements</button>
+<button class="tab-btn px-3.5 py-1.5 rounded font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all duration-150" data-tab="rankings" type="button">Rankings</button>
+</div>
+<!-- YouTube Playables Score Sync Badge -->
+<div class="inline-flex items-center gap-2 bg-surface-container-low/85 border border-primary-container/30 px-3 py-1.5 rounded-lg self-start sm:self-auto">
+<span class="material-symbols-outlined text-primary-container text-base" data-icon="sync">sync</span>
+<span class="font-label-sm text-label-sm text-on-surface">YouTube Playables Score Synced</span>
+<span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
+</div>
+</section>
+<!-- 3. Active Missions List -->
+<section class="space-y-3" id="section-missions">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-sm text-headline-sm text-on-surface flex items-center gap-2">
+<span class="w-1.5 h-4 bg-secondary-container inline-block"></span>
+          Active Missions
+        </h2>
+<span class="font-label-sm text-label-sm text-on-surface-variant">2 / 2 IN PROGRESS</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+<!-- Mission Card 1 -->
+<div class="bg-surface-container-low/85 backdrop-blur-md border border-outline-variant/60 rounded-xl p-4 hover:border-primary-container/60 transition-colors">
+<div class="flex justify-between items-start gap-2">
+<div>
+<span class="font-label-sm text-label-sm text-primary-container">DAILY SPRINT</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-0.5">Apex Drift Master</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Chain clean drifts on Neo-Shibuya Loop</p>
+</div>
+<div class="skew-tactical bg-tertiary-fixed-dim/15 border border-tertiary-fixed-dim/50 px-2.5 py-1 rounded shrink-0">
+<span class="unskew-tactical block font-label-md text-label-md text-tertiary-fixed-dim">+1,500 CR</span>
+</div>
+</div>
+<div class="mt-3.5">
+<div class="flex justify-between font-label-sm text-label-sm text-on-surface-variant mb-1.5">
+<span>PROGRESS</span>
+<span class="text-on-surface">18 / 25 DRIFTS</span>
+</div>
+<div class="w-full h-2 bg-surface-container-lowest rounded-sm overflow-hidden">
+<div class="h-full bg-primary-container rounded-sm" style="width: 72%;"></div>
+</div>
+</div>
+</div>
+<!-- Mission Card 2 -->
+<div class="bg-surface-container-low/85 backdrop-blur-md border border-outline-variant/60 rounded-xl p-4 hover:border-secondary-container/60 transition-colors">
+<div class="flex justify-between items-start gap-2">
+<div>
+<span class="font-label-sm text-label-sm text-secondary">WEEKLY ENDURANCE</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-0.5">Zero-Collision Streak</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Maintain 240+ KM/H without wall contact</p>
+</div>
+<div class="skew-tactical bg-tertiary-fixed-dim/15 border border-tertiary-fixed-dim/50 px-2.5 py-1 rounded shrink-0">
+<span class="unskew-tactical block font-label-md text-label-md text-tertiary-fixed-dim">+2,500 CR</span>
+</div>
+</div>
+<div class="mt-3.5">
+<div class="flex justify-between font-label-sm text-label-sm text-on-surface-variant mb-1.5">
+<span>PROGRESS</span>
+<span class="text-on-surface">42.5 / 50.0 KM</span>
+</div>
+<div class="w-full h-2 bg-surface-container-lowest rounded-sm overflow-hidden">
+<div class="h-full bg-secondary-container rounded-sm" style="width: 85%;"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Achievements Grid -->
+<section class="space-y-3" id="section-achievements">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-sm text-headline-sm text-on-surface flex items-center gap-2">
+<span class="w-1.5 h-4 bg-tertiary-fixed-dim inline-block"></span>
+          Achievements
+        </h2>
+<span class="font-label-sm text-label-sm text-tertiary-fixed-dim">4 / 6 UNLOCKED</span>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+<!-- Unlocked 1 -->
+<div class="bg-surface-container-low/85 backdrop-blur-md border border-tertiary-fixed-dim/50 rounded-xl p-3.5 flex flex-col justify-between">
+<div class="flex items-center justify-between mb-2">
+<div class="w-9 h-9 rounded-lg bg-tertiary-fixed-dim/15 border border-tertiary-fixed-dim/50 flex items-center justify-center text-tertiary-fixed-dim">
+<span class="material-symbols-outlined" data-icon="bolt" data-weight="fill" style="font-variation-settings: 'FILL' 1;">bolt</span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary-fixed-dim">UNLOCKED</span>
+</div>
+<div>
+<h3 class="font-label-md text-label-md text-on-surface">Mach 0.3 Club</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Hit 360 KM/H on Wangan</p>
+</div>
+</div>
+<!-- Unlocked 2 -->
+<div class="bg-surface-container-low/85 backdrop-blur-md border border-tertiary-fixed-dim/50 rounded-xl p-3.5 flex flex-col justify-between">
+<div class="flex items-center justify-between mb-2">
+<div class="w-9 h-9 rounded-lg bg-tertiary-fixed-dim/15 border border-tertiary-fixed-dim/50 flex items-center justify-center text-tertiary-fixed-dim">
+<span class="material-symbols-outlined" data-icon="local_fire_department" data-weight="fill" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary-fixed-dim">UNLOCKED</span>
+</div>
+<div>
+<h3 class="font-label-md text-label-md text-on-surface">Nitrous Overlord</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">50x Boost Chains</p>
+</div>
+</div>
+<!-- Unlocked 3 -->
+<div class="bg-surface-container-low/85 backdrop-blur-md border border-tertiary-fixed-dim/50 rounded-xl p-3.5 flex flex-col justify-between">
+<div class="flex items-center justify-between mb-2">
+<div class="w-9 h-9 rounded-lg bg-tertiary-fixed-dim/15 border border-tertiary-fixed-dim/50 flex items-center justify-center text-tertiary-fixed-dim">
+<span class="material-symbols-outlined" data-icon="verified" data-weight="fill" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary-fixed-dim">UNLOCKED</span>
+</div>
+<div>
+<h3 class="font-label-md text-label-md text-on-surface">Ghost Protocol</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">10 Clean Races in a row</p>
+</div>
+</div>
+<!-- Unlocked 4 -->
+<div class="bg-surface-container-low/85 backdrop-blur-md border border-tertiary-fixed-dim/50 rounded-xl p-3.5 flex flex-col justify-between">
+<div class="flex items-center justify-between mb-2">
+<div class="w-9 h-9 rounded-lg bg-tertiary-fixed-dim/15 border border-tertiary-fixed-dim/50 flex items-center justify-center text-tertiary-fixed-dim">
+<span class="material-symbols-outlined" data-icon="military_tech" data-weight="fill" style="font-variation-settings: 'FILL' 1;">military_tech</span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary-fixed-dim">UNLOCKED</span>
+</div>
+<div>
+<h3 class="font-label-md text-label-md text-on-surface">Top 1% Runner</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Rank #142 Global</p>
+</div>
+</div>
+<!-- Locked 1 -->
+<div class="bg-surface-container-lowest/70 backdrop-blur-md border border-outline-variant/40 rounded-xl p-3.5 flex flex-col justify-between opacity-75">
+<div class="flex items-center justify-between mb-2">
+<div class="w-9 h-9 rounded-lg bg-surface-container-high border border-outline-variant/50 flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="lock">lock</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">LOCKED</span>
+</div>
+<div>
+<h3 class="font-label-md text-label-md text-on-surface">Midnight Touge</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Beat 01:42.00 on Akagi</p>
+</div>
+</div>
+<!-- Locked 2 -->
+<div class="bg-surface-container-lowest/70 backdrop-blur-md border border-outline-variant/40 rounded-xl p-3.5 flex flex-col justify-between opacity-75">
+<div class="flex items-center justify-between mb-2">
+<div class="w-9 h-9 rounded-lg bg-surface-container-high border border-outline-variant/50 flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="lock">lock</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">LOCKED</span>
+</div>
+<div>
+<h3 class="font-label-md text-label-md text-on-surface">Legend of 2094</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Reach Driver Level 25</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. Unlockable Cars & Rankings Summary -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-4" id="section-rankings">
+<!-- Next Unlockable Chassis -->
+<div class="chamfer-card bg-surface-container-low/85 backdrop-blur-md border border-outline-variant/60 p-4 flex flex-col justify-between">
+<div class="flex items-center justify-between mb-3">
+<span class="font-label-sm text-label-sm text-primary-container">NEXT UNLOCKABLE CHASSIS</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">UNLOCKS AT LVL 20</span>
+</div>
+<div class="flex items-center gap-3.5">
+<div class="w-24 h-16 rounded-lg overflow-hidden border border-primary-container/40 bg-surface-container-lowest shrink-0">
+<img class="w-full h-full object-cover" data-alt="Futuristic 90s-anime cyberpunk wedge supercar chassis in matte obsidian graphite with glowing electric cyan underglow and sleek aerodynamic rear wing, parked in a dark neon-lit Tokyo garage, high-contrast cel-shaded rendering." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdxnFrJOYqwKGqCibn3icYNWaUKJqSeftmkjM0-sxBPqETLrghMi_JsOHxBCJUxzWj8ZG7rTBaDkDQwn4waE6IOa_k7_mm-nhMPH-VfITL-4CMuwaIO8F4i3iGvUrtxXWJMRSLmknX8X1enrLQtFHXozLtjfidPelFpYZFwy6P1ceZpMxeCrg5QfJIKNiKgjtPB7h67JlFP5IwJH4dmmriVefiA167SalcvSCLBk5fVERXiQpvPYNVEIVys873-A"/>
+</div>
+<div class="flex-1 min-w-0">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">Kurogane GT-94</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Twin-Plasma Aero â€¢ S-Tier</p>
+<div class="mt-2 w-full h-1.5 bg-surface-container-lowest rounded-sm overflow-hidden">
+<div class="h-full bg-primary-container" style="width: 90%;"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Podium #1 - #3 Medals Summary -->
+<div class="bg-surface-container-low/85 backdrop-blur-md border border-outline-variant/60 rounded-xl p-4 flex flex-col justify-between">
+<div class="flex items-center justify-between mb-3">
+<span class="font-label-sm text-label-sm text-tertiary-fixed-dim">PODIUM MEDALS SUMMARY</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">GLOBAL #142</span>
+</div>
+<div class="grid grid-cols-3 gap-2.5">
+<div class="bg-surface-container-lowest/90 border border-tertiary-fixed-dim/50 rounded-lg p-2.5 text-center">
+<span class="block font-label-sm text-label-sm text-tertiary-fixed-dim">#1 GOLD</span>
+<span class="block font-headline-md text-headline-md text-on-surface mt-0.5 tabular-nums">24</span>
+</div>
+<div class="bg-surface-container-lowest/90 border border-outline/40 rounded-lg p-2.5 text-center">
+<span class="block font-label-sm text-label-sm text-on-surface-variant">#2 SILVER</span>
+<span class="block font-headline-md text-headline-md text-on-surface mt-0.5 tabular-nums">19</span>
+</div>
+<div class="bg-surface-container-lowest/90 border border-secondary/40 rounded-lg p-2.5 text-center">
+<span class="block font-label-sm text-label-sm text-secondary">#3 BRONZE</span>
+<span class="block font-headline-md text-headline-md text-on-surface mt-0.5 tabular-nums">11</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 py-2 bg-surface-container/90 dark:bg-surface-container-lowest/90 backdrop-blur-md shadow-lg">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface rounded-lg transition-all duration-150 active:scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="sports_motorsports">sports_motorsports</span>
+<span class="font-label-sm text-label-sm mt-0.5">Drive Now</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container dark:bg-primary-container text-on-primary-container dark:text-on-primary-container rounded-lg px-3 py-1.5 transition-all duration-150 active:scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="leaderboard" data-weight="fill" style="font-variation-settings: 'FILL' 1;">leaderboard</span>
+<span class="font-label-sm text-label-sm mt-0.5">Top 100</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface rounded-lg transition-all duration-150 active:scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="directions_car">directions_car</span>
+<span class="font-label-sm text-label-sm mt-0.5">Garage</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface rounded-lg transition-all duration-150 active:scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="campaign">campaign</span>
+<span class="font-label-sm text-label-sm mt-0.5">Feedback</span>
+</a>
+</nav>
+<script>
+    const tabButtons = document.querySelectorAll('.tab-btn');
+    tabButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        tabButtons.forEach((b) => {
+          b.classList.remove('bg-primary-container', 'text-on-primary-container');
+          b.classList.add('text-on-surface-variant');
+        });
+        btn.classList.add('bg-primary-container', 'text-on-primary-container');
+        btn.classList.remove('text-on-surface-variant');
+
+        const target = btn.getAttribute('data-tab');
+        const sections = {
+          career: document.getElementById('section-missions'),
+          achievements: document.getElementById('section-achievements'),
+          rankings: document.getElementById('section-rankings')
+        };
+        if (sections[target]) {
+          sections[target].scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+      });
+    });
+  </script>
+</body></html>

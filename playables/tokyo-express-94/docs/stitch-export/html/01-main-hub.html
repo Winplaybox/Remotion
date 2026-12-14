@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>HORIZON 2094 â€” Cyberpunk Arcade Driving</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-surface-variant": "#b9cacb",
+            "on-primary-container": "#006970",
+            "on-secondary-container": "#fffbff",
+            "inverse-surface": "#e1e2eb",
+            "on-secondary-fixed": "#3e001e",
+            "tertiary-container": "#ffd386",
+            "error": "#ffb4ab",
+            "surface-variant": "#33353c",
+            "tertiary-fixed-dim": "#ffba20",
+            "on-tertiary": "#412d00",
+            "surface-dim": "#11131a",
+            "surface-container-lowest": "#0c0e14",
+            "surface-container-low": "#191b22",
+            "outline": "#849495",
+            "error-container": "#93000a",
+            "on-primary-fixed-variant": "#004f54",
+            "on-error": "#690005",
+            "on-secondary": "#640034",
+            "secondary-container": "#e1037d",
+            "secondary-fixed-dim": "#ffb0c9",
+            "on-background": "#e1e2eb",
+            "secondary": "#ffb0c9",
+            "on-error-container": "#ffdad6",
+            "outline-variant": "#3b494b",
+            "surface": "#11131a",
+            "inverse-primary": "#006970",
+            "surface-container": "#1d1f26",
+            "background": "#11131a",
+            "secondary-fixed": "#ffd9e3",
+            "on-secondary-fixed-variant": "#8e004c",
+            "tertiary": "#fff4e8",
+            "surface-bright": "#373940",
+            "on-surface": "#e1e2eb",
+            "surface-container-high": "#282a31",
+            "primary-fixed": "#7df4ff",
+            "surface-tint": "#00dbe9",
+            "on-primary-fixed": "#002022",
+            "tertiary-fixed": "#ffdea8",
+            "on-primary": "#00363a",
+            "on-tertiary-fixed": "#271900",
+            "primary-fixed-dim": "#00dbe9",
+            "inverse-on-surface": "#2e3037",
+            "surface-container-highest": "#33353c",
+            "primary": "#dbfcff",
+            "primary-container": "#00f0ff",
+            "on-tertiary-container": "#7d5800",
+            "on-tertiary-fixed-variant": "#5e4200"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "gutter": "0.75rem",
+            "space-sm": "0.5rem",
+            "space-lg": "1rem",
+            "space-xs": "0.25rem",
+            "space-md": "0.75rem",
+            "space-xl": "1.5rem",
+            "margin": "1rem"
+          },
+          "fontFamily": {
+            "body-lg": ["Inter"],
+            "headline-md": ["Space Grotesk"],
+            "body-sm": ["Inter"],
+            "headline-lg": ["Space Grotesk"],
+            "headline-lg-mobile": ["Space Grotesk"],
+            "headline-sm": ["Space Grotesk"],
+            "label-lg": ["JetBrains Mono"],
+            "body-md": ["Inter"],
+            "label-sm": ["JetBrains Mono"],
+            "label-md": ["JetBrains Mono"]
+          },
+          "fontSize": {
+            "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-md": ["24px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "headline-lg": ["40px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-sm": ["18px", { "lineHeight": "22px", "letterSpacing": "0em", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "18px", "letterSpacing": "0.08em", "fontWeight": "700" }],
+            "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.1em", "fontWeight": "600" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .vhs-scanlines {
+      background: repeating-linear-gradient(
+        to bottom,
+        transparent 0px,
+        transparent 2px,
+        rgba(0, 0, 0, 0.25) 3px,
+        rgba(0, 0, 0, 0.25) 4px
+      );
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    .chamfer-card {
+      clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 0 100%);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md text-body-md min-h-screen flex flex-col relative overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container">
+<!-- VHS Scanline Overlay -->
+<div class="vhs-scanlines pointer-events-none fixed inset-0 z-50 opacity-30"></div>
+<!-- TopAppBar -->
+<header class="sticky top-0 z-40 w-full bg-surface-container/85 dark:bg-surface-container-low/85 backdrop-blur-md">
+<div class="flex justify-between items-center w-full px-4 py-2">
+<!-- Leading: Cyberpunk Driver Avatar + Brand Title -->
+<div class="flex items-center gap-3">
+<div class="relative w-9 h-9 rounded-lg overflow-hidden border border-primary-container/60 bg-surface-container-lowest shrink-0">
+<img class="w-full h-full object-cover" data-alt="90s anime cyberpunk street racer portrait wearing a sleek matte black visor helmet with glowing neon cyan HUD reflections, midnight obsidian background, cel-shaded retro OVA aesthetic, dramatic rim lighting in electric cyan and magenta" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAivwhPBMuiKx_MZKJ5z0vK4u4beEV7clVgTr9QMZXqH7l_iKyodzjKjyZiMZ6B1o3zKTohlsdE1BM1RnXBR9nNqQ_5HGwjCsr4YD5T41EDcU4puGRKPE59wqESBzJHeRErQI1kuPNm3z7S-_MExN8_kzyRrL-rUazG1M5pSdvJYWMhlqgYZB6TepXyR5ODwVHZcBNnf9OHJd-dZ9YuWfHQYi4LX_8x-sR7rIs2plixNDgsZJPN6qObxEthCpVOYA"/>
+<span class="absolute bottom-0 right-0 w-2 h-2 bg-primary-container rounded-full"></span>
+</div>
+<div class="flex flex-col">
+<h1 class="text-headline-sm font-headline-sm font-bold text-primary-container dark:text-primary tracking-wider leading-none">HORIZON 2094</h1>
+<span class="font-label-sm text-label-sm text-on-surface-variant tracking-widest">SYS.VER 94.2 // PLAYABLES</span>
+</div>
+</div>
+<!-- Trailing: LVL 18 Badge -->
+<div class="flex items-center gap-2">
+<div class="-skew-x-12 bg-secondary-container/20 border border-secondary-container px-2.5 py-1 rounded">
+<span class="block skew-x-12 font-label-md text-label-md text-secondary-fixed font-bold">LVL 18</span>
+</div>
+</div>
+</div>
+<!-- Driver Telemetry Strip: Odometer & Fuel-Cell Efficiency -->
+<div class="px-4 pb-2.5 pt-1 flex items-center justify-between gap-3 bg-surface-container-lowest/60">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-base" data-icon="speed">speed</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">TOTAL ODOMETER</span>
+<span class="font-label-md text-label-md text-primary font-bold tabular-nums">1,428.6 KM</span>
+</div>
+</div>
+<div class="flex-1 max-w-[170px] flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">FUEL-CELL</span>
+<span class="font-label-sm text-label-sm text-tertiary-fixed-dim font-bold tabular-nums">94.2% EFF</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-highest rounded-full overflow-hidden flex">
+<div class="h-full bg-gradient-to-r from-tertiary-fixed-dim to-primary-container w-[94%]"></div>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 flex flex-col gap-4 px-4 pt-3 pb-24 max-w-2xl w-full mx-auto">
+<!-- Section 1: Global City Selector Carousel -->
+<section aria-label="Global City Selector" class="flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="w-1 h-3.5 bg-primary-container inline-block"></span>
+<h2 class="font-label-lg text-label-lg text-on-surface tracking-wider">SECTOR SELECT</h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">4 ZONES ONLINE</span>
+</div>
+<div class="flex gap-3 overflow-x-auto no-scrollbar py-1.5 px-0.5 snap-x snap-mandatory" id="city-carousel">
+<!-- Card 1: Tokyo Shuto 2094 (Active) -->
+<button class="city-card snap-start shrink-0 w-56 -skew-x-6 bg-surface-container/90 border border-primary-container rounded-lg p-3 text-left transition-all duration-150 active:scale-95 shadow-[0_0_12px_rgba(0,240,255,0.3)]" data-city="Tokyo Shuto 2094" data-country="Japan" data-drive="LHT" data-grip="WET / 88% GRIP" data-unit="KM/H" type="button">
+<div class="skew-x-6 flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-primary-container font-bold">JPN // SECTOR 01</span>
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+</div>
+<div>
+<p class="font-headline-sm text-headline-sm text-primary leading-tight">Tokyo Shuto 2094</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Japan</p>
+</div>
+<div class="flex items-center gap-1.5 pt-1">
+<span class="font-label-sm text-label-sm bg-primary-container/20 text-primary-container border-l-2 border-primary-container px-1.5 py-0.5">LHT</span>
+<span class="font-label-sm text-label-sm bg-surface-container-high text-on-surface border-l-2 border-secondary-container px-1.5 py-0.5">KM/H</span>
+</div>
+</div>
+</button>
+<!-- Card 2: Mumbai Sea-Link 2094 -->
+<button class="city-card snap-start shrink-0 w-56 -skew-x-6 bg-surface-container-low/85 border border-outline-variant/60 hover:border-primary-container/60 rounded-lg p-3 text-left transition-all duration-150 active:scale-95" data-city="Mumbai Sea-Link 2094" data-country="India" data-drive="LHT" data-grip="MONSOON / 76% GRIP" data-unit="KM/H" type="button">
+<div class="skew-x-6 flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">IND // SECTOR 02</span>
+<span class="w-2 h-2 rounded-full bg-outline-variant"></span>
+</div>
+<div>
+<p class="font-headline-sm text-headline-sm text-on-surface leading-tight">Mumbai Sea-Link 2094</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">India</p>
+</div>
+<div class="flex items-center gap-1.5 pt-1">
+<span class="font-label-sm text-label-sm bg-surface-container-high text-on-surface-variant border-l-2 border-primary-container px-1.5 py-0.5">LHT</span>
+<span class="font-label-sm text-label-sm bg-surface-container-high text-on-surface-variant border-l-2 border-secondary-container px-1.5 py-0.5">KM/H</span>
+</div>
+</div>
+</button>
+<!-- Card 3: Dubai Sheikh Zayed 2094 -->
+<button class="city-card snap-start shrink-0 w-56 -skew-x-6 bg-surface-container-low/85 border border-outline-variant/60 hover:border-primary-container/60 rounded-lg p-3 text-left transition-all duration-150 active:scale-95" data-city="Dubai Sheikh Zayed 2094" data-country="UAE" data-drive="RHT" data-grip="DRY / 96% GRIP" data-unit="KM/H" type="button">
+<div class="skew-x-6 flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">UAE // SECTOR 03</span>
+<span class="w-2 h-2 rounded-full bg-outline-variant"></span>
+</div>
+<div>
+<p class="font-headline-sm text-headline-sm text-on-surface leading-tight">Dubai Sheikh Zayed 2094</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">UAE</p>
+</div>
+<div class="flex items-center gap-1.5 pt-1">
+<span class="font-label-sm text-label-sm bg-surface-container-high text-on-surface-variant border-l-2 border-tertiary-fixed-dim px-1.5 py-0.5">RHT</span>
+<span class="font-label-sm text-label-sm bg-surface-container-high text-on-surface-variant border-l-2 border-secondary-container px-1.5 py-0.5">KM/H</span>
+</div>
+</div>
+</button>
+<!-- Card 4: New York FDR 2094 -->
+<button class="city-card snap-start shrink-0 w-56 -skew-x-6 bg-surface-container-low/85 border border-outline-variant/60 hover:border-primary-container/60 rounded-lg p-3 text-left transition-all duration-150 active:scale-95" data-city="New York FDR 2094" data-country="USA" data-drive="RHT" data-grip="DAMP / 84% GRIP" data-unit="MPH" type="button">
+<div class="skew-x-6 flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">USA // SECTOR 04</span>
+<span class="w-2 h-2 rounded-full bg-outline-variant"></span>
+</div>
+<div>
+<p class="font-headline-sm text-headline-sm text-on-surface leading-tight">New York FDR 2094</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">USA</p>
+</div>
+<div class="flex items-center gap-1.5 pt-1">
+<span class="font-label-sm text-label-sm bg-surface-container-high text-on-surface-variant border-l-2 border-tertiary-fixed-dim px-1.5 py-0.5">RHT</span>
+<span class="font-label-sm text-label-sm bg-surface-container-high text-on-surface-variant border-l-2 border-tertiary-fixed-dim px-1.5 py-0.5">MPH</span>
+</div>
+</div>
+</button>
+</div>
+</section>
+<!-- Section 2: Live 3D Viewport Preview Card -->
+<section aria-label="Live 3D Viewport Preview" class="flex-1 flex flex-col">
+<div class="chamfer-card relative w-full h-80 sm:h-96 bg-surface-container-lowest border border-primary-container/40 overflow-hidden flex flex-col justify-between">
+<!-- 3D Viewport Render Image -->
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="90s anime cyberpunk wide-angle shot of a sleek futuristic cyber-coupe sports car speeding across a rain-soaked elevated expressway bridge at midnight, glowing neon cyan and magenta tail-light trails, towering brutalist megastructures in the background, wet asphalt reflections, cel-shaded retro OVA aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCak-RGdqvQrt25neDquWlb_G9HduzUKrCum_tlN7aNuuT6Yc-GPVVLswiVwDc5nQoU1HA4yG6vFta1Efb2FQxH4x8NiG1opfGXUbpukTLhttIPolQv6DTaKepAXHXzDlfgC3og5d4UanLJPsy-RErw1D6qJDoa-5qxYZFIG6cXcKj8UuzA9vIIlERiTVe0LXm1azxnlqaQo9prTPV94IhuAeTHh9IzKdAtyUmHXndrxhs46EB4kJz38pPthfDojw"/>
+<!-- Subtle Vignette & HUD Gradient -->
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/20 to-surface-container-lowest/60"></div>
+<!-- Top VHS Telemetry Overlay -->
+<div class="relative z-10 flex items-center justify-between p-3">
+<div class="flex items-center gap-2 bg-surface-container-lowest/80 backdrop-blur-md px-2.5 py-1 rounded border border-outline-variant/50">
+<span class="w-2 h-2 rounded-full bg-secondary-container animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-secondary-fixed font-bold">REC</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">|</span>
+<span class="font-label-sm text-label-sm text-primary-container">60FPS</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">|</span>
+<span class="font-label-sm text-label-sm text-on-surface">CAM 01</span>
+</div>
+<div class="bg-surface-container-lowest/80 backdrop-blur-md px-2.5 py-1 rounded border border-tertiary-fixed-dim/50">
+<span class="font-label-sm text-label-sm text-tertiary-fixed-dim font-bold" id="viewport-grip">WET / 88% GRIP</span>
+</div>
+</div>
+<!-- Bottom Viewport Info & Launch CTA -->
+<div class="relative z-10 p-3.5 flex items-end justify-between gap-3">
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-primary-container tracking-widest">LIVE 3D PREVIEW</span>
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-primary leading-none" id="viewport-city">Tokyo Shuto 2094</h3>
+<div class="flex items-center gap-2 mt-1">
+<span class="font-label-md text-label-md text-on-surface-variant" id="viewport-meta">Japan â€¢ LHT â€¢ KM/H</span>
+</div>
+</div>
+<button class="-skew-x-12 bg-primary-container text-on-primary-container px-4 py-2.5 rounded font-label-lg text-label-lg font-bold shadow-[0_0_15px_rgba(0,240,255,0.45)] active:scale-95 transition-all duration-150 shrink-0" type="button">
+<span class="block skew-x-12">RACE</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav aria-label="Primary Navigation" class="bg-surface-container/90 dark:bg-surface-container-lowest/90 backdrop-blur-md fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 py-2">
+<!-- Active Item: Drive Now -->
+<a class="flex flex-col items-center justify-center bg-primary-container dark:bg-primary-container text-on-primary-container dark:text-on-primary-container rounded-lg px-3 py-1.5 active:scale-95 transition-all duration-150" href="#">
+<span class="material-symbols-outlined text-xl" data-icon="sports_motorsports" data-weight="fill" style="font-variation-settings: 'FILL' 1;">sports_motorsports</span>
+<span class="font-label-sm text-label-sm mt-0.5">Drive Now</span>
+</a>
+<!-- Inactive Item: Top 100 -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface rounded-lg active:scale-95 transition-all duration-150" href="#">
+<span class="material-symbols-outlined text-xl" data-icon="leaderboard">leaderboard</span>
+<span class="font-label-sm text-label-sm mt-0.5">Top 100</span>
+</a>
+<!-- Inactive Item: Garage -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface rounded-lg active:scale-95 transition-all duration-150" href="#">
+<span class="material-symbols-outlined text-xl" data-icon="directions_car">directions_car</span>
+<span class="font-label-sm text-label-sm mt-0.5">Garage</span>
+</a>
+<!-- Inactive Item: Feedback -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface rounded-lg active:scale-95 transition-all duration-150" href="#">
+<span class="material-symbols-outlined text-xl" data-icon="campaign">campaign</span>
+<span class="font-label-sm text-label-sm mt-0.5">Feedback</span>
+</a>
+</nav>
+<script>
+    const cityCards = document.querySelectorAll('.city-card');
+    const viewportCity = document.getElementById('viewport-city');
+    const viewportMeta = document.getElementById('viewport-meta');
+    const viewportGrip = document.getElementById('viewport-grip');
+
+    cityCards.forEach((card) => {
+      card.addEventListener('click', () => {
+        cityCards.forEach((c) => {
+          c.classList.remove('border-primary-container', 'bg-surface-container/90', 'shadow-[0_0_12px_rgba(0,240,255,0.3)]');
+          c.classList.add('border-outline-variant/60', 'bg-surface-container-low/85');
+        });
+        card.classList.remove('border-outline-variant/60', 'bg-surface-container-low/85');
+        card.classList.add('border-primary-container', 'bg-surface-container/90', 'shadow-[0_0_12px_rgba(0,240,255,0.3)]');
+
+        viewportCity.textContent = card.dataset.city;
+        viewportMeta.textContent = `${card.dataset.country} â€¢ ${card.dataset.drive} â€¢ ${card.dataset.unit}`;
+        viewportGrip.textContent = card.dataset.grip;
+      });
+    });
+  </script>
+</body></html>

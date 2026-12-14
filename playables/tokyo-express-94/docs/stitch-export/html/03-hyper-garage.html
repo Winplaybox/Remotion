@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>HORIZON 2094 â€” HYPER GARAGE</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "primary-fixed": "#7df4ff",
+            "secondary-fixed-dim": "#ffb0c9",
+            "primary": "#dbfcff",
+            "secondary-fixed": "#ffd9e3",
+            "on-primary-container": "#006970",
+            "surface-tint": "#00dbe9",
+            "on-primary-fixed-variant": "#004f54",
+            "surface-container": "#1d1f26",
+            "on-surface-variant": "#b9cacb",
+            "on-secondary": "#640034",
+            "background": "#11131a",
+            "tertiary": "#fff4e8",
+            "surface-variant": "#33353c",
+            "primary-fixed-dim": "#00dbe9",
+            "outline-variant": "#3b494b",
+            "surface-dim": "#11131a",
+            "on-background": "#e1e2eb",
+            "tertiary-fixed-dim": "#ffba20",
+            "on-secondary-fixed": "#3e001e",
+            "inverse-surface": "#e1e2eb",
+            "inverse-on-surface": "#2e3037",
+            "secondary": "#ffb0c9",
+            "on-secondary-fixed-variant": "#8e004c",
+            "on-secondary-container": "#fffbff",
+            "on-tertiary-container": "#7d5800",
+            "on-primary": "#00363a",
+            "secondary-container": "#e1037d",
+            "error": "#ffb4ab",
+            "outline": "#849495",
+            "surface-container-lowest": "#0c0e14",
+            "surface-container-high": "#282a31",
+            "on-error": "#690005",
+            "on-surface": "#e1e2eb",
+            "on-primary-fixed": "#002022",
+            "tertiary-container": "#ffd386",
+            "tertiary-fixed": "#ffdea8",
+            "primary-container": "#00f0ff",
+            "surface-container-highest": "#33353c",
+            "on-tertiary-fixed-variant": "#5e4200",
+            "surface-container-low": "#191b22",
+            "surface-bright": "#373940",
+            "error-container": "#93000a",
+            "on-tertiary-fixed": "#271900",
+            "surface": "#11131a",
+            "on-tertiary": "#412d00",
+            "inverse-primary": "#006970",
+            "on-error-container": "#ffdad6"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-sm": "0.5rem",
+            "space-xs": "0.25rem",
+            "margin": "1rem",
+            "space-xl": "1.5rem",
+            "gutter": "0.75rem",
+            "space-lg": "1rem",
+            "space-md": "0.75rem"
+          },
+          "fontFamily": {
+            "headline-lg-mobile": ["Space Grotesk"],
+            "label-md": ["JetBrains Mono"],
+            "body-md": ["Inter"],
+            "headline-lg": ["Space Grotesk"],
+            "label-sm": ["JetBrains Mono"],
+            "label-lg": ["JetBrains Mono"],
+            "headline-md": ["Space Grotesk"],
+            "body-lg": ["Inter"],
+            "body-sm": ["Inter"],
+            "headline-sm": ["Space Grotesk"]
+          },
+          "fontSize": {
+            "headline-lg-mobile": ["28px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-lg": ["40px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.1em", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "18px", "letterSpacing": "0.08em", "fontWeight": "700" }],
+            "headline-md": ["24px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "headline-sm": ["18px", { "lineHeight": "22px", "letterSpacing": "0em", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .vhs-scanlines {
+      background: repeating-linear-gradient(
+        to bottom,
+        rgba(255, 255, 255, 0) 0px,
+        rgba(255, 255, 255, 0) 2px,
+        rgba(0, 240, 255, 0.03) 3px,
+        rgba(0, 0, 0, 0.04) 4px
+      );
+    }
+    .chamfer-card {
+      clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 14px 100%, 0 calc(100% - 14px));
+    }
+    .chamfer-btn {
+      clip-path: polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%);
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased min-h-screen pb-24 selection:bg-primary-container selection:text-on-primary-container relative overflow-x-hidden">
+<!-- VHS & CRT Scanline Overlay -->
+<div class="vhs-scanlines pointer-events-none fixed inset-0 z-50"></div>
+<!-- TopAppBar (Shared Component) -->
+<header class="sticky top-0 z-40 w-full bg-surface-container/85 dark:bg-surface-container-low/85 backdrop-blur-md shadow-lg shadow-surface-container-lowest/60">
+<div class="flex justify-between items-center w-full px-4 py-2">
+<!-- Leading: Driver Avatar + Brand Headline -->
+<div class="flex items-center gap-2.5">
+<div class="relative w-9 h-9 rounded-lg overflow-hidden border border-primary-container/60 bg-surface-container-lowest shrink-0">
+<img class="w-full h-full object-cover" data-alt="Close-up portrait of a 90s anime cyberpunk street racer wearing a sleek reflective visor helmet with glowing cyan HUD reflections, dark midnight background, sharp cel-shaded lines, neon magenta rim lighting, high-contrast retro-futurist OVA aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1YIbXofiP22g4WBopI76OSR3QLoGM9lr_TPkVNYPvzM7vGcejD1wEHzNYFOm0so6Fses02MZ0NZKDdCfZMH_kkEJX78oRSmZB6luHikWofh24Z2a83ga-rJySMb9sf_iOBAl9uM2zrb2P2PfaiS61bynvlu9ttvyATiOO8xovvYuOsHqWuO8WTIY6NWYwybNuwaiMIeqHiLEPBgPdvRWh3aK1nuh3tg3_yitFNl_O3HyIqk2PYrPKQgiKaEV53Q"/>
+</div>
+<div class="flex flex-col">
+<span class="text-headline-sm font-headline-sm font-bold text-primary-container dark:text-primary tracking-wider leading-none">HORIZON 2094</span>
+<div class="flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-primary-container text-[12px]" style="font-variation-settings: 'FILL' 1;">cloud_done</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Play Games Cloud Synced</span>
+</div>
+</div>
+</div>
+<!-- Trailing: Total Yen Balance + Driver Level -->
+<div class="flex items-center gap-2">
+<div class="flex items-center gap-1 bg-tertiary-fixed-dim/15 border border-tertiary-fixed-dim/40 px-2.5 py-1 rounded">
+<span class="font-label-md text-label-md text-tertiary-fixed-dim font-bold">Â¥ 4,850</span>
+</div>
+<div class="bg-primary-container/15 border border-primary-container/50 px-2.5 py-1 rounded">
+<span class="font-label-sm text-label-sm text-primary-container font-bold">LVL 18</span>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="px-4 pt-4 space-y-5 max-w-md mx-auto">
+<!-- Screen Title Banner -->
+<section class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-1.5 h-7 bg-primary-container -skew-x-12"></div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface tracking-tight">HYPER GARAGE</h1>
+</div>
+<div class="flex items-center gap-1.5 bg-surface-container-high px-2.5 py-1 rounded border border-outline-variant">
+<span class="w-2 h-2 rounded-full bg-secondary-container animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">BAY 04 // READY</span>
+</div>
+</section>
+<!-- 3D Turntable Vehicle Showcase Card -->
+<section class="chamfer-card bg-surface-container-low/90 backdrop-blur-md border border-primary-container/30 p-4 relative overflow-hidden">
+<!-- Subtle top-right corner accent -->
+<div class="flex items-center justify-between mb-2">
+<div>
+<span class="font-label-sm text-label-sm text-primary-container block">ACTIVE CHASSIS</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">'94 SHUTO GT</h2>
+</div>
+<span class="font-label-sm text-label-sm bg-secondary-container/20 text-secondary border border-secondary-container/50 px-2 py-0.5 rounded">S-CLASS</span>
+</div>
+<!-- 3D Turntable Vehicle Visual -->
+<div class="relative w-full h-48 rounded-lg overflow-hidden bg-surface-container-lowest border border-outline-variant/60 mb-3">
+<img class="w-full h-full object-cover" data-alt="Futuristic 1990s anime cyberpunk GT hyper-coupe sports car parked on a glowing circular neon cyan holographic turntable platform inside a dark high-tech underground Tokyo garage. Sleek aerodynamic body in pearl white with cyber magenta racing stripes, glowing rim lights, volumetric fog, sharp cel-shaded reflections, dark #11131a atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBT-N9dFvxDwI37oGtdcPSwPaZbLWACgc9P9Jg-ZZnK8fUBWCgv9W4jeLz2k4IgqQW7JJpVncFRK3J8QDMFS3A0xXDFr2NtZGtW4Jn-RjSo3onCjFIQSFgo2mjaqNR1s_8aUrh6hk8Lis-pMyuyYEn7j5-5SgtrG49mJ0M7zdAQQnaS0UFxZ49pu9xXoFlDfbyRkH8kGI_4MWr9XSI7rCSTy3Qjb3urOeNTMx7F1IKCQhVB72cbT3Vp7IyDvfoMPA"/>
+<!-- Turntable HUD Overlay -->
+<div class="absolute bottom-2 left-2 right-2 flex items-center justify-between pointer-events-none">
+<span class="font-label-sm text-label-sm bg-surface-container-lowest/80 backdrop-blur-sm text-primary-container px-2 py-0.5 rounded border border-primary-container/30">360Â° TURNTABLE</span>
+<span class="font-label-sm text-label-sm bg-surface-container-lowest/80 backdrop-blur-sm text-tertiary-fixed-dim px-2 py-0.5 rounded border border-tertiary-fixed-dim/30">PWR 742 HP</span>
+</div>
+</div>
+<!-- Paint / Body Selector Chips -->
+<div class="mb-4">
+<span class="font-label-sm text-label-sm text-on-surface-variant block mb-2">PAINT / BODY SPEC</span>
+<div class="grid grid-cols-2 gap-2" id="paint-selector">
+<button class="paint-chip flex items-center gap-2 px-2.5 py-1.5 rounded bg-primary-container/15 border border-primary-container text-primary-container transition-all active:scale-95" data-paint="Pearl White" type="button">
+<span class="w-3 h-3 rounded-sm bg-on-surface border border-outline"></span>
+<span class="font-label-sm text-label-sm">Pearl White</span>
+</button>
+<button class="paint-chip flex items-center gap-2 px-2.5 py-1.5 rounded bg-surface-container-high border border-outline-variant text-on-surface-variant hover:text-on-surface transition-all active:scale-95" data-paint="Cyber Magenta" type="button">
+<span class="w-3 h-3 rounded-sm bg-secondary-container border border-secondary"></span>
+<span class="font-label-sm text-label-sm">Cyber Magenta</span>
+</button>
+<button class="paint-chip flex items-center gap-2 px-2.5 py-1.5 rounded bg-surface-container-high border border-outline-variant text-on-surface-variant hover:text-on-surface transition-all active:scale-95" data-paint="Midnight Carbon" type="button">
+<span class="w-3 h-3 rounded-sm bg-surface-container-lowest border border-outline"></span>
+<span class="font-label-sm text-label-sm">Midnight Carbon</span>
+</button>
+<button class="paint-chip flex items-center gap-2 px-2.5 py-1.5 rounded bg-surface-container-high border border-outline-variant text-on-surface-variant hover:text-on-surface transition-all active:scale-95" data-paint="Gold Spec" type="button">
+<span class="w-3 h-3 rounded-sm bg-tertiary-fixed-dim border border-tertiary-container"></span>
+<span class="font-label-sm text-label-sm">Gold Spec</span>
+</button>
+</div>
+</div>
+<!-- Segmented Cyberpunk Stat Bars -->
+<div class="space-y-2.5 pt-2 border-t border-outline-variant/40">
+<!-- TOP SPEED -->
+<div>
+<div class="flex justify-between items-center mb-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant">TOP SPEED</span>
+<span class="font-label-md text-label-md text-primary-container">318 KM/H</span>
+</div>
+<div class="grid grid-cols-10 gap-1">
+<div class="h-2 bg-primary-container -skew-x-12"></div>
+<div class="h-2 bg-primary-container -skew-x-12"></div>
+<div class="h-2 bg-primary-container -skew-x-12"></div>
+<div class="h-2 bg-primary-container -skew-x-12"></div>
+<div class="h-2 bg-primary-container -skew-x-12"></div>
+<div class="h-2 bg-primary-container -skew-x-12"></div>
+<div class="h-2 bg-primary-container -skew-x-12"></div>
+<div class="h-2 bg-primary-container -skew-x-12"></div>
+<div class="h-2 bg-surface-container-highest -skew-x-12"></div>
+<div class="h-2 bg-surface-container-highest -skew-x-12"></div>
+</div>
+</div>
+<!-- HANDLING -->
+<div>
+<div class="flex justify-between items-center mb-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant">HANDLING</span>
+<span class="font-label-md text-label-md text-secondary">8.4 / 10</span>
+</div>
+<div class="grid grid-cols-10 gap-1">
+<div class="h-2 bg-secondary-container -skew-x-12"></div>
+<div class="h-2 bg-secondary-container -skew-x-12"></div>
+<div class="h-2 bg-secondary-container -skew-x-12"></div>
+<div class="h-2 bg-secondary-container -skew-x-12"></div>
+<div class="h-2 bg-secondary-container -skew-x-12"></div>
+<div class="h-2 bg-secondary-container -skew-x-12"></div>
+<div class="h-2 bg-secondary-container -skew-x-12"></div>
+<div class="h-2 bg-secondary-container -skew-x-12"></div>
+<div class="h-2 bg-surface-container-highest -skew-x-12"></div>
+<div class="h-2 bg-surface-container-highest -skew-x-12"></div>
+</div>
+</div>
+<!-- NITRO EFFICIENCY -->
+<div>
+<div class="flex justify-between items-center mb-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant">NITRO EFFICIENCY</span>
+<span class="font-label-md text-label-md text-tertiary-fixed-dim">92%</span>
+</div>
+<div class="grid grid-cols-10 gap-1">
+<div class="h-2 bg-tertiary-fixed-dim -skew-x-12"></div>
+<div class="h-2 bg-tertiary-fixed-dim -skew-x-12"></div>
+<div class="h-2 bg-tertiary-fixed-dim -skew-x-12"></div>
+<div class="h-2 bg-tertiary-fixed-dim -skew-x-12"></div>
+<div class="h-2 bg-tertiary-fixed-dim -skew-x-12"></div>
+<div class="h-2 bg-tertiary-fixed-dim -skew-x-12"></div>
+<div class="h-2 bg-tertiary-fixed-dim -skew-x-12"></div>
+<div class="h-2 bg-tertiary-fixed-dim -skew-x-12"></div>
+<div class="h-2 bg-tertiary-fixed-dim -skew-x-12"></div>
+<div class="h-2 bg-surface-container-highest -skew-x-12"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Unlockable Car Selector Horizontal Row -->
+<section>
+<div class="flex items-center justify-between mb-2.5">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">VEHICLE ROSTER</h3>
+<span class="font-label-sm text-label-sm text-primary-container">3 MODELS</span>
+</div>
+<div class="flex gap-3 overflow-x-auto no-scrollbar pb-1">
+<!-- Card 1: '94 Shuto GT (Unlocked) - Active -->
+<div class="min-w-[168px] shrink-0 bg-surface-container-low border-2 border-primary-container rounded-lg p-2.5 relative">
+<div class="h-20 rounded overflow-hidden bg-surface-container-lowest mb-2">
+<img class="w-full h-full object-cover" data-alt="Side profile of a 1994 Japanese cyberpunk GT coupe with pop-up headlights and glowing cyan underglow, dark Tokyo expressway backdrop, 90s anime cel-shaded style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6xK2y9GtYeMB4gOQjIo9Y7dSYdw-1KLWyyPHgFcwglWvdzRi7goE4BAve0ZvkP7TYASA1pznTrotdbeZcdLsghuOX5c_oj2lu0F4fXo9tY6AAUC76rhUTK_D_BGkm57lFd61XubfjbOA-XXtqxbkmsX5IL-tKLmCA7ZXrmu6rwFwvspmAj5L07bVO4K79-u72u_WYk_8SHBjS-mer95fekcF-XMIUZZfKh8eL9Qy6qfiwdCaR9e4jhgAJyTFSDw"/>
+</div>
+<p class="font-label-md text-label-md text-on-surface truncate">'94 Shuto GT</p>
+<span class="font-label-sm text-label-sm text-primary-container block mt-0.5">(Unlocked)</span>
+</div>
+<!-- Card 2: Mumbai Apex EV (Â¥ 2,500) -->
+<div class="min-w-[168px] shrink-0 bg-surface-container border border-outline-variant rounded-lg p-2.5 opacity-90 hover:border-secondary-container transition-colors">
+<div class="h-20 rounded overflow-hidden bg-surface-container-lowest mb-2 relative">
+<img class="w-full h-full object-cover" data-alt="Sleek futuristic electric hypercar in cyber magenta and matte black, glowing wheel rims, rainy neon Mumbai street reflections, 90s anime cyberpunk aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCxCHtFS_hSmwOnlCYQ9Wlt9qgKWBPRPCmQ34dwA-4uO1hf6ERHo3Riz_LMOwG0qbmeEVN_hCHZiEqg3D8aD1PwpqozsS5XY50n7IT8bsy6GqfMSvdhGPouLQs71_EKuTh1DeBZXe_6eTNZ55HCWEEkdgOQNAvh0ZDSt4HEs9OpgibbqKaxszVrx_WUDy09HRJCaHpcCL9fxWmSsC27O8m76wV5Bl0uvnfdTHm36S_njzbehVEq9adUfSaASNZRw"/>
+<span class="material-symbols-outlined absolute top-1.5 right-1.5 text-on-surface-variant text-[16px] bg-surface-container-lowest/80 p-0.5 rounded">lock</span>
+</div>
+<p class="font-label-md text-label-md text-on-surface truncate">Mumbai Apex EV</p>
+<span class="font-label-sm text-label-sm text-tertiary-fixed-dim block mt-0.5">(Â¥ 2,500)</span>
+</div>
+<!-- Card 3: Dubai Mirage Hyper (Â¥ 6,000) -->
+<div class="min-w-[168px] shrink-0 bg-surface-container border border-outline-variant rounded-lg p-2.5 opacity-90 hover:border-tertiary-fixed-dim transition-colors">
+<div class="h-20 rounded overflow-hidden bg-surface-container-lowest mb-2 relative">
+<img class="w-full h-full object-cover" data-alt="Ultra-low aerodynamic cyberpunk hypercar in gold and carbon fiber, twin plasma exhausts, futuristic Dubai neon skyline at night, 90s anime OVA visual style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5dXF7D4-cheG7L7GNd-DWObtQ59rPVJJrcnmBI7QG8J40rCJgbkhjAQgq-Z4-r3CBwrN_gQotW7u4yS_J6NsUhPd8OCiOyIeaFx7oodkDOz79iKBAVA5bmNhLC9m_qk8S6lIZtjj_nhr8S_t1DZv0XcY4Zwj7gPe7Y7foCH-z0lH3YqleQT4GBF89otxDQAK763Ni7a-n4o_Ot6Yj03Og6xaqB-dDb8gXHaFmGNH7sW5VzBFILWVssaH4oIMADw"/>
+<span class="material-symbols-outlined absolute top-1.5 right-1.5 text-on-surface-variant text-[16px] bg-surface-container-lowest/80 p-0.5 rounded">lock</span>
+</div>
+<p class="font-label-md text-label-md text-on-surface truncate">Dubai Mirage Hyper</p>
+<span class="font-label-sm text-label-sm text-tertiary-fixed-dim block mt-0.5">(Â¥ 6,000)</span>
+</div>
+</div>
+</section>
+<!-- Upgrade Deck Section -->
+<section class="pb-2">
+<div class="flex items-center justify-between mb-2.5">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">UPGRADE DECK</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">MODULAR BAY</span>
+</div>
+<div class="space-y-2.5">
+<!-- Upgrade 1: Twin-Turbo -->
+<div class="flex items-center justify-between bg-surface-container-low border border-outline-variant rounded-lg p-3">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded bg-primary-container/10 border border-primary-container/40 flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined">speed</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface">Twin-Turbo</span>
+<span class="font-label-sm text-label-sm bg-surface-container-highest text-primary-container px-1.5 py-0.5 rounded">LVL 03</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">+14 KM/H Boost</span>
+</div>
+</div>
+<button class="chamfer-btn bg-primary-container text-on-primary-fixed font-label-md text-label-md px-4 py-2 font-bold active:scale-95 transition-transform" type="button">
+            UPGRADE
+          </button>
+</div>
+<!-- Upgrade 2: Magnet Drift -->
+<div class="flex items-center justify-between bg-surface-container-low border border-outline-variant rounded-lg p-3">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded bg-secondary-container/15 border border-secondary-container/40 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">tire_repair</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface">Magnet Drift</span>
+<span class="font-label-sm text-label-sm bg-surface-container-highest text-secondary px-1.5 py-0.5 rounded">LVL 02</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">+18% Corner Grip</span>
+</div>
+</div>
+<button class="chamfer-btn bg-primary-container text-on-primary-fixed font-label-md text-label-md px-4 py-2 font-bold active:scale-95 transition-transform" type="button">
+            UPGRADE
+          </button>
+</div>
+<!-- Upgrade 3: Titan Chassis -->
+<div class="flex items-center justify-between bg-surface-container-low border border-outline-variant rounded-lg p-3">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded bg-tertiary-fixed-dim/15 border border-tertiary-fixed-dim/40 flex items-center justify-center text-tertiary-fixed-dim">
+<span class="material-symbols-outlined">shield</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface">Titan Chassis</span>
+<span class="font-label-sm text-label-sm bg-surface-container-highest text-tertiary-fixed-dim px-1.5 py-0.5 rounded">LVL 04</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">+25% Impact Armor</span>
+</div>
+</div>
+<button class="chamfer-btn bg-primary-container text-on-primary-fixed font-label-md text-label-md px-4 py-2 font-bold active:scale-95 transition-transform" type="button">
+            UPGRADE
+          </button>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Shared Component) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 py-2 bg-surface-container/90 dark:bg-surface-container-lowest/90 backdrop-blur-md shadow-2xl shadow-surface-container-lowest">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface rounded-lg active:scale-95 transition-all duration-150" href="#drive">
+<span class="material-symbols-outlined text-[20px]">sports_motorsports</span>
+<span class="text-label-sm font-label-sm mt-0.5">Drive Now</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface rounded-lg active:scale-95 transition-all duration-150" href="#top100">
+<span class="material-symbols-outlined text-[20px]">leaderboard</span>
+<span class="text-label-sm font-label-sm mt-0.5">Top 100</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container dark:bg-primary-container text-on-primary-container dark:text-on-primary-container rounded-lg px-3 py-1.5 active:scale-95 transition-all duration-150" href="#garage">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">directions_car</span>
+<span class="text-label-sm font-label-sm mt-0.5 font-bold">Garage</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface rounded-lg active:scale-95 transition-all duration-150" href="#feedback">
+<span class="material-symbols-outlined text-[20px]">campaign</span>
+<span class="text-label-sm font-label-sm mt-0.5">Feedback</span>
+</a>
+</nav>
+<script>
+    document.querySelectorAll('.paint-chip').forEach(chip => {
+      chip.addEventListener('click', () => {
+        document.querySelectorAll('.paint-chip').forEach(c => {
+          c.classList.remove('bg-primary-container/15', 'border-primary-container', 'text-primary-container');
+          c.classList.add('bg-surface-container-high', 'border-outline-variant', 'text-on-surface-variant');
+        });
+        chip.classList.remove('bg-surface-container-high', 'border-outline-variant', 'text-on-surface-variant');
+        chip.classList.add('bg-primary-container/15', 'border-primary-container', 'text-primary-container');
+      });
+    });
+  </script>
+</body></html>

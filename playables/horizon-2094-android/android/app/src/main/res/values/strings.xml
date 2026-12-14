@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Replace with your numeric Google Play Console Games App ID -->
+    <string name="play_games_app_id">000000000000</string>
+</resources>

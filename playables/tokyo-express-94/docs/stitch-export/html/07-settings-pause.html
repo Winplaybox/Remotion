@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>HORIZON 2094 â€” Settings &amp; Pause</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "tertiary-container": "#ffd386",
+            "on-surface": "#e1e2eb",
+            "on-tertiary-fixed-variant": "#5e4200",
+            "primary-fixed-dim": "#00dbe9",
+            "surface-container-highest": "#33353c",
+            "on-error-container": "#ffdad6",
+            "on-secondary-fixed": "#3e001e",
+            "outline-variant": "#3b494b",
+            "on-primary-container": "#006970",
+            "error": "#ffb4ab",
+            "on-tertiary": "#412d00",
+            "tertiary": "#fff4e8",
+            "background": "#11131a",
+            "on-surface-variant": "#b9cacb",
+            "on-tertiary-container": "#7d5800",
+            "surface-bright": "#373940",
+            "inverse-primary": "#006970",
+            "surface-container-lowest": "#0c0e14",
+            "surface-container-low": "#191b22",
+            "on-secondary": "#640034",
+            "primary-fixed": "#7df4ff",
+            "secondary-container": "#e1037d",
+            "on-tertiary-fixed": "#271900",
+            "inverse-on-surface": "#2e3037",
+            "surface-dim": "#11131a",
+            "secondary-fixed-dim": "#ffb0c9",
+            "inverse-surface": "#e1e2eb",
+            "secondary-fixed": "#ffd9e3",
+            "surface-tint": "#00dbe9",
+            "on-secondary-container": "#fffbff",
+            "on-primary": "#00363a",
+            "error-container": "#93000a",
+            "on-primary-fixed": "#002022",
+            "on-error": "#690005",
+            "surface": "#11131a",
+            "secondary": "#ffb0c9",
+            "surface-container-high": "#282a31",
+            "on-primary-fixed-variant": "#004f54",
+            "primary-container": "#00f0ff",
+            "surface-variant": "#33353c",
+            "outline": "#849495",
+            "surface-container": "#1d1f26",
+            "primary": "#dbfcff",
+            "on-secondary-fixed-variant": "#8e004c",
+            "tertiary-fixed-dim": "#ffba20",
+            "on-background": "#e1e2eb",
+            "tertiary-fixed": "#ffdea8"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-lg": "1rem",
+            "space-md": "0.75rem",
+            "space-sm": "0.5rem",
+            "gutter": "0.75rem",
+            "space-xl": "1.5rem",
+            "space-xs": "0.25rem",
+            "margin": "1rem"
+          },
+          "fontFamily": {
+            "label-sm": ["JetBrains Mono"],
+            "body-md": ["Inter"],
+            "body-lg": ["Inter"],
+            "headline-sm": ["Space Grotesk"],
+            "headline-md": ["Space Grotesk"],
+            "body-sm": ["Inter"],
+            "headline-lg-mobile": ["Space Grotesk"],
+            "headline-lg": ["Space Grotesk"],
+            "label-lg": ["JetBrains Mono"],
+            "label-md": ["JetBrains Mono"]
+          },
+          "fontSize": {
+            "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.1em", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-sm": ["18px", { "lineHeight": "22px", "letterSpacing": "0em", "fontWeight": "600" }],
+            "headline-md": ["24px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-lg": ["40px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-lg": ["14px", { "lineHeight": "18px", "letterSpacing": "0.08em", "fontWeight": "700" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .hud-chamfer {
+      clip-path: polygon(16px 0, 100% 0, 100% calc(100% - 16px), calc(100% - 16px) 100%, 0 100%, 0 16px);
+    }
+    .hud-skew {
+      transform: skewX(-8deg);
+    }
+    .hud-unskew {
+      transform: skewX(8deg);
+    }
+    .vhs-scanlines {
+      background: repeating-linear-gradient(
+        to bottom,
+        transparent 0px,
+        transparent 2px,
+        rgba(0, 0, 0, 0.25) 2px,
+        rgba(0, 0, 0, 0.25) 4px
+      );
+    }
+    input[type="range"].hud-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 6px;
+      border-radius: 2px;
+      outline: none;
+    }
+    input[type="range"].hud-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 16px;
+      height: 16px;
+      background: #00f0ff;
+      border: 2px solid #0c0e14;
+      box-shadow: 0 0 8px rgba(0, 240, 255, 0.6);
+      cursor: pointer;
+      transform: skewX(-10deg);
+    }
+    input[type="range"].hud-slider::-moz-range-thumb {
+      width: 16px;
+      height: 16px;
+      background: #00f0ff;
+      border: 2px solid #0c0e14;
+      box-shadow: 0 0 8px rgba(0, 240, 255, 0.6);
+      cursor: pointer;
+      border-radius: 0;
+      transform: skewX(-10deg);
+    }
+  </style>
+</head>
+<body class="bg-surface-container-lowest text-on-surface font-body-md text-body-md min-h-screen flex items-center justify-center relative overflow-x-hidden select-none">
+<!-- Full-Screen Blurred Night Highway Background -->
+<div class="fixed inset-0 z-0 overflow-hidden">
+<img alt="" class="w-full h-full object-cover scale-105 blur-md opacity-60" src="https://lh3.googleusercontent.com/aida/ALJJyrC8qlJHkmDElDJXZbrTB1VaVuVd8FH4obe8So5ZCC1cassz_1zmRDzeW4JhwMo9SNqKSrrbnPbsOSBe0UaqqxLcFX1vZXXy50Ic8_Ajq2h0WhJhCf-C80QKOl8hW0R_-0bOswONZyjvMkmfHMHub2bFCgqPlvvDCnPCU_bV8vXBZx11iSerjS9Q_ZI8CcBWgd9NZSpGfTgKIFh-xrgD8EFghhKcjuxtkjlNd1eEBC4"/>
+<div class="absolute inset-0 bg-surface-container-lowest/75"></div>
+<div class="absolute inset-0 vhs-scanlines opacity-30 pointer-events-none"></div>
+</div>
+<!-- Centered Pause & Settings Modal Container -->
+<main class="relative z-10 w-full max-w-md mx-auto p-space-lg my-space-lg">
+<div class="hud-chamfer bg-surface-container/85 backdrop-blur-md border border-primary-container/30 shadow-2xl relative overflow-hidden">
+<!-- Top Neon Accent Bar -->
+<div class="h-1 w-full bg-gradient-to-r from-primary-container via-secondary-container to-tertiary-fixed-dim"></div>
+<div class="p-space-xl space-y-space-xl">
+<!-- Modal Header -->
+<header class="space-y-space-sm">
+<div class="inline-flex items-center gap-space-sm px-2.5 py-1 bg-surface-container-lowest/90 border-l-2 border-primary-container">
+<span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-primary-container tracking-widest">RACE PAUSED // STANDBY</span>
+</div>
+<div class="flex items-center justify-between">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface tracking-tight">SETTINGS &amp; PAUSE</h1>
+<span class="material-symbols-outlined text-outline text-headline-md">tune</span>
+</div>
+</header>
+<!-- 1) Primary Action Cluster -->
+<section aria-label="Race Actions" class="space-y-space-md">
+<button class="w-full hud-skew bg-primary-container text-on-primary-fixed py-3.5 px-space-lg flex items-center justify-center gap-space-sm transition-all duration-150 active:scale-95 hover:bg-primary-fixed shadow-[0_0_16px_rgba(0,240,255,0.35)]" id="btn-resume" type="button">
+<span class="hud-unskew flex items-center gap-space-sm font-label-lg text-label-lg">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+              RESUME RACE
+            </span>
+</button>
+<div class="grid grid-cols-2 gap-gutter">
+<button class="hud-skew bg-surface-container-lowest/90 border border-outline-variant text-on-surface py-2.5 px-space-md flex items-center justify-center transition-all duration-150 active:scale-95 hover:border-primary-container hover:text-primary-container" type="button">
+<span class="hud-unskew flex items-center gap-space-xs font-label-md text-label-md">
+<span class="material-symbols-outlined text-body-md">replay</span>
+                RESTART RUN
+              </span>
+</button>
+<button class="hud-skew bg-surface-container-lowest/90 border border-outline-variant text-on-surface py-2.5 px-space-md flex items-center justify-center transition-all duration-150 active:scale-95 hover:border-secondary-container hover:text-secondary" type="button">
+<span class="hud-unskew flex items-center gap-space-xs font-label-md text-label-md">
+<span class="material-symbols-outlined text-body-md">home</span>
+                MAIN HUB
+              </span>
+</button>
+</div>
+</section>
+<div class="h-px bg-outline-variant/40"></div>
+<!-- 2) Controls Selector -->
+<section aria-label="Controls" class="space-y-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">CONTROLS</span>
+<span class="font-label-sm text-label-sm text-primary-container" id="controls-status">SWIPE</span>
+</div>
+<div class="grid grid-cols-3 gap-space-xs bg-surface-container-lowest/90 p-1 border border-outline-variant/60 rounded" id="controls-group">
+<button class="seg-btn py-2 px-2 rounded font-label-md text-label-md text-on-surface-variant transition-all duration-150 hover:text-on-surface" data-group="controls" data-value="Tap" type="button">Tap</button>
+<button class="seg-btn py-2 px-2 rounded font-label-md text-label-md bg-primary-container text-on-primary-fixed font-bold transition-all duration-150" data-group="controls" data-value="Swipe" type="button">Swipe</button>
+<button class="seg-btn py-2 px-2 rounded font-label-md text-label-md text-on-surface-variant transition-all duration-150 hover:text-on-surface" data-group="controls" data-value="Both" type="button">Both</button>
+</div>
+</section>
+<!-- 3) Graphics Quality Selector -->
+<section aria-label="Graphics Quality" class="space-y-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">GRAPHICS QUALITY</span>
+<span class="font-label-sm text-label-sm text-tertiary-fixed-dim" id="graphics-status">HIGH (60 FPS)</span>
+</div>
+<div class="grid grid-cols-3 gap-space-xs bg-surface-container-lowest/90 p-1 border border-outline-variant/60 rounded" id="graphics-group">
+<button class="seg-btn py-2 px-1 rounded font-label-sm text-label-sm text-on-surface-variant transition-all duration-150 hover:text-on-surface" data-group="graphics" data-value="LOW (30 FPS)" type="button">LOW (30 FPS)</button>
+<button class="seg-btn py-2 px-1 rounded font-label-sm text-label-sm text-on-surface-variant transition-all duration-150 hover:text-on-surface" data-group="graphics" data-value="MEDIUM" type="button">MEDIUM</button>
+<button class="seg-btn py-2 px-1 rounded font-label-sm text-label-sm bg-primary-container text-on-primary-fixed border border-tertiary-fixed-dim/60 font-bold transition-all duration-150" data-group="graphics" data-value="HIGH (60 FPS)" type="button">HIGH (60 FPS)</button>
+</div>
+</section>
+<!-- 4) Audio & SFX -->
+<section aria-label="Audio and SFX" class="space-y-space-md">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">AUDIO &amp; SFX</span>
+<!-- Master Audio -->
+<div class="bg-surface-container-lowest/70 border border-outline-variant/50 p-space-md rounded space-y-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary-container text-headline-sm">volume_up</span>
+<span class="font-body-md text-body-md text-on-surface">Master Audio</span>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="font-label-md text-label-md text-primary-container" id="master-val">85%</span>
+<button aria-checked="true" class="hud-toggle w-11 h-6 bg-primary-container/25 border border-primary-container rounded-full relative transition-colors duration-150" data-toggle="master" role="switch" type="button">
+<span class="toggle-knob block w-4 h-4 bg-primary-container rounded-full absolute top-0.5 right-0.5 transition-all duration-150"></span>
+</button>
+</div>
+</div>
+<input class="hud-slider w-full bg-surface-container-highest accent-primary-container" id="master-slider" max="100" min="0" type="range" value="85"/>
+</div>
+<!-- SFX -->
+<div class="bg-surface-container-lowest/70 border border-outline-variant/50 p-space-md rounded space-y-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-headline-sm">graphic_eq</span>
+<span class="font-body-md text-body-md text-on-surface">SFX</span>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="font-label-md text-label-md text-primary-container" id="sfx-val">70%</span>
+<button aria-checked="true" class="hud-toggle w-11 h-6 bg-primary-container/25 border border-primary-container rounded-full relative transition-colors duration-150" data-toggle="sfx" role="switch" type="button">
+<span class="toggle-knob block w-4 h-4 bg-primary-container rounded-full absolute top-0.5 right-0.5 transition-all duration-150"></span>
+</button>
+</div>
+</div>
+<input class="hud-slider w-full bg-surface-container-highest accent-primary-container" id="sfx-slider" max="100" min="0" type="range" value="70"/>
+</div>
+</section>
+<!-- 5) Accessibility Toggles -->
+<section aria-label="Accessibility" class="space-y-space-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">ACCESSIBILITY</span>
+<div class="divide-y divide-outline-variant/40 bg-surface-container-lowest/70 border border-outline-variant/50 rounded">
+<div class="flex items-center justify-between p-space-md">
+<span class="font-body-md text-body-md text-on-surface">Reduced Motion</span>
+<button aria-checked="false" class="hud-toggle w-11 h-6 bg-surface-container-highest border border-outline-variant rounded-full relative transition-colors duration-150" data-toggle="reduced-motion" role="switch" type="button">
+<span class="toggle-knob block w-4 h-4 bg-outline rounded-full absolute top-0.5 left-0.5 transition-all duration-150"></span>
+</button>
+</div>
+<div class="flex items-center justify-between p-space-md">
+<span class="font-body-md text-body-md text-on-surface">High-Contrast HUD</span>
+<button aria-checked="false" class="hud-toggle w-11 h-6 bg-surface-container-highest border border-outline-variant rounded-full relative transition-colors duration-150" data-toggle="high-contrast" role="switch" type="button">
+<span class="toggle-knob block w-4 h-4 bg-outline rounded-full absolute top-0.5 left-0.5 transition-all duration-150"></span>
+</button>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="pt-space-sm border-t border-outline-variant/40 flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-body-lg">cloud_done</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">YT Playables Cloud Save Active</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary-container">v2.094</span>
+</footer>
+</div>
+</div>
+</main>
+<script>
+    // Segmented Controls & Graphics Quality
+    document.querySelectorAll('.seg-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const group = btn.dataset.group;
+        const val = btn.dataset.value;
+        const container = btn.parentElement;
+
+        container.querySelectorAll('.seg-btn').forEach((b) => {
+          b.classList.remove('bg-primary-container', 'text-on-primary-fixed', 'font-bold', 'border', 'border-tertiary-fixed-dim/60');
+          b.classList.add('text-on-surface-variant');
+        });
+
+        btn.classList.remove('text-on-surface-variant');
+        btn.classList.add('bg-primary-container', 'text-on-primary-fixed', 'font-bold');
+        if (group === 'graphics' && val === 'HIGH (60 FPS)') {
+          btn.classList.add('border', 'border-tertiary-fixed-dim/60');
+        }
+
+        const statusEl = document.getElementById(group + '-status');
+        if (statusEl) statusEl.textContent = val.toUpperCase();
+      });
+    });
+
+    // Toggle Switches
+    document.querySelectorAll('.hud-toggle').forEach((toggle) => {
+      toggle.addEventListener('click', () => {
+        const isChecked = toggle.getAttribute('aria-checked') === 'true';
+        const nextState = !isChecked;
+        toggle.setAttribute('aria-checked', String(nextState));
+        const knob = toggle.querySelector('.toggle-knob');
+
+        if (nextState) {
+          toggle.classList.remove('bg-surface-container-highest', 'border-outline-variant');
+          toggle.classList.add('bg-primary-container/25', 'border-primary-container');
+          knob.classList.remove('bg-outline', 'left-0.5');
+          knob.classList.add('bg-primary-container', 'right-0.5');
+        } else {
+          toggle.classList.remove('bg-primary-container/25', 'border-primary-container');
+          toggle.classList.add('bg-surface-container-highest', 'border-outline-variant');
+          knob.classList.remove('bg-primary-container', 'right-0.5');
+          knob.classList.add('bg-outline', 'left-0.5');
+        }
+      });
+    });
+
+    // Volume Sliders
+    const masterSlider = document.getElementById('master-slider');
+    const masterVal = document.getElementById('master-val');
+    masterSlider.addEventListener('input', (e) => {
+      masterVal.textContent = e.target.value + '%';
+    });
+
+    const sfxSlider = document.getElementById('sfx-slider');
+    const sfxVal = document.getElementById('sfx-val');
+    sfxSlider.addEventListener('input', (e) => {
+      sfxVal.textContent = e.target.value + '%';
+    });
+  </script>
+</body></html>
