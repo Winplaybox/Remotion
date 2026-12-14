@@ -1486,6 +1486,195 @@ const FABLES: Fable[] = [
           }
     }
   }
+  ,{
+    id: "chintu-and-the-heavy-stone",
+    skies: [DAY, DAY, DUSK, DAY, DAY], night: [false, false, false, false, false],
+    scenes: [
+      () => [...meadow(), CHINTU(320, 1580)],
+      () => [...meadow(), CHINTU(300, 1580, "proud")],
+      () => [...meadow(), CHINTU(300, 1580, "sad")],
+      () => [...meadow(), RANI(760, 1560), CHINTU(300, 1580, "happy")],
+      () => [...meadow(), CHINTU(280, 1600), RANI(760, 1560), P("moralCard", 540, 1020, { depth: 0.8, at: 0.3, enter: "pop" }) as StoryLayer]
+    ],
+    text: {
+          "hi": {
+                "title": [
+                      "गुस्से का",
+                      "भारी पत्थर"
+                ],
+                "moral": [
+                      "गुस्सा छोड़ दो,",
+                      "दिल हल्का होगा।"
+                ],
+                "s": [
+                      "नदी किनारे ओलू ऊदबिलाव ने खेलते-खेलते चिंटू पर गीला कीचड़ उछाल दिया!",
+                      "चिंटू गुस्से में लाल हो गया और बदला लेने के लिए एक नुकीला, भारी काला पत्थर कसकर उठा लिया।",
+                      "लेकिन जैसे-जैसे शाम ढलने लगी, चिंटू के अपने पंजे पत्थर के वजन से दुखने लगे और वह दौड़ भी नहीं पा रहा था।",
+                      "रानी माँ ने प्यार से समझाया: 'गुस्सा उस पत्थर जैसा है, चिंटू; फेंक दोगे तभी खुल कर खेल पाओगे!'"
+                ]
+          },
+          "en": {
+                "title": [
+                      "The Heavy",
+                      "Angry Stone"
+                ],
+                "moral": [
+                      "Drop the anger,",
+                      "lighten your heart."
+                ],
+                "s": [
+                      "By the riverbank, playful little Olu the otter accidentally splashed thick mud all over Chintu!",
+                      "Fuming with rage, Chintu clutched a heavy, jagged rock, refusing to let go until he paid Olu back.",
+                      "Midway through the evening, Chintu's own paws ached terribly, and he couldn't even run or play.",
+                      "Mother Rani smiled gently: 'Holding anger only hurts your own paws, little one—drop the stone and run free!'"
+                ]
+          },
+          "es": {
+                "title": [
+                      "La piedra",
+                      "más pesada"
+                ],
+                "moral": [
+                      "Suelta el enojo,",
+                      "sé más libre."
+                ],
+                "s": [
+                      "¡Junto al río, la nutria Olu salpicó lodo sobre Chintu sin querer!",
+                      "Furioso, Chintu levantó una piedra pesada y afilada, jurando no soltarla hasta vengarse.",
+                      "Pero al caer la tarde, a Chintu le dolían tanto las patitas que ni siquiera podía correr a jugar.",
+                      "Mamá Rani le susurró con ternura: 'Guardar rencor solo te pesa a ti; ¡suelta la piedra y sé libre!'"
+                ]
+          },
+          "ar": {
+                "title": [
+                      "حجر الغضب",
+                      "الثقيل"
+                ],
+                "moral": [
+                      "اترك الغضب،",
+                      "يرتاح قلبك."
+                ],
+                "s": [
+                      "عند ضفة النهر، رشت ثعلبة الماء الصغيرة أولو الطين بالخطأ على شينتو!",
+                      "استشاط شينتو غضبًا وأمسك بحجر أسود ثقيل وحاد، عازمًا على الانتقام منها.",
+                      "لكن مع حلول المساء، بدأت أقدام شينتو تؤلمه بشدة حتى عجز عن الركض واللعب.",
+                      "ابتسمت الأم راني بحنان وقالت: 'حمل الغضب لا يؤذي إلا صاحبه يا صغيري، ارمِ الحجر وتحرر!'"
+                ]
+          },
+          "de": {
+                "title": [
+                      "Der schwere",
+                      "Wutstein"
+                ],
+                "moral": [
+                      "Lass die Wut los,",
+                      "werde leicht."
+                ],
+                "s": [
+                      "Am Flussufer spritzte der kleine Fischotter Olu aus Versehen Matsch auf Chintus schönes Fell!",
+                      "Wütend packte Chintu einen schweren, kantigen Stein und wollte ihn nicht mehr loslassen.",
+                      "Doch am Abend schmerzten Chintus Pfoten so sehr, dass er nicht einmal mehr rennen konnte.",
+                      "Mama Rani lächelte sanft: 'Wut festzuhalten schmerzt nur dich selbst—lass den Stein los und spiel frei!'"
+                ]
+          },
+          "ja": {
+                "title": [
+                      "おもたい",
+                      "いかりのいし"
+                ],
+                "moral": [
+                      "怒りをすてて、",
+                      "心をかるく。"
+                ],
+                "s": [
+                      "川辺でカワウソのオルが、うっかりチントゥに泥水を跳ね飛ばしました！",
+                      "かんしゃくを起こしたチントゥは、やり返すために重いトゲトゲの石をぎゅっと握りしめました。",
+                      "しかし夕方になると、重い石を持ったチントゥの手足がジンジン痛んで走れなくなってしまいました。",
+                      "母のラニが優しく言いました。「怒りを抱えていても痛いのは自分よ。石を手放せば走れるわ！」"
+                ]
+          },
+          "ko": {
+                "title": [
+                      "무거운",
+                      "분노의 돌"
+                ],
+                "moral": [
+                      "화를 내려놓고,",
+                      "가벼워지렴."
+                ],
+                "s": [
+                      "강가에서 아기 수달 올루가 장난치다 친투에게 흙탕물을 튀겼어요!",
+                      "화가 머리끝까지 난 친투는 복수하겠다며 뾰족하고 무거운 검은 돌을 꽉 쥐었습니다.",
+                      "하지만 저녁이 되자 돌이 너무 무거워 발이 아파왔고, 제대로 뛸 수도 없었습니다.",
+                      "엄마 라니가 다정하게 말했어요. '마음속 화는 무거운 돌이란다. 내려놓아야 다시 달릴 수 있어!'"
+                ]
+          },
+          "fil": {
+                "title": [
+                      "Ang Mabigat",
+                      "na Bato"
+                ],
+                "moral": [
+                      "Bitawan ang galit,",
+                      "gagaan ang puso."
+                ],
+                "s": [
+                      "Sa tabi ng ilog, natalsikan ng putik si Chintu ng makulit na otter na si Olu!",
+                      "Nagalit nang husto si Chintu at bumuhat ng matalim at mabigat na bato para gumanti.",
+                      "Ngunit pagsapit ng hapon, nangalay ang mga paa ni Chintu kaya hindi na siya makatakbo.",
+                      "Nakangiting bulong ni Inang Rani: 'Ang galit ay pabigat lang sa sarili mo—ibaba ang bato at maging malaya!'"
+                ]
+          },
+          "vi": {
+                "title": [
+                      "Hòn Đá",
+                      "Nặng Nề"
+                ],
+                "moral": [
+                      "Buông bỏ tức giận,",
+                      "lòng sẽ nhẹ tênh."
+                ],
+                "s": [
+                      "Bên bờ sông, rái cá nhỏ Olu vô tình hắt bùn lầy bắn tung tóe lên người Chintu!",
+                      "Chintu nổi giận đùng đùng, ôm chặt một hòn đá to sắc nhọn để chờ cơ hội trả thù.",
+                      "Thế nhưng đến chiều muộn, đôi chân Chintu mỏi nhừ vì ôm đá nặng, chẳng thể nào chạy nhảy được nữa.",
+                      "Mẹ Rani ân cần dạy bảo: 'Giữ giận dữ chỉ làm đau chính mình thôi con—hãy thả đá xuống và vui chơi!'"
+                ]
+          },
+          "pt": {
+                "title": [
+                      "A Pedra Mais",
+                      "Pesada"
+                ],
+                "moral": [
+                      "Solte a raiva,",
+                      "viva em paz."
+                ],
+                "s": [
+                      "Na beira do rio, a lontrinha Olu espirrou lama molhada em Chintu sem querer!",
+                      "Furioso, Chintu agarrou uma pedra pesada e pontuda, jurando não soltar até revidar.",
+                      "Mas ao entardecer, as patas de Chintu doíam tanto pelo peso que ele nem conseguia correr.",
+                      "Mamãe Rani o abraçou suavemente: 'Guardar raiva só machuca você mesmo; solte a pedra e seja livre!'"
+                ]
+          },
+          "fr": {
+                "title": [
+                      "La pierre",
+                      "trop lourde"
+                ],
+                "moral": [
+                      "Lâche ta colère,",
+                      "allège ton cœur."
+                ],
+                "s": [
+                      "Au bord de la rivière, la petite loutre Olu éclaboussa de la boue sur Chintu par accident !",
+                      "Fou de rage, Chintu serra une pierre lourde et pointue dans ses pattes, voulant se venger.",
+                      "Mais au crépuscule, ses pattes lui faisaient si mal qu'il ne pouvait même plus courir ni jouer.",
+                      "Maman Rani lui murmura doucement : 'Garder sa colère ne blesse que soi-même ; jette la pierre et sois libre !'"
+                ]
+          }
+    }
+  }
 ];
 
 const PAL = { paper: "#FFF8EA", ink: "#2A2018", accent: "#E8553A", accent2: "#F6B93B", accent3: "#4BB37A" };
