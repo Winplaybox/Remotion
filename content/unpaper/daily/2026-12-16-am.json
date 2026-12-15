@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-16",
+  "slot": "am",
+  "id": "ep-2026-12-16-am-rbi-sgb-redemption",
+  "series": "Rule Badla",
+  "title": "SGB Gold Bond pe ₹12,624/g! RBI Exit Rule #shorts",
+  "sourceUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64199",
+  "source": {
+    "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for SGB 2020-21 Series III due on December 16, 2026 (Press Release: 2026-2027/1721)",
+    "date": "15 Dec 2026",
+    "issuer": "Reserve Bank of India"
+  },
+  "script": {
+    "hook": {
+      "number": "₹12,624/g",
+      "line": "RBI SGB Payout Today",
+      "caption": "2020 mein ₹4,627 ka Sovereign Gold Bond liya tha? Aaj 16 Dec 2026 ko RBI uska ₹12,624 per gram de raha hai — 8 saal wait kiye bina!",
+      "tts": "2020 में 4,627 रुपये का Sovereign Gold Bond लिया था? आज 16 December 2026 को RBI उसका 12,624 रुपये per gram दे रहा है — पूरे 8 साल wait किए बिना!",
+      "seconds": 4,
+      "proof": {
+        "source": "RBI PR 2026-2027/1721",
+        "page": "PRID 64199 · Para 2",
+        "date": "15 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "RBI SGB Premature Redemption Order",
+      "issuer": "Reserve Bank of India",
+      "date": "15 Dec 2026",
+      "image": "daily/2026-12-16-am/doc-1.jpg",
+      "caption": "Official RBI Press Release (2026-2027/1721, 15 Dec 2026): SGB 2020-21 Series III (issued 16 June 2020) ka aaj 16 Dec 2026 ko premature exit window aur final price fix.",
+      "tts": "यह 15 December 2026 की official RBI press release है, जिसमें SGB 2020-21 Series III के premature redemption की तारीख और final rate तय किया गया है.",
+      "seconds": 6,
+      "proof": {
+        "source": "RBI PR 2026-2027/1721",
+        "page": "PRID 64199 · Header",
+        "date": "15 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Early Exit Allowed After Year 5",
+        "page": "daily/2026-12-16-am/doc-1.jpg",
+        "box": [
+          0.0655,
+          0.2282,
+          0.8529,
+          0.0794
+        ],
+        "quote": "In terms of GOI notification F.No. 4(4)-B(W&M)/2020 dated April 13, 2020 (SGB 2020-21 Series III - Issue date June 16, 2020) on Sovereign Gold Bond Scheme, premature redemption of Gold Bond may be permitted after fifth year from the date of issue of such Gold Bond on the date on which interest is payable.",
+        "decoded": "8 saal lock-in mandatory nahi — 5th year ke baad interest payout date par premature exit milta hai!",
+        "proof": {
+          "source": "RBI PR 2026-2027/1721",
+          "page": "PRID 64199 · Para 1",
+          "date": "15 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 1: Sabko lagta hai SGB 8 saal lock rehta hai, par 5th year ke baad har interest date par RBI se premature exit milta hai — jaise aaj 16 Dec 2026! Par kya aapko aaj ka live jeweller rate milega?",
+        "tts": "पहला point. सबको लगता है SGB पूरे 8 साल lock रहता है, पर 5वें साल के बाद हर interest तारीख पर आप RBI से premature exit ले सकते हैं — पर क्या आपको आज का live बाजार rate मिलेगा?",
+        "seconds": 9
+      },
+      {
+        "title": "3-Day IBJA 999 Purity Formula",
+        "page": "daily/2026-12-16-am/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.1198,
+          0.8609,
+          0.0604
+        ],
+        "quote": "Further, the redemption price of SGB shall be based on simple average of closing price of gold of 999 purity of previous three business days from the date of redemption, as published by the India Bullion and Jewellers Association Ltd (IBJA).",
+        "decoded": "Twist: Local showroom rate nahi — redemption se pehle ke 3 business days ka IBJA 999 gold average!",
+        "proof": {
+          "source": "RBI PR 2026-2027/1721",
+          "page": "PRID 64199 · Para 2",
+          "date": "15 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! RBI aaj ka jeweller rate nahi deta — balki redemption date se pehle ke 3 business days ke IBJA 999 purity gold closing price ka simple average calculate karta hai!",
+        "tts": "यही सबसे बड़ा twist है! RBI आज का jeweller rate नहीं देता — बल्कि redemption से पहले के 3 business days के IBJA 999 purity gold closing price का simple average निकालता है!",
+        "seconds": 10
+      },
+      {
+        "title": "₹12,624/g Fixed for Dec 16, 2026",
+        "page": "daily/2026-12-16-am/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.2695,
+          0.845,
+          0.0794
+        ],
+        "quote": "Accordingly, the redemption price for premature redemption due on December 16, 2026, shall be ₹12,624/- (Rupees Twelve Thousand Six Hundred and Twenty-Four Only) per unit of SGB based on the simple average of closing price of gold for the three business days i.e., December 11, December 14, and December 15, 2026.",
+        "decoded": "11, 14 aur 15 Dec 2026 ke IBJA rates se final payout ₹12,624/g — ₹4,627 online issue price se ~2.7x!",
+        "proof": {
+          "source": "RBI PR 2026-2027/1721",
+          "page": "PRID 64199 · Para 2",
+          "date": "15 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 3: 11, 14 aur 15 December 2026 ke IBJA closing prices ke average se aaj ka payout ₹12,624 per gram fix hua — jo June 2020 ke ₹4,627 digital issue price se 2.7x zyada hai, 2.5% yearly interest alag!",
+        "tts": "तीसरा point. 11, 14 और 15 December 2026 के IBJA rates के average से आज का payout 12,624 रुपये per gram तय हुआ है — जो June 2020 के 4,627 रुपये digital issue price से करीब 2.7 गुना है!",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Stock exchange par saste discount par bechne se pehle apni SGB RBI exit date check karo",
+        "RBI redemption par long-term capital gains tax bhi exempt rehta hai",
+        "Kya aap SGB 8 saal hold karoge ya 5 saal par exit? Comment karo"
+      ],
+      "proof": {
+        "source": "RBI PR 2026-2027/1721",
+        "page": "PRID 64199 · Impact",
+        "date": "15 Dec 2026"
+      },
+      "prop": "gavel",
+      "caption": "Aap par asar: Agar aapke paas koi bhi purana SGB tranche hai, exchange par discount mein mat becho — apni 5-year RBI window check karo! Kya aap SGB 8 saal hold karoge ya 5 saal par exit? Comment karo aur share karo!",
+      "tts": "आप पर असर. अगर आपके पास पुराना SGB है, तो exchange पर discount में मत बेचें — अपनी 5 साल वाली RBI window जरूर check करें. क्या आप SGB 8 साल hold करेंगे या 5 साल पर exit? Comment करो और share करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — kyunki agar aapke paas bhi...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — क्योंकि अगर आपके पास भी...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya aap SGB 8 saal hold karoge ya 5 saal par exit?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: Mutual Fund Managers Ki Salary Chhupi! SEBI",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "SGB Gold Bond pe ₹12,624/g! RBI Exit Rule #shorts",
+    "description": "RBI Press Release 2026-2027/1721 (15 Dec 2026) fixes SGB 2020-21 Series III premature redemption due on 16 Dec 2026 at ₹12,624 per gram using the 3-day IBJA 999 gold average (11, 14, 15 Dec).\nOfficial RBI Press Release: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64199\n#SovereignGoldBond #RBIRules #GoldInvestment #PersonalFinanceIndia #Unpaper",
+    "tags": [
+      "Sovereign Gold Bond redemption price 2026",
+      "SGB 2020-21 Series III RBI",
+      "RBI SGB 12624 per gram",
+      "SGB premature redemption rule",
+      "IBJA 999 gold average SGB",
+      "gold investment India",
+      "Unpaper"
+    ],
+    "caption": "2020 mein ₹4,627 ka SGB liya tha? Aaj 16 Dec 2026 ko RBI ₹12,624 per gram de raha hai — bina 8 saal ruke! 🪙📄 RBI PR 2026-2027/1721 decoded.\n\nOfficial RBI Press Release: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64199\n#SovereignGoldBond #RBIRules #GoldInvestment #PersonalFinanceIndia #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "HOLD?"
+}

@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-17",
+  "slot": "pm",
+  "id": "ep-2026-12-17-pm-arxiv-cloudgym-agents",
+  "series": "Fine Print",
+  "title": "Solo 97%, Team Mein 34%! AI Agents Exposed #shorts",
+  "sourceUrl": "https://arxiv.org/abs/2612.19067",
+  "source": {
+    "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure? (arXiv:2612.19067)",
+    "date": "30 Sep 2026",
+    "issuer": "arXiv (cs.AI / cs.SE · HKU, Microsoft & UIUC)"
+  },
+  "script": {
+    "hook": {
+      "number": "97% → 34%",
+      "line": "AI Agent Crash Test",
+      "caption": "Akele cloud par 97.1% score karne wala top AI agent real team mein aate hi 34.3% par kaise crash ho gaya? HKU aur Microsoft ki nayi study ne pol khol di!",
+      "tts": "अकेले cloud पर 97.1 percent score करने वाला top AI agent real team में आते ही 34.3 percent पर कैसे crash हो गया? HKU और Microsoft की नई study ने पोल खोल दी!",
+      "seconds": 4,
+      "proof": {
+        "source": "arXiv:2612.19067",
+        "page": "Abstract & Table 1",
+        "date": "30 Sep 2026"
+      }
+    },
+    "doc": {
+      "name": "CloudGym: Shared Cloud AI Study",
+      "issuer": "arXiv:2612.19067 · HKU, Microsoft & UIUC",
+      "date": "30 Sep 2026",
+      "image": "daily/2026-12-17-pm/doc-1.jpg",
+      "caption": "Official arXiv Paper (arXiv:2612.19067, submitted 30 Sep 2026): 102 live AWS cloud tasks (19 services, 65 resource types) par 5 frontier AI models ka shared-team stress test.",
+      "tts": "यह arXiv:2612.19067 research paper है, जिसमें 102 live AWS cloud tasks पर 5 top AI models का shared team stress test किया गया.",
+      "seconds": 6,
+      "proof": {
+        "source": "arXiv:2612.19067",
+        "page": "Cover · p.1",
+        "date": "30 Sep 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Top Model Drops 97.1% → 34.3% Live",
+        "page": "daily/2026-12-17-pm/doc-1.jpg",
+        "box": [
+          0.2285,
+          0.4928,
+          0.5429,
+          0.0579
+        ],
+        "quote": "Our evaluation shows that frontier agents perform poorly on CLOUDGYM, with the top-performing model, Opus 5.5, achieving an overall pass rate of 34.3% compared with 97.1% in isolated execution.",
+        "decoded": "Solo AWS test mein Opus 5.5 ne 97.1% pass kiya — shared cloud mein 34.3% par crash!",
+        "proof": {
+          "source": "arXiv:2612.19067",
+          "page": "Abstract · p.1",
+          "date": "30 Sep 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 1: Isolated solo lab mein frontier AI agents ne 82.8% se 97.1% tak pass score kiya! Par jaise hi usi live AWS account mein ek doosra engineer ya teammate active hua, kya hua?",
+        "tts": "पहला point. अकेले isolated lab में top AI agents ने 82.8 से 97.1 percent तक score किया — पर जैसे ही उसी live AWS cloud में कोई दूसरा teammate आया, तो क्या हुआ?",
+        "seconds": 9
+      },
+      {
+        "title": "Shared Team Mode Crushes All Models",
+        "page": "daily/2026-12-17-pm/doc-2.jpg",
+        "box": [
+          0.1699,
+          0.2903,
+          0.6601,
+          0.044
+        ],
+        "quote": "Agents achieve 82.8%–97.1% pass rates on isolated cloud tasks, but only 18.6%–34.3% when they must coordinate with concurrent participants and obtain the required resolution policy through consultation.",
+        "decoded": "Twist: Concurrent teams + policy check aate hi sabhi 5 AI models 18.6%–34.3% range mein gir gaye!",
+        "proof": {
+          "source": "arXiv:2612.19067",
+          "page": "p.3 & p.8 · Table 1",
+          "date": "30 Sep 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! Real team coordination aur policy consultation aate hi har model fail hua — Opus 5.5 34.3%, GPT-5.6 Sol 33.3%, Fable 5 28.4%, aur Haiku 4.5 sirf 18.6% par aaya!",
+        "tts": "यही सबसे बड़ा twist है! Team coordination और policy consultation आते ही हर model गिर गया — Opus 5.5 34.3 percent, GPT-5.6 Sol 33.3 percent, और Haiku 4.5 सिर्फ़ 18.6 percent पर आ गया!",
+        "seconds": 10
+      },
+      {
+        "title": "Blindly Overwrites Teammates' Work",
+        "page": "daily/2026-12-17-pm/doc-3.jpg",
+        "box": [
+          0.1699,
+          0.778,
+          0.6601,
+          0.044
+        ],
+        "quote": "Haiku 4.5 has the lowest overall pass rate and consults in only 11.3% of runs. Qualitative trace inspection shows instances where it notices state changes but proceeds to overwrite them without seeking resolution guidance.",
+        "decoded": "Semantic conflicts par Opus 5.5 98.9% → 17.4% & Haiku 4.3% — pooche bina teammate config overwrite!",
+        "proof": {
+          "source": "arXiv:2612.19067",
+          "page": "p.8 · Sec 3.1 & Table 1",
+          "date": "30 Sep 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 3: Kyun? Haiku 4.5 ne sirf 11.3% runs mein policy poochhi aur change dekh kar bhi teammate ka setup overwrite kar diya — semantic conflicts par Opus 5.5 bhi 98.9% se 17.4% par aa gaya!",
+        "tts": "तीसरा point. ऐसा क्यों हुआ? Haiku 4.5 ने सिर्फ़ 11.3 percent बार ही policy पूछी और बदलाव देखने के बाद भी teammate की settings overwrite कर दीं — semantic conflicts में Opus 5.5 भी 98.9 से 17.4 percent पर गिर गया!",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "AI agents ko shared production AWS/cloud par bina human lock & approval ke mat chalao",
+        "Benchmark scores (97%) solo lab ke hote hain, real multi-team infra mein coordination tough hai",
+        "Kya aap AI ko live production server ka access doge? Comment karo"
+      ],
+      "proof": {
+        "source": "arXiv:2612.19067",
+        "page": "p.1, p.3 & p.8 · CloudGym",
+        "date": "30 Sep 2026"
+      },
+      "prop": "chart",
+      "caption": "Aap par asar: Agar aapki tech team DevOps ya cloud automation ke liye AI agent deploy kar rahi hai, toh strict policy locks aur human review zaroori hai! Kya aap AI ko live production server ka access doge? Comment karo aur share karo!",
+      "tts": "आप पर असर. अगर आपकी tech team cloud या DevOps के लिए AI agent लगा रही है, तो strict locks और human review बेहद जरूरी हैं. क्या आप AI को live production server का access दोगे? Comment करो और share करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — kyunki jab company kahe AI akela kaam sambhal lega, toh yaad rakhna...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — क्योंकि जब company कहे AI अकेला काम संभाल लेगा, तो याद रखना...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya aap AI ko live production server ka access doge?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: naya official document breakdown",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Solo 97%, Team Mein 34%! AI Agents Exposed #shorts",
+    "description": "CloudGym (arXiv:2612.19067, HKU, Microsoft & UIUC) tests frontier AI agents on 102 live shared AWS tasks: pass rates plunge from 82.8%–97.1% in isolation to 18.6%–34.3% under concurrent team coordination.\nOfficial Paper: https://arxiv.org/abs/2612.19067\n#CloudGym #AIAgents #CloudComputing #DevOpsIndia #Unpaper",
+    "tags": [
+      "CloudGym arXiv 2612.19067",
+      "AI agents shared cloud benchmark",
+      "Opus 5.5 AWS coordination test",
+      "AI DevOps failure rate study",
+      "multi-agent cloud infrastructure",
+      "Microsoft HKU AI benchmark",
+      "Unpaper"
+    ],
+    "caption": "Solo test mein 97.1% pass karne wale top AI agents real shared AWS cloud mein 34.3% par crash ho gaye! 🤖☁️ HKU, Microsoft & UIUC ka CloudGym paper (arXiv:2612.19067) decoded.\n\nOfficial Paper: https://arxiv.org/abs/2612.19067\n#CloudGym #AIAgents #CloudComputing #DevOpsIndia #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "SAFE?"
+}
