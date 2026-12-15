@@ -18,6 +18,10 @@ import e14 from "./2026-12-13-am.json";
 import e15 from "./2026-12-13-pm.json";
 import e16 from "./2026-12-14-am.json";
 import e17 from "./2026-12-14-pm.json";
+import e18 from "./2026-12-16-am.json";
+import e19 from "./2026-12-16-pm.json";
+import e20 from "./2026-12-17-am.json";
+import e21 from "./2026-12-17-pm.json";
 
 export const UNPAPER_DAILY: Record<string, unknown> = {
   "2026-11-23-pm": e0,
@@ -38,4 +42,8 @@ export const UNPAPER_DAILY: Record<string, unknown> = {
   "2026-12-13-pm": e15,
   "2026-12-14-am": e16,
   "2026-12-14-pm": e17,
+  "2026-12-16-am": e18,
+  "2026-12-16-pm": e19,
+  "2026-12-17-am": e20,
+  "2026-12-17-pm": e21,
 };

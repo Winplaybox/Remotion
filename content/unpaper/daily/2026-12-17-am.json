@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-17",
+  "slot": "am",
+  "id": "ep-2026-12-17-am-sc-faceless-vc-button",
+  "series": "Fine Print",
+  "title": "1 Button Miss = ₹5.30 Cr Tax? SC Verdict! #shorts",
+  "sourceUrl": "https://www.livelaw.in/pdf_upload/2026/12/15/2960720259150177198judgement15-dec-2026-717628.pdf",
+  "source": {
+    "title": "Nem Chand Ghiya v. Dy. Commissioner of Income Tax & Ors. (2026 INSC 1359 · SLP(C) No. 16795 of 2025)",
+    "date": "15 Dec 2026",
+    "issuer": "Supreme Court of India (Manoj Misra & Manmohan, JJ.)"
+  },
+  "script": {
+    "hook": {
+      "number": "₹5.30 Cr",
+      "line": "SC Tax Portal Order",
+      "caption": "Sirf ek portal button click na karne par Income Tax ne ₹5.30 crore ka tax order bina sunwayi paas kar diya! Par 15 Dec 2026 ko Supreme Court ne poora order quash kar diya!",
+      "tts": "सिर्फ़ एक portal button click न करने पर Income Tax ने 5.30 करोड़ रुपये का tax order बिना सुनवाई पास कर दिया! पर 15 December 2026 को Supreme Court ने पूरा order ही रद्द कर दिया!",
+      "seconds": 4,
+      "proof": {
+        "source": "SC · 2026 INSC 1359",
+        "page": "p.2 & p.25 · Para 4, 58",
+        "date": "15 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "Nem Chand Ghiya v. DCIT",
+      "issuer": "Supreme Court of India · 2026 INSC 1359",
+      "date": "15 Dec 2026",
+      "image": "daily/2026-12-17-am/doc-1.jpg",
+      "caption": "Official Reportable SC Judgment (2026 INSC 1359, 15 Dec 2026): Faceless Assessment mein 'Seek Video Conferencing' button miss hone par milestone ruling.",
+      "tts": "यह 15 December 2026 का reportable Supreme Court judgment है, जिसने Faceless Income Tax Assessment में portal button विवाद पर बड़ा फैसला सुनाया.",
+      "seconds": 6,
+      "proof": {
+        "source": "SC · 2026 INSC 1359",
+        "page": "Cover · p.1",
+        "date": "15 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Written VC Request Ignored, ₹5.30 Cr Added",
+        "page": "daily/2026-12-17-am/doc-2.jpg",
+        "box": [
+          0.1142,
+          0.3087,
+          0.7775,
+          0.179
+        ],
+        "quote": "Though the Assessment Order dated 16th March 2025 added Rs.5,30,31,968/- (Rupees Five Crores Thirty Lakh Thirty One Thousand Nine Hundred Sixty Eight) as unexplained credit under Section 68 of the Act and acknowledged receipt of the reply dated 27th February 2025, yet it recorded that ‘The Assessee has not opted for personal hearing through VC’.",
+        "decoded": "3 din se kam mein reply mein likha 'VC hearing do', par portal button click na hone se ₹5.30 Cr thok diya!",
+        "proof": {
+          "source": "SC · 2026 INSC 1359",
+          "page": "p.2 · Para 3–4",
+          "date": "15 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 1: Taxpayer ne 27 Feb reply mein clear likha ki video conferencing se personal hearing do — phir bhi 16 March order ne ₹5.30 Cr add karke likh diya 'Assessee ne VC opt nahi kiya'! Par High Court ne kya kaha?",
+        "tts": "पहला point. Taxpayer ने 27 February के जवाब में साफ लिखा था कि video conferencing से personal hearing दें — फिर भी 16 March के order में 5.30 करोड़ जोड़कर लिख दिया कि VC opt नहीं किया. पर High Court ने क्या कहा?",
+        "seconds": 9
+      },
+      {
+        "title": "Portal Limitation Is Tech's Fault, Not Yours",
+        "page": "daily/2026-12-17-am/doc-3.jpg",
+        "box": [
+          0.1142,
+          0.6557,
+          0.7774,
+          0.1024
+        ],
+        "quote": "If a portal rejects a request for hearing because the software accepts only the click of button, the error lies with the technology and not with the Assessee.",
+        "decoded": "Twist: MP High Court ne writ kharij ki, par SC bola — software sirf button maange toh galti tech ki hai!",
+        "proof": {
+          "source": "SC · 2026 INSC 1359",
+          "page": "p.24 · Para 55",
+          "date": "15 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! MP High Court ne writ reject kar di thi — par Supreme Court ne palat kar kaha ki agar software sirf button click accept kare, toh galti technology ki hai, taxpayer ki nahi!",
+        "tts": "यही सबसे बड़ा twist है! Madhya Pradesh High Court ने याचिका खारिज कर दी थी — पर Supreme Court ने साफ कहा कि अगर software सिर्फ़ button click मानता है, तो गलती technology की है, taxpayer की नहीं!",
+        "seconds": 10
+      },
+      {
+        "title": "No Algorithm Beats Legal Rights — Quashed",
+        "page": "daily/2026-12-17-am/doc-4.jpg",
+        "box": [
+          0.1142,
+          0.0819,
+          0.7775,
+          0.0642
+        ],
+        "quote": "In the opinion of this Court no algorithm, software or procedure should have the final word over a person’s legal entitlements.",
+        "decoded": "SC ne poora ₹5.30 Cr Faceless Assessment order QUASH kiya aur fresh personal hearing ka aadesh diya!",
+        "proof": {
+          "source": "SC · 2026 INSC 1359",
+          "page": "p.25 · Para 55–58",
+          "date": "15 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 3: Supreme Court ne likha — koi algorithm, software ya procedure kisi ke legal right se bada nahi ho sakta! NeAC ka 16 March 2025 order QUASH hua aur fresh hearing ke baad naya order pass karne ka aadesh mila!",
+        "tts": "तीसरा point. Supreme Court ने ऐतिहासिक बात लिखी — कोई algorithm, software या प्रक्रिया किसी नागरिक के कानूनी हक से ऊपर नहीं हो सकती! 5.30 करोड़ का order रद्द कर नई सुनवाई का आदेश दिया गया!",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Sec 144B Show Cause Notice reply mein 'Seek VC' button dabao AUR likh kar bhi maango",
+        "Bina VC hearing ke adverse variation order aaye toh 2026 INSC 1359 cite karo",
+        "Kya govt portals mein human review mandatory hona chahiye? Comment karo"
+      ],
+      "proof": {
+        "source": "SC · 2026 INSC 1359",
+        "page": "p.24–26 · Para 55–58",
+        "date": "15 Dec 2026"
+      },
+      "prop": "chart",
+      "caption": "Aap par asar: Yeh judgment har taxpayer, CA aur small business ke kaam aayega — portal button glitch se ab aapka right of hearing khatam nahi hoga! Kya govt portals mein human review mandatory hona chahiye? Comment karo aur share karo!",
+      "tts": "आप पर असर. यह फैसला हर taxpayer, CA और business owner के काम आएगा — अब portal के button की वजह से सुनवाई का हक नहीं छिनेगा. क्या सरकारी portals में human review जरूरी होना चाहिए? Comment करो और share करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — kyunki agar aap bhi online tax notice bhar rahe ho, toh...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — क्योंकि अगर आप भी online tax notice भर रहे हो, तो...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya govt portals mein human review mandatory hona chahiye?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: Solo 97%, Team Mein 34%! AI Agents Exposed",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "1 Button Miss = ₹5.30 Cr Tax? SC Verdict! #shorts",
+    "description": "Supreme Court (Nem Chand Ghiya v. DCIT, 2026 INSC 1359, 15 Dec 2026) quashes a ₹5.30 Cr Section 144B faceless assessment order where VC hearing was denied for not clicking 'Seek Video Conferencing', ruling software cannot override legal rights.\nOfficial SC Judgment PDF: https://www.livelaw.in/pdf_upload/2026/12/15/2960720259150177198judgement15-dec-2026-717628.pdf\n#SupremeCourt #IncomeTaxIndia #FacelessAssessment #TaxpayerRights #Unpaper",
+    "tags": [
+      "Nem Chand Ghiya Supreme Court",
+      "2026 INSC 1359",
+      "faceless assessment Seek VC button",
+      "Section 144B personal hearing SC",
+      "Income Tax e-filing portal hearing",
+      "taxpayer natural justice India",
+      "Unpaper"
+    ],
+    "caption": "Sirf e-filing portal par 'Seek VC' button click na karne par ₹5.30 crore ka tax order bina sunwayi paas ho gaya — par Supreme Court ne kaha software legal right nahi cheen sakta! ⚖️🧾 2026 INSC 1359 decoded.\n\nOfficial SC Judgment PDF: https://www.livelaw.in/pdf_upload/2026/12/15/2960720259150177198judgement15-dec-2026-717628.pdf\n#SupremeCourt #IncomeTaxIndia #FacelessAssessment #TaxpayerRights #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "FAIR?"
+}
