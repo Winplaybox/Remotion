@@ -27,7 +27,9 @@
     "engine:lock": "ts-node scripts/lock-published.ts",
     "test:bot": "node --test apps/telegram-bot/commands.test.mjs apps/telegram-bot/admin.test.mjs apps/telegram-bot/social.test.mjs",
     "bot:video": "ts-node scripts/telegram/make-video.ts",
-    "unpaper:index": "node scripts/unpaper/index-daily.mjs"
+    "unpaper:index": "node scripts/unpaper/index-daily.mjs",
+    "pipeline:submit": "ts-node scripts/audio-pipeline/submit.ts",
+    "pipeline:server": "ts-node scripts/audio-pipeline/submit.ts --server"
   },
   "dependencies": {
     "@react-three/drei": "9.120.3",
@@ -39,7 +41,10 @@
     "react-dom": "18.3.1",
     "remotion": "4.0.257",
     "three": "0.169.0",
-    "zod": "3.23.8"
+    "zod": "3.23.8",
+    "@remotion/bundler": "4.0.257",
+    "@remotion/renderer": "4.0.257",
+    "dotenv": "9.0.2"
   },
   "devDependencies": {
     "@types/jest": "29.5.14",
