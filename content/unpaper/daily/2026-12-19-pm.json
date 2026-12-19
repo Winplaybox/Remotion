@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-19",
+  "slot": "pm",
+  "id": "ep-2026-12-19-pm-sebi-dormant-demat",
+  "series": "Fine Print",
+  "title": "Demat Account Dormant? SEBI Ka 24-Month Plan #shorts",
+  "sourceUrl": "https://www.sebi.gov.in/reports-and-statistics/reports/dec-2026/consultation-paper-on-enhanced-safeguards-for-dormant-demat-accounts-and-harmonisation-of-dormancy-criteria-for-demat-and-trading-accounts-_106280.html",
+  "source": {
+    "title": "Consultation paper on Enhanced Safeguards for Dormant Demat Accounts and Harmonisation of Dormancy Criteria for Demat and Trading Accounts",
+    "date": "14 Dec 2026 (proposal; comments till 4 Jan 2027)",
+    "issuer": "Securities and Exchange Board of India"
+  },
+  "script": {
+    "hook": {
+      "number": "24 months",
+      "line": "Demat Dormant Rule?",
+      "caption": "Demat account abhi 12 mahine mein dormant hota hai. SEBI ka draft ise 24 mahine karna chahta hai — par ek catch bhi hai! (Abhi sirf proposal)",
+      "tts": "Demat account अभी 12 महीने में dormant हो जाता है. SEBI का draft इसे 24 महीने करना चाहता है — पर एक catch भी है! अभी सिर्फ़ proposal है.",
+      "seconds": 4,
+      "proof": {
+        "source": "SEBI Consultation Paper (Dormant Demat)",
+        "page": "Para 1.5 table & 5.1.1 · p.1, 4",
+        "date": "14 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "SEBI Consultation Paper: Dormant Demat Accounts",
+      "issuer": "SEBI · Market Regulation",
+      "date": "14 Dec 2026",
+      "image": "daily/2026-12-19-pm/doc-1.jpg",
+      "caption": "Official SEBI Consultation Paper (14 Dec 2026): yeh proposals hain, final rule nahi. Public comments 4 January 2027 tak.",
+      "tts": "यह SEBI का official consultation paper है, 14 December 2026 का. ये proposals हैं, final rule नहीं. Public comments 4 January 2027 तक.",
+      "seconds": 6,
+      "proof": {
+        "source": "SEBI Consultation Paper (Dormant Demat)",
+        "page": "Cover · p.1 & Para 6.2 · p.9",
+        "date": "14 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Dormant After 24 Months, Not 12",
+        "page": "daily/2026-12-19-pm/doc-2.jpg",
+        "box": [
+          0.1804,
+          0.7154,
+          0.6975,
+          0.0376
+        ],
+        "quote": "An inactive/dormant demat account refers to a demat account where no transaction has taken place for a continuous period of 24 months.",
+        "decoded": "Proposal: demat dormant 12 mahine ki jagah 24 mahine mein",
+        "proof": {
+          "source": "SEBI Consultation Paper (Dormant Demat)",
+          "page": "Para 5.1.1 · p.4",
+          "date": "14 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 1: Abhi demat account 12 mahine bina transaction ke dormant ho jata hai. SEBI ka proposal: 24 mahine — trading account jaisa. Par kya KYC update se bhi account active rahega?",
+        "tts": "पहला point. अभी demat account 12 महीने बिना transaction के dormant हो जाता है. SEBI का proposal है 24 महीने — trading account जैसा. पर क्या KYC update से भी account active रहेगा?",
+        "seconds": 9
+      },
+      {
+        "title": "KYC Update Can Keep It Active",
+        "page": "daily/2026-12-19-pm/doc-3.jpg",
+        "box": [
+          0.1448,
+          0.2093,
+          0.7342,
+          0.0584
+        ],
+        "quote": "d) Modification/updation of e-mail Id/Mobile Number/Address in KYC record of client and the same has been uploaded to KRA to ensure Validated/Registered status.",
+        "decoded": "Email/mobile/address KYC update (KRA pe upload) bhi activity maani jayegi",
+        "proof": {
+          "source": "SEBI Consultation Paper (Dormant Demat)",
+          "page": "Para 5.1.2(d) · p.5",
+          "date": "14 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 2: Proposal mein email, mobile ya address ka KYC update — agar KRA par upload ho — bhi activity maana jayega, yaani account dormant nahi hoga!",
+        "tts": "दूसरा point. Proposal में email, mobile या address का KYC update — अगर KRA पर upload हो गया — वो भी activity माना जाएगा, यानी account dormant नहीं होगा.",
+        "seconds": 9
+      },
+      {
+        "title": "5 Years Idle = Debit Freeze",
+        "page": "daily/2026-12-19-pm/doc-4.jpg",
+        "box": [
+          0.121,
+          0.2509,
+          0.758,
+          0.0743
+        ],
+        "quote": "Debit Freeze: Where a demat account has remained dormant (as per the definition proposed in para 5. 1 above) for a continuous period of three years from classification as dormant i.e. five years from the last transaction/activity, debits in such account shall be frozen. Credits in the account shall continue to be allowed.",
+        "decoded": "Last activity se 5 saal idle = debit freeze; credit chalte rahenge",
+        "proof": {
+          "source": "SEBI Consultation Paper (Dormant Demat)",
+          "page": "Para 5.2.1 · p.6",
+          "date": "14 Dec 2026"
+        },
+        "prop": "house",
+        "caption": "Point 3: Last activity ke 5 saal baad (dormant hone ke 3 saal baad) debit freeze ka proposal — credit aate rahenge. Par freeze se pehle notice aana zaroori hoga!",
+        "tts": "तीसरा point. Last activity के पाँच साल बाद, यानी dormant होने के तीन साल बाद, debit freeze का proposal है — credit आते रहेंगे. पर freeze से पहले notice आना ज़रूरी होगा.",
+        "seconds": 10
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Abhi proposal hai — final rule nahi",
+        "Freeze se pehle email/SMS/letter notice aayega",
+        "Reactivation ke liye IPV/VIPV lagega"
+      ],
+      "proof": {
+        "source": "SEBI Consultation Paper (Dormant Demat)",
+        "page": "Para 5.2.2–5.2.3 · p.6",
+        "date": "14 Dec 2026"
+      },
+      "prop": "chart",
+      "caption": "Aap par asar: abhi yeh sirf proposal hai. Freeze se pehle email, SMS ya letter se notice aayega, aur reactivation ke liye IPV/VIPV lagega — apna email aur mobile KYC mein update rakho. Aapke kitne demat account hain? Comment karo!",
+      "tts": "आप पर असर. अभी यह सिर्फ़ proposal है. Freeze से पहले email, SMS या letter से notice आएगा, और reactivation के लिए IPV या VIPV लगेगा. अपना email और mobile KYC में update रखिए. आपके कितने demat account हैं? Comment करो!",
+      "seconds": 11
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par. Subscribe Unpaper — Decode What Matters.",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर. Subscribe करो Unpaper — Decode What Matters.",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Aapke kitne demat account hain, aur kya sab active hain?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: RBI ka SMS alert rule, kal subah 9 baje",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Demat Account Dormant? SEBI Ka 24-Month Plan #shorts",
+    "description": "SEBI consultation paper (14 Dec 2026, proposals only, comments till 4 Jan 2027): demat dormancy 12 -> 24 months, KYC updates counted as activity, debit freeze after five years from the last activity (credits still allowed, with prior notice), reactivation via IPV/VIPV.\nOfficial SEBI source: https://www.sebi.gov.in/reports-and-statistics/reports/dec-2026/consultation-paper-on-enhanced-safeguards-for-dormant-demat-accounts-and-harmonisation-of-dormancy-criteria-for-demat-and-trading-accounts-_106280.html\nInstagram: https://www.instagram.com/unpaper.ai\nFacebook: https://www.facebook.com/profile.php?id=61596651637282\nInformation only, not financial or legal advice. These are proposals, not final rules.\n#SEBI #DematAccount #Unpaper",
+    "tags": [
+      "SEBI dormant demat account",
+      "demat account dormant 24 months",
+      "SEBI consultation paper December 2026",
+      "demat debit freeze",
+      "demat account inactive rule",
+      "SEBI new proposal demat",
+      "KYC update demat account",
+      "IPV VIPV reactivation",
+      "SEBI demat rules India",
+      "dormant demat account kya hai",
+      "Fine Print",
+      "Unpaper",
+      "Decode What Matters"
+    ],
+    "caption": "Purana demat account pada hai? 📉 SEBI ke 14 Dec 2026 consultation paper ka proposal: dormant 12 se 24 mahine, KYC update bhi activity, 5 saal idle = debit freeze (notice ke baad). Abhi sirf proposal, final rule nahi.\n\nSave karo, share karo. Full breakdown YouTube pe: @Unpaper\nOfficial SEBI source: https://www.sebi.gov.in/reports-and-statistics/reports/dec-2026/consultation-paper-on-enhanced-safeguards-for-dormant-demat-accounts-and-harmonisation-of-dormancy-criteria-for-demat-and-trading-accounts-_106280.html\n#SEBI #DematAccount #StockMarket #MutualFunds #Investing #IPO #KYC #PersonalFinance #MoneyTips #IndiaFinance #ShareMarket #InvestorAwareness #FinancialLiteracy #SEBIRules #Unpaper #DecodeWhatMatters",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Source (SEBI): https://www.sebi.gov.in/reports-and-statistics/reports/dec-2026/consultation-paper-on-enhanced-safeguards-for-dormant-demat-accounts-and-harmonisation-of-dormancy-criteria-for-demat-and-trading-accounts-_106280.html | Instagram: https://www.instagram.com/unpaper.ai | Kaunsa document decode karein? Comment karo."
+}

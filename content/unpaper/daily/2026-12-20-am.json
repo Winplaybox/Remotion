@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-20",
+  "slot": "am",
+  "id": "ep-2026-12-20-am-rbi-sms-alert-500",
+  "series": "Rule Badla",
+  "title": "RBI SMS Alert Rule: ₹500 Tak Ka Sach! #shorts",
+  "sourceUrl": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0",
+  "source": {
+    "title": "Reserve Bank of India (Commercial Banks - Responsible Business Conduct) Third Amendment Directions, 2026 (RBI/2026-27/167)",
+    "date": "24 Jun 2026 (applies to electronic banking transactions on or after 1 Jan 2027)",
+    "issuer": "Reserve Bank of India (Department of Regulation)"
+  },
+  "script": {
+    "hook": {
+      "number": "₹500",
+      "line": "SMS Alert Ka Naya Rule",
+      "caption": "Bank ke ₹500 tak ke payment ka SMS ab na aaye? RBI ke naye rule ki asli fine print dekhiye — 1 January 2027 se!",
+      "tts": "₹500 तक के payment का SMS अब शायद ना आए? RBI के नए rule की असली fine print देखिए — 1 January 2027 से!",
+      "seconds": 4,
+      "proof": {
+        "source": "RBI Notification Id=13543 (RBI/2026-27/167)",
+        "page": "Para 3(2) & 76D",
+        "date": "24 Jun 2026"
+      }
+    },
+    "doc": {
+      "name": "RBI Responsible Business Conduct Third Amendment Directions, 2026",
+      "issuer": "Reserve Bank of India · DoR",
+      "date": "24 Jun 2026",
+      "image": "daily/2026-12-20-am/doc-1.jpg",
+      "caption": "Official RBI Directions (24 Jun 2026): electronic banking transactions par lagu, 1 January 2027 ya uske baad se.",
+      "tts": "यह RBI की official Directions है, 24 June 2026 की, जो 1 January 2027 या उसके बाद के electronic banking transactions पर लागू होगी.",
+      "seconds": 6,
+      "proof": {
+        "source": "RBI Notification Id=13543 (RBI/2026-27/167)",
+        "page": "Cover · Para 3(2)",
+        "date": "24 Jun 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Above ₹500: SMS Mandatory",
+        "page": "daily/2026-12-20-am/doc-2.jpg",
+        "box": [
+          0.0661,
+          0.2558,
+          0.8558,
+          0.0912
+        ],
+        "quote": "A bank shall mandatorily send instant SMS alerts to its customers for all EBTs of value more than ₹500. For EBTs of value up to ₹500, a bank may decide to send instant SMS as per its internal policy but without any charge to the customer.",
+        "decoded": "₹500 se upar SMS compulsory; ₹500 tak bank ki policy — par SMS free hona chahiye",
+        "proof": {
+          "source": "RBI Notification Id=13543 (RBI/2026-27/167)",
+          "page": "Para 76D",
+          "date": "24 Jun 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 1: ₹500 se upar har electronic transaction par instant SMS compulsory. ₹500 tak bank apni policy se decide karega — RBI ne SMS ban nahi kiya, aur SMS ka charge nahi lag sakta!",
+        "tts": "पहला point. ₹500 से ऊपर के हर electronic transaction पर instant SMS भेजना compulsory है. ₹500 तक भेजना है या नहीं, यह bank की अपनी policy — RBI ने SMS बंद नहीं किया, और SMS का कोई charge नहीं लग सकता.",
+        "seconds": 10
+      },
+      {
+        "title": "Email Alert For Every Transaction",
+        "page": "daily/2026-12-20-am/doc-2.jpg",
+        "box": [
+          0.0661,
+          0.3573,
+          0.8419,
+          0.0479
+        ],
+        "quote": "A bank shall send email alerts for all EBTs, wherever email address is provided by the customer.",
+        "decoded": "Email id diya hai toh har transaction ka email alert zaroori",
+        "proof": {
+          "source": "RBI Notification Id=13543 (RBI/2026-27/167)",
+          "page": "Para 76E",
+          "date": "24 Jun 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2: Agar aapne bank ko email address diya hai toh har electronic transaction ka email alert jaana zaroori hai — chhota ho ya bada. Par email nahi diya toh?",
+        "tts": "दूसरा point. अगर आपने bank को email address दिया है, तो हर electronic transaction का email alert जाना ज़रूरी है — चाहे रकम छोटी हो या बड़ी. पर email नहीं दिया तो?",
+        "seconds": 9
+      },
+      {
+        "title": "Report In 5 Days: Zero Liability",
+        "page": "daily/2026-12-20-am/doc-3.jpg",
+        "box": [
+          0.0661,
+          0.2707,
+          0.8532,
+          0.1345
+        ],
+        "quote": "A customer shall be entitled to zero liability and reversal of the transaction in cases of third-party breach where the customer reports the unauthorised fraudulent EBT to the bank within five calendar days from the date of its occurrence. In cases of third-party breach reported to the bank after five calendar days, the customer’s liability shall be determined as per the bank’s policy.",
+        "decoded": "Third-party breach mein 5 calendar din ke andar report = zero liability + reversal",
+        "proof": {
+          "source": "RBI Notification Id=13543 (RBI/2026-27/167)",
+          "page": "Para 76M",
+          "date": "24 Jun 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 3: Third-party breach wale fraud ko 5 calendar din ke andar bank ko report karo toh zero liability aur transaction reversal ka haq hai. 5 din baad liability bank ki policy se tay hogi!",
+        "tts": "तीसरा point. Third-party breach वाले fraud की report अगर आप पाँच calendar days के अंदर bank को करते हैं, तो zero liability और transaction reversal का हक़ है. पाँच दिन के बाद liability bank की policy से तय होगी.",
+        "seconds": 10
+      }
+    ],
+    "asar": {
+      "lines": [
+        "SMS na aaye toh email/app alert on rakho",
+        "Bank mein mobile number aur email update rakho",
+        "Fraud dikhe toh 5 din ke andar report karo"
+      ],
+      "proof": {
+        "source": "RBI Notification Id=13543 (RBI/2026-27/167)",
+        "page": "Para 4(20C)(v), 76C & 76M",
+        "date": "24 Jun 2026"
+      },
+      "prop": "rupee",
+      "caption": "Aap par asar: ₹500 tak ke payment ka SMS na mile toh email ya app alert on rakho, mobile number aur email bank mein update rakho, aur fraud dikhe toh 5 din ke andar report karo. Aapke bank ne kya bataya? Comment karo!",
+      "tts": "आप पर असर. SMS ना आए तो email और app alert on रखिए, bank में mobile number और email update रखिए, और fraud दिखे तो पाँच दिन के अंदर report कीजिए. आपके bank ने क्या बताया? Comment करो!",
+      "seconds": 10
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par. Subscribe Unpaper — Decode What Matters.",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर. Subscribe करो Unpaper — Decode What Matters.",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Aapke bank ne ₹500 tak ke payment ka SMS band kiya?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: SEBI ka dormant demat account plan",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "RBI SMS Alert Rule: ₹500 Tak Ka Sach! #shorts",
+    "description": "RBI Directions (RBI/2026-27/167, 24 Jun 2026, applies from 1 Jan 2027): banks must send instant SMS for electronic banking transactions above ₹500; up to ₹500 it is the bank's policy (no charge for SMS); email alerts for all transactions where an email is given; zero liability if a third-party breach is reported within five calendar days.\nOfficial RBI source: https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0\nInstagram: https://www.instagram.com/unpaper.ai\nFacebook: https://www.facebook.com/profile.php?id=61596651637282\nInformation only, not financial or legal advice.\n#RBI #SMSAlert #BankingRules #Unpaper",
+    "tags": [
+      "RBI SMS alert rule",
+      "₹500 SMS alert",
+      "RBI 1 January 2027",
+      "bank SMS alert band",
+      "email alert bank transaction",
+      "zero liability fraud 5 days",
+      "RBI Third Amendment Directions 2026",
+      "electronic banking transaction alert",
+      "UPI SMS alert rule",
+      "bank fraud reporting rule",
+      "RBI new rule",
+      "Rule Badla",
+      "Unpaper",
+      "Decode What Matters"
+    ],
+    "caption": "Bank ka SMS ₹500 tak ke payment par na aaye toh? 📩 RBI ki Directions (24 Jun 2026, lagu 1 Jan 2027): ₹500 se upar SMS compulsory, ₹500 tak bank ki policy, email alert har transaction par, aur fraud 5 din mein report karo = zero liability.\n\nSave karo, share karo. Full breakdown YouTube pe: @Unpaper\nOfficial RBI source: https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0\n#RBI #UPI #BankingRules #SMSAlert #DigitalPayments #CyberFraud #BankFraud #ZeroLiability #PersonalFinance #MoneyTips #IndiaFinance #RBIRules #BankAlert #FinancialLiteracy #Unpaper #DecodeWhatMatters",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Source (RBI): https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0 | Instagram: https://www.instagram.com/unpaper.ai | Kaunsa document decode karein? Comment karo."
+}
