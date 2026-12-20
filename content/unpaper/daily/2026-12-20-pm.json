@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-20",
+  "slot": "pm",
+  "id": "ep-2026-12-20-pm-sebi-kyc-kra-24-dec",
+  "series": "Rule Badla",
+  "title": "SEBI KYC Rule 24 Dec: Demat/MF Account Easy? #shorts",
+  "sourceUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795605346389.pdf",
+  "source": {
+    "title": "SEBI Circular HO/38/14/(25)2026-MIRSD-POD3: Simplification of client on-boarding and rationalisation of risk management framework at KYC Registration Agencies",
+    "date": "25 Nov 2026 (in force 24 Dec 2026)",
+    "issuer": "Securities and Exchange Board of India (MIRSD)"
+  },
+  "script": {
+    "hook": {
+      "number": "24 Dec",
+      "line": "KYC Ka Naya Rule",
+      "caption": "SEBI ka KYC rule 24 December 2026 se! Doosra demat ya MF account kholna aasaan banane ki koshish — asli fine print dekhiye.",
+      "tts": "SEBI का KYC rule 24 December 2026 से! दूसरा demat या mutual fund account खोलना आसान बनाने की कोशिश — असली fine print देखिए.",
+      "seconds": 4,
+      "proof": {
+        "source": "SEBI Circular HO/38/14/(25)2026-MIRSD-POD3 (25 Nov 2026)",
+        "page": "Para 3 & 6",
+        "date": "25 Nov 2026"
+      }
+    },
+    "doc": {
+      "name": "SEBI Circular: Simplification of client on-boarding (KRA)",
+      "issuer": "SEBI · MIRSD",
+      "date": "25 Nov 2026",
+      "image": "daily/2026-12-20-pm/doc-1.jpg",
+      "caption": "Official SEBI circular (25 Nov 2026): KYC Registration Agencies (KRA) ke through client on-boarding simplify. Lagu 24 December 2026 se.",
+      "tts": "यह SEBI का official circular है, 25 November 2026 का, जो KYC Registration Agencies यानी KRA के ज़रिए client on-boarding आसान बनाता है. लागू 24 December 2026 से.",
+      "seconds": 6,
+      "proof": {
+        "source": "SEBI Circular HO/38/14/(25)2026-MIRSD-POD3 (25 Nov 2026)",
+        "page": "Cover · Para 6",
+        "date": "25 Nov 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Common Details Ek Baar KRA Mein",
+        "page": "daily/2026-12-20-pm/doc-2.jpg",
+        "box": [
+          0.1851,
+          0.1771,
+          0.6961,
+          0.1195
+        ],
+        "quote": "Some of the supplementary information being submitted by a client in Part – II of the account opening form (AOF), which is common across intermediaries shall now be centralised at KRA level. This will ease out the on-boarding process when the client approaches another intermediary.",
+        "decoded": "Account form ki common details ab KRA level par centralise; doosre intermediary ke paas jaane par on-boarding easy",
+        "proof": {
+          "source": "SEBI Circular HO/38/14/(25)2026-MIRSD-POD3 (25 Nov 2026)",
+          "page": "Para 3.1",
+          "date": "25 Nov 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 1: Account opening form (Part II) ki jo details sab intermediaries ke liye common hain, woh ab KRA level par centralise hongi — doosre intermediary ke paas jaane par on-boarding aasaan!",
+        "tts": "पहला point. Account opening form के Part II की जो details सभी intermediaries के लिए common हैं, वो अब KRA level पर centralise होंगी. दूसरे intermediary के पास जाने पर on-boarding आसान होगी.",
+        "seconds": 10
+      },
+      {
+        "title": "Aadhaar-Seeded Mobile: Check Optional",
+        "page": "daily/2026-12-20-pm/doc-3.jpg",
+        "box": [
+          0.2379,
+          0.5924,
+          0.6446,
+          0.073
+        ],
+        "quote": "“If the client mobile number is tagged by KRA as seeded with Aadhaar and verified, verification of such mobile number shall be optional for the intermediary accessing the information from the KRA database.”",
+        "decoded": "KRA mein mobile Aadhaar se seeded + verified tag ho toh intermediary ke liye verification optional",
+        "proof": {
+          "source": "SEBI Circular HO/38/14/(25)2026-MIRSD-POD3 (25 Nov 2026)",
+          "page": "Para 3.3.1 (104B)",
+          "date": "25 Nov 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 2: Agar KRA mein aapka mobile number Aadhaar se seeded aur verified tag hai, toh intermediary ke liye us number ka verification optional hoga.",
+        "tts": "दूसरा point. अगर KRA में आपका mobile number Aadhaar से seeded और verified tag है, तो intermediary के लिए उस number का verification optional होगा.",
+        "seconds": 10
+      },
+      {
+        "title": "Name Change: PAN + Aadhaar Kaafi",
+        "page": "daily/2026-12-20-pm/doc-4.jpg",
+        "box": [
+          0.1851,
+          0.718,
+          0.6951,
+          0.0704
+        ],
+        "quote": "a client shall no longer be required to submit proof of name change to an intermediary if he/ she has already got the necessary change affected in PAN and Aadhaar.",
+        "decoded": "PAN aur Aadhaar mein naam update ho gaya toh alag name-change proof nahi",
+        "proof": {
+          "source": "SEBI Circular HO/38/14/(25)2026-MIRSD-POD3 (25 Nov 2026)",
+          "page": "Para 3.6",
+          "date": "25 Nov 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 3: Naam badla hai? Agar PAN aur Aadhaar mein change ho chuka hai, toh intermediary ko alag se name-change ka proof dene ki zaroorat nahi.",
+        "tts": "तीसरा point. नाम बदला है? अगर PAN और Aadhaar में change हो चुका है, तो intermediary को अलग से name change का proof देने की ज़रूरत नहीं.",
+        "seconds": 10
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Mobile ko Aadhaar se seed rakho",
+        "Naam badla ho toh pehle PAN-Aadhaar update karo",
+        "24 Dec ke baad naya account kholna aasaan hona chahiye"
+      ],
+      "proof": {
+        "source": "SEBI Circular HO/38/14/(25)2026-MIRSD-POD3 (25 Nov 2026)",
+        "page": "Para 3.1, 3.3, 3.6 & 6",
+        "date": "25 Nov 2026"
+      },
+      "prop": "rupee",
+      "caption": "Aap par asar: mobile ko Aadhaar se seed rakho, naam badla ho toh PAN-Aadhaar mein pehle update karo. Aapka KYC experience kaisa raha? Comment karo!",
+      "tts": "आप पर असर. Mobile को Aadhaar से seed रखिए, और नाम बदला हो तो पहले PAN और Aadhaar में update कराइए. आपका KYC experience कैसा रहा? Comment करो!",
+      "seconds": 10
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par. Subscribe Unpaper — Decode What Matters.",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर. Subscribe करो Unpaper — Decode What Matters.",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Aapka KYC update kab hua tha?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: SEBI ka celebrity ad code",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "SEBI KYC Rule 24 Dec: Demat/MF Account Easy? #shorts",
+    "description": "SEBI circular HO/38/14/(25)2026-MIRSD-POD3 (25 Nov 2026), in force 24 Dec 2026: common supplementary account-form details are centralised at the KRA; verification of an Aadhaar-seeded, verified mobile number is optional for the intermediary; no separate name-change proof if the change is already made in PAN and Aadhaar.\nOfficial SEBI source: https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795605346389.pdf\nInstagram: https://www.instagram.com/unpaper.ai\nFacebook: https://www.facebook.com/profile.php?id=61596651637282\nInformation only, not financial or legal advice.\n#SEBI #KYC #KRA #Unpaper",
+    "tags": [
+      "SEBI KYC rule",
+      "KYC 24 December 2026",
+      "KRA KYC change",
+      "demat account KYC",
+      "mutual fund KYC",
+      "Aadhaar seeded mobile KYC",
+      "SEBI circular November 2026",
+      "name change KYC PAN Aadhaar",
+      "KYC Registration Agency",
+      "SEBI new rule",
+      "Rule Badla",
+      "Unpaper",
+      "Decode What Matters"
+    ],
+    "caption": "KYC ka naya rule 24 Dec 2026 se! 📄 SEBI circular (25 Nov 2026): common account-form details KRA par centralise, Aadhaar-seeded verified mobile ka verification optional, aur naam PAN-Aadhaar mein update hai toh alag name-change proof nahi.\n\nSave karo, share karo. Full breakdown YouTube pe: @Unpaper\nOfficial SEBI source: https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795605346389.pdf\n#SEBI #KYC #KRA #Demat #MutualFunds #Aadhaar #PAN #PersonalFinance #MoneyTips #IndiaFinance #StockMarketIndia #InvestorAwareness #FinancialLiteracy #SEBIRules #Unpaper #DecodeWhatMatters",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Source (SEBI): https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795605346389.pdf | Instagram: https://www.instagram.com/unpaper.ai | Kaunsa document decode karein? Comment karo."
+}

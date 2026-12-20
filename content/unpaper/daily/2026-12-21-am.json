@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-21",
+  "slot": "am",
+  "id": "ep-2026-12-21-am-sebi-celebrity-ad-code",
+  "series": "Fine Print",
+  "title": "SEBI Celebrity Ad Rule: Ab Approval Zaroori! #shorts",
+  "sourceUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797592530615.pdf",
+  "source": {
+    "title": "SEBI Circular HO/38/14/(8)2026-MIRSD-POD/I/28230/2026: Common Advertisement Code for Specified SEBI Regulated Entities",
+    "date": "18 Dec 2026 (in force 8 Apr 2027)",
+    "issuer": "Securities and Exchange Board of India (MIRSD)"
+  },
+  "script": {
+    "hook": {
+      "number": "8 Apr 2027",
+      "line": "Celebrity Ad Ka Naya Rule",
+      "caption": "Broker ya mutual fund ke ad mein celebrity dikhe? SEBI ke Common Advertisement Code ki fine print — 8 April 2027 se!",
+      "tts": "Broker या mutual fund के ad में celebrity दिखे? SEBI के Common Advertisement Code की fine print — 8 April 2027 से!",
+      "seconds": 4,
+      "proof": {
+        "source": "SEBI Circular HO/38/14/(8)2026-MIRSD-POD/I/28230/2026 (18 Dec 2026)",
+        "page": "Para 2 & 15",
+        "date": "18 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "SEBI Common Advertisement Code Circular",
+      "issuer": "SEBI · MIRSD",
+      "date": "18 Dec 2026",
+      "image": "daily/2026-12-21-am/doc-1.jpg",
+      "caption": "Official SEBI circular (18 Dec 2026): stock brokers, mutual funds, advisers jaise regulated entities ke ads ke liye ek Common Advertisement Code.",
+      "tts": "यह SEBI का official circular है, 18 December 2026 का, जो stock brokers, mutual funds और advisers जैसे regulated entities के ads के लिए एक Common Advertisement Code बनाता है.",
+      "seconds": 6,
+      "proof": {
+        "source": "SEBI Circular HO/38/14/(8)2026-MIRSD-POD/I/28230/2026 (18 Dec 2026)",
+        "page": "Cover · Para 1",
+        "date": "18 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Celebrity Ad Mein Disclaimer Must",
+        "page": "daily/2026-12-21-am/doc-2.jpg",
+        "box": [
+          0.1835,
+          0.7473,
+          0.6999,
+          0.0951
+        ],
+        "quote": "Advertisement featuring celebrities shall include the disclaimer stating that, “Celebrity appearance is for brand promotion only and should not be construed as investment advice, recommendation, or endorsement of any specific product, service or investment outcome.\"",
+        "decoded": "Celebrity ad = 'brand promotion only', investment advice nahi",
+        "proof": {
+          "source": "SEBI Circular HO/38/14/(8)2026-MIRSD-POD/I/28230/2026 (18 Dec 2026)",
+          "page": "Para 4(ii)",
+          "date": "18 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 1: Celebrity wale ad mein disclaimer zaroori: celebrity ka appearance sirf brand promotion hai, investment advice ya recommendation nahi!",
+        "tts": "पहला point. Celebrity वाले ad में disclaimer ज़रूरी है: celebrity का appearance सिर्फ़ brand promotion है, investment advice, recommendation या endorsement नहीं.",
+        "seconds": 10
+      },
+      {
+        "title": "Celebrity Ad: Pehle Approval",
+        "page": "daily/2026-12-21-am/doc-3.jpg",
+        "box": [
+          0.147,
+          0.7577,
+          0.7363,
+          0.0704
+        ],
+        "quote": "In case of advertisements featuring a celebrity, the specified regulated entities shall submit the draft advertisements to their respective supervisory bodies for approval before issuance.",
+        "decoded": "Celebrity ad issue hone se pehle supervisory body se approval",
+        "proof": {
+          "source": "SEBI Circular HO/38/14/(8)2026-MIRSD-POD/I/28230/2026 (18 Dec 2026)",
+          "page": "Para 7",
+          "date": "18 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2: Celebrity wale ads ka draft issue karne se pehle supervisory body se approval lena padega.",
+        "tts": "दूसरा point. Celebrity वाले ads का draft issue करने से पहले supervisory body से approval लेना पड़ेगा.",
+        "seconds": 9
+      },
+      {
+        "title": "Warning Bolni Bhi Padegi",
+        "page": "daily/2026-12-21-am/doc-3.jpg",
+        "box": [
+          0.1835,
+          0.2968,
+          0.7,
+          0.1442
+        ],
+        "quote": "In audio-visual media based advertisements, the standard warnings/ disclaimers in visual media based advertisement and accompanying voice over reiteration shall be audible, in a clear and understandable manner. For example, in standard warning, both the visual and the voice over reiteration containing 17 words running for at least 6 seconds may be considered as clear and understandable.",
+        "decoded": "Audio-visual ad mein warning visual + voice over, 17 words ~ 6 seconds clear example",
+        "proof": {
+          "source": "SEBI Circular HO/38/14/(8)2026-MIRSD-POD/I/28230/2026 (18 Dec 2026)",
+          "page": "Para 4(vi)",
+          "date": "18 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 3: Video ad mein warning sirf likhi hui nahi, voice over mein bhi saaf sunai deni chahiye — example: 17 words, kam se kam 6 seconds.",
+        "tts": "तीसरा point. Video ad में warning सिर्फ़ लिखी हुई नहीं, voice over में भी साफ़ सुनाई देनी चाहिए. Example: सत्रह words, कम से कम छह seconds.",
+        "seconds": 10
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Ad mein celebrity = investment advice nahi",
+        "SEBI registration = returns ki guarantee nahi",
+        "Invest se pehle documents khud padho"
+      ],
+      "proof": {
+        "source": "SEBI Circular HO/38/14/(8)2026-MIRSD-POD/I/28230/2026 (18 Dec 2026)",
+        "page": "Para 4(i)-(iii)",
+        "date": "18 Dec 2026"
+      },
+      "prop": "rupee",
+      "caption": "Aap par asar: ad mein celebrity dikhe toh use investment advice mat samjho, aur SEBI registration ka matlab returns ki guarantee nahi. Aapko kaunsa ad yaad hai? Comment karo!",
+      "tts": "आप पर असर. Ad में celebrity दिखे तो उसे investment advice मत समझिए, और SEBI registration का मतलब returns की guarantee नहीं है. आपको कौन सा ad याद है? Comment करो!",
+      "seconds": 10
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par. Subscribe Unpaper — Decode What Matters.",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर. Subscribe करो Unpaper — Decode What Matters.",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kaunsa celebrity finance ad aapko yaad hai?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: ek aur naya rule decode",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "SEBI Celebrity Ad Rule: Ab Approval Zaroori! #shorts",
+    "description": "SEBI circular HO/38/14/(8)2026-MIRSD-POD/I/28230/2026 (18 Dec 2026), Common Advertisement Code in force from 8 Apr 2027: celebrity ads must carry a 'brand promotion only, not investment advice' disclaimer, draft celebrity ads need prior approval from the supervisory body, and audio-visual ads must voice the standard warning clearly.\nOfficial SEBI source: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797592530615.pdf\nInstagram: https://www.instagram.com/unpaper.ai\nFacebook: https://www.facebook.com/profile.php?id=61596651637282\nInformation only, not financial or legal advice.\n#SEBI #Advertisement #Unpaper",
+    "tags": [
+      "SEBI celebrity ad rule",
+      "SEBI Common Advertisement Code",
+      "SEBI circular 18 December 2026",
+      "celebrity investment ad disclaimer",
+      "mutual fund ad rules",
+      "stock broker advertisement SEBI",
+      "8 April 2027 SEBI",
+      "finfluencer ad rule",
+      "investment advice celebrity",
+      "SEBI new rule",
+      "Fine Print",
+      "Unpaper",
+      "Decode What Matters"
+    ],
+    "caption": "Celebrity ka finance ad ab investment advice nahi! 🎬 SEBI circular (18 Dec 2026, lagu 8 Apr 2027): celebrity ad par 'brand promotion only' disclaimer, issue se pehle approval, aur video ad mein warning voice over mein bhi.\n\nSave karo, share karo. Full breakdown YouTube pe: @Unpaper\nOfficial SEBI source: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797592530615.pdf\n#SEBI #MutualFunds #StockMarketIndia #InvestorAwareness #Advertisement #CelebrityAds #PersonalFinance #MoneyTips #IndiaFinance #FinancialLiteracy #SEBIRules #Finfluencer #InvestSmart #Unpaper #DecodeWhatMatters",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Source (SEBI): https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797592530615.pdf | Instagram: https://www.instagram.com/unpaper.ai | Kaunsa document decode karein? Comment karo."
+}
