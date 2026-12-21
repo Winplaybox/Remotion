@@ -124,6 +124,11 @@ const D = SEASONS[3]!;
 const H = SEASONS[4]!;
 const GANESH = { robe: "#F6B93B", skin: "#E7A9A0", head: "gajmukh", sash: "#F0533F" };
 const DEVI = { robe: "#D6336C", skin: "#E8B48A", head: "crown", item: "abhaya", sash: "#F6B93B" };
+const HANUMAN = { robe: "#E06A1B", skin: "#C98A4A", head: "crown", item: "lift", sash: "#F6B93B", halo: true };
+const RAMA = { ...VISHNU, item: "bow" };
+const LAKSHMANA = { robe: "#C9861A", skin: "#E8B48A", head: "crown", item: "bow", sash: "#F0533F" };
+const BHIMA = { robe: "#C9861A", skin: "#C98A4A", head: "crown", item: "abhaya", sash: "#F0533F" };
+const SUGRIVA = { robe: "#C98A4A", skin: "#C98A4A", head: "crown", item: "abhaya" };
 const BAAL_GANESH_HUMAN = { robe: "#F6B93B", head: "child", sash: "#F0533F" };
 const KARTIKEYA = { robe: "#D6336C", head: "crown", item: "sword", sash: "#F6B93B", skin: "#E8B48A" };
 const GANDHARVA = { robe: "#5BA3D8", head: "feather", item: "flute" };
@@ -2493,6 +2498,663 @@ const EPISODES: Record<number, Ep> = {
         caption: "Devi season poora hua! Kal se HANUMAN SEASON ki nayi katha. Follow kijiye Epic Bharat Saga.",
         headlines: [{ at: 0, lines: [{ text: "KAL SE NAYA:" }, { text: "HANUMAN SEASON", tone: "accent3" }] }],
         layers: [tracker(D, 10)]
+      }
+    ]
+  },
+  // EP39 Baal Hanuman. Source: Valmiki Ramayana, Uttara Kanda 35–36.
+  39: {
+    scenes: [
+      {
+        id: "hook", seconds: 5, location: "HANUMAN SEASON · EP 01", sky: DAWN_SKY, tone: "dark", particles: "petals",
+        narration: "बाल हनुमान ने उगते सूरज को लाल फल समझा, और उसे पाने आकाश की ओर छलाँग लगा दी।",
+        caption: "Baal Hanuman ne ugte suraj ko laal phal samjha, aur use paane aakash ki ore chhalaang laga di.",
+        headlines: [{ at: 0, lines: [{ text: "BAAL HANUMAN" }, { text: "SURAJ KI ORE", tone: "accent" }] }],
+        layers: [
+          P("sun", 770, 1030, { depth: 0.12, idle: "pulse", data: { color: "#FFF0A8" } }),
+          P("figure", 540, 1500, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "lift" } }),
+          P("clouds", 540, 1070, { depth: 0.3, data: { count: 3, spread: 220, color: "#E9B794" } })
+        ]
+      },
+      {
+        id: "janm", seconds: 7, location: "HANUMAN SEASON · EP 01", sky: DAWN_SKY, tone: "dark", particles: "none",
+        narration: "अंजना के पुत्र और वायुपुत्र हनुमान, बचपन से ही अपार उत्साह और साहस से भरे थे।",
+        caption: "Anjana ke putra aur Vayuputra Hanuman bachpan se hi apar utsaah aur sahas se bhare the.",
+        headlines: [{ at: 0, lines: [{ text: "ANJANA KE PUTRA" }, { text: "VAYUPUTRA", tone: "accent" }] }],
+        layers: [
+          P("mountain", 540, 1450, { depth: 0.2, data: { color: "#94745C" } }),
+          P("figure", 540, 1510, { depth: 0.7, at: 0.35, enter: "rise", data: { ...HANUMAN, pose: "seated", item: "namaste" } }),
+          P("lotus", 760, 1550, { depth: 0.8, scale: 0.5 })
+        ]
+      },
+      {
+        id: "udaan", seconds: 6.5, location: "HANUMAN SEASON · EP 01", sky: ["#F2C98B", "#D77E68"], tone: "dark", particles: "petals",
+        narration: "वाल्मीकि रामायण के उत्तरकांड में बालक हनुमान सूर्य की ओर उड़ते हैं, मानो वह फल हो।",
+        caption: "Valmiki Ramayan ke Uttarkand mein baalak Hanuman suraj ki ore udte hain, maano woh phal ho.",
+        headlines: [{ at: 0, lines: [{ text: "LAAL PHAL SAMJHA" }, { text: "SURAJ KI UDAAN", tone: "accent" }] }],
+        layers: [
+          P("sun", 540, 960, { depth: 0.1, idle: "pulse", data: { color: "#FFF0A8" } }),
+          P("figure", 560, 1510, { depth: 0.7, at: 0.35, enter: "rise", data: { ...HANUMAN, item: "lift" } })
+        ]
+      },
+      {
+        id: "vajra", seconds: 7, location: "HANUMAN SEASON · EP 01", sky: STORM_SKY, tone: "light", particles: "rain",
+        narration: "इंद्र के वज्र से उन्हें चोट लगी; पुत्र को व्याकुल देख पवनदेव ने वायु-प्रवाह रोक दिया।",
+        caption: "Indra ke vajra se unhe chot lagi; putra ko vyakul dekh Pavandev ne hawa ka pravah rok diya.",
+        headlines: [{ at: 0, lines: [{ text: "INDRA KA VAJRA" }, { text: "PAVANDEV KA SHOK", tone: "accent2" }] }],
+        layers: [
+          P("clouds", 540, 1050, { depth: 0.2, data: { count: 4, spread: 260, color: "#65768B" } }),
+          P("figure", 540, 1510, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, pose: "seated", item: "namaste" } }),
+          P("mountain", 250, 1570, { depth: 0.25, scale: 0.7, data: { color: "#55685E" } })
+        ]
+      },
+      {
+        id: "vardan", seconds: 6, location: "HANUMAN SEASON · EP 01", sky: DAWN_SKY, tone: "dark", particles: "petals",
+        narration: "देवताओं ने बाल हनुमान को वरदान दिए; उनकी शक्ति को करुणा और विवेक की दिशा मिली।",
+        caption: "Devtaon ne Baal Hanuman ko vardaan diye; unki shakti ko karuna aur vivek ki disha mili.",
+        headlines: [{ at: 0, lines: [{ text: "DEVON KE VAR" }, { text: "SHAKTI KO DISHA", tone: "accent" }] }],
+        layers: [
+          P("figure", 540, 1510, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "abhaya" } }),
+          P("sun", 820, 900, { depth: 0.1, idle: "pulse", data: { color: "#FFF0A8" } }),
+          P("lotus", 850, 1580, { depth: 0.8, scale: 0.5 })
+        ]
+      },
+      {
+        id: "seekh", seconds: 6.5, location: "HANUMAN SEASON · EP 01", sky: FOREST_SKY, tone: "light", particles: "fireflies",
+        narration: "सीख: अद्भुत शक्ति को विवेक और करुणा के साथ साधना चाहिए।",
+        caption: "Seekh: Adbhut shakti ko vivek aur karuna ke saath saadhna chahiye.",
+        headlines: [{ at: 0, lines: [{ text: "SHAKTI KE SAATH" }, { text: "VIVEK ZAROORI", tone: "accent2" }] }],
+        layers: [P("noteCard", 540, 1120, { depth: 0.7, at: 0.4, enter: "drop", data: { title: "HANUMAN SE SEEKHO:", items: ["SAHAS", "VIVEK", "KARUNA"] } })]
+      },
+      { ...nextScene(H, 1, "कल मिलेंगे सूर्यदेव के शिष्य, हनुमान की ज्ञान-यात्रा से। फॉलो कीजिए, एपिक भारत सागा।", "Kal milenge Surya dev ke shishya Hanuman ki gyaan-yatra se. Follow kijiye Epic Bharat Saga.", "SURYA AUR HANUMAN"), location: "HANUMAN SEASON · EP 01" }
+    ]
+  },
+  // EP40 Surya Aur Hanuman. Source: Valmiki Ramayana, Kishkindha Kanda 3; Surya as guru is a popular devotional tradition; Hanuman Chalisa.
+  40: {
+    scenes: [
+      {
+        id: "hook", seconds: 5, location: "HANUMAN SEASON · EP 02", sky: DAWN_SKY, tone: "dark", particles: "petals",
+        narration: "मान्यता है, सूर्यदेव की गति के साथ चलकर हनुमान ने गुरु से विद्या पाई।",
+        caption: "Maanyata hai, Surya dev ki gati ke saath chalkar Hanuman ne guru se vidya paayi.",
+        headlines: [{ at: 0, lines: [{ text: "SURAJ KE GURU" }, { text: "HANUMAN KI VIDYA", tone: "accent" }] }],
+        layers: [
+          P("sun", 540, 970, { depth: 0.1, idle: "pulse", data: { color: "#FFF0A8" } }),
+          P("figure", 540, 1500, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "lift" } }),
+          P("clouds", 540, 1120, { depth: 0.3, data: { count: 3, spread: 240, color: "#E9B794" } })
+        ]
+      },
+      {
+        id: "shishya", seconds: 7, location: "HANUMAN SEASON · EP 02", sky: DAWN_SKY, tone: "dark", particles: "none",
+        narration: "लोक-परंपरा कहती है कि हनुमान ने सूर्यदेव को अपना गुरु मानकर शिक्षा माँगी।",
+        caption: "Lok-parampara kehti hai ki Hanuman ne Surya dev ko apna guru maankar shiksha maangi.",
+        headlines: [{ at: 0, lines: [{ text: "GURU KO NAMAN" }, { text: "GYAN KI ARZ", tone: "accent" }] }],
+        layers: [
+          P("figure", 540, 1500, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "namaste" } }),
+          P("sun", 770, 1080, { depth: 0.1, idle: "pulse", data: { color: "#FFF0A8" } }),
+          P("lotus", 300, 1560, { depth: 0.8, scale: 0.45 })
+        ]
+      },
+      {
+        id: "paath", seconds: 6.5, location: "HANUMAN SEASON · EP 02", sky: ["#F2C98B", "#D98767"], tone: "dark", particles: "petals",
+        narration: "मान्यता है, चलते सूर्यरथ के आगे रहकर हनुमान ने ध्यान से पाठ सुना।",
+        caption: "Maanyata hai, chalte Suryarath ke aage rehkar Hanuman ne dhyan se paath suna.",
+        headlines: [{ at: 0, lines: [{ text: "CHALTA GURU" }, { text: "EKAGRA SHISHYA", tone: "accent" }] }],
+        layers: [
+          P("sun", 540, 980, { depth: 0.1, idle: "pulse", data: { color: "#FFF0A8" } }),
+          P("figure", 560, 1510, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "lift" } })
+        ]
+      },
+      {
+        id: "vaani", seconds: 7, location: "HANUMAN SEASON · EP 02", sky: FOREST_SKY, tone: "light", particles: "fireflies",
+        narration: "किष्किंधा कांड में राम, हनुमान की संतुलित और मधुर वाणी की प्रशंसा करते हैं।",
+        caption: "Kishkindha Kand mein Ram Hanuman ki santulit aur madhur vaani ki prashansa karte hain.",
+        headlines: [{ at: 0, lines: [{ text: "MADHUR VANI" }, { text: "GEHRA GYAAN", tone: "accent2" }] }],
+        layers: [
+          P("figure", 540, 1500, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "abhaya" } }),
+          P("tree", 250, 1490, { depth: 0.25, scale: 0.95 }),
+          P("sun", 810, 1120, { depth: 0.1, idle: "pulse", data: { color: "#FFE7A3" } })
+        ]
+      },
+      {
+        id: "seva", seconds: 6, location: "HANUMAN SEASON · EP 02", sky: DAWN_SKY, tone: "dark", particles: "petals",
+        narration: "विद्या के साथ उनकी पहचान विनय और निष्काम सेवा से बनी।",
+        caption: "Vidya ke saath unki pehchaan vinay aur nishkaam seva se bani.",
+        headlines: [{ at: 0, lines: [{ text: "GYAAN AUR VINAY" }, { text: "SEVA KA BAL", tone: "accent" }] }],
+        layers: [
+          P("figure", 540, 1510, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "namaste" } }),
+          P("lotus", 540, 1580, { depth: 0.8, scale: 0.55 })
+        ]
+      },
+      {
+        id: "seekh", seconds: 6.5, location: "HANUMAN SEASON · EP 02", sky: FOREST_SKY, tone: "light", particles: "fireflies",
+        narration: "सीख: गुरु के प्रति श्रद्धा और विनय, ज्ञान का सच्चा मार्ग खोलते हैं।",
+        caption: "Seekh: Guru ke prati shraddha aur vinay, gyaan ka sachcha maarg kholte hain.",
+        headlines: [{ at: 0, lines: [{ text: "GURU KI SHRADDHA" }, { text: "GYAAN KA MARG", tone: "accent2" }] }],
+        layers: [P("noteCard", 540, 1120, { depth: 0.7, at: 0.4, enter: "drop", data: { title: "HANUMAN SE SEEKHO:", items: ["SHRADDHA", "VINAY", "GYAAN"] } })]
+      },
+      { ...nextScene(H, 2, "कल मिलेंगे ऋष्यमूक पर्वत पर राम से हनुमान के प्रथम मिलन में। फॉलो कीजिए, एपिक भारत सागा।", "Kal milenge Rishyamook par Ram se Hanuman ke pehle milan mein. Follow kijiye Epic Bharat Saga.", "RAM MILAN"), location: "HANUMAN SEASON · EP 02" }
+    ]
+  },
+  // EP41 Ram Milan. Source: Valmiki Ramayana, Kishkindha Kanda 3–4.
+  41: {
+    scenes: [
+      {
+        id: "hook", seconds: 5, location: "HANUMAN SEASON · EP 03", sky: DAWN_SKY, tone: "dark", particles: "petals",
+        narration: "ऋष्यमूक के पास राम और लक्ष्मण को देखकर, हनुमान उनके पास संदेश लेकर गए।",
+        caption: "Rishyamook ke paas Ram aur Lakshman ko dekhkar Hanuman unke paas sandesh lekar gaye.",
+        headlines: [{ at: 0, lines: [{ text: "RAM SE MILAN" }, { text: "RISHYAMUKH", tone: "accent" }] }],
+        layers: [
+          P("mountain", 540, 1430, { depth: 0.2, data: { color: "#94745C" } }),
+          P("figure", 540, 1510, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "namaste" } })
+        ]
+      },
+      {
+        id: "sandesh", seconds: 7, location: "HANUMAN SEASON · EP 03", sky: FOREST_SKY, tone: "light", particles: "fireflies",
+        narration: "सुग्रीव ने उन दो राजकुमारों का परिचय जानने हनुमान को भेजा; वे तपस्वी का वेश लेकर पहुँचे।",
+        caption: "Sugreev ne dono rajkumaron ka parichay jaanne Hanuman ko bheja; ve tapasvi ka vesh lekar pahunche.",
+        headlines: [{ at: 0, lines: [{ text: "SUGRIV KA PAIGAM" }, { text: "VINAMRA AAGMAN", tone: "accent2" }] }],
+        layers: [
+          P("figure", 310, 1510, { depth: 0.65, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "namaste" } }),
+          P("figure", 700, 1510, { depth: 0.7, at: 0.5, enter: "rise", data: RAMA })
+        ]
+      },
+      {
+        id: "parichay", seconds: 6.5, location: "HANUMAN SEASON · EP 03", sky: ["#D7E3D3", "#91B49B"], tone: "dark", particles: "fireflies",
+        narration: "हनुमान ने आदर से कुशल पूछी, फिर अपना परिचय और सुग्रीव की मैत्री का संदेश दिया।",
+        caption: "Hanuman ne aadar se kushal poochhi, phir apna parichay aur Sugreev ki dosti ka sandesh diya.",
+        headlines: [{ at: 0, lines: [{ text: "PEHLA PARICHAY" }, { text: "MITRATA KA PAIGAM", tone: "accent" }] }],
+        layers: [
+          P("figure", 330, 1510, { depth: 0.65, at: 0.35, enter: "rise", data: { ...HANUMAN, item: "namaste" } }),
+          P("figure", 720, 1510, { depth: 0.7, at: 0.45, enter: "rise", data: RAMA })
+        ]
+      },
+      {
+        id: "prashansa", seconds: 7, location: "HANUMAN SEASON · EP 03", sky: DAWN_SKY, tone: "dark", particles: "petals",
+        narration: "राम ने लक्ष्मण से कहा—हनुमान की वाणी में गहरा अध्ययन, संतुलन और विनय झलकता है।",
+        caption: "Ram ne Lakshman se kaha: Hanuman ki vaani mein gehra adhyayan, santulan aur vinay jhalakta hai.",
+        headlines: [{ at: 0, lines: [{ text: "RAM KI PRASHANSA" }, { text: "VANI KA KAUSHAL", tone: "accent" }] }],
+        layers: [
+          P("figure", 300, 1510, { depth: 0.65, at: 0.4, enter: "rise", data: RAMA }),
+          P("figure", 590, 1510, { depth: 0.7, at: 0.45, enter: "rise", data: { ...HANUMAN, item: "abhaya" } }),
+          P("figure", 850, 1510, { depth: 0.72, at: 0.5, enter: "rise", data: LAKSHMANA })
+        ]
+      },
+      {
+        id: "maitri", seconds: 6, location: "HANUMAN SEASON · EP 03", sky: FOREST_SKY, tone: "light", particles: "fireflies",
+        narration: "हनुमान की मध्यस्थता से राम और सुग्रीव की मैत्री का मार्ग खुला।",
+        caption: "Hanuman ki madhyasthata se Ram aur Sugreev ki dosti ka maarg khula.",
+        headlines: [{ at: 0, lines: [{ text: "MITRATA KA SETU" }, { text: "SEVA SE SHURU", tone: "accent2" }] }],
+        layers: [
+          P("figure", 330, 1510, { depth: 0.65, at: 0.4, enter: "rise", data: RAMA }),
+          P("figure", 570, 1510, { depth: 0.7, at: 0.45, enter: "rise", data: { ...HANUMAN, item: "namaste" } }),
+          P("figure", 810, 1510, { depth: 0.72, at: 0.5, enter: "rise", data: SUGRIVA })
+        ]
+      },
+      {
+        id: "seekh", seconds: 6.5, location: "HANUMAN SEASON · EP 03", sky: DAWN_SKY, tone: "dark", particles: "none",
+        narration: "सीख: सेवा का पहला कदम है विनम्रता और सच्चा संवाद।",
+        caption: "Seekh: Seva ka pehla kadam hai vinamrata aur sachcha samvaad.",
+        headlines: [{ at: 0, lines: [{ text: "VINAMRA SAMVAAD" }, { text: "SEVA KI SHURUAAT", tone: "accent" }] }],
+        layers: [P("noteCard", 540, 1120, { depth: 0.7, at: 0.4, enter: "drop", data: { title: "HANUMAN SE SEEKHO:", items: ["VINAY", "SACHCHI BAAT", "SEVA"] } })]
+      },
+      { ...nextScene(H, 3, "कल देखिए, जब हनुमान ने समुद्र पार करने का संकल्प लिया। फॉलो कीजिए, एपिक भारत सागा।", "Kal dekhiye, jab Hanuman ne samudra paar karne ka sankalp liya. Follow kijiye Epic Bharat Saga.", "SAMUDRA LAANGHNA"), location: "HANUMAN SEASON · EP 03" }
+    ]
+  },
+  // EP42 Samudra Laanghna. Source: Valmiki Ramayana, Kishkindha Kanda 66 and Sundara Kanda 1–3.
+  42: {
+    scenes: [
+      {
+        id: "hook", seconds: 5, location: "HANUMAN SEASON · EP 04", sky: OCEAN_SKY, tone: "light", particles: "stars",
+        narration: "सीता की खोज में, हनुमान ने एक ही छलाँग में विशाल समुद्र पार करने का संकल्प लिया।",
+        caption: "Sita ki khoj mein Hanuman ne ek hi chhalaang mein vishal samudra paar karne ka sankalp liya.",
+        headlines: [{ at: 0, lines: [{ text: "SAMUDRA PAAR" }, { text: "EK MAHA UDAAN", tone: "accent2" }] }],
+        layers: [
+          P("water", 540, 1570, { depth: 0.5, data: { pads: true } }),
+          P("figure", 540, 1480, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "lift" } }),
+          P("mountain", 190, 1520, { depth: 0.2, scale: 0.65, data: { color: "#677A69" } })
+        ]
+      },
+      {
+        id: "smaran", seconds: 7, location: "HANUMAN SEASON · EP 04", sky: FOREST_SKY, tone: "light", particles: "fireflies",
+        narration: "दक्षिणी खोज-दल समुद्र-तट पर रुका; जाम्बवान ने हनुमान को उनकी शक्ति याद दिलाई।",
+        caption: "Dakshini khoj-dal samudra tat par ruka; Jambavan ne Hanuman ko unki shakti yaad dilaayi.",
+        headlines: [{ at: 0, lines: [{ text: "JAMBAVAN KI YAAD" }, { text: "BAL JAAG UTHA", tone: "accent2" }] }],
+        layers: [
+          P("figure", 540, 1500, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "abhaya" } }),
+          P("mountain", 250, 1530, { depth: 0.2, data: { color: "#607B68" } }),
+          P("water", 540, 1630, { depth: 0.5, data: { pads: true } })
+        ]
+      },
+      {
+        id: "chhalaang", seconds: 6.5, location: "HANUMAN SEASON · EP 04", sky: OCEAN_SKY, tone: "light", particles: "stars",
+        narration: "महेन्द्र पर्वत से हनुमान उछले; रामकाज के लिए सागर के पार बढ़ चले।",
+        caption: "Mahendra parvat se Hanuman uchhle; Ram-kaaj ke liye saagar paar badh chale.",
+        headlines: [{ at: 0, lines: [{ text: "MAHENDRA SE UDAAN" }, { text: "RAMKAAJ KE LIYE", tone: "accent2" }] }],
+        layers: [
+          P("mountain", 250, 1530, { depth: 0.2, data: { color: "#657B6B" } }),
+          P("figure", 560, 1480, { depth: 0.7, at: 0.35, enter: "rise", data: { ...HANUMAN, item: "lift" } }),
+          P("clouds", 540, 980, { depth: 0.3, idle: "drift", data: { count: 4, spread: 250, color: "#93B8C5" } })
+        ]
+      },
+      {
+        id: "mainak", seconds: 7, location: "HANUMAN SEASON · EP 04", sky: ["#E4C88F", "#5C9EAA"], tone: "dark", particles: "none",
+        narration: "समुद्र से उठे मैनाक पर्वत ने विश्राम का आग्रह किया; हनुमान ने आभार जताकर यात्रा जारी रखी।",
+        caption: "Samudra se uthe Mainak parvat ne vishraam ka aagrah kiya; Hanuman ne aabhar jataakar yatra jaari rakhi.",
+        headlines: [{ at: 0, lines: [{ text: "MAINAK KA SWAGAT" }, { text: "YATRA JAARI", tone: "accent" }] }],
+        layers: [
+          P("water", 540, 1590, { depth: 0.5, data: { pads: true } }),
+          P("mountain", 720, 1490, { depth: 0.25, scale: 0.85, data: { color: "#8C7B5A" } }),
+          P("figure", 390, 1510, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "abhaya" } })
+        ]
+      },
+      {
+        id: "pareeksha", seconds: 6, location: "HANUMAN SEASON · EP 04", sky: OCEAN_SKY, tone: "light", particles: "stars",
+        narration: "सुरसा की परीक्षा को बुद्धि से पार किया; छाया पकड़ने वाली सिंहिका को रोककर लंका पहुँचे।",
+        caption: "Surasa ki pareeksha buddhi se paar ki; chhaya pakadne wali Simhika ko rok kar Lanka pahunche.",
+        headlines: [{ at: 0, lines: [{ text: "BUDDHI KI PARIKSHA" }, { text: "LANKA KE PAAR", tone: "accent2" }] }],
+        layers: [
+          P("water", 540, 1570, { depth: 0.5, data: { pads: true } }),
+          P("figure", 540, 1510, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "lift" } }),
+          P("mountain", 810, 1550, { depth: 0.2, scale: 0.55, data: { color: "#5A6C67" } })
+        ]
+      },
+      {
+        id: "seekh", seconds: 6.5, location: "HANUMAN SEASON · EP 04", sky: DAWN_SKY, tone: "dark", particles: "petals",
+        narration: "सीख: अपनी क्षमता पहचानें; साहस को बुद्धि सही दिशा देती है।",
+        caption: "Seekh: Apni kshamta pehchanein; sahas ko buddhi sahi disha deti hai.",
+        headlines: [{ at: 0, lines: [{ text: "SAHAS AUR BUDDHI" }, { text: "SAHI DISHA", tone: "accent" }] }],
+        layers: [P("noteCard", 540, 1120, { depth: 0.7, at: 0.4, enter: "drop", data: { title: "HANUMAN SE SEEKHO:", items: ["APNI SHAKTI", "SAHAS", "BUDDHI"] } })]
+      },
+      { ...nextScene(H, 4, "कल देखिए, हनुमान की लंका में लगी ज्वाला और सीता की सुरक्षा की कथा।", "Kal dekhiye, Lanka ki jwaala aur Sita ki suraksha ki katha. Follow kijiye Epic Bharat Saga.", "LANKA DAHAN"), location: "HANUMAN SEASON · EP 04" }
+    ]
+  },
+  // EP43 Lanka Dahan. Source: Valmiki Ramayana, Sundara Kanda 36 and 52–55.
+  43: {
+    scenes: [
+      {
+        id: "hook", seconds: 5, location: "HANUMAN SEASON · EP 05", sky: FIRE_SKY, tone: "light", particles: "embers",
+        narration: "रावण की सभा में हनुमान की पूँछ में आग लगाई गई, पर वे शांत और अडिग रहे।",
+        caption: "Ravan ki sabha mein Hanuman ki poonch mein aag lagaayi gayi, par woh shaant aur adig rahe.",
+        headlines: [{ at: 0, lines: [{ text: "LANKA DAHAN" }, { text: "SITA SURAKSHIT", tone: "accent2" }] }],
+        layers: [
+          P("rooftops", 540, 1570, { depth: 0.35 }),
+          P("figure", 540, 1490, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "abhaya" } })
+        ]
+      },
+      {
+        id: "ashok", seconds: 7, location: "HANUMAN SEASON · EP 05", sky: FOREST_SKY, tone: "light", particles: "fireflies",
+        narration: "अशोक वाटिका में हनुमान ने सीता को राम की मुद्रिका दी और उनका संदेश पहुँचाया।",
+        caption: "Ashok Vatika mein Hanuman ne Sita ko Ram ki mudrika di aur unka sandesh pahunchaya.",
+        headlines: [{ at: 0, lines: [{ text: "ASHOK VATIKA" }, { text: "RAM KI MUDRIKA", tone: "accent2" }] }],
+        layers: [
+          P("tree", 250, 1510, { depth: 0.25, scale: 1.05 }),
+          P("figure", 540, 1510, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "namaste" } }),
+          P("lotus", 800, 1570, { depth: 0.8, scale: 0.48 })
+        ]
+      },
+      {
+        id: "aadesh", seconds: 6.5, location: "HANUMAN SEASON · EP 05", sky: NIGHT_SKY, tone: "light", particles: "embers",
+        narration: "रावण की सभा ने दूत की पूँछ जलाने का आदेश दिया; हनुमान ने धैर्य रखा।",
+        caption: "Ravan ki sabha ne doot ki poonch jalaane ka aadesh diya; Hanuman ne dhairya rakha.",
+        headlines: [{ at: 0, lines: [{ text: "POONCH MEIN AAG" }, { text: "DHAIRYA AUR SHANTI", tone: "accent2" }] }],
+        layers: [
+          P("rooftops", 900, 1580, { depth: 0.35, scale: 0.45 }),
+          P("figure", 350, 1450, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "abhaya" } })
+        ]
+      },
+      {
+        id: "agni", seconds: 7, location: "HANUMAN SEASON · EP 05", sky: FIRE_SKY, tone: "light", particles: "embers",
+        narration: "कथा कहती है, हनुमान की ज्वाला लंका के भवनों तक फैली; सीता सुरक्षित रहीं।",
+        caption: "Katha kehti hai, Hanuman ki jwaala Lanka ke bhavnon tak phaili; Sita surakshit rahi.",
+        headlines: [{ at: 0, lines: [{ text: "JWAALA IN LANKA" }, { text: "SITA SURAKSHIT", tone: "accent2" }] }],
+        layers: [
+          P("rooftops", 540, 1580, { depth: 0.35 }),
+          P("figure", 540, 1490, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "lift" } })
+        ]
+      },
+      {
+        id: "suraksha", seconds: 6, location: "HANUMAN SEASON · EP 05", sky: OCEAN_SKY, tone: "light", particles: "stars",
+        narration: "आग बुझाकर, हनुमान का पहला विचार सीता की कुशलता जानना था।",
+        caption: "Aag bujhaakar Hanuman ka pehla vichaar Sita ki kushalta jaan-na tha.",
+        headlines: [{ at: 0, lines: [{ text: "PEHLE SURAKSHA" }, { text: "SITA KI KUSHALTA", tone: "accent2" }] }],
+        layers: [
+          P("water", 540, 1590, { depth: 0.5, data: { pads: true } }),
+          P("figure", 540, 1500, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "namaste" } }),
+          P("lotus", 780, 1570, { depth: 0.8, scale: 0.48 })
+        ]
+      },
+      {
+        id: "seekh", seconds: 6.5, location: "HANUMAN SEASON · EP 05", sky: DAWN_SKY, tone: "dark", particles: "none",
+        narration: "सीख: संकट के बाद परिणामों और सबकी सुरक्षा पर ध्यान देना जरूरी है।",
+        caption: "Seekh: Sankat ke baad nateejon aur sabki suraksha par dhyan dena zaroori hai.",
+        headlines: [{ at: 0, lines: [{ text: "SOCHO AUR SAMBHAALO" }, { text: "SABKI SURAKSHA", tone: "accent" }] }],
+        layers: [P("noteCard", 540, 1120, { depth: 0.7, at: 0.4, enter: "drop", data: { title: "HANUMAN SE SEEKHO:", items: ["SANYAM", "SURAKSHA", "ZIMMEDARI"] } })]
+      },
+      { ...nextScene(H, 5, "कल देखिए, लक्ष्मण के लिए संजीवनी पर्वत लाने का हनुमान का संकल्प।", "Kal dekhiye, Lakshman ke liye Sanjeevani parvat laane ka Hanuman ka sankalp. Follow kijiye.", "SANJEEVANI"), location: "HANUMAN SEASON · EP 05" }
+    ]
+  },
+  // EP44 Sanjeevani. Source: Valmiki Ramayana, Yuddha Kanda 101–102.
+  44: {
+    scenes: [
+      {
+        id: "hook", seconds: 5, location: "HANUMAN SEASON · EP 06", sky: STORM_SKY, tone: "light", particles: "rain",
+        narration: "युद्ध में लक्ष्मण मूर्छित हुए; वैद्य सुषेण ने संजीवनी औषधि मँगवाई।",
+        caption: "Yuddh mein Lakshman moorchhit hue; vaidya Sushen ne Sanjeevani aushadhi mangwaayi.",
+        headlines: [{ at: 0, lines: [{ text: "LAKSHMAN GIRE" }, { text: "HANUMAN NIKLE", tone: "accent2" }] }],
+        layers: [
+          P("figure", 350, 1510, { depth: 0.65, at: 0.35, enter: "rise", data: { ...LAKSHMANA, pose: "seated", item: "abhaya" } }),
+          P("figure", 700, 1510, { depth: 0.7, at: 0.45, enter: "rise", data: { ...RAMA, item: "abhaya" } }),
+          P("clouds", 540, 1050, { depth: 0.2, data: { count: 4, spread: 250, color: "#65768B" } })
+        ]
+      },
+      {
+        id: "aadesh", seconds: 7, location: "HANUMAN SEASON · EP 06", sky: OCEAN_SKY, tone: "light", particles: "stars",
+        narration: "समय कम था; हनुमान जीवनरक्षक जड़ी-बूटियों वाला पर्वत खोजने उत्तर दिशा में उड़े।",
+        caption: "Samay kam tha; Hanuman jeevan-rakshak jadi-bootiyon wala parvat khojne uttar disha mein ude.",
+        headlines: [{ at: 0, lines: [{ text: "SAMAY KAM THA" }, { text: "SEVA KA SANKALP", tone: "accent2" }] }],
+        layers: [
+          P("figure", 540, 1480, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "lift" } }),
+          P("clouds", 540, 1000, { depth: 0.2, idle: "drift", data: { count: 4, spread: 250, color: "#6E8493" } }),
+          P("mountain", 810, 1520, { depth: 0.25, scale: 0.65, data: { color: "#607B68" } })
+        ]
+      },
+      {
+        id: "dronagiri", seconds: 6.5, location: "HANUMAN SEASON · EP 06", sky: FOREST_SKY, tone: "light", particles: "fireflies",
+        narration: "मान्यता है, द्रोणगिरि पर अनेक औषधियाँ थीं; हनुमान संजीवनी को पहचान नहीं पाए।",
+        caption: "Maanyata hai, Dronagiri par anek aushadhiyaan thi; Hanuman Sanjeevani ko pehchaan nahi paaye.",
+        headlines: [{ at: 0, lines: [{ text: "AUSHADHI KA PARVAT" }, { text: "PEHCHAAN NA PAAYE", tone: "accent2" }] }],
+        layers: [
+          P("mountain", 540, 1500, { depth: 0.2, data: { color: "#587448" } }),
+          P("figure", 540, 1510, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "abhaya" } })
+        ]
+      },
+      {
+        id: "parvat", seconds: 7, location: "HANUMAN SEASON · EP 06", sky: OCEAN_SKY, tone: "light", particles: "stars",
+        narration: "देर न हो, इसलिए हनुमान ने औषधियों से भरा पर्वत-शिखर ही उठा लिया।",
+        caption: "Der na ho, isliye Hanuman ne aushadhiyon se bhara parvat-shikhar hi utha liya.",
+        headlines: [{ at: 0, lines: [{ text: "PARVAT HI SAHI" }, { text: "RAMKAAJ KE LIYE", tone: "accent2" }] }],
+        layers: [
+          P("mountain", 450, 1000, { depth: 0.25, scale: 0.35, data: { color: "#587448" } }),
+          P("figure", 360, 1510, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "lift" } }),
+          P("clouds", 540, 980, { depth: 0.2, data: { count: 3, spread: 230, color: "#8CAAB7" } })
+        ]
+      },
+      {
+        id: "arogya", seconds: 6, location: "HANUMAN SEASON · EP 06", sky: DAWN_SKY, tone: "dark", particles: "petals",
+        narration: "सुषेण ने पर्वत से औषधि ली; लक्ष्मण की चेतना लौट आई और राम ने राहत की साँस ली।",
+        caption: "Sushen ne parvat se aushadhi li; Lakshman ki chetna lauti aur Ram ne rahat ki saans li.",
+        headlines: [{ at: 0, lines: [{ text: "LAKSHMAN JAAGE" }, { text: "SEVA SAFAL", tone: "accent" }] }],
+        layers: [
+          P("figure", 300, 1510, { depth: 0.65, at: 0.4, enter: "rise", data: LAKSHMANA }),
+          P("figure", 570, 1510, { depth: 0.7, at: 0.45, enter: "rise", data: { ...HANUMAN, item: "namaste" } }),
+          P("figure", 830, 1510, { depth: 0.72, at: 0.5, enter: "rise", data: RAMA }),
+          P("lotus", 540, 1580, { depth: 0.8, scale: 0.5 })
+        ]
+      },
+      {
+        id: "seekh", seconds: 6.5, location: "HANUMAN SEASON · EP 06", sky: FOREST_SKY, tone: "light", particles: "fireflies",
+        narration: "सीख: सेवा में तत्परता और धैर्य कठिन घड़ी में आशा जगाते हैं।",
+        caption: "Seekh: Seva mein tatparta aur dhairya kathin ghadi mein aasha jagaate hain.",
+        headlines: [{ at: 0, lines: [{ text: "SEVA KA SANKALP" }, { text: "AASHA JAGAAYE", tone: "accent2" }] }],
+        layers: [P("noteCard", 540, 1120, { depth: 0.7, at: 0.4, enter: "drop", data: { title: "HANUMAN SE SEEKHO:", items: ["TATPARTA", "DHAIRYA", "SEVA"] } })]
+      },
+      { ...nextScene(H, 6, "कल सुनिए, लोक-परंपरा में वर्णित हनुमान के पंचमुखी रूप की कथा।", "Kal suniye, lok-parampara mein varnit Hanuman ke Panchmukhi roop ki katha. Follow kijiye.", "PANCHMUKHI"), location: "HANUMAN SEASON · EP 06" }
+    ]
+  },
+  // EP45 Panchmukhi. Source: popular Panchamukhi Hanuman and Ahiravana traditions; versions vary and are not a Valmiki Ramayana episode.
+  45: {
+    scenes: [
+      {
+        id: "hook", seconds: 5, location: "HANUMAN SEASON · EP 07", sky: NIGHT_SKY, tone: "light", particles: "stars",
+        narration: "पंचमुखी हनुमान की कथा लोक-परंपराओं में अलग-अलग रूपों में सुनाई जाती है।",
+        caption: "Panchmukhi Hanuman ki katha lok-paramparaon mein alag-alag roop mein sunaayi jaati hai.",
+        headlines: [{ at: 0, lines: [{ text: "PANCHMUKHI" }, { text: "LOK-KATHA", tone: "accent2" }] }],
+        layers: [
+          P("moon", 540, 1010, { depth: 0.1, scale: 0.75 }),
+          P("figure", 540, 1510, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "abhaya", halo: true } })
+        ]
+      },
+      {
+        id: "sankat", seconds: 7, location: "HANUMAN SEASON · EP 07", sky: NIGHT_SKY, tone: "light", particles: "stars",
+        narration: "एक लोककथा में अहिरावण राम और लक्ष्मण को पाताल ले जाता है; हनुमान उन्हें खोजने निकलते हैं।",
+        caption: "Ek lok-katha mein Ahiravan Ram aur Lakshman ko Pataal le jaata hai; Hanuman unhe khojne nikalte hain.",
+        headlines: [{ at: 0, lines: [{ text: "PATAAL KA SANKAT" }, { text: "HANUMAN KI KHOJ", tone: "accent2" }] }],
+        layers: [
+          P("doorway", 540, 1540, { depth: 0.25, scale: 0.55 }),
+          P("figure", 330, 1510, { depth: 0.65, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "lift" } }),
+          P("figure", 730, 1510, { depth: 0.7, at: 0.45, enter: "rise", data: RAMA })
+        ]
+      },
+      {
+        id: "roop", seconds: 6.5, location: "HANUMAN SEASON · EP 07", sky: ["#24214A", "#57436F"], tone: "light", particles: "stars",
+        narration: "मान्यता है, पाँच दिशाओं की रक्षा के लिए हनुमान ने पंचमुखी रूप धारण किया।",
+        caption: "Maanyata hai, paanch dishaon ki raksha ke liye Hanuman ne Panchmukhi roop dhaaran kiya.",
+        headlines: [{ at: 0, lines: [{ text: "PAANCH DISHA" }, { text: "EK ROOP", tone: "accent2" }] }],
+        layers: [
+          P("moon", 540, 1020, { depth: 0.1, scale: 0.65 }),
+          P("diyaRow", 820, 1730, { depth: 0.8, scale: 0.45 }),
+          P("figure", 540, 1500, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "abhaya", halo: true } })
+        ]
+      },
+      {
+        id: "deep", seconds: 7, location: "HANUMAN SEASON · EP 07", sky: NIGHT_SKY, tone: "light", particles: "stars",
+        narration: "लोककथा कहती है, पाँच दीपक एक साथ बुझाकर उन्होंने राम और लक्ष्मण को मुक्त कराया।",
+        caption: "Lok-katha kehti hai, paanch deepak ek saath bujhaakar unhone Ram aur Lakshman ko mukt karaaya.",
+        headlines: [{ at: 0, lines: [{ text: "PAANCH DEEPAK" }, { text: "EK SAATH", tone: "accent2" }] }],
+        layers: [
+          P("diyaRow", 540, 1570, { depth: 0.8, scale: 0.8 }),
+          P("figure", 540, 1500, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "abhaya" } }),
+        ]
+      },
+      {
+        id: "bhakti", seconds: 6, location: "HANUMAN SEASON · EP 07", sky: DAWN_SKY, tone: "dark", particles: "petals",
+        narration: "रूप के अलग वर्णनों में भी कथा का केंद्र अटल भक्ति और संकट में सजग बुद्धि है।",
+        caption: "Roop ke alag varnanon mein bhi katha ka kendr atal bhakti aur sankat mein sajag buddhi hai.",
+        headlines: [{ at: 0, lines: [{ text: "ATAL BHAKTI" }, { text: "SAJAG BUDDHI", tone: "accent" }] }],
+        layers: [
+          P("figure", 540, 1500, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "namaste" } }),
+          P("lotus", 540, 1580, { depth: 0.8, scale: 0.55 })
+        ]
+      },
+      {
+        id: "seekh", seconds: 6.5, location: "HANUMAN SEASON · EP 07", sky: FOREST_SKY, tone: "light", particles: "fireflies",
+        narration: "सीख: संकट में अडिग भक्ति और स्थिर बुद्धि रास्ता दिखाती है।",
+        caption: "Seekh: Sankat mein adig bhakti aur sthir buddhi raasta dikhaati hai.",
+        headlines: [{ at: 0, lines: [{ text: "BHAKTI AUR BUDDHI" }, { text: "SANKAT KA MARG", tone: "accent2" }] }],
+        layers: [P("noteCard", 540, 1120, { depth: 0.7, at: 0.4, enter: "drop", data: { title: "HANUMAN SE SEEKHO:", items: ["BHAKTI", "BUDDHI", "SAHAS"] } })]
+      },
+      { ...nextScene(H, 7, "कल मिलेंगे वन-पथ पर हनुमान और भीम की सीख देने वाली भेंट में।", "Kal milenge van-path par Hanuman aur Bheem ki seekh dene wali mulaqat mein. Follow kijiye.", "BHEEM AUR HANUMAN"), location: "HANUMAN SEASON · EP 07" }
+    ]
+  },
+  // EP46 Bheem Aur Hanuman. Source: Mahabharata, Vana Parva 146–150.
+  46: {
+    scenes: [
+      {
+        id: "hook", seconds: 5, location: "HANUMAN SEASON · EP 08", sky: FOREST_SKY, tone: "light", particles: "fireflies",
+        narration: "सुगंधिका कमल खोजते भीम के रास्ते में एक वृद्ध वानर की पूँछ पड़ी थी।",
+        caption: "Saugandhika kamal khojte Bheem ke raaste mein ek vriddh vaanar ki poonch padi thi.",
+        headlines: [{ at: 0, lines: [{ text: "BHEEM KI BHENT" }, { text: "VAN KA RAASTA", tone: "accent2" }] }],
+        layers: [
+          P("tree", 250, 1500, { depth: 0.25, scale: 1.05 }),
+          P("figure", 350, 1510, { depth: 0.7, at: 0.4, enter: "rise", data: BHIMA }),
+          P("figure", 750, 1510, { depth: 0.68, at: 0.45, enter: "rise", data: { ...HANUMAN, pose: "seated", item: "abhaya" } })
+        ]
+      },
+      {
+        id: "poonch", seconds: 7, location: "HANUMAN SEASON · EP 08", sky: ["#365A3F", "#789064"], tone: "light", particles: "fireflies",
+        narration: "भीम ने वानर से पूँछ हटाने को कहा; वृद्ध ने विनम्रता से स्वयं हटाने की विनती की।",
+        caption: "Bheem ne vaanar se poonch hataane ko kaha; vriddh ne vinamrata se khud hataane ki vinati ki.",
+        headlines: [{ at: 0, lines: [{ text: "EK SARAL VINATI" }, { text: "BHEEM KA ABHIMAAN", tone: "accent2" }] }],
+        layers: [
+          P("figure", 330, 1510, { depth: 0.7, at: 0.4, enter: "rise", data: BHIMA }),
+          P("figure", 750, 1510, { depth: 0.68, at: 0.45, enter: "rise", data: { ...HANUMAN, pose: "seated", item: "abhaya" } }),
+          P("tree", 540, 1470, { depth: 0.2, scale: 0.85 })
+        ]
+      },
+      {
+        id: "asafal", seconds: 6.5, location: "HANUMAN SEASON · EP 08", sky: DAWN_SKY, tone: "dark", particles: "none",
+        narration: "बलशाली भीम ने पूँछ उठाने की कोशिश की, पर तनिक भी हिला न सके।",
+        caption: "Balshaali Bheem ne poonch uthaane ki koshish ki, par use zara bhi hila na sake.",
+        headlines: [{ at: 0, lines: [{ text: "BAL KI PARIKSHA" }, { text: "POONCH NA HILI", tone: "accent" }] }],
+        layers: [
+          P("figure", 340, 1510, { depth: 0.7, at: 0.4, enter: "rise", data: { ...BHIMA, item: "lift" } }),
+          P("figure", 750, 1510, { depth: 0.68, at: 0.45, enter: "rise", data: { ...HANUMAN, pose: "seated", item: "abhaya" } })
+        ]
+      },
+      {
+        id: "pehchaan", seconds: 7, location: "HANUMAN SEASON · EP 08", sky: FOREST_SKY, tone: "light", particles: "fireflies",
+        narration: "तब हनुमान ने अपना परिचय दिया—वे भी पवनदेव के पुत्र और भीम के ज्येष्ठ भ्राता थे।",
+        caption: "Tab Hanuman ne apna parichay diya: ve bhi Pavandev ke putra aur Bheem ke jyeshth bhraata the.",
+        headlines: [{ at: 0, lines: [{ text: "VAYU KE DO PUTRA" }, { text: "JYESHTH BHAI", tone: "accent2" }] }],
+        layers: [
+          P("figure", 350, 1510, { depth: 0.7, at: 0.4, enter: "rise", data: BHIMA }),
+          P("figure", 740, 1510, { depth: 0.72, at: 0.45, enter: "rise", data: { ...HANUMAN, item: "namaste" } }),
+          P("sun", 900, 760, { depth: 0.1, scale: 0.55, idle: "pulse", data: { color: "#FFE7A3" } })
+        ]
+      },
+      {
+        id: "updesh", seconds: 6, location: "HANUMAN SEASON · EP 08", sky: DAWN_SKY, tone: "dark", particles: "petals",
+        narration: "हनुमान ने भीम को बल का घमंड छोड़कर धैर्य और विनय अपनाने की सीख दी।",
+        caption: "Hanuman ne Bheem ko bal ka ghamand chhodkar dhairya aur vinay apnaane ki seekh di.",
+        headlines: [{ at: 0, lines: [{ text: "BAL KE SAATH" }, { text: "VINAY ZAROORI", tone: "accent" }] }],
+        layers: [
+          P("figure", 350, 1510, { depth: 0.7, at: 0.4, enter: "rise", data: { ...BHIMA, item: "namaste" } }),
+          P("figure", 740, 1510, { depth: 0.72, at: 0.45, enter: "rise", data: { ...HANUMAN, item: "abhaya" } })
+        ]
+      },
+      {
+        id: "seekh", seconds: 6.5, location: "HANUMAN SEASON · EP 08", sky: FOREST_SKY, tone: "light", particles: "fireflies",
+        narration: "सीख: बल का घमंड नहीं, विनम्रता सच्ची शक्ति का परिचय है।",
+        caption: "Seekh: Bal ka ghamand nahi, vinamrata sachchi shakti ka parichay hai.",
+        headlines: [{ at: 0, lines: [{ text: "VINAMRATA" }, { text: "SACHCHI SHAKTI", tone: "accent2" }] }],
+        layers: [P("noteCard", 540, 1120, { depth: 0.7, at: 0.4, enter: "drop", data: { title: "HANUMAN SE SEEKHO:", items: ["VINAY", "DHAIRYA", "SEVA"] } })]
+      },
+      { ...nextScene(H, 8, "कल सुनिए, हनुमान को चिरंजीवी मानने वाली भक्त-परंपरा की कथा।", "Kal suniye, Hanuman ko Chiranjeevi maanne wali bhakt-parampara ki katha. Follow kijiye.", "CHIRANJEEVI"), location: "HANUMAN SEASON · EP 08" }
+    ]
+  },
+  // EP47 Chiranjeevi. Source: Tulsidas, Hanuman Chalisa; Ramcharitmanas, Sundara and Uttar Kanda; popular Chiranjeevi tradition.
+  47: {
+    scenes: [
+      {
+        id: "hook", seconds: 5, location: "HANUMAN SEASON · EP 09", sky: DAWN_SKY, tone: "dark", particles: "petals",
+        narration: "मान्यता है, हनुमान जी चिरंजीवी हैं—भक्ति और सेवा के अमर प्रतीक।",
+        caption: "Maanyata hai, Hanuman ji Chiranjeevi hain — bhakti aur seva ke amar prateek.",
+        headlines: [{ at: 0, lines: [{ text: "CHIRANJEEVI" }, { text: "SEVA AMAR", tone: "accent" }] }],
+        layers: [
+          P("figure", 540, 1500, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "namaste" } }),
+          P("sun", 850, 900, { depth: 0.1, idle: "pulse", data: { color: "#FFE7A3" } }),
+          P("lotus", 270, 1580, { depth: 0.8, scale: 0.5 })
+        ]
+      },
+      {
+        id: "ramkatha", seconds: 7, location: "HANUMAN SEASON · EP 09", sky: FOREST_SKY, tone: "light", particles: "fireflies",
+        narration: "मान्यता है, जहाँ प्रेम से रामकथा गाई जाती है, वहाँ हनुमान जी की उपस्थिति मानी जाती है।",
+        caption: "Maanyata hai, jahan prem se Ram-katha gaayi jaati hai, wahan Hanuman ji ki upasthiti maani jaati hai.",
+        headlines: [{ at: 0, lines: [{ text: "JAHAN RAMKATHA" }, { text: "WAHAN HANUMAN", tone: "accent2" }] }],
+        layers: [
+          P("temple", 540, 1580, { depth: 0.35, scale: 0.8 }),
+          P("figure", 540, 1500, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "abhaya" } }),
+          P("diyaRow", 540, 1630, { depth: 0.8, scale: 0.65 })
+        ]
+      },
+      {
+        id: "nishtha", seconds: 6.5, location: "HANUMAN SEASON · EP 09", sky: DAWN_SKY, tone: "dark", particles: "petals",
+        narration: "रामचरितमानस में, राम के प्रति हनुमान की अटूट निष्ठा और सेवा का भाव झलकता है।",
+        caption: "Ramcharitmanas mein Ram ke prati Hanuman ki atal nishtha aur seva ka bhaav jhalakta hai.",
+        headlines: [{ at: 0, lines: [{ text: "RAM KE ANANYA" }, { text: "SEVAK HANUMAN", tone: "accent" }] }],
+        layers: [
+          P("figure", 330, 1510, { depth: 0.65, at: 0.4, enter: "rise", data: RAMA }),
+          P("figure", 730, 1510, { depth: 0.7, at: 0.45, enter: "rise", data: { ...HANUMAN, item: "namaste" } })
+        ]
+      },
+      {
+        id: "gun", seconds: 7, location: "HANUMAN SEASON · EP 09", sky: FOREST_SKY, tone: "light", particles: "fireflies",
+        narration: "हनुमान चालीसा उनके बल के साथ बुद्धि, विद्या और विनम्रता का भी स्मरण कराती है।",
+        caption: "Hanuman Chalisa unke bal ke saath buddhi, vidya aur vinamrata ka bhi smaran karaati hai.",
+        headlines: [{ at: 0, lines: [{ text: "BAL AUR BUDDHI" }, { text: "VINAY BHI", tone: "accent2" }] }],
+        layers: [
+          P("figure", 540, 1500, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "abhaya" } }),
+          P("sun", 810, 1110, { depth: 0.1, idle: "pulse", data: { color: "#FFE7A3" } }),
+          P("lotus", 300, 1570, { depth: 0.8, scale: 0.48 })
+        ]
+      },
+      {
+        id: "seva", seconds: 6, location: "HANUMAN SEASON · EP 09", sky: DAWN_SKY, tone: "dark", particles: "petals",
+        narration: "चिरंजीवी होने की मान्यता, लोककल्याण की सेवा को निरंतर रखने का संदेश देती है।",
+        caption: "Chiranjeevi hone ki maanyata, lok-kalyan ki seva jaari rakhne ka sandesh deti hai.",
+        headlines: [{ at: 0, lines: [{ text: "SEVA NIRANTAR" }, { text: "LOK-KALYAN", tone: "accent" }] }],
+        layers: [
+          P("figure", 540, 1510, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "namaste" } }),
+          P("tree", 150, 1500, { depth: 0.25, scale: 0.7 }),
+          P("lotus", 790, 1570, { depth: 0.8, scale: 0.45 })
+        ]
+      },
+      {
+        id: "seekh", seconds: 6.5, location: "HANUMAN SEASON · EP 09", sky: FOREST_SKY, tone: "light", particles: "fireflies",
+        narration: "सीख: सच्ची शक्ति भक्ति, सेवा और विनम्रता में जीवित रहती है।",
+        caption: "Seekh: Sachchi shakti bhakti, seva aur vinamrata mein jeevit rehti hai.",
+        headlines: [{ at: 0, lines: [{ text: "BHAKTI AUR SEVA" }, { text: "SADA JEEVIT", tone: "accent2" }] }],
+        layers: [P("noteCard", 540, 1120, { depth: 0.7, at: 0.4, enter: "drop", data: { title: "HANUMAN SE SEEKHO:", items: ["BHAKTI", "SEVA", "VINAY"] } })]
+      },
+      { ...nextScene(H, 9, "कल सुनिए तुलसीदास से जुड़ी हनुमान चालीसा की भक्तिमय यात्रा।", "Kal suniye Tulsidas se judi Hanuman Chalisa ki bhaktimay yatra. Follow kijiye.", "HANUMAN CHALISA"), location: "HANUMAN SEASON · EP 09" }
+    ]
+  },
+  // EP48 Hanuman Chalisa. Source: Tulsidas, Hanuman Chalisa; Ramcharitmanas, Sundara Kanda and Uttar Kanda.
+  48: {
+    scenes: [
+      {
+        id: "hook", seconds: 5, location: "HANUMAN SEASON · EP 10", sky: DAWN_SKY, tone: "dark", particles: "petals",
+        narration: "हनुमान चालीसा, भक्ति और सेवा के स्वर में हनुमान जी के गुणों का स्मरण करती है।",
+        caption: "Hanuman Chalisa bhakti aur seva ke swar mein Hanuman ji ke gunon ka smaran karaati hai.",
+        headlines: [{ at: 0, lines: [{ text: "HANUMAN CHALISA" }, { text: "BHAKTI KE SWAR", tone: "accent" }] }],
+        layers: [
+          P("figure", 540, 1500, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "namaste" } }),
+          P("diyaRow", 540, 1620, { depth: 0.8, scale: 0.7 }),
+          P("lotus", 540, 1580, { depth: 0.75, scale: 0.5 })
+        ]
+      },
+      {
+        id: "chaupai", seconds: 7, location: "HANUMAN SEASON · EP 10", sky: FOREST_SKY, tone: "light", particles: "fireflies",
+        narration: "तुलसीदास से जुड़ी यह अवधी स्तुति, चालीस चौपाइयों में रची गई है।",
+        caption: "Tulsidas se judi yeh Awadhi stuti chaalis chaupaiyon mein rachi gayi hai.",
+        headlines: [{ at: 0, lines: [{ text: "CHAALIS CHAUPAI" }, { text: "EK STUTI", tone: "accent2" }] }],
+        layers: [
+          P("figure", 540, 1490, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "namaste" } })
+        ]
+      },
+      {
+        id: "gun", seconds: 7.5, location: "HANUMAN SEASON · EP 10", sky: DAWN_SKY, tone: "dark", particles: "petals",
+        narration: "इन चौपाइयों में साहस, ज्ञान, विनय और रामकाज के प्रति समर्पण गूँजता है।",
+        caption: "In chaupaiyon mein sahas, gyaan, vinay aur Ram-kaaj ke prati samarpan goonjta hai.",
+        headlines: [{ at: 0, lines: [{ text: "SAHAS AUR GYAAN" }, { text: "RAMKAAJ SAMARPAN", tone: "accent" }] }],
+        layers: [
+          P("figure", 540, 1500, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "abhaya" } }),
+          P("sun", 810, 1090, { depth: 0.1, idle: "pulse", data: { color: "#FFE7A3" } }),
+          P("lotus", 300, 1570, { depth: 0.8, scale: 0.48 })
+        ]
+      },
+      {
+        id: "paath", seconds: 7, location: "HANUMAN SEASON · EP 10", sky: FOREST_SKY, tone: "light", particles: "fireflies",
+        narration: "भक्त इस पाठ में संकट का सामना करने का भरोसा और मन की स्थिरता खोजते हैं।",
+        caption: "Bhakt is paath mein sankat ka saamna karne ka bharosa aur man ki sthirta khojte hain.",
+        headlines: [{ at: 0, lines: [{ text: "MAN KI STHIRTA" }, { text: "BHAKTI KA BAL", tone: "accent2" }] }],
+        layers: [
+          P("figure", 540, 1510, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "namaste" } }),
+          P("diyaRow", 940, 1840, { depth: 0.8, scale: 0.35 })
+        ]
+      },
+      {
+        id: "saar", seconds: 7, location: "HANUMAN SEASON · EP 10", sky: DAWN_SKY, tone: "dark", particles: "none",
+        narration: "सीख: भक्ति को सेवा, साहस और करुणा में बदलो।",
+        caption: "Seekh: Bhakti ko seva, sahas aur karuna mein badlo.",
+        headlines: [{ at: 0, lines: [{ text: "DAS KATHAYEIN" }, { text: "EK SEEKH", tone: "accent" }] }],
+        layers: [P("noteCard", 540, 1120, { depth: 0.7, at: 0.4, enter: "drop", data: { title: "HANUMAN SE SEEKHO:", items: ["BHAKTI", "SAHAS", "KARUNA"] } })]
+      },
+      {
+        id: "next", seconds: 6, location: "HANUMAN SEASON · EP 10", sky: NIGHT_SKY, tone: "light", particles: "stars",
+        narration: "हनुमान सीज़न का यह अध्याय पूरा हुआ। रोज़ नई कथा के लिए एपिक भारत सागा से जुड़े रहें।",
+        caption: "Hanuman season ka yeh adhyay poora hua. Roz nayi kahani ke liye Epic Bharat Saga se jude rahiye.",
+        headlines: [{ at: 0, lines: [{ text: "HANUMAN SEASON" }, { text: "POORA HUA", tone: "accent3" }] }],
+        layers: [tracker(H, 10)]
       }
     ]
   }
