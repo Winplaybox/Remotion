@@ -208,6 +208,19 @@
       "legacyKind": "mouse",
       "ref": "cast/cheeku.webp",
       "look": "Tiny golden-brown field mouse wearing a cozy acorn shell hat."
+    },
+    "olu": {
+      "name": "Olu",
+      "names": {
+        "hi": "ओलू",
+        "ar": "أولو",
+        "ja": "オル",
+        "ko": "올루"
+      },
+      "species": "otter",
+      "legacyKind": null,
+      "ref": "cast/olu.webp",
+      "look": "A playful chestnut-brown river otter cub wearing a necklace of shiny river shells"
     }
   },
   "fables": {
@@ -265,6 +278,11 @@
       "chintu",
       "cheeku",
       "rani"
+    ],
+    "chintu-and-the-heavy-stone": [
+      "chintu",
+      "rani",
+      "olu"
     ]
   }
 }
