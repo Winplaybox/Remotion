@@ -126,8 +126,8 @@ const GANESH = { robe: "#F6B93B", skin: "#E7A9A0", head: "gajmukh", sash: "#F053
 const DEVI = { robe: "#D6336C", skin: "#E8B48A", head: "crown", item: "abhaya", sash: "#F6B93B" };
 const HANUMAN = { robe: "#E06A1B", skin: "#C98A4A", head: "crown", item: "lift", sash: "#F6B93B", halo: true };
 const RAMA = { ...VISHNU, item: "bow" };
-const LAKSHMANA = { robe: "#C9861A", skin: "#4A78B8", head: "crown", item: "bow", sash: "#F0533F" };
-const BHIMA = { robe: "#C9861A", skin: "#C98A4A", head: "crown", item: "bow", sash: "#F0533F" };
+const LAKSHMANA = { robe: "#C9861A", skin: "#E8B48A", head: "crown", item: "bow", sash: "#F0533F" };
+const BHIMA = { robe: "#C9861A", skin: "#C98A4A", head: "crown", item: "abhaya", sash: "#F0533F" };
 const SUGRIVA = { robe: "#C98A4A", skin: "#C98A4A", head: "crown", item: "abhaya" };
 const BAAL_GANESH_HUMAN = { robe: "#F6B93B", head: "child", sash: "#F0533F" };
 const KARTIKEYA = { robe: "#D6336C", head: "crown", item: "sword", sash: "#F6B93B", skin: "#E8B48A" };
@@ -2554,8 +2554,8 @@ const EPISODES: Record<number, Ep> = {
         headlines: [{ at: 0, lines: [{ text: "DEVON KE VAR" }, { text: "SHAKTI KO DISHA", tone: "accent" }] }],
         layers: [
           P("figure", 540, 1510, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "abhaya" } }),
-          P("sun", 540, 1040, { depth: 0.1, idle: "pulse", data: { color: "#FFF0A8" } }),
-          P("lotus", 540, 1580, { depth: 0.8, scale: 0.55 })
+          P("sun", 820, 900, { depth: 0.1, idle: "pulse", data: { color: "#FFF0A8" } }),
+          P("lotus", 850, 1580, { depth: 0.8, scale: 0.5 })
         ]
       },
       {
@@ -2737,7 +2737,7 @@ const EPISODES: Record<number, Ep> = {
       },
       {
         id: "mainak", seconds: 7, location: "HANUMAN SEASON · EP 04", sky: ["#E4C88F", "#5C9EAA"], tone: "dark", particles: "none",
-        narration: "समुद्र से उठे मैना पर्वत ने विश्राम का आग्रह किया; हनुमान ने आभार जताकर यात्रा जारी रखी।",
+        narration: "समुद्र से उठे मैनाक पर्वत ने विश्राम का आग्रह किया; हनुमान ने आभार जताकर यात्रा जारी रखी।",
         caption: "Samudra se uthe Mainak parvat ne vishraam ka aagrah kiya; Hanuman ne aabhar jataakar yatra jaari rakhi.",
         headlines: [{ at: 0, lines: [{ text: "MAINAK KA SWAGAT" }, { text: "YATRA JAARI", tone: "accent" }] }],
         layers: [
@@ -2772,14 +2772,12 @@ const EPISODES: Record<number, Ep> = {
     scenes: [
       {
         id: "hook", seconds: 5, location: "HANUMAN SEASON · EP 05", sky: FIRE_SKY, tone: "light", particles: "embers",
-        narration: "सीता का संदेश लेकर लौटते हनुमान की पूँछ में लंका में आग लगाई गई।",
-        caption: "Sita ka sandesh lekar laute Hanuman ki poonch mein Lanka mein aag lagaayi gayi.",
+        narration: "रावण की सभा में हनुमान की पूँछ में आग लगाई गई, पर वे शांत और अडिग रहे।",
+        caption: "Ravan ki sabha mein Hanuman ki poonch mein aag lagaayi gayi, par woh shaant aur adig rahe.",
         headlines: [{ at: 0, lines: [{ text: "LANKA DAHAN" }, { text: "SITA SURAKSHIT", tone: "accent2" }] }],
         layers: [
           P("rooftops", 540, 1570, { depth: 0.35 }),
-          P("figure", 540, 1490, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "abhaya" } }),
-          P("firePillar", 220, 1490, { depth: 0.2, scale: 0.42, enter: "none" }),
-          P("firePillar", 860, 1500, { depth: 0.2, scale: 0.38, enter: "none" })
+          P("figure", 540, 1490, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "abhaya" } })
         ]
       },
       {
@@ -2794,13 +2792,13 @@ const EPISODES: Record<number, Ep> = {
         ]
       },
       {
-        id: "aadesh", seconds: 6.5, location: "HANUMAN SEASON · EP 05", sky: FIRE_SKY, tone: "light", particles: "embers",
+        id: "aadesh", seconds: 6.5, location: "HANUMAN SEASON · EP 05", sky: NIGHT_SKY, tone: "light", particles: "embers",
         narration: "रावण की सभा ने दूत की पूँछ जलाने का आदेश दिया; हनुमान ने धैर्य रखा।",
         caption: "Ravan ki sabha ne doot ki poonch jalaane ka aadesh diya; Hanuman ne dhairya rakha.",
-        headlines: [{ at: 0, lines: [{ text: "POONCH MEIN AAG" }, { text: "HANUMAN KA DHAIRYA", tone: "accent2" }] }],
+        headlines: [{ at: 0, lines: [{ text: "POONCH MEIN AAG" }, { text: "DHAIRYA AUR SHANTI", tone: "accent2" }] }],
         layers: [
-          P("rooftops", 540, 1560, { depth: 0.35 }),
-          P("figure", 540, 1500, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "abhaya" } })
+          P("rooftops", 900, 1580, { depth: 0.35, scale: 0.45 }),
+          P("figure", 350, 1450, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "abhaya" } })
         ]
       },
       {
@@ -2810,8 +2808,6 @@ const EPISODES: Record<number, Ep> = {
         headlines: [{ at: 0, lines: [{ text: "JWAALA IN LANKA" }, { text: "SITA SURAKSHIT", tone: "accent2" }] }],
         layers: [
           P("rooftops", 540, 1580, { depth: 0.35 }),
-          P("firePillar", 210, 1510, { depth: 0.2, scale: 0.45, enter: "none" }),
-          P("firePillar", 850, 1510, { depth: 0.2, scale: 0.45, enter: "none" }),
           P("figure", 540, 1490, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "lift" } })
         ]
       },
@@ -2845,7 +2841,7 @@ const EPISODES: Record<number, Ep> = {
         caption: "Yuddh mein Lakshman moorchhit hue; vaidya Sushen ne Sanjeevani aushadhi mangwaayi.",
         headlines: [{ at: 0, lines: [{ text: "LAKSHMAN GIRE" }, { text: "HANUMAN NIKLE", tone: "accent2" }] }],
         layers: [
-          P("figure", 350, 1510, { depth: 0.65, at: 0.35, enter: "rise", data: LAKSHMANA }),
+          P("figure", 350, 1510, { depth: 0.65, at: 0.35, enter: "rise", data: { ...LAKSHMANA, pose: "seated", item: "abhaya" } }),
           P("figure", 700, 1510, { depth: 0.7, at: 0.45, enter: "rise", data: { ...RAMA, item: "abhaya" } }),
           P("clouds", 540, 1050, { depth: 0.2, data: { count: 4, spread: 250, color: "#65768B" } })
         ]
@@ -2863,8 +2859,8 @@ const EPISODES: Record<number, Ep> = {
       },
       {
         id: "dronagiri", seconds: 6.5, location: "HANUMAN SEASON · EP 06", sky: FOREST_SKY, tone: "light", particles: "fireflies",
-        narration: "द्रोणगिरि पर अनेक औषधियाँ थीं; हनुमान संजीवनी को पहचान नहीं पाए।",
-        caption: "Dronagiri par anek aushadhiyaan thi; Hanuman Sanjeevani ko pehchaan nahi paaye.",
+        narration: "मान्यता है, द्रोणगिरि पर अनेक औषधियाँ थीं; हनुमान संजीवनी को पहचान नहीं पाए।",
+        caption: "Maanyata hai, Dronagiri par anek aushadhiyaan thi; Hanuman Sanjeevani ko pehchaan nahi paaye.",
         headlines: [{ at: 0, lines: [{ text: "AUSHADHI KA PARVAT" }, { text: "PEHCHAAN NA PAAYE", tone: "accent2" }] }],
         layers: [
           P("mountain", 540, 1500, { depth: 0.2, data: { color: "#587448" } }),
@@ -2877,7 +2873,7 @@ const EPISODES: Record<number, Ep> = {
         caption: "Der na ho, isliye Hanuman ne aushadhiyon se bhara parvat-shikhar hi utha liya.",
         headlines: [{ at: 0, lines: [{ text: "PARVAT HI SAHI" }, { text: "RAMKAAJ KE LIYE", tone: "accent2" }] }],
         layers: [
-          P("mountain", 760, 1380, { depth: 0.25, scale: 0.72, data: { color: "#587448" } }),
+          P("mountain", 450, 1000, { depth: 0.25, scale: 0.35, data: { color: "#587448" } }),
           P("figure", 360, 1510, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "lift" } }),
           P("clouds", 540, 980, { depth: 0.2, data: { count: 3, spread: 230, color: "#8CAAB7" } })
         ]
@@ -2914,7 +2910,7 @@ const EPISODES: Record<number, Ep> = {
         headlines: [{ at: 0, lines: [{ text: "PANCHMUKHI" }, { text: "LOK-KATHA", tone: "accent2" }] }],
         layers: [
           P("moon", 540, 1010, { depth: 0.1, scale: 0.75 }),
-          P("figure", 540, 1510, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "abhaya", heads: 4 } })
+          P("figure", 540, 1510, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "abhaya", halo: true } })
         ]
       },
       {
@@ -2935,7 +2931,8 @@ const EPISODES: Record<number, Ep> = {
         headlines: [{ at: 0, lines: [{ text: "PAANCH DISHA" }, { text: "EK ROOP", tone: "accent2" }] }],
         layers: [
           P("moon", 540, 1020, { depth: 0.1, scale: 0.65 }),
-          P("figure", 540, 1500, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "abhaya", halo: true, heads: 4 } })
+          P("diyaRow", 820, 1730, { depth: 0.8, scale: 0.45 }),
+          P("figure", 540, 1500, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "abhaya", halo: true } })
         ]
       },
       {
@@ -3011,7 +3008,7 @@ const EPISODES: Record<number, Ep> = {
         layers: [
           P("figure", 350, 1510, { depth: 0.7, at: 0.4, enter: "rise", data: BHIMA }),
           P("figure", 740, 1510, { depth: 0.72, at: 0.45, enter: "rise", data: { ...HANUMAN, item: "namaste" } }),
-          P("sun", 540, 1050, { depth: 0.1, idle: "pulse", data: { color: "#FFE7A3" } })
+          P("sun", 900, 760, { depth: 0.1, scale: 0.55, idle: "pulse", data: { color: "#FFE7A3" } })
         ]
       },
       {
@@ -3044,8 +3041,8 @@ const EPISODES: Record<number, Ep> = {
         headlines: [{ at: 0, lines: [{ text: "CHIRANJEEVI" }, { text: "SEVA AMAR", tone: "accent" }] }],
         layers: [
           P("figure", 540, 1500, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "namaste" } }),
-          P("sun", 540, 1020, { depth: 0.1, idle: "pulse", data: { color: "#FFE7A3" } }),
-          P("lotus", 540, 1580, { depth: 0.8, scale: 0.55 })
+          P("sun", 850, 900, { depth: 0.1, idle: "pulse", data: { color: "#FFE7A3" } }),
+          P("lotus", 270, 1580, { depth: 0.8, scale: 0.5 })
         ]
       },
       {
@@ -3121,7 +3118,6 @@ const EPISODES: Record<number, Ep> = {
         caption: "Tulsidas se judi yeh Awadhi stuti chaalis chaupaiyon mein rachi gayi hai.",
         headlines: [{ at: 0, lines: [{ text: "CHAALIS CHAUPAI" }, { text: "EK STUTI", tone: "accent2" }] }],
         layers: [
-          P("vedas", 540, 1510, { depth: 0.45, scale: 0.9 }),
           P("figure", 540, 1490, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "namaste" } })
         ]
       },
@@ -3143,7 +3139,7 @@ const EPISODES: Record<number, Ep> = {
         headlines: [{ at: 0, lines: [{ text: "MAN KI STHIRTA" }, { text: "BHAKTI KA BAL", tone: "accent2" }] }],
         layers: [
           P("figure", 540, 1510, { depth: 0.7, at: 0.4, enter: "rise", data: { ...HANUMAN, item: "namaste" } }),
-          P("diyaRow", 540, 1630, { depth: 0.8, scale: 0.65 })
+          P("diyaRow", 940, 1840, { depth: 0.8, scale: 0.35 })
         ]
       },
       {
