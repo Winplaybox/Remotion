@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-22",
+  "slot": "am",
+  "id": "ep-2026-12-22-am-rbi-bank-agent-bc-rules",
+  "series": "Rule Badla",
+  "title": "Bank Agent (BC) Rules: RBI Ka 1 Apr 2027 Change #shorts",
+  "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0",
+  "source": {
+    "title": "Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026 (RBI/2026-27/332)",
+    "date": "15 Dec 2026 (in force 1 Apr 2027)",
+    "issuer": "Reserve Bank of India (Department of Regulation)"
+  },
+  "script": {
+    "hook": {
+      "number": "1 Apr 2027",
+      "line": "Bank Agent Ke Naye Rules",
+      "caption": "Gaon ya mohalle ke bank agent (Business Correspondent) ke liye RBI ke naye rules 1 April 2027 se! Aapko kya milega — dekhiye.",
+      "tts": "गाँव या मोहल्ले के bank agent, यानी Business Correspondent, के लिए RBI के नए rules एक April दो हज़ार सत्ताईस से! आपको क्या मिलेगा — देखिए.",
+      "seconds": 5,
+      "proof": {
+        "source": "RBI/2026-27/332 · Commercial Banks – Branch Authorisation Amendment Directions, 2026 (15 Dec 2026)",
+        "page": "Para 4",
+        "date": "15 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "RBI Branch Authorisation Amendment Directions",
+      "issuer": "RBI · DoR",
+      "date": "15 Dec 2026",
+      "image": "daily/2026-12-22-am/doc-1.jpg",
+      "caption": "Official RBI notification (15 Dec 2026): Business Correspondent (BC) framework ka revision. Lagu 1 April 2027 se.",
+      "tts": "यह RBI की official notification है, 15 December 2026 की, Business Correspondent यानी BC framework के revision पर. लागू एक April दो हज़ार सत्ताईस से.",
+      "seconds": 6,
+      "proof": {
+        "source": "RBI/2026-27/332 · Commercial Banks – Branch Authorisation Amendment Directions, 2026 (15 Dec 2026)",
+        "page": "Cover · Para 2 & 4",
+        "date": "15 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Outlet Par Charges + Ombudsman Display",
+        "page": "daily/2026-12-22-am/doc-2.jpg",
+        "box": [
+          0.0661,
+          0.1544,
+          0.8647,
+          0.1561
+        ],
+        "quote": "A bank shall ensure that each BO through which it provides services, inter alia, prominently displays the name of the bank on whose behalf services are provided, the nature of services provided and the applicable charges for each such service, the grievance redressal mechanism of the bank, including the telephone number, email address and postal address of the appropriate office of the bank to which grievances may be addressed, contact details of the RBI Ombudsman and the days and hours of operation.",
+        "decoded": "Har outlet par bank ka naam, services, charges, grievance aur RBI Ombudsman ki details dikhni chahiye",
+        "proof": {
+          "source": "RBI/2026-27/332 · Commercial Banks – Branch Authorisation Amendment Directions, 2026 (15 Dec 2026)",
+          "page": "Para 13A",
+          "date": "15 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 1: Outlet par bank ka naam, services, har service ke charges, grievance ki jaankari aur RBI Ombudsman ke contact details dikhna zaroori.",
+        "tts": "पहला point. Outlet पर bank का नाम, services, हर service के charges, grievance की जानकारी और RBI Ombudsman के contact details दिखना ज़रूरी है.",
+        "seconds": 10
+      },
+      {
+        "title": "Agent Apna Product Bundle Nahi Karega",
+        "page": "daily/2026-12-22-am/doc-3.jpg",
+        "box": [
+          0.0661,
+          0.1544,
+          0.8394,
+          0.0695
+        ],
+        "quote": "Financial services offered by the BCs / BC sub-agents on behalf of the bank shall not be bundled with the sale of any of the BC’s / BC sub-agent’s own products / services.",
+        "decoded": "Bank ki financial service ke saath BC apna product bundle nahi kar sakta",
+        "proof": {
+          "source": "RBI/2026-27/332 · Commercial Banks – Branch Authorisation Amendment Directions, 2026 (15 Dec 2026)",
+          "page": "Para 87Y(4)",
+          "date": "15 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 2: Bank ki financial service ke saath agent apna khud ka product ya service bundle nahi kar sakta.",
+        "tts": "दूसरा point. Bank की financial service के साथ agent अपना खुद का product या service bundle नहीं कर सकता.",
+        "seconds": 9
+      },
+      {
+        "title": "Turant Notification + Slip/Sound Box",
+        "page": "daily/2026-12-22-am/doc-4.jpg",
+        "box": [
+          0.0661,
+          0.2627,
+          0.8042,
+          0.0912
+        ],
+        "quote": "The transactions shall be accounted for on a real time basis and the customers shall receive immediate notification and verification of their transactions through visuals (screen based), audio (sound box) or other means (debit or credit slip).",
+        "decoded": "Transaction real time account; turant notification — screen, sound box ya debit/credit slip",
+        "proof": {
+          "source": "RBI/2026-27/332 · Commercial Banks – Branch Authorisation Amendment Directions, 2026 (15 Dec 2026)",
+          "page": "Para 87T",
+          "date": "15 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 3: Transaction real time mein account hoga aur customer ko turant notification milega — screen, sound box ya debit/credit slip se.",
+        "tts": "तीसरा point. Transaction real time में account होगा और customer को तुरंत notification मिलेगा — screen, sound box या debit या credit slip से.",
+        "seconds": 10
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Agent ke outlet par bank ka naam aur charges dekho",
+        "Slip ya sound box confirmation zaroor lo",
+        "30 din mein jawab na mile toh RBI Ombudsman ka option"
+      ],
+      "proof": {
+        "source": "RBI/2026-27/332 · Commercial Banks – Branch Authorisation Amendment Directions, 2026 (15 Dec 2026)",
+        "page": "Para 13A, 87T, 87Z",
+        "date": "15 Dec 2026"
+      },
+      "prop": "rupee",
+      "caption": "Aap par asar: agent outlet par bank ka naam aur charges check karo, confirmation lo. 30 din mein reply na mile toh RBI Ombudsman ka option. Aapka agent experience? Comment karo!",
+      "tts": "आप पर असर. Agent के outlet पर bank का नाम और charges check कीजिए, और confirmation लीजिए. तीस दिन में जवाब न मिले तो RBI Ombudsman का option है. आपका agent experience कैसा रहा? Comment करो!",
+      "seconds": 10
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par. Subscribe Unpaper — Decode What Matters.",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर. Subscribe करो Unpaper — Decode What Matters.",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Aap bank agent se kaunsa kaam karwate ho?",
+    "commentAt": 37,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: ek aur RBI / SEBI document",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Bank Agent (BC) Rules: RBI Ka 1 Apr 2027 Change #shorts",
+    "description": "RBI/2026-27/332 (15 Dec 2026), in force 1 April 2027: every banking outlet must display the bank's name, services, applicable charges, grievance mechanism and RBI Ombudsman details; BCs may not bundle their own products with the bank's financial services; transactions are accounted in real time with immediate customer notification (screen, sound box or debit/credit slip).\nOfficial RBI source: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0\nInstagram: https://www.instagram.com/unpaper.ai\nFacebook: https://www.facebook.com/profile.php?id=61596651637282\nInformation only, not financial or legal advice.\n#RBI #BusinessCorrespondent #Unpaper",
+    "tags": [
+      "RBI business correspondent rules",
+      "bank agent rules",
+      "BC agent RBI",
+      "RBI 1 April 2027",
+      "branch authorisation directions",
+      "bank mitra rules",
+      "RBI Ombudsman",
+      "customer service point bank",
+      "RBI circular December 2026",
+      "banking customer rights India",
+      "Rule Badla",
+      "Unpaper",
+      "Decode What Matters"
+    ],
+    "caption": "Bank agent (Business Correspondent) ke naye rules 1 April 2027 se! 🏦 RBI (15 Dec 2026): outlet par bank ka naam, charges aur Ombudsman details dikhni chahiye, agent apna product bundle nahi karega, aur transaction ka turant notification/slip milega.\n\nSave karo, share karo. Full breakdown YouTube pe: @Unpaper\nOfficial RBI source: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0\n#RBI #Banking #BusinessCorrespondent #BankMitra #RBIRules #BankingRules #CustomerRights #Ombudsman #PersonalFinance #MoneyTips #IndiaFinance #FinancialLiteracy #RuralBanking #Unpaper #DecodeWhatMatters",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Source (RBI): https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0 | Instagram: https://www.instagram.com/unpaper.ai | Kaunsa document decode karein? Comment karo."
+}

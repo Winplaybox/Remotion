@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-21",
+  "slot": "pm",
+  "id": "ep-2026-12-21-pm-sc-faceless-hearing-button",
+  "series": "Fine Print",
+  "title": "Income Tax Notice Hearing: SC Ka Bada Order! #shorts",
+  "sourceUrl": "https://www.verdictum.in/pdf_upload/2026/12/16/2960720259150177198judgement15-dec-2026watermark-1789504.pdf",
+  "source": {
+    "title": "Nem Chand Ghiya v. Deputy Commissioner of Income Tax / Assistant Commissioner of Income Tax 4(1) & Ors. (2026 INSC 1359 · SLP(C) No. 16795 of 2025)",
+    "date": "15 Dec 2026",
+    "issuer": "Supreme Court of India (Justice Manoj Misra, Justice Manmohan)"
+  },
+  "script": {
+    "hook": {
+      "number": "3 Din",
+      "line": "Notice Ka Jawab, Hearing Kahan?",
+      "caption": "Income tax notice ka jawab dene ke liye 3 din se kam! Portal ka button nahi dabaya toh hearing gayab? Supreme Court ne kya kaha — dekhiye.",
+      "tts": "Income tax notice का जवाब देने के लिए तीन दिन से भी कम! Portal का button नहीं दबाया तो hearing गायब? Supreme Court ने क्या कहा — देखिए.",
+      "seconds": 5,
+      "proof": {
+        "source": "Supreme Court: Nem Chand Ghiya v. DCIT, 2026 INSC 1359 (15 Dec 2026)",
+        "page": "Para 2-3 · p.1",
+        "date": "15 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "Supreme Court Judgment: Nem Chand Ghiya v. DCIT",
+      "issuer": "Supreme Court of India",
+      "date": "15 Dec 2026",
+      "image": "daily/2026-12-21-pm/doc-1.jpg",
+      "caption": "Supreme Court ka judgment (15 Dec 2026, 2026 INSC 1359): faceless assessment mein personal hearing ki written request, Section 144B.",
+      "tts": "यह Supreme Court का judgment है, 15 December 2026 का, faceless assessment में personal hearing की written request पर, Income Tax Act की Section 144B के तहत.",
+      "seconds": 6,
+      "proof": {
+        "source": "Supreme Court: Nem Chand Ghiya v. DCIT, 2026 INSC 1359 (15 Dec 2026)",
+        "page": "Cover · Para 2",
+        "date": "15 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Jawab Dene Ko 3 Din Se Kam",
+        "page": "daily/2026-12-21-pm/doc-1.jpg",
+        "box": [
+          0.1169,
+          0.7891,
+          0.7662,
+          0.107
+        ],
+        "quote": "A Show Cause Notice was issued on 24th February 2025 at 14:35 hrs. requiring the Appellant to respond by 27th February 2025 i.e. in less than three days.",
+        "decoded": "Show cause notice 24 Feb 2025 ko aaya, jawab 27 Feb 2025 tak — 3 din se kam",
+        "proof": {
+          "source": "Supreme Court: Nem Chand Ghiya v. DCIT, 2026 INSC 1359 (15 Dec 2026)",
+          "page": "Para 3 · p.1",
+          "date": "15 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 1: Is case mein show cause notice 24 Feb 2025 ko aaya aur jawab 27 Feb 2025 tak dena tha — yaani 3 din se kam!",
+        "tts": "पहला point. इस case में show cause notice 24 February 2025 को आया और जवाब 27 February 2025 तक देना था, यानी तीन दिन से भी कम.",
+        "seconds": 10
+      },
+      {
+        "title": "Portal Button Sirf Convenience",
+        "page": "daily/2026-12-21-pm/doc-2.jpg",
+        "box": [
+          0.1169,
+          0.723,
+          0.7661,
+          0.107
+        ],
+        "quote": "the Board cannot prescribe a procedure governing how a request for a hearing is to be made and treat its breach as a waiver of the right to a hearing.",
+        "decoded": "Board request ka tareeka tay karke hearing ka right waive nahi maan sakta",
+        "proof": {
+          "source": "Supreme Court: Nem Chand Ghiya v. DCIT, 2026 INSC 1359 (15 Dec 2026)",
+          "page": "Para 45 · p.20",
+          "date": "15 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 2: Court ne kaha — Board request kaise karni hai yeh tay karke uski galti ko hearing ke right ka waiver nahi maan sakta. Portal button sirf convenience hai.",
+        "tts": "दूसरा point. Court ने कहा कि Board यह तय नहीं कर सकता कि hearing की request कैसे हो, और उसकी चूक को hearing के right का waiver नहीं मान सकता. Portal का button सिर्फ़ convenience है.",
+        "seconds": 10
+      },
+      {
+        "title": "Written Request Ignore Nahi Hogi",
+        "page": "daily/2026-12-21-pm/doc-3.jpg",
+        "box": [
+          0.1169,
+          0.5032,
+          0.7663,
+          0.1452
+        ],
+        "quote": "a written request made by an assessee for personal hearing by electronic mode in Faceless Assessment proceedings, where a variation is proposed in income, cannot be disregarded on the sole ground that it was not made by clicking the ‘Seek Video Conferencing’ button on the e-filing portal.",
+        "decoded": "Income mein variation prapose ho toh written hearing request button na dabane par bhi ignore nahi",
+        "proof": {
+          "source": "Supreme Court: Nem Chand Ghiya v. DCIT, 2026 INSC 1359 (15 Dec 2026)",
+          "page": "Para 57 · p.25",
+          "date": "15 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 3: Faceless assessment mein income badhane ka proposal ho, toh written hearing request sirf button na dabane ki wajah se ignore nahi ho sakti.",
+        "tts": "तीसरा point. Faceless assessment में income बढ़ाने का proposal हो, तो written hearing request सिर्फ़ button न दबाने की वजह से ignore नहीं हो सकती.",
+        "seconds": 10
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Notice ke jawab mein hearing ki request likhit mein karo",
+        "Request ki copy / screenshot sambhal ke rakho",
+        "Yeh ruling Income Tax Act 1961 ki Section 144B par; merits par court ne kuch nahi kaha"
+      ],
+      "proof": {
+        "source": "Supreme Court: Nem Chand Ghiya v. DCIT, 2026 INSC 1359 (15 Dec 2026)",
+        "page": "Para 57-58 · p.25-26",
+        "date": "15 Dec 2026"
+      },
+      "prop": "rupee",
+      "caption": "Aap par asar: notice ke jawab mein hearing ki request likhit mein karo aur copy rakho. Court ne case ke merits par kuch nahi kaha. Aapka notice experience? Comment karo!",
+      "tts": "आप पर असर. Notice के जवाब में hearing की request लिखित में कीजिए और उसकी copy रखिए. Court ने case के merits पर कुछ नहीं कहा. आपका notice experience कैसा रहा? Comment करो!",
+      "seconds": 10
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par. Subscribe Unpaper — Decode What Matters.",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर. Subscribe करो Unpaper — Decode What Matters.",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kabhi income tax notice mila hai?",
+    "commentAt": 37,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: RBI ke bank agent (BC) rules",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Income Tax Notice Hearing: SC Ka Bada Order! #shorts",
+    "description": "Supreme Court, Nem Chand Ghiya v. DCIT (2026 INSC 1359), 15 Dec 2026: a written request for a personal hearing by electronic mode in faceless assessment proceedings, where a variation is proposed in income, cannot be disregarded on the sole ground that it was not made by clicking the 'Seek Video Conferencing' button on the e-filing portal. The assessment order was quashed and a fresh order directed after a personal hearing; the court did not comment on the merits.\nJudgment (copy): https://www.verdictum.in/pdf_upload/2026/12/16/2960720259150177198judgement15-dec-2026watermark-1789504.pdf\nInstagram: https://www.instagram.com/unpaper.ai\nFacebook: https://www.facebook.com/profile.php?id=61596651637282\nInformation only, not legal or tax advice.\n#IncomeTax #SupremeCourt #Unpaper",
+    "tags": [
+      "income tax notice hearing",
+      "faceless assessment",
+      "Section 144B",
+      "Supreme Court income tax",
+      "Seek Video Conferencing button",
+      "Nem Chand Ghiya",
+      "personal hearing income tax",
+      "income tax notice reply",
+      "taxpayer rights India",
+      "Supreme Court judgment December 2026",
+      "Fine Print",
+      "Unpaper",
+      "Decode What Matters"
+    ],
+    "caption": "Income tax notice ka jawab, aur portal ka button? ⚖️ Supreme Court (15 Dec 2026): faceless assessment mein written personal-hearing request ko sirf 'Seek Video Conferencing' button na dabane par ignore nahi kar sakte. Order quash, fresh hearing ka direction. Merits par court ne kuch nahi kaha.\n\nSave karo, share karo. Full breakdown YouTube pe: @Unpaper\nJudgment: https://www.verdictum.in/pdf_upload/2026/12/16/2960720259150177198judgement15-dec-2026watermark-1789504.pdf\n#IncomeTax #ITR #TaxNotice #SupremeCourt #FacelessAssessment #Section144B #TaxpayerRights #PersonalFinance #MoneyTips #IndiaFinance #LegalAwareness #CourtJudgment #FinancialLiteracy #TaxIndia #Unpaper #DecodeWhatMatters",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Source (Supreme Court judgment, 15 Dec 2026): https://www.verdictum.in/pdf_upload/2026/12/16/2960720259150177198judgement15-dec-2026watermark-1789504.pdf | Instagram: https://www.instagram.com/unpaper.ai | Kaunsa document decode karein? Comment karo."
+}
