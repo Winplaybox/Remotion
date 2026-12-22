@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-22",
+  "slot": "pm",
+  "id": "ep-2026-12-22-pm-sebi-fractional-real-estate",
+  "series": "Fine Print",
+  "title": "Fractional Property Platform? SEBI Ki Warning! #shorts",
+  "sourceUrl": "https://sebi.gov.in/sebi_data/attachdocs/dec-2026/1797848868907.pdf",
+  "source": {
+    "title": "Cautionary Notice to Public regarding unregulated platforms offering fractional ownerships in real estate (PR No. 84/2026)",
+    "date": "21 Dec 2026",
+    "issuer": "Securities and Exchange Board of India (SEBI)"
+  },
+  "script": {
+    "hook": {
+      "number": "21 Dec 2026",
+      "line": "Property Ka Hissa Online? SEBI Warning",
+      "caption": "Phone pe property ka hissa khareed rahe ho? SEBI ne 21 Dec 2026 ko cautionary notice diya — fine print dekhiye.",
+      "tts": "Phone पर property का हिस्सा खरीद रहे हैं? SEBI ने इक्कीस December दो हज़ार छब्बीस को cautionary notice दिया है — fine print देखिए.",
+      "seconds": 5,
+      "proof": {
+        "source": "SEBI Press Release PR No. 84/2026 (21 Dec 2026)",
+        "page": "Page 1",
+        "date": "21 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "SEBI Cautionary Notice (PR No. 84/2026)",
+      "issuer": "SEBI",
+      "date": "21 Dec 2026",
+      "image": "daily/2026-12-22-pm/doc-1.jpg",
+      "caption": "Official SEBI press release PR No. 84/2026, 21 Dec 2026: unregulated platforms jo real estate ke fractional ownership bechte hain.",
+      "tts": "यह SEBI का official press release है, PR No. चौरासी, दो हज़ार छब्बीस, इक्कीस December दो हज़ार छब्बीस का — real estate के fractional ownership बेचने वाले unregulated platforms पर.",
+      "seconds": 6,
+      "proof": {
+        "source": "SEBI Press Release PR No. 84/2026 (21 Dec 2026)",
+        "page": "Page 1",
+        "date": "21 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Shares/Tokens Se Property Ka Hissa",
+        "page": "daily/2026-12-22-pm/doc-1.jpg",
+        "box": [
+          0.1119,
+          0.4664,
+          0.7751,
+          0.0742
+        ],
+        "quote": "These platforms are offering investments in real estate through the issuance of shares, units or digital tokens, while promising capital appreciation and regular income.",
+        "decoded": "Platforms shares, units ya digital tokens se real estate investment bechte hain, capital appreciation aur regular income ke vaade ke saath",
+        "proof": {
+          "source": "SEBI Press Release PR No. 84/2026 (21 Dec 2026)",
+          "page": "Page 1, Para 1",
+          "date": "21 Dec 2026"
+        },
+        "prop": "house",
+        "caption": "Point 1: Kuch platforms shares, units ya digital tokens se real estate mein investment bechte hain — capital appreciation aur regular income ka vaada.",
+        "tts": "पहला point. कुछ platforms shares, units या digital tokens से real estate में investment बेचते हैं — capital appreciation और regular income का वादा करके.",
+        "seconds": 9
+      },
+      {
+        "title": "SEBI Regulated Nahi, Grievance Ka Raasta Nahi",
+        "page": "daily/2026-12-22-pm/doc-1.jpg",
+        "box": [
+          0.1112,
+          0.6536,
+          0.7751,
+          0.0742
+        ],
+        "quote": "Investors should therefore be very careful before investing through such unregulated platforms. If a problem or dispute arises, investors will not have recourse to SEBI’s grievance redressal mechanisms.",
+        "decoded": "Ye platforms SEBI regulated nahi; dispute hua toh SEBI ke grievance redressal mechanism ka sahara nahi",
+        "proof": {
+          "source": "SEBI Press Release PR No. 84/2026 (21 Dec 2026)",
+          "page": "Page 1, Para 2-3",
+          "date": "21 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 2: SEBI kehta hai ye platforms regulated nahi. Dispute hua toh SEBI ke grievance redressal mechanism ka sahara nahi milega.",
+        "tts": "दूसरा point. SEBI के मुताबिक ये platforms regulated नहीं हैं. Dispute हुआ तो SEBI के grievance redressal mechanism का सहारा नहीं मिलेगा.",
+        "seconds": 10
+      },
+      {
+        "title": "REIT / SM-REIT: Trustee Aur Valuer",
+        "page": "daily/2026-12-22-pm/doc-2.jpg",
+        "box": [
+          0.17,
+          0.0889,
+          0.6447,
+          0.0491
+        ],
+        "quote": "The properties are held by an independent trustee on behalf of investors. The properties are valued regularly by an independent valuer.",
+        "decoded": "SEBI registered REIT / SM-REIT mein properties independent trustee ke paas aur independent valuer se valued",
+        "proof": {
+          "source": "SEBI Press Release PR No. 84/2026 (21 Dec 2026)",
+          "page": "Page 2, safeguards",
+          "date": "21 Dec 2026"
+        },
+        "prop": "house",
+        "caption": "Point 3: SEBI registered REITs / SM-REITs mein properties independent trustee ke paas hoti hain aur independent valuer se regularly value hoti hain.",
+        "tts": "तीसरा point. SEBI registered REITs और SM-REITs में properties independent trustee के पास होती हैं और independent valuer से regularly value होती हैं.",
+        "seconds": 10
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Platform ka naam SEBI ki registered REIT / SM REIT list mein check karo",
+        "REIT / SM REIT units stock exchange par listed aur traded hote hain",
+        "Unregulated platform mein SEBI grievance ka raasta nahi"
+      ],
+      "proof": {
+        "source": "SEBI Press Release PR No. 84/2026 (21 Dec 2026)",
+        "page": "Page 1-2",
+        "date": "21 Dec 2026"
+      },
+      "prop": "rupee",
+      "caption": "Aap par asar: paisa lagane se pehle SEBI website par registered REIT / SM REIT list check karo. Aapne koi fractional property platform dekha hai? Comment karo!",
+      "tts": "आप पर असर. पैसा लगाने से पहले SEBI की website पर registered REITs और SM REITs की list check कीजिए. इनके units stock exchange पर listed और traded होते हैं. आपने कोई fractional property platform देखा है? Comment करो!",
+      "seconds": 11
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par. Subscribe Unpaper — Decode What Matters.",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर. Subscribe करो Unpaper — Decode What Matters.",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya aapne kabhi fractional property platform dekha hai?",
+    "commentAt": 37,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: RBI ka loan ke saath insurance bundling rule",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Fractional Property Platform? SEBI Ki Warning! #shorts",
+    "description": "SEBI Press Release PR No. 84/2026 (21 Dec 2026): SEBI cautions the public that technology platforms offering fractional ownership in real estate through shares, units or digital tokens are not regulated by SEBI, their activities do not come under the SEBI (REIT) Regulations, 2014, and investors will not have recourse to SEBI's grievance redressal mechanisms. SEBI points to SEBI registered REITs and SM-REITs as the regulated route.\nOfficial SEBI source: https://sebi.gov.in/sebi_data/attachdocs/dec-2026/1797848868907.pdf\nInstagram: https://www.instagram.com/unpaper.ai\nFacebook: https://www.facebook.com/profile.php?id=61596651637282\nInformation only, not financial or legal advice.\n#SEBI #REIT #Unpaper",
+    "tags": [
+      "SEBI cautionary notice",
+      "fractional ownership real estate",
+      "SEBI REIT",
+      "SM REIT",
+      "unregulated platforms SEBI",
+      "SEBI press release 84/2026",
+      "real estate investment India",
+      "digital tokens real estate",
+      "SEBI warning investors",
+      "SEBI December 2026",
+      "Fine Print",
+      "Unpaper",
+      "Decode What Matters"
+    ],
+    "caption": "Phone pe property ka hissa? 🏠 SEBI (21 Dec 2026): fractional ownership platforms regulated nahi hain, aur dispute mein SEBI ke grievance redressal ka sahara nahi milega. Regulated route: SEBI registered REITs / SM-REITs.\n\nSave karo, share karo. Full breakdown YouTube pe: @Unpaper\nOfficial SEBI source: https://sebi.gov.in/sebi_data/attachdocs/dec-2026/1797848868907.pdf\n#SEBI #REIT #SMREIT #RealEstate #FractionalOwnership #InvestorAlert #PersonalFinance #MoneyTips #IndiaFinance #FinancialLiteracy #Investing #PropertyInvestment #StockMarketIndia #InvestorAwareness #Unpaper #DecodeWhatMatters",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Source (SEBI PR 84/2026): https://sebi.gov.in/sebi_data/attachdocs/dec-2026/1797848868907.pdf | Instagram: https://www.instagram.com/unpaper.ai | Kaunsa document decode karein? Comment karo."
+}

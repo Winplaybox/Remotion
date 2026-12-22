@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-23",
+  "slot": "am",
+  "id": "ep-2026-12-23-am-rbi-bundling-mis-selling",
+  "series": "Rule Badla",
+  "title": "Loan Ke Saath Insurance Zabardasti? RBI Ban 1 Jan 2027 #shorts",
+  "sourceUrl": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13485&Mode=0",
+  "source": {
+    "title": "Reserve Bank of India (Commercial Banks - Responsible Business Conduct) Second Amendment Directions, 2026 (RBI/2026-27/115)",
+    "date": "15 Jun 2026 (in force 1 Jan 2027)",
+    "issuer": "Reserve Bank of India (Department of Regulation)"
+  },
+  "script": {
+    "hook": {
+      "number": "1 Jan 2027",
+      "line": "Loan Ke Saath Insurance Zabardasti?",
+      "caption": "Loan ke saath insurance lena pada? RBI ke naye rules 1 January 2027 se — bundling aur mis-selling par kya kaha, dekhiye.",
+      "tts": "Loan के साथ insurance लेना पड़ा? RBI के नए rules एक January दो हज़ार सत्ताईस से — bundling और mis-selling पर क्या कहा, देखिए.",
+      "seconds": 5,
+      "proof": {
+        "source": "RBI/2026-27/115 · Commercial Banks – Responsible Business Conduct Second Amendment Directions, 2026 (15 Jun 2026)",
+        "page": "Para 3(2)",
+        "date": "15 Jun 2026 (in force 1 Jan 2027)"
+      }
+    },
+    "doc": {
+      "name": "RBI Responsible Business Conduct Second Amendment Directions",
+      "issuer": "RBI · DoR",
+      "date": "15 Jun 2026",
+      "image": "daily/2026-12-23-am/doc-1.jpg",
+      "caption": "Official RBI notification (15 Jun 2026): commercial banks ke liye advertising, marketing aur sale of financial products ke rules. Lagu 1 January 2027 se.",
+      "tts": "यह RBI की official notification है, पंद्रह June दो हज़ार छब्बीस की — commercial banks के लिए financial products की advertising, marketing और sale के rules. लागू एक January दो हज़ार सत्ताईस से.",
+      "seconds": 6,
+      "proof": {
+        "source": "RBI/2026-27/115 · Commercial Banks – Responsible Business Conduct Second Amendment Directions, 2026 (15 Jun 2026)",
+        "page": "Cover · Para 1 & 3",
+        "date": "15 Jun 2026 (in force 1 Jan 2027)"
+      }
+    },
+    "points": [
+      {
+        "title": "Compulsory Bundling Par Rok",
+        "page": "daily/2026-12-23-am/doc-1.jpg",
+        "box": [
+          0.0655,
+          0.2282,
+          0.8287,
+          0.0604
+        ],
+        "quote": "A bank shall not resort to compulsory bundling of any TPPS with any of its own product / service. However, if the sale of the bank’s own product / service is contingent on purchase of a TPPS as a risk mitigant, the customer shall be provided the option to purchase the same from any TPPS Provider.",
+        "decoded": "Bank apne product ke saath third-party product zabardasti nahi jod sakta; risk mitigant ho toh customer kisi bhi provider se le sakta hai",
+        "proof": {
+          "source": "RBI/2026-27/115 · Commercial Banks – Responsible Business Conduct Second Amendment Directions, 2026 (15 Jun 2026)",
+          "page": "Para 85V",
+          "date": "15 Jun 2026 (in force 1 Jan 2027)"
+        },
+        "prop": "gavel",
+        "caption": "Point 1: Bank apne product ke saath third-party product (jaise insurance) zabardasti bundle nahi kar sakta. Risk cover chahiye toh customer kisi bhi provider se le sakta hai.",
+        "tts": "पहला point. Bank अपने product के साथ third-party product, जैसे insurance, ज़बरदस्ती bundle नहीं कर सकता. Risk cover ज़रूरी हो तो customer किसी भी provider से ले सकता है.",
+        "seconds": 10
+      },
+      {
+        "title": "Consent Ka Default 'No'",
+        "page": "daily/2026-12-23-am/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.1198,
+          0.7412,
+          0.0224
+        ],
+        "quote": "Further, the default choice for the customer to give consent shall be ‘No’ / ‘I do not agree’.",
+        "decoded": "Consent ka default choice 'No' / 'I do not agree' hona chahiye",
+        "proof": {
+          "source": "RBI/2026-27/115 · Commercial Banks – Responsible Business Conduct Second Amendment Directions, 2026 (15 Jun 2026)",
+          "page": "Para 85I",
+          "date": "15 Jun 2026 (in force 1 Jan 2027)"
+        },
+        "prop": "gavel",
+        "caption": "Point 2: Online consent mein default choice 'No' / 'I do not agree' hona chahiye — pehle se tick nahi.",
+        "tts": "दूसरा point. Consent में default choice ‘No’ यानी ‘I do not agree’ होना चाहिए.",
+        "seconds": 8
+      },
+      {
+        "title": "Mis-selling Sabit? Poora Refund",
+        "page": "daily/2026-12-23-am/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.2474,
+          0.852,
+          0.0604
+        ],
+        "quote": "In cases where mis-selling of a financial product / service is established, the bank shall refund the entire amount paid by the customer for purchase of the financial product / service and also intimate the customer about cancellation of the sale, wherever applicable.",
+        "decoded": "Mis-selling sabit hua toh bank poori amount refund karega aur sale cancel hone ki jaankari dega",
+        "proof": {
+          "source": "RBI/2026-27/115 · Commercial Banks – Responsible Business Conduct Second Amendment Directions, 2026 (15 Jun 2026)",
+          "page": "Para 85Z",
+          "date": "15 Jun 2026 (in force 1 Jan 2027)"
+        },
+        "prop": "rupee",
+        "caption": "Point 3: Mis-selling sabit hui toh bank customer ko poori amount refund karega aur sale cancel hone ki jaankari dega.",
+        "tts": "तीसरा point. Mis-selling साबित हुई तो bank customer को पूरी amount refund करेगा और sale cancel होने की जानकारी देगा.",
+        "seconds": 10
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Loan ke saath insurance ki zabardasti mis-selling ho sakti hai",
+        "Complaint: jahan timeline na ho, signed copy milne ke 30 din ke andar",
+        "Yeh rule commercial banks par; SFB, Payments Bank, RRB ke alag Directions"
+      ],
+      "proof": {
+        "source": "RBI/2026-27/115 · Commercial Banks – Responsible Business Conduct Second Amendment Directions, 2026 (15 Jun 2026)",
+        "page": "Para 4(20A)(iv), 85Z",
+        "date": "15 Jun 2026 (in force 1 Jan 2027)"
+      },
+      "prop": "rupee",
+      "caption": "Aap par asar: zabardasti insurance mile toh mis-selling complaint karo — jahan timeline na ho, signed copy ke 30 din mein. Aapko kabhi loan ke saath insurance diya gaya? Comment karo!",
+      "tts": "आप पर असर. ज़बरदस्ती insurance मिले तो mis-selling की complaint कीजिए — जहाँ timeline न हो, signed copy मिलने के तीस दिन के अंदर. आपको कभी loan के साथ insurance दिया गया? Comment करो!",
+      "seconds": 11
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par. Subscribe Unpaper — Decode What Matters.",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर. Subscribe करो Unpaper — Decode What Matters.",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya aapko loan ke saath insurance lena pada tha?",
+    "commentAt": 37,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: ek aur RBI / SEBI document",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Loan Ke Saath Insurance Zabardasti? RBI Ban 1 Jan 2027 #shorts",
+    "description": "RBI/2026-27/115 (15 Jun 2026), in force 1 January 2027, for commercial banks: a bank shall not resort to compulsory bundling of any third-party product or service with its own product (para 85V); the default consent choice shall be 'No' / 'I do not agree' (para 85I); where mis-selling is established the bank shall refund the entire amount paid and intimate the customer about cancellation of the sale (para 85Z). Applies to commercial banks other than Small Finance Banks, Payments Banks, Regional Rural Banks and Local Area Banks.\nOfficial RBI source: https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13485&Mode=0\nInstagram: https://www.instagram.com/unpaper.ai\nFacebook: https://www.facebook.com/profile.php?id=61596651637282\nInformation only, not financial or legal advice.\n#RBI #MisSelling #Unpaper",
+    "tags": [
+      "RBI mis-selling rules",
+      "compulsory bundling RBI",
+      "loan insurance forced",
+      "RBI 1 January 2027",
+      "responsible business conduct directions",
+      "RBI dark patterns bank",
+      "bank mis-selling refund",
+      "RBI circular 2026",
+      "banking customer rights India",
+      "loan insurance bundling",
+      "Rule Badla",
+      "Unpaper",
+      "Decode What Matters"
+    ],
+    "caption": "Loan ke saath insurance zabardasti? 🏦 RBI (15 Jun 2026, lagu 1 Jan 2027): compulsory bundling par rok, consent ka default 'No', aur mis-selling sabit hui toh poora refund.\n\nSave karo, share karo. Full breakdown YouTube pe: @Unpaper\nOfficial RBI source: https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13485&Mode=0\n#RBI #Banking #MisSelling #LoanTips #Insurance #CustomerRights #BankingRules #RBIRules #PersonalFinance #MoneyTips #IndiaFinance #FinancialLiteracy #HomeLoan #ConsumerRights #Unpaper #DecodeWhatMatters",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Source (RBI): https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13485&Mode=0 | Instagram: https://www.instagram.com/unpaper.ai | Kaunsa document decode karein? Comment karo."
+}
