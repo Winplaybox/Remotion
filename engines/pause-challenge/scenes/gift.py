@@ -1,7 +1,7 @@
 from pc import *
-D=10; X,Y,ROT=540,930,0; LEVEL='MEDIUM'; HEAD=['HELP SANTA!','PAUSE WHEN IT LANDS']
-SAY='Help Santa! Pause when the gift fits the chimney.'; ROOT=294; SEQ=[0,-3,5,7]; TURNS=1
-KEYS=[(0,380,-60,-50),(1.2,60,-110,25),(2.4,-370,-170,90),(3.7,-70,60,150),(5,-350,330,200),(6.1,10,-230,280),(7.6,0,0,360),(8.8,300,330,420)]
+X,Y,ROT=540,930,0; PASSES=[96,60,84,60]; LEAN=-14; LIFT=90; SIDE=1; HEAD=['HELP SANTA!','PAUSE WHEN IT LANDS']
+SAY='Help Santa! Pause when the gift fits the chimney.'; VOICE='af_heart'; ROOT=294; SEQ=[0,-3,5,7]
+SLIDE=[(0,390,-90),(2.4,-390,70),(4.4,390,-45),(6.6,-390,0)]; WIN=3; TILT=9
 def shape(g): g.c.new_path(); g.rr(-125,-105,250,220,20)
 def obj(g,t):
     g.glow(0,0,250,'#ffffff',.25); g.rr(-125,-105,250,220,20); g.gfs('#ff5d6c','#c2183b',-105,115,INK,9)
@@ -38,7 +38,7 @@ def live(g,t,ox,oy,sc):
     c=g.c
     for i in range(12): g.glow(rnd(i,11)*W,520+rnd(i,12)*300,14,'#ffffff',.5+.5*sin(TAU*t/2+i))
     # sleigh loops across the moon once per video
-    x=-200+1480*((t/D+.35)%1); y=700+30*sin(TAU*t/2.5); S='#1a1440'
+    x=-200+1480*((t/10+.35)%1); y=700+30*sin(TAU*t/2.5); S='#1a1440'
     c.save(); c.translate(x,y); c.move_to(-90,26); c.curve_to(-70,46,40,46,64,16); g.stroke(S,8); g.curve([(-84,10),(-90,-40),(-50,-14),(20,-14),(52,-32),(46,14)]); g.fill(S); g.circ(-14,-40,25); g.fill(S); g.circ(-10,-72,16); g.fill(S); g.poly([(-26,-80),(4,-80),(-24,-108)]); g.fill(S)
     for j in range(3):
         rx=130+j*78; ry=-4+8*sin(TAU*t*1.2+j); g.ell(rx,ry,28,13); g.fill(S); g.circ(rx+34,ry-22,10); g.fill(S)
@@ -46,4 +46,4 @@ def live(g,t,ox,oy,sc):
         c.move_to(rx+34,ry-30); c.line_to(rx+26,ry-54); c.move_to(rx+32,ry-42); c.line_to(rx+44,ry-54); g.stroke(S,4)
     c.move_to(50,-8); c.line_to(300,-8); g.stroke(S,3); c.restore()
     for i in range(60):
-        v=(1+i%2)*H/D; g.circ((rnd(i,21)*W+26*sin(TAU*t/5+i))%W,(rnd(i,22)*H+v*t)%H,3+6*rnd(i,23)); g.fill('#ffffff',.75)
+        v=(1+i%2)*H/10; g.circ((rnd(i,21)*W+26*sin(TAU*t/5+i))%W,(rnd(i,22)*H+v*t)%H,3+6*rnd(i,23)); g.fill('#ffffff',.75)

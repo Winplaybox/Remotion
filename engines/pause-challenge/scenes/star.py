@@ -1,9 +1,8 @@
 from pc import *
-D=10; X,Y,ROT=540,672,0; LEVEL='EASY'; HEAD=['TOP THE TREE!','PAUSE WHEN IT FITS']
-SAY='Can you top the tree? Pause when the star fits!'; ROOT=262; SEQ=[0,5,7,5]; TURNS=1
-KEYS=[(0,-330,420,-60),(1.5,-20,170,20),(2.8,350,60,75),(4.1,30,-70,130),(5,-370,150,225),(6.4,-75,40,340),(6.8,0,0,360),(7.2,75,-20,382),(8,330,260,415),(9.1,60,600,330)]
-KEYS=[(t,x,y,r) for t,x,y,r in KEYS]
+X,Y,ROT=540,672,0; PASSES=[102,84,66,48]; LEAN=16; LIFT=-60; HEAD=['TOP THE TREE!','PAUSE WHEN IT FITS']
+SAY='Can you top the tree? Pause when the star fits!'; VOICE='am_puck'; ROOT=262; SEQ=[0,5,7,5]
 def pts(R,r): return [((R if i%2==0 else r)*sin(i*pi/5),-(R if i%2==0 else r)*cos(i*pi/5)) for i in range(10)]
+SLIDE=[(0,-390,95),(2.2,390,-60),(4.4,-390,0),(7.4,390,45)]; WIN=2; TILT=8
 def shape(g): g.c.new_path(); g.poly(pts(138,66))
 def obj(g,t):
     g.glow(0,0,230,'#ffe680',.55); p=pts(138,66); g.poly(p); g.gfs('#fff07a','#ffab1f',-130,120,INK,9)

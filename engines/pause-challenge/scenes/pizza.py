@@ -1,9 +1,9 @@
 from pc import *
-D=10; X,Y,ROT=540,940,0; LEVEL='HARD'; HEAD=['FINISH THE PIZZA!','PAUSE WHEN IT FITS']
-SAY='Can you finish the pizza? One slice. One perfect moment.'; ROOT=233; SEQ=[0,5,3,7]; TURNS=2
-# the slice pivots on its middle; the gap points to the upper right
-A0,A1,R=-88,-38,372; AM=math.radians((A0+A1)/2); PX,PY=230*cos(AM),230*sin(AM); X,Y=X+PX,Y+PY; CX,CY=540,940
-KEYS=[(0,-520,480,-90),(1.1,-120,130,20),(2.1,120,300,110),(3.2,-60,-40,205),(4.4,-480,80,300),(5.6,-300,560,420),(6.6,60,150,520),(7.5,190,-60,615),(8.4,0,0,720),(9.0,-250,60,770),(9.6,-460,330,700)]
+X,Y,ROT=540,1010,0; PASSES=[110,76,66,48]; LEAN=12; LIFT=50; SIDE=1; HEAD=['FINISH THE PIZZA!','PAUSE WHEN IT FITS']
+SAY='Can you finish the pizza? One slice. One perfect moment.'; VOICE='am_michael'; ROOT=233; SEQ=[0,5,3,7]
+# the slice pivots on its middle; the gap points up
+A0,A1,R=-115,-65,372; AM=math.radians((A0+A1)/2); PX,PY=230*cos(AM),230*sin(AM); X,Y=X+PX,Y+PY; CX,CY=540,1010
+SLIDE=[(0,-560,70),(2.6,330,-60),(5,-560,0),(7.3,330,45)]; WIN=2; TILT=10
 def wedge(g,r):
     a,b=math.radians(A0),math.radians(A1); g.c.new_path(); g.c.move_to(-PX,-PY); g.c.arc(-PX,-PY,r,a,b); g.c.close_path()
 def shape(g): wedge(g,R)
@@ -16,7 +16,7 @@ def tops(g,sel,ox=0,oy=0):
         elif i%3==1: g.circ(x,y,17); g.stroke(INK,17); g.circ(x,y,17); g.stroke('#4a3b57',9)
         else: g.ell(x,y,28,13,a); g.fs('#3fa34d',INK,4)
     if sel:
-        for a,r in((-63,300),(-52,215),(-72,190)): x,y=ox+r*cos(math.radians(a)),oy+r*sin(math.radians(a)); g.circ(x,y,36); g.fs('#d43a2c',INK,5); g.circ(x-10,y-12,8); g.fill('#ff8a70',.6)
+        for a,r in((-90,300),(-79,215),(-99,190)): x,y=ox+r*cos(math.radians(a)),oy+r*sin(math.radians(a)); g.circ(x,y,36); g.fs('#d43a2c',INK,5); g.circ(x-10,y-12,8); g.fill('#ff8a70',.6)
 def obj(g,t):
     c=g.c; c.save(); c.translate(10,16); wedge(g,R); g.fill('#000000',.3); c.restore()
     wedge(g,R); g.fs('#d98a3d',INK,9); wedge(g,R-44); g.fill('#ffcf4d'); tops(g,1,-PX,-PY)
@@ -27,7 +27,7 @@ def back(g):
         for j in range(17):
             if i%2: c.rectangle(i*120-60,j*120,120,120); g.fill('#d9304a',.5)
             if j%2: c.rectangle(i*120-60,j*120,120,120); g.fill('#d9304a',.5)
-    c.rectangle(0,0,W,H); rg=C.RadialGradient(540,940,300,540,940,1150); rg.add_color_stop_rgba(0,1,.9,.6,.15); rg.add_color_stop_rgba(1,.12,.03,.12,.75); c.set_source(rg); c.fill()
+    c.rectangle(0,0,W,H); rg=C.RadialGradient(540,1010,300,540,1010,1150); rg.add_color_stop_rgba(0,1,.9,.6,.15); rg.add_color_stop_rgba(1,.12,.03,.12,.75); c.set_source(rg); c.fill()
     g.shadow(CX+20,CY+50,520,500,.6); g.circ(CX,CY,432); g.gfs('#c98a52','#8a5330',500,1380,INK,10)
     for r in(400,330,250,160): g.circ(CX,CY,r); g.stroke('#6d3d25',4,.3)
     c.move_to(CX,CY); c.arc(CX,CY,R,math.radians(A1),math.radians(A0+360)); c.close_path(); g.fs('#d98a3d',INK,9)
@@ -42,4 +42,4 @@ def back(g):
 def live(g,t,ox,oy,sc):
     c=g.c
     for i in range(5):
-        u=(t/D*2+i/5)%1; x=CX-190+i*95+30*sin(TAU*(u+i*.3)); y=CY+60-420*u; g.glow(x,y,90+60*u,'#ffffff',.22*sin(pi*u))
+        u=(t/5+i/5)%1; x=CX-190+i*95+30*sin(TAU*(u+i*.3)); y=CY+60-420*u; g.glow(x,y,90+60*u,'#ffffff',.22*sin(pi*u))

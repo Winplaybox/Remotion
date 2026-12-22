@@ -1,7 +1,7 @@
 from pc import *
-D=10; X,Y,ROT=540,1120,0; LEVEL='EASY'; HEAD=['FEED THE PUPPY!','PAUSE AT HIS MOUTH']
-SAY="Merry Christmas, puppy! Pause when the bone fits."; ROOT=247; SEQ=[0,4,5,7]; TURNS=-1
-KEYS=[(0,-350,-330,60),(1.3,-90,30,-35),(2.6,-370,220,-100),(3.8,60,190,-150),(4.8,370,-80,-215),(5.6,40,-300,-290),(7.1,0,0,-360),(8.4,-220,250,-350)]
+X,Y,ROT=540,1120,0; PASSES=[90,90,70,50]; LEAN=22; LIFT=120; HEAD=['FEED THE PUPPY!','PAUSE WHEN IT FITS']
+SAY="Merry Christmas, puppy! Pause when the bone fits."; VOICE='af_bella'; ROOT=247; SEQ=[0,4,5,7]
+SLIDE=[(0,-400,-110),(1.8,400,0),(4.9,-400,60),(7.4,400,-50)]; WIN=1; TILT=8
 def shape(g):
     p=[(-105,-32),(-108,-70),(-150,-84),(-184,-52),(-172,-8),(-172,8),(-184,52),(-150,84),(-108,70),(-105,32),(0,30),(105,32),(108,70),(150,84),(184,52),(172,8),(172,-8),(184,-52),(150,-84),(108,-70),(105,-32),(0,-30)]
     g.c.new_path(); g.curve(p)

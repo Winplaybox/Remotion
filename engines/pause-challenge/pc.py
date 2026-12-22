@@ -2,7 +2,6 @@
 A live FIT % is printed on every frame, so a paused frame (or screenshot) shows the player's score."""
 import cairocffi as C, numpy as np, math, random, subprocess, sys, os, json, importlib
 from PIL import Image, ImageDraw, ImageFont
-from scipy.interpolate import CubicSpline
 W,H,FPS=1080,1920,30; TAU=math.tau; sin,cos,pi=math.sin,math.cos,math.pi
 INK='#1c1330'
 def hx(h,a=1): h=h.lstrip('#'); return (int(h[0:2],16)/255,int(h[2:4],16)/255,int(h[4:6],16)/255,a)
@@ -45,25 +44,28 @@ class G:
         if close: s.c.close_path()
     def text(s,t,x,y,size,col='#ffffff',st=INK,sw=0,k=1,a=1,rot=0):
         sf,w,h=sprite(t,size,col,st,sw); c=s.c; c.save(); c.translate(x,y); c.rotate(rot); c.scale(k,k); c.set_source_surface(sf,-w/2,-h/2); c.paint_with_alpha(a); c.restore()
-class Motion:
-    """keys: (second, dx, dy, degrees) relative to the target; the first key repeats at the end, so the video loops."""
-    def __init__(s,keys,D,turns=0):
-        s.D=D; k=sorted(keys); t=[q[0] for q in k]; assert t[0]==0
-        v=np.array([[q[1],q[2],q[3]-360*turns*q[0]/D] for q in k]); s.sp=CubicSpline(t+[D],np.vstack([v,v[:1]]),bc_type='periodic'); s.turns=turns
-    def at(s,t): x,y,r=s.sp(t%s.D); return float(x),float(y),float(r)+360*s.turns*(t%s.D)/s.D
+class Sweep:
+    """Left-right passes. PASSES = frames per pass (even numbers, sum = video length, even count, so the video loops).
+    Every pass crosses the target exactly at its middle frame. LIFT px and LEAN degrees grow towards the sides and are 0 at the target."""
+    def __init__(s,m):
+        s.p=m.PASSES; assert len(s.p)%2==0 and all(q%2==0 for q in s.p); s.N=sum(s.p); s.A=getattr(m,'AMP',395); s.L=getattr(m,'LIFT',0); s.R=getattr(m,'LEAN',0); s.dir=getattr(m,'SIDE',-1)
+        s.st=[sum(s.p[:i]) for i in range(len(s.p))]; s.mid=[a+q//2 for a,q in zip(s.st,s.p)]
+    def lap(s,f): f%=s.N; return max(i for i,a in enumerate(s.st) if f>=a)
+    def at(s,f):
+        f%=s.N; i=s.lap(f); u=(f-s.st[i])/s.p[i]; x=s.dir*(1 if i%2==0 else -1)*cos(pi*u)
+        return s.A*x,-s.L*x*x,s.R*x
 def score(dx,dy,rot):
     r=abs((rot+180)%360-180); return max(0,min(100,int(round(100*(1-math.hypot(math.hypot(dx,dy)/330,r/75))))))
 class Ch:
     def __init__(s,name):
-        s.name=name; m=s.m=importlib.import_module('scenes.'+name); s.D=m.D; s.N=int(round(m.D*FPS)); s.mo=Motion(m.KEYS,m.D,getattr(m,'TURNS',0))
-        s.sc=[score(*s.mo.at(i/FPS)) for i in range(s.N)]; g=G(); m.back(g); s.bg=g.sf
+        s.name=name; m=s.m=importlib.import_module('scenes.'+name); s.mo=Sweep(m); s.N=s.mo.N; s.D=s.N/FPS
+        s.sc=[score(*s.mo.at(i)) for i in range(s.N)]; g=G(); m.back(g); s.bg=g.sf
     def check(s):
-        hit=[i for i,v in enumerate(s.sc) if v==100]; assert len(hit)==1,('perfect frames',hit,max(s.sc))
-        near=[i for i,v in enumerate(s.sc) if v>=90]
-        x=[s.m.X+s.mo.at(i/FPS)[0] for i in range(s.N)]; y=[s.m.Y+s.mo.at(i/FPS)[1] for i in range(s.N)]
-        print(s.name,'perfect frame',hit[0],'at %.2fs'%(hit[0]/FPS),'| 90%+ frames',near,'| x %d..%d y %d..%d'%(min(x),max(x),min(y),max(y))); return hit[0]
+        hit=[i for i,v in enumerate(s.sc) if v==100]; assert hit==s.mo.mid,(hit,s.mo.mid)
+        win=[sum(1 for i in range(a,a+q) if s.sc[i]>=90) for a,q in zip(s.mo.st,s.mo.p)]; assert win[0]>=5 and min(win)>=3,win
+        print(s.name,'%.1fs'%s.D,'perfect at',['%.2f'%(h/FPS) for h in hit],'90%+ frames per pass',win); return hit
     def frame(s,g,i):
-        m=s.m; c=g.c; t=i/FPS; dx,dy,rot=s.mo.at(t); sc=s.sc[i%s.N]; c.identity_matrix(); c.set_source_surface(s.bg,0,0); c.paint()
+        m=s.m; c=g.c; t=i/FPS; dx,dy,rot=s.mo.at(i); sc=s.sc[i%s.N]; c.identity_matrix(); c.set_source_surface(s.bg,0,0); c.paint()
         ox,oy=m.X+dx,m.Y+dy; m.live(g,t,ox,oy,sc)
         good=sc>=95
         c.save(); c.translate(m.X,m.Y); c.rotate(math.radians(m.ROT)); m.shape(g); c.set_source_rgba(1,1,1,.16); c.fill_preserve()
@@ -72,7 +74,7 @@ class Ch:
         c.save(); c.translate(ox,oy); c.rotate(math.radians(m.ROT+rot)); m.obj(g,t); c.restore()
         if hasattr(m,'over'): m.over(g,t,ox,oy,sc)
         # headline, level, score
-        g.rr(540-190,232,380,66,33); g.fs({'EASY':'#23c16b','MEDIUM':'#ffb020','HARD':'#ff4d5e'}[m.LEVEL],INK,6); g.text(m.LEVEL+' LEVEL',540,267,42)
+        L=s.mo.lap(i); n=len(s.mo.p); g.rr(540-190,232,380,66,33); g.fs(('#23c16b','#18a9d8','#ff9f1a','#ff3d5e')[min(3,L)],INK,6); g.text(f'TRY {L+1} OF {n}' if L<n-1 else 'LAST TRY: FAST!',540,267,42)
         k=1+.025*sin(TAU*t*2/ (s.D/round(s.D)))
         for j,l in enumerate(m.HEAD): g.text(l,540,366+j*104,104 if len(l)<17 else 88,'#ffffff' if j else '#ffe14d',INK,13,k=k)
         col='#4dff88' if good else '#ffe14d' if sc>=70 else '#ffffff'
@@ -82,12 +84,12 @@ class Ch:
         g.text('NAILED IT!' if good else 'PAUSE + COMMENT YOUR %',540,1580,72 if good else 50,col if good else '#ffffff',INK,9); g.sf.flush()
     def img(s,g): return Image.fromarray(np.frombuffer(g.sf.get_data(),np.uint8).reshape(H,W,4)[...,2::-1].copy())
 if __name__=='__main__':
-    n=sys.argv[1]; ch=Ch(n); hit=ch.check(); g=G()
+    n=sys.argv[1]; ch=Ch(n); hits=ch.check(); g=G(); hit=hits[1]
     if 'still' in sys.argv:
-        fr=[0,ch.N//6,ch.N//3,hit,hit+2,ch.N*5//6]; sh=Image.new('RGB',(6*432,768))
+        fr=[0,hits[0]-14,hits[0],ch.mo.st[2]]; sh=Image.new('RGB',(4*432,768))
         for j,i in enumerate(fr): ch.frame(g,i%ch.N); sh.paste(ch.img(g).resize((432,768)),(j*432,0))
         sh.save(n+'_sheet.jpg',quality=88); sys.exit()
     p=subprocess.Popen(f'ffmpeg -y -loglevel error -f rawvideo -pix_fmt bgr0 -s {W}x{H} -r {FPS} -i - -c:v libx264 -crf 18 -preset medium -pix_fmt yuv420p -movflags +faststart {n}_v.mp4'.split(),stdin=subprocess.PIPE)
     for i in range(ch.N): ch.frame(g,i); p.stdin.write(bytes(g.sf.get_data()))
     p.stdin.close(); assert p.wait()==0; ch.frame(g,hit); ch.img(g).save(n+'_win.png')
-    json.dump({'D':ch.D,'hit':hit/FPS,'peaks':[i/FPS for i in range(1,ch.N-1) if ch.sc[i]>55 and ch.sc[i]>=ch.sc[i-1] and ch.sc[i]>ch.sc[i+1]],'say':ch.m.SAY,'root':ch.m.ROOT,'seq':ch.m.SEQ},open(n+'.json','w'))
+    json.dump({'D':ch.D,'hits':[h/FPS for h in hits],'say':ch.m.SAY,'root':ch.m.ROOT,'seq':ch.m.SEQ,'voice':getattr(ch.m,'VOICE','am_puck')},open(n+'.json','w'))

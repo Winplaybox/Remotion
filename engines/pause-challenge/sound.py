@@ -11,5 +11,4 @@ m=m[:N].copy(); m[:4800]*=np.linspace(0,1,4800)**.5; m[-2400:]*=np.linspace(1,.2
 mix=m*.16; a=int(.15*SR); mix[a:a+len(v)]+=v[:N-a]*1.0; mix[a:a+len(v)]-=m[a:a+len(v)]*.05
 def ding(f=1175): k=int(.45*SR); t=np.arange(k)/SR; return (np.sin(2*np.pi*f*t)+.4*np.sin(2*np.pi*f*1.5*t))*np.exp(-t*9)*.4
 def add(t,x,g): i=max(0,int(t*SR)); k=min(len(x),N-i); mix[i:i+k]+=x[:k]*g
-for p in d['peaks']: add(p-.35,whoosh(.7),.35)
-add(d['hit'],ding(),.5); sf.write(n+'_mix.wav',mix/np.abs(mix).max()*.95,SR)
+for i,p in enumerate(d['hits']): add(p-.35,whoosh(.7),.4); add(p,ding(1047*2**([0,2,4,7][i%4]/12)),.3); sf.write(n+'_mix.wav',mix/np.abs(mix).max()*.95,SR)
