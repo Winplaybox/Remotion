@@ -10,9 +10,10 @@ Drawn in Python + cairo, voice = Kokoro (free, Apache-2.0), music and effects sy
 
 ## Publishing
 Put on branch `render-queue`: `video/science-ki-seeti/post-NNN.mp4` and `meta/science-ki-seeti/post-NNN.json`
-(title <= 100, description, tags, caption, language "hi", categoryId "28"). `publish-channels.yml` uploads post N at
-20:30 IST on day N from `START_SCIENCE_KI_SEETI`, then Instagram +5 min. A missing video or metadata = nothing is published.
-Keep at least 3 posts ahead.
+(title <= 100, description, tags, caption, comment, language "hi", categoryId "27"). Post N = 21 Dec 2026 + N days, 20:30 IST.
+Since 22 Dec 2026 Claude's scheduled tasks publish them (YouTube Studio in the browser, Instagram by connector).
+**Do not set `LIVE_SCIENCE_KI_SEETI=true` while those tasks run**: `publish-channels.yml` would publish as well.
+To move to the workflow later: stop the tasks, then use `START_SCIENCE_KI_SEETI=2026-12-22`. Keep 3 posts ahead.
 
 ## Rules for every episode
 - Each fact checked on at least two reliable sources; sources go in the description. No medical claims.

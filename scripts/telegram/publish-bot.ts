@@ -56,9 +56,8 @@ export async function publishOne(p: Publication): Promise<Record<string, { ok: b
           results.youtube = { ok: true, id };
         } else if (platform === "instagram" || platform === "facebook") {
           const pre = t.metaSecretPrefix;
-          // Channel secrets when set (unchanged); otherwise the account connected in the dashboard, as daily publishing does.
-          const env = { pageToken: process.env[`${pre}_PAGE_TOKEN`], igUserId: process.env[`${pre}_IG_USER_ID`], pageId: process.env[`${pre}_PAGE_ID`] };
-          const creds = env.pageToken ? env : await metaCreds(t.id, t);
+          // Same lookup as daily publishing: a live channel secret first, else the account connected in the dashboard.
+          const creds = await metaCreds(t.id, t);
           const token = creds.pageToken;
           const target = platform === "instagram" ? { igUserId: creds.igUserId } : { pageId: creds.pageId };
           if (!token || !Object.values(target)[0]) throw new Error(`${pre} ${platform} secrets not set`);
