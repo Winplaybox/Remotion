@@ -11,7 +11,7 @@ Drawn in Python + cairo, voice = Kokoro (free, Apache-2.0), music and effects sy
 ## Publishing
 Put on branch `render-queue`: `video/science-ki-seeti/post-NNN.mp4` and `meta/science-ki-seeti/post-NNN.json`
 (title <= 100, description, tags, caption, comment, language "hi", categoryId "27"). Post N = 21 Dec 2026 + N days, 20:30 IST.
-Since 22 Dec 2026 Claude's scheduled tasks publish them (YouTube Studio in the browser, Instagram by connector).
+Since 22 Dec 2026 Claude's scheduled tasks publish them (YouTube Studio in the browser). Instagram and Facebook: Sagar picks the file in Meta Business Suite, no third-party apps.
 **Do not set `LIVE_SCIENCE_KI_SEETI=true` while those tasks run**: `publish-channels.yml` would publish as well.
 To move to the workflow later: stop the tasks, then use `START_SCIENCE_KI_SEETI=2026-12-22`. Keep 3 posts ahead.
 
@@ -25,6 +25,8 @@ To move to the workflow later: stop the tasks, then use `START_SCIENCE_KI_SEETI=
 | 1 | cooker |
 | 2 | tawa |
 | 3 | roti |
+
+Posts 4 to 30: see `PLAN.md` (series, topic, episode name).
 
 ## Topic bank (from Sagar's growth plan, 22 Dec 2026)
 Kitchen first (about half), then home and technology, nature, simple physics. Each topic needs its own sources and scenes.
