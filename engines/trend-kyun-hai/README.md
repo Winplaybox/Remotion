@@ -17,3 +17,11 @@ new scenes per episode; never name a real domain as fake unless two news sources
 | 1 | kamal | cm kamal yojana |
 | 2 | muse | muse ai |
 | 3 | spin | sri lanka vs india |
+
+## Topic order
+Google Trends first. `PLAN.md` holds one backup topic per date (series: Tech, Cricket, Yojana, Parda, Gaadi): use the row when no bigger
+fitting trend exists, and mark it done there. Never two posts of the same series in a row.
+
+## Small copy for Instagram/Facebook
+Also queue `video/trend-kyun-hai/post-NNN-ig.mp4`, under 3.7 MB (Chrome's upload limit for Claude is 3.8 MB): two-pass x264, preset slow,
+video kbit/s = 28800 / seconds - 72, audio AAC 64k, still 1080x1920.
