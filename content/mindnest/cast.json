@@ -221,6 +221,19 @@
       "legacyKind": null,
       "ref": "cast/olu.webp",
       "look": "A playful chestnut-brown river otter cub wearing a necklace of shiny river shells"
+    },
+    "jugnu": {
+      "name": "Jugnu",
+      "names": {
+        "hi": "जुगनू",
+        "ar": "جوغنو",
+        "ja": "ジュグヌ",
+        "ko": "주그누"
+      },
+      "species": "firefly",
+      "legacyKind": null,
+      "ref": "cast/jugnu.webp",
+      "look": "Tiny golden-winged firefly glowing with warm emerald light, wearing a little acorn cap."
     }
   },
   "fables": {
@@ -283,6 +296,10 @@
       "chintu",
       "rani",
       "olu"
+    ],
+    "chintu-and-the-giant-shadow": [
+      "chintu",
+      "jugnu"
     ]
   }
 }
