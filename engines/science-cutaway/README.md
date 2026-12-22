@@ -25,3 +25,18 @@ To move to the workflow later: stop the tasks, then use `START_SCIENCE_KI_SEETI=
 | 1 | cooker |
 | 2 | tawa |
 | 3 | roti |
+
+## Topic bank (from Sagar's growth plan, 22 Dec 2026)
+Kitchen first (about half), then home and technology, nature, simple physics. Each topic needs its own sources and scenes.
+Take the next unused one unless search demand clearly favours another.
+
+1. Doodh ubalkar bahar kyu aata hai? 2. Pyaaz kaatne par aansu kyu aate hain? 3. Matka paani thanda kaise karta hai?
+4. Fridge thanda kaise karta hai? 5. Barf paani par kyu tairti hai? 6. Pankha hawa thandi nahi karta, phir thanda kyu lagta hai?
+7. Paani ki boond gol kyu hoti hai? 8. Kaanch par bhaap kyu jamti hai? 9. Namak paani mein kahan gayab hota hai?
+10. Chai mein doodh daalte hi rang kyu badalta hai? 11. Geele kapde kaise sookhte hain? 12. Sabun tel ko kaise hatata hai?
+13. Popcorn kyu phoot-ta hai? 14. Induction chulha bina aag ke garam kaise? 15. AC kamra thanda kaise karta hai?
+16. Phone garam kyu hota hai? 17. Battery charge hote waqt andar kya hota hai? 18. LED kaise jalti hai?
+19. Chumbak lohe ko kyu kheenchta hai? 20. Baarish ki khushboo kahan se aati hai? 21. Baadal kaise bante hain?
+22. Bijli kyu chamakti hai? 23. Indradhanush kaise banta hai? 24. Thermos garam kaise rakhta hai? 25. Sardi mein kohra kyu?
+
+These are 2D cutaway animations: never call them "3D" in titles or descriptions.
