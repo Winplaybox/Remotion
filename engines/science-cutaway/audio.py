@@ -8,6 +8,8 @@ def sizzle(d):n=int(d*SR);x=bp(R.normal(size=n),2500,11000)*.35;x*=.6+.4*np.inte
 def popp(f=520):n=int(.12*SR);t=np.arange(n)/SR;return np.sin(2*np.pi*(f*t+900*t*t))*np.exp(-t*34)*.5
 def whoosh(d=.7):n=int(d*SR);return bp(R.normal(size=n),500,3500)*np.sin(np.pi*np.arange(n)/n)**2*.6
 def hum(d):n=int(d*SR);t=np.arange(n)/SR;return (.4*np.sin(2*np.pi*100*t)+.25*np.sin(2*np.pi*200*t+.4)+.12*np.sin(2*np.pi*300*t))*env(n,.1,.4)
+def fan(d):n=int(d*SR);t=np.arange(n)/SR;return bp(R.normal(size=n),150,1400)*(.6+.4*np.sin(2*np.pi*9*t))*.6*env(n,.2,.5)
+def click():n=int(.05*SR);t=np.arange(n)/SR;return (bp(R.normal(size=n),1500,7000)*1.2+.4*np.sin(2*np.pi*900*t))*np.exp(-t*120)
 def rr_(i):return (i*137)%260
 def music(D,root,bpm,seq):
     n=int(D*SR);o=np.zeros(n+SR*2);st=60/bpm/2;k=0
@@ -31,6 +33,8 @@ C.update({
 'induction':(220,120,[0,-2,-4,3],lambda S:[(0,hum(3),.35),(.4,sizzle(2.4),.35),(S[1]+1.6,whoosh(1),.9),(S[2]+.8,popp(420),.7),(S[3]+.6,whoosh(1.2),.6),(S[4]+1.2,whoosh(1.4),.7),(S[5]+2,sizzle(2.4),.5),(S[6]+3,popp(240),1),(S[7]+1.5,popp(220),1.2),(S[7]+2.2,popp(900),.7),(S[8]+.3,popp(700),.7)]),
 'namak':(262,98,[0,5,-3,-5],lambda S:[(.8,sizzle(.8),.4),(S[0]+2.3,popp(900),.8),(S[1]+.5,popp(240),1),(S[2]+.4,whoosh(1),.9),(S[3]+.3,popp(620),.7),(S[3]+1.4,popp(400),.7),(S[4]+.2,whoosh(1.2),.6)]+[(S[5]+.5+.5*i,popp(450+70*i),.6) for i in range(6)]+[(S[7]+1.6,sizzle(1.4),.4),(S[7]+2.8,popp(900),.9),(S[8]+.4,popp(600),.7)]),
 'fridge':(185,108,[0,3,-2,-4],lambda S:[(0,hum(2),.5),(.9,popp(240),1),(S[1]+.3,whoosh(),.7),(S[1]+2.6,sizzle(1.4),.4),(S[2]+1,popp(500),.7),(S[2]+2,whoosh(1),.9),(S[3]+1.5,whoosh(1.4),.5),(S[4]+.3,hum(3.6),.7),(S[4]+1.4,popp(200),1),(S[5]+.6,sizzle(3),.35),(S[6]+.7,whoosh(.8),1),(S[7]+1.2,popp(260),.8),(S[8]+.4,popp(700),.7)]),
+'pankha':(247,102,[0,-3,2,-5],lambda S:[(0,fan(4),.5),(S[0]+3.6,popp(520),.8),(S[1]+.3,whoosh(1),.6),(S[1]+3,popp(240),1),(S[2]+.2,hum(3.2),.55),(S[2]+2.4,popp(420),.6),(S[3]+2,whoosh(.9),1),(S[4]+1.4,popp(330),.7),(S[5]+.3,whoosh(1.5),1.2),(S[5]+2.2,sizzle(1.6),.35),(S[6]+.8,popp(620),.6),(S[6]+1.5,popp(740),.6),(S[6]+2.2,popp(860),.6),(S[7]+1.2,popp(240),1),(S[7]+2.2,popp(900),.8),(S[8],fan(2.2),.45),(S[8]+1.7,click(),1.2),(S[9]+.3,click(),1),(S[9]+1.2,click(),1),(S[9]+2,click(),1),(S[9]+2.7,click(),1)]),
+'led':(208,116,[0,4,-3,5],lambda S:[(.05,click(),1.2),(.2,hum(2.6),.4),(S[0]+2.2,sizzle(1.4),.4),(S[1]+1.6,whoosh(1),.7),(S[1]+3.6,popp(900),.8),(S[2]+.6,hum(3.4),.6),(S[2]+2.6,sizzle(2),.35),(S[3]+.4,whoosh(.6),1),(S[3]+3.4,popp(800),.8)]+[(S[4]+1.2+.5*i,popp(560+80*i),.55) for i in range(7)]+[(S[5]+.2,popp(260),1),(S[6]+1,whoosh(.8),.8),(S[6]+3,popp(1000),.8),(S[7]+1.6,popp(700),.8),(S[8]+2.2,sizzle(1.8),.5),(S[8]+3.4,popp(220),1.2),(S[9]+.4,click(),1.2)]),
 })
 for n,(root,bpm,seq,fx) in C.items():
     if len(sys.argv)>1 and n not in sys.argv[1:]:continue
