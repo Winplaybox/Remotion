@@ -1,0 +1,4 @@
+set -e; n=$1; ffmpeg -y -loglevel error -i ${n}_v.mp4 -i ${n}_mix.wav -map 0:v -map 1:a -c:v copy -af loudnorm=I=-14:TP=-1.5:LRA=9 -ar 48000 -c:a aac -b:a 160k -shortest -movflags +faststart $n.mp4
+D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $n.mp4); B=$(python3 -c "print(int(27600/$D-72))")
+ffmpeg -y -loglevel error -i $n.mp4 -c:v libx264 -preset medium -b:v ${B}k -pass 1 -passlogfile $n -an -f mp4 /dev/null; ffmpeg -y -loglevel error -i $n.mp4 -c:v libx264 -preset medium -b:v ${B}k -pass 2 -passlogfile $n -pix_fmt yuv420p -c:a aac -b:a 64k -movflags +faststart $n-ig.mp4
+ls -la $n.mp4 $n-ig.mp4; ffprobe -v error -show_entries stream=width,height,r_frame_rate,codec_name -of csv $n.mp4; ffmpeg -hide_banner -i $n.mp4 -af ebur128 -f null - 2>&1 | grep -E "I:|Duration" | tail -2
