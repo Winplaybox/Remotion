@@ -6,6 +6,7 @@
  *   and idempotent by title (scripts/publish/youtube.ts), Meta posts at run time
  * - success is only recorded with the platform's returned id; requester and admin are told the result
  */
+import { metaCreds } from "../publish/social-accounts";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
@@ -55,8 +56,10 @@ export async function publishOne(p: Publication): Promise<Record<string, { ok: b
           results.youtube = { ok: true, id };
         } else if (platform === "instagram" || platform === "facebook") {
           const pre = t.metaSecretPrefix;
-          const token = process.env[`${pre}_PAGE_TOKEN`];
-          const target = platform === "instagram" ? { igUserId: process.env[`${pre}_IG_USER_ID`] } : { pageId: process.env[`${pre}_PAGE_ID`] };
+          // Same lookup as daily publishing: a live channel secret first, else the account connected in the dashboard.
+          const creds = await metaCreds(t.id, t);
+          const token = creds.pageToken;
+          const target = platform === "instagram" ? { igUserId: creds.igUserId } : { pageId: creds.pageId };
           if (!token || !Object.values(target)[0]) throw new Error(`${pre} ${platform} secrets not set`);
           await publishMeta({ video, caption: `${p.title}\n${description}`.slice(0, 2200), key: `bot/${p.code}-${platform}`, pageToken: token, ...target });
           results[platform] = { ok: true, id: "published" };

@@ -20,6 +20,7 @@ import { fanout } from "./publish/social";
 import { narrateArgs } from "../channels/voices";
 import { spaceCues } from "./voice-timing";
 import { ledgerEnabled, ledgerRecord, ledgerSocial, ledgerStatus } from "./ledger";
+import { queuedMeta } from "./queued-meta";
 import { creditLines, creditsFor, ensurePhotos, readCredits } from "./photos/commons";
 
 const args = process.argv.slice(2);
@@ -56,6 +57,7 @@ async function main() {
       prerendered = true;
       console.log(`[queue] using Claude-rendered video/${channel}/${tag}.mp4 (${(buf.length / 1e6).toFixed(1)} MB)`);
     } catch {
+      if (ccfg.queueOnly) throw new Error(`[queue] video/${channel}/${tag}.mp4 not on render-queue: nothing published`);
       if (process.env.CI_RENDER_FALLBACK === "false") throw new Error(`[queue] video/${channel}/${tag}.mp4 not on render-queue and CI_RENDER_FALLBACK=false`);
       console.warn(`[queue] no pre-rendered video for ${channel} ${tag}; rendering here as fallback`);
     }
@@ -130,7 +132,11 @@ async function main() {
   else if (!photoCredits.length && JSON.stringify(props).includes('"photos"')) {
     try { photoCredits = creditsFor(props as { scenes?: [] }, JSON.parse(execFileSync("git", ["show", "FETCH_HEAD:photos/credits.json"]).toString())); } catch { /* no photos on the queue */ }
   }
-  const baseMeta = cfg.meta(n);
+  let baseMeta = cfg.meta(n);
+  if (ccfg.queueOnly && !flag("dry")) {
+    if (!prerendered) throw new Error(`${cfg.name} publishes only finished videos from render-queue`);
+    baseMeta = queuedMeta(execFileSync("git", ["show", `FETCH_HEAD:meta/${channel}/${tag}.json`]).toString());
+  }
   const meta = photoCredits.length ? { ...baseMeta, description: `${baseMeta.description}${creditLines(photoCredits)}`.slice(0, 4900) } : baseMeta;
   const propsFile = path.join(outDir, `${tag}.json`);
   fs.writeFileSync(propsFile, JSON.stringify(props, null, 2));
