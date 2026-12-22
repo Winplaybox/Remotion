@@ -21,13 +21,14 @@ def music(D,root,bpm,seq):
 C={'cooker':(220,104,[0,-4,3,-2],lambda S:[(0,whistle(2.2),.5),(S[1]+.1,whoosh(),.8),(S[2]+4.2,popp(),.7),(S[3]+1.4,popp(400),.6),(S[4]+1.2,popp(700),.7),(S[5]+3.9,popp(900),.8),(S[6]+3.1,whistle(3),.55),(S[8]+.1,popp(260),1),(S[8]+.4,popp(260),1)]+[(S[9]+.5+.45*i,popp(500+90*i),.7) for i in range(4)]),
 'tawa':(247,112,[0,5,-3,2],lambda S:[(0,sizzle(4),.45),(S[1]+1.3,sizzle(2.2),.8),(S[1]+3.2,popp(300),.8),(S[1]+3.9,popp(800),.8),(S[2]+.9,whoosh(1.1),.9),(S[3]+2.4,sizzle(2),.5),(S[4]+.6,popp(),.7),(S[4]+3.6,popp(800),.7),(S[6]+.5,popp(600),.7),(S[7]+.7,popp(700),.8),(S[8],sizzle(4),.35),(S[8]+2.3,popp(900),.8)]),
 'roti':(262,100,[0,-3,5,-5],lambda S:[(.2,whoosh(1.2),.7),(S[1]+.6,popp(300),.8),(S[1]+1.35,popp(300),.8),(S[2]+.5,popp(800),.7),(S[3]+.2,sizzle(4),.3),(S[4]+3.4,whoosh(1.5),.9),(S[5]+.8,whoosh(2),.6),(S[6]+.4,popp(500),.7),(S[7]+1.8,popp(240),1),(S[7]+1.9,sizzle(2.8),.35),(S[8]+.4,popp(700),.8)])}
-for n,(root,bpm,seq,fx) in C.items():
-    if len(sys.argv)>1 and n not in sys.argv[1:]:continue
-    d=json.load(open(n+'.json'));D=d['end'];S=[a for a,b in d['T']];N=int(D*SR)
-    v,sr=sf.read(n+'_vo.wav');v=np.interp(np.arange(N)/SR,np.arange(len(v))/sr,v,right=0)
-    mix=v+music(D,root,bpm,seq)*.13
-    for t,x,g in fx(S):
-        i=int(t*SR);m=min(len(x),N-i)
-        duck=.55 if len(x)>SR else .8
-        mix[i:i+m]+=x[:m]*g*duck*.45
-    sf.write(n+'_mix.wav',mix/np.abs(mix).max()*.95,SR)
+if __name__=="__main__":
+  for n,(root,bpm,seq,fx) in C.items():
+      if len(sys.argv)>1 and n not in sys.argv[1:]:continue
+      d=json.load(open(n+'.json'));D=d['end'];S=[a for a,b in d['T']];N=int(D*SR)
+      v,sr=sf.read(n+'_vo.wav');v=np.interp(np.arange(N)/SR,np.arange(len(v))/sr,v,right=0)
+      mix=v+music(D,root,bpm,seq)*.13
+      for t,x,g in fx(S):
+          i=int(t*SR);m=min(len(x),N-i)
+          duck=.55 if len(x)>SR else .8
+          mix[i:i+m]+=x[:m]*g*duck*.45
+      sf.write(n+'_mix.wav',mix/np.abs(mix).max()*.95,SR)
