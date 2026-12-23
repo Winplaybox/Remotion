@@ -71,6 +71,22 @@ export function sparks(p,n=140,color=0xffb050,size=.05){const g=new THREE.Buffer
   const pts=new THREE.Points(g,new THREE.PointsMaterial({color:new THREE.Color(color).multiplyScalar(2),size,map:dot,transparent:true,blending:THREE.AdditiveBlending,depthWrite:false,toneMapped:false}));pts.frustumCulled=false;p.add(pts);
   const d=[...Array(n)].map(()=>[rnd()*2-1,rnd()*1.6-.2,rnd()*2-1,.4+rnd()*1.4,rnd()]);
   pts.burst=(u,o,sp=1,g0=3,loop=false)=>{pts.visible=u>0&&(loop||u<1.6);if(!pts.visible)return;d.forEach((q,i)=>{const l=loop?((u*1.7+q[4])%1)*.5:u;a[i*3]=o.x+q[0]*l*q[3]*sp;a[i*3+1]=o.y+q[1]*l*q[3]*sp-g0*l*l*.5;a[i*3+2]=o.z+q[2]*l*q[3]*sp});g.attributes.position.needsUpdate=true;pts.material.opacity=loop?1:clamp(1.3-u)};return pts;}
+// Organic shapes (hands, heads): naive surface nets over a signed distance function f(x,y,z); b=[x0,y0,z0,x1,y1,z1], h = cell size
+export function blob(f,b,h){const nx=Math.ceil((b[3]-b[0])/h)+1,ny=Math.ceil((b[4]-b[1])/h)+1,nz=Math.ceil((b[5]-b[2])/h)+1,d=new Float32Array(nx*ny*nz),I=(i,j,k)=>i+nx*(j+ny*k);
+  for(let k=0;k<nz;k++)for(let j=0;j<ny;j++)for(let i=0;i<nx;i++)d[I(i,j,k)]=f(b[0]+i*h,b[1]+j*h,b[2]+k*h);
+  const id=new Int32Array(d.length).fill(-1),P=[],Nn=[],T=[];
+  for(let k=0;k<nz-1;k++)for(let j=0;j<ny-1;j++)for(let i=0;i<nx-1;i++){let n=0,x=0,y=0,z=0;const c=[];for(let q=0;q<8;q++)c.push(d[I(i+(q&1),j+(q>>1&1),k+(q>>2))]);
+    for(let q=0;q<8;q++)for(const e of[1,2,4])if(!(q&e)&&(c[q]<0)!==(c[q|e]<0)){const u=c[q]/(c[q]-c[q|e]);x+=(q&1)+(e==1?u:0);y+=(q>>1&1)+(e==2?u:0);z+=(q>>2)+(e==4?u:0);n++}
+    if(n){id[I(i,j,k)]=P.length/3;const X=b[0]+(i+x/n)*h,Y=b[1]+(j+y/n)*h,Z=b[2]+(k+z/n)*h,e=h*.5;P.push(X,Y,Z);const g=V(f(X+e,Y,Z)-f(X-e,Y,Z),f(X,Y+e,Z)-f(X,Y-e,Z),f(X,Y,Z+e)-f(X,Y,Z-e)).normalize();Nn.push(g.x,g.y,g.z)}}
+  const quad=(a,b,c,e,fl)=>{if(Math.min(a,b,c,e)<0)return;fl?T.push(a,b,c,a,c,e):T.push(a,c,b,a,e,c)};
+  for(let k=1;k<nz-1;k++)for(let j=1;j<ny-1;j++)for(let i=1;i<nx-1;i++){const s=d[I(i,j,k)]<0;
+    if(s!==(d[I(i+1,j,k)]<0))quad(id[I(i,j-1,k-1)],id[I(i,j,k-1)],id[I(i,j,k)],id[I(i,j-1,k)],s);
+    if(s!==(d[I(i,j+1,k)]<0))quad(id[I(i-1,j,k-1)],id[I(i-1,j,k)],id[I(i,j,k)],id[I(i,j,k-1)],s);
+    if(s!==(d[I(i,j,k+1)]<0))quad(id[I(i-1,j-1,k)],id[I(i,j-1,k)],id[I(i,j,k)],id[I(i-1,j,k)],s)}
+  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(P,3));g.setAttribute('normal',new THREE.Float32BufferAttribute(Nn,3));g.setIndex(T);return g;}
+export const smin=(a,b,k)=>{const h=Math.max(k-Math.abs(a-b),0)/k;return Math.min(a,b)-h*h*k*.25};
+// distance to a limb from a to b (arrays) whose radius goes from r1 to r2
+export const limb=(x,y,z,a,b,r1,r2)=>{const bx=b[0]-a[0],by=b[1]-a[1],bz=b[2]-a[2],px=x-a[0],py=y-a[1],pz=z-a[2],u=clamp((px*bx+py*by+pz*bz)/(bx*bx+by*by+bz*bz));return Math.hypot(px-bx*u,py-by*u,pz-bz*u)-lerp(r1,r2,u)};
 // camera keys: [time, eye, target, fov]; eased between keys, slow drift while holding
 export function camPath(cam,keys,t,drift=.05){let i=0;while(i<keys.length-1&&t>=keys[i+1][0])i++;const a=keys[i],b=keys[i+1];
   const e=a[1].clone(),g=a[2].clone();let f=a[3]||38;if(b){const d=Math.min(b[0]-a[0],b[4]||1.5),u=ss(b[0]-d,b[0],t);e.lerp(b[1],u);g.lerp(b[2],u);f=lerp(f,b[3]||38,u)}

@@ -5,8 +5,8 @@ Swap the order when results show which kind holds viewers best.
 
 | Post | Topic | Hook direction |
 |---|---|---|
-| 4 | Smartphone: what one tap sets off | Your finger never presses anything |
-| 5 | Refrigerator: the cooling loop | A fridge does not make cold, it moves heat |
+| 4 (done) | Smartphone: what one tap sets off | Your finger never presses anything |
+| 5 (done) | Refrigerator: the cooling loop | A fridge does not make cold, it moves heat |
 | 6 | Automatic transmission: planetary gears | It changes gear without ever letting go |
 | 7 | Vending machine: the coil | How it knows your snack dropped |
 | 8 | Toilet flush: the siphon | No motor, no power, still that strong |

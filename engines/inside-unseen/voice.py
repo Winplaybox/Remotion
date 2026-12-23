@@ -35,6 +35,28 @@ S={
 "Then the step flips over, and rides back down in the dark.",
 "So the step you're standing on was upside down, just moments ago.",
 "Send this to someone who still jumps over the last step."]),
+'phone':('am_michael',1.08,[
+"Press your phone as hard as you like. The touch screen can't feel it.",
+"What it feels is a tiny theft.",
+"Under the glass hides a grid so thin, you look right through it.",
+"Columns, then rows. And every crossing holds a little pocket of electric charge.",
+"Your finger conducts electricity. So when it lands, it pulls some of that charge away.",
+"The crossings right under it go weak.",
+"A chip checks the whole grid over a hundred times a second, and finds the middle of the dip.",
+"That's your tap. And the app opens.",
+"But wear a wool glove, and the charge stays put. To your phone, you're not there.",
+"Send this to someone who types with their nose in winter."]),
+'fridge':('am_michael',1.08,[
+"Leave your fridge open on a hot day, and your kitchen gets hotter.",
+"Because a fridge doesn't make cold. It carries heat out.",
+"Follow the liquid inside. It squeezes through a thin tube, and its pressure crashes.",
+"So it starts to boil. Freezing cold, and boiling.",
+"Boiling needs heat. And it steals that heat from your food.",
+"Now it's a gas. This pump crushes it, and it gets hot.",
+"Hotter than your kitchen. So in the outside coils, the heat pours into the room.",
+"The gas turns back to liquid, and goes around again.",
+"So the warm air behind your fridge? Some of that heat was in your milk.",
+"Be honest. What's the oldest thing in yours?"]),
 }
 if __name__=='__main__':
     k=Kokoro('kokoro-v1.0.onnx','voices-v1.0.bin')

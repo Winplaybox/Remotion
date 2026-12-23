@@ -11,6 +11,7 @@ Real 3D in three.js, filmed frame by frame in headless Chromium. Voice = Kokoro 
 | Publishing | post N = 22 Dec 2026 + N days, 22:30 IST (noon in New York, 5 pm in London) |
 
 - `core.js` stage, lights, materials `M`, `xray()`, `Shell` (the scan that turns solid into x-ray), `person`, `sparks`, `camPath`, labels / headlines / captions.
+- `blob(f,bounds,h)` in `core.js` turns a distance function into a smooth mesh (hands, heads, fruit); build it from `limb` and `smin`.
 - `episodes/<name>.js` exports `(S,D)=>({update(t),over(t,o)})`. `D.T[i]` = [start,end] of spoken line i, `D.C` = caption chunks. Tie every motion to those times.
 - `voice.py` `S` = script lines. `audio.py` `CFG` = music root, tempo and an effects function per episode.
 - `./make.sh <name> still 0 3 8 ...` then look at the sheet; `./make.sh <name>` renders.
@@ -28,5 +29,7 @@ Real 3D in three.js, filmed frame by frame in headless Chromium. Voice = Kokoro 
 | 1 | elevator |
 | 2 | engine |
 | 3 | escalator |
+| 4 | phone |
+| 5 | fridge |
 
 Next topics: `PLAN.md`.

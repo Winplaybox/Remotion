@@ -49,7 +49,20 @@ def engine(T,D):
         t=float(np.interp(a,th,ts));solo=T[2]-.3<t<T[7]
         if not solo:ev.append((t,fire(),.8))
     return ev+[(0,boom(),.8),(T[1]-.15,whoosh(),.8),(T[1]+1.0,scan(1.8),.9),(T[2],whoosh(.8),.5),(T[2]+.3,hiss(2.6,500,3500),.7),(T[3],clank(800,.3),.4),(T[3]+.4,riser(T[4]-T[3]-.5),.8),(T[4]+.22,snap(),1.0),(T[4]+.3,boom(44,1.8),1.3),(T[4]+.3,rumble(4.5),.7),(T[6]-.1,clank(700,.3),.4),(T[6]+.2,hiss(3.0,700,5000),.7),(T[7]-.1,whoosh(1),.7),(T[8],whoosh(1),.7),(T[8]+.6,rumble(D-T[8]-.8,50),.6),(T[9],whoosh(.6),.5)]
-CFG={'elevator':(55,92,[0,0,-4,-2],elevator),'engine':(49,104,[0,3,-4,-2],engine),'escalator':(58.3,96,[0,-3,-5,2],escalator)}
+def blip(f=1200,d=.16):t=tt(d);return verb(np.sin(2*np.pi*f*t)*np.exp(-t*26)*.5,.35)
+def zap(d=1.4):t=tt(d);return verb((flt(N_(d),3000,9000)*(np.sin(2*np.pi*31*t)>.4)*.35+.2*np.sin(2*np.pi*np.cumsum(500+900*t/d)/SR))*env(len(t),.05,.4),.4)*.6
+def bubbles(d,g=1):
+    o=np.zeros(int(d*SR)+SR)
+    for t0 in np.sort(R.uniform(0,d,int(d*15))):
+        f=R.uniform(260,900);x=tt(.07);j=int(t0*SR);o[j:j+len(x)]+=np.sin(2*np.pi*(f*x+f*4*x*x))*np.exp(-x*45)*R.uniform(.2,.6)
+    return verb(o,.25)*g
+def thud(f=90):t=tt(.25);return (np.sin(2*np.pi*f*t)*np.exp(-t*22)+flt(N_(.25),100,900)*np.exp(-t*50)*.5)*.7
+def phone(T,D):
+    c=json.load(open('phone.json'))['C'];w=lambda s:next(x[0] for x in c if x[2].lower().startswith(s));tap=w('it pulls')-.25;op=w('and the app opens');nose=T[9]+1.0
+    return [(0,boom(),.8),(.05,thud(),.9),(1.0,thud(80),.6),(2.0,thud(80),.6),(T[1]-.1,whoosh(.9),.7),(T[1]+.1,zap(1.6),.7),(T[2]-.15,whoosh(),.8),(T[2]+.3,scan(1.8),.9),(T[2]+1.6,whoosh(1.4,200,2500),.8)]+[(T[2]+1.9+.3*i,clank(1500+200*i,.3),.25) for i in range(4)]+[(T[3]+.05+.035*i,tick(1300+60*i),.4) for i in range(14)]+[(T[3]+.65+.02*i,tick(900+35*i),.35) for i in range(29)]+[(T[3]+1.9,riser(1.3),.4),(T[4]-.1,whoosh(1),.7),(tap,thud(75),1.1),(tap+.05,zap(1.8),.9),(T[5]-.1,boom(44,1.6),.9),(T[5]-.2,whoosh(1),.6)]+[(T[6]+.1+.0431*i,tick(700+(i%29)*70),.42) for i in range(66)]+[(T[6]+2.9,riser(.6),.6),(T[6]+3.5,blip(1568,.4),1.0),(T[6]+3.5,boom(58),.6),(T[7]-.5,whoosh(.7),.7),(op,blip(880,.3),.8),(op+.09,blip(1320,.4),.8),(T[8]-.1,whoosh(.8),.6)]+[(q,thud(60),.7) for q in(T[8]+.55,T[8]+2.4,T[8]+3.15,T[8]+3.85)]+[(T[8]+2.45,blip(220,.3),.6),(T[9]-.1,whoosh(1.0),.7),(nose,thud(85),1),(nose+.12,blip(880,.3),.8),(nose+.21,blip(1320,.4),.8)]
+def fridge(T,D):
+    return [(0,boom(),.8),(0,hum(D,50),.45),(T[1]-.15,whoosh(),.8),(T[1]+.3,scan(2.0),.9),(T[2]-.1,whoosh(1),.6),(T[2]+1.4,hiss(3.2,3000,9000),.8),(T[2]+3.6,snap(),.6),(T[3]-.1,whoosh(.8),.5),(T[3],bubbles(T[5]-T[3]),.9),(T[4]+1.0,riser(1.6),.4),(T[5]-.1,whoosh(1),.7),(T[5]+1.4,rumble(2.6,50),.9),(T[5]+2.0,riser(1.2),.5),(T[6]-.1,whoosh(1.1),.7),(T[6]+1.6,wind(2.6),.6),(T[7]-.1,whoosh(1),.6),(T[7]+1.4,bubbles(1.4),.5),(T[8]-.1,whoosh(1.1),.7),(T[8]+2.4,boom(55,1),.6),(T[9]-.1,whoosh(.7),.6),(T[9]+.4,clank(600,.5),.35)]+[(T[5]+.35+.72*i,thud(70),.8) for i in range(5)]
+CFG={'phone':(51.9,100,[0,-2,3,-4],phone),'fridge':(46.2,90,[0,5,3,-2],fridge),'elevator':(55,92,[0,0,-4,-2],elevator),'engine':(49,104,[0,3,-4,-2],engine),'escalator':(58.3,96,[0,-3,-5,2],escalator)}
 if __name__=='__main__':
     for n in sys.argv[1:]:
         root,bpm,seq,fx=CFG[n];d=json.load(open(n+'.json'));D=d['end'];T=[a for a,b in d['T']];N=int(D*SR);v,sr=sf.read(n+'_vo.wav');v=np.interp(np.arange(N)/SR,np.arange(len(v))/sr,v,right=0);v/=np.abs(v).max()
