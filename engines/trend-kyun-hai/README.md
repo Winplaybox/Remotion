@@ -18,6 +18,7 @@ new scenes per episode; never name a real domain as fake unless two news sources
 | 2 | muse | muse ai |
 | 3 | spin | sri lanka vs india |
 | 4 | startstop | tvs jupiter (auto start-stop) |
+| 5 | boundary | sri lanka vs india (boundary catch rule) |
 
 ## Topic order
 First the checked ChatGPT brief `queue/brief/trend-kyun-hai/post-NNN.md` (how it is made: `CHATGPT.md`). Without one: Google Trends. `PLAN.md` holds one backup topic per date (series: Tech, Cricket, Yojana, Parda, Gaadi): use the row when no bigger

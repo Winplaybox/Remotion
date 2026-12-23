@@ -30,5 +30,5 @@ Unused rows stay available for later. Every fact still needs two reliable source
 | 26 | 17 Jan 2027 | Yojana | Masked Aadhaar kya hai, kab dena chahiye? (uidai.gov.in) |
 | 27 | 18 Jan 2027 | Parda | Box office gross vs net: producer ko kitna milta hai? |
 | 28 | 19 Jan 2027 | Gaadi | Tyre mein hawa kam to mileage kyun girta hai? |
-| 29 | 20 Jan 2027 | Cricket | Boundary catch kab six ban jata hai? |
+| 29 | 20 Jan 2027 | Cricket | Boundary catch kab six ban jata hai? (used: post 5 covers it, pick another) |
 | 30 | 21 Jan 2027 | Tech | RAM aur storage: dono alag kyun? |
