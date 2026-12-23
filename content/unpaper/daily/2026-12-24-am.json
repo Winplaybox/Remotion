@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-24",
+  "slot": "am",
+  "id": "ep-2026-12-24-am-rbi-gsec-secondary-market",
+  "series": "Fine Print",
+  "title": "Sarkari Bond (G-Sec) Kaise Kharidein? RBI Directions #shorts",
+  "sourceUrl": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13794&Mode=0",
+  "source": {
+    "title": "Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026 (RBI/FMRD/2026-27/482)",
+    "date": "21 Dec 2026",
+    "issuer": "Reserve Bank of India (FMRD)"
+  },
+  "script": {
+    "hook": {
+      "number": "21 Dec 2026",
+      "line": "Sarkari Bond: Aam Aadmi Ka Raasta",
+      "caption": "Government securities mein aam individual ka kya role? RBI ke 21 Dec 2026 ke Directions — immediate effect se.",
+      "tts": "Government securities में आम individual का क्या role? RBI के इक्कीस December दो हज़ार छब्बीस के Directions — immediate effect से.",
+      "seconds": 5,
+      "proof": {
+        "source": "RBI/FMRD/2026-27/482 · Secondary Market Transactions in Government Securities Directions, 2026 (21 Dec 2026)",
+        "page": "Para 2",
+        "date": "21 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "RBI Secondary Market G-Sec Directions, 2026",
+      "issuer": "RBI · FMRD",
+      "date": "21 Dec 2026",
+      "image": "daily/2026-12-24-am/doc-1.jpg",
+      "caption": "Official RBI Directions (21 Dec 2026): Government securities ke secondary market transactions ke rules. Lagu: immediate effect.",
+      "tts": "यह RBI के official Directions हैं, इक्कीस December दो हज़ार छब्बीस के — Government securities के secondary market transactions पर. Immediate effect से लागू.",
+      "seconds": 6,
+      "proof": {
+        "source": "RBI/FMRD/2026-27/482 · Secondary Market Transactions in Government Securities Directions, 2026 (21 Dec 2026)",
+        "page": "Cover · Para 1-2",
+        "date": "21 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Resident Individuals Bhi Eligible",
+        "page": "daily/2026-12-24-am/doc-2.jpg",
+        "box": [
+          0.0661,
+          0.2342,
+          0.8262,
+          0.0912
+        ],
+        "quote": "Any person resident in India, including but not limited to firms, companies, corporate bodies, institutions, State Governments, Union Territories with legislature, provident funds, pension funds, trusts, Hindu Undivided Family, and individuals.",
+        "decoded": "India ka resident individual bhi G-Sec secondary market transactions ke liye eligible participants mein",
+        "proof": {
+          "source": "RBI/FMRD/2026-27/482 · Secondary Market Transactions in Government Securities Directions, 2026 (21 Dec 2026)",
+          "page": "Para 6(1)",
+          "date": "21 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 1: India mein resident koi bhi person, individuals bhi, Government securities ke secondary market transactions ke liye eligible hai.",
+        "tts": "पहला point. India में resident कोई भी person, individuals भी, Government securities के secondary market transactions के लिए eligible है.",
+        "seconds": 10
+      },
+      {
+        "title": "Retail Direct Gilt Account Route",
+        "page": "daily/2026-12-24-am/doc-3.jpg",
+        "box": [
+          0.0661,
+          0.1909,
+          0.8532,
+          0.0912
+        ],
+        "quote": "An individual participant maintaining a Retail Direct Gilt Account shall undertake transactions on NDS-OM in terms of the provisions of the RBI Retail Direct Scheme announced on July 12, 2021, as amended from time to time.",
+        "decoded": "Retail Direct Gilt Account wala individual NDS-OM par RBI Retail Direct Scheme ke hisaab se transact karega",
+        "proof": {
+          "source": "RBI/FMRD/2026-27/482 · Secondary Market Transactions in Government Securities Directions, 2026 (21 Dec 2026)",
+          "page": "Para 7(3)",
+          "date": "21 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2: Retail Direct Gilt Account wala individual NDS-OM par RBI Retail Direct Scheme ke hisaab se transaction karega.",
+        "tts": "दूसरा point. Retail Direct Gilt Account वाला individual NDS-OM पर RBI Retail Direct Scheme के हिसाब से transaction करेगा.",
+        "seconds": 10
+      },
+      {
+        "title": "When Issued: Individual Sirf Long",
+        "page": "daily/2026-12-24-am/doc-4.jpg",
+        "box": [
+          0.0661,
+          0.1909,
+          0.8397,
+          0.0695
+        ],
+        "quote": "Resident individuals, Hindu Undivided Families, Non-Resident Indians, and Overseas Citizens of India may undertake only long positions in the ‘When Issued’ market.",
+        "decoded": "When Issued market mein resident individual, HUF, NRI aur OCI sirf long position le sakte hain",
+        "proof": {
+          "source": "RBI/FMRD/2026-27/482 · Secondary Market Transactions in Government Securities Directions, 2026 (21 Dec 2026)",
+          "page": "Para 21",
+          "date": "21 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 3: ‘When Issued’ market mein resident individuals, HUF, NRI aur OCI sirf long positions le sakte hain.",
+        "tts": "तीसरा point. ‘When Issued’ market में resident individuals, HUF, NRI और OCI सिर्फ long positions ले सकते हैं.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Retail Direct Gilt Account ya demat route chuno",
+        "Demat: Stock Broker Connect se NDS-OM par transaction",
+        "When Issued mein individual ke liye sirf long position"
+      ],
+      "proof": {
+        "source": "RBI/FMRD/2026-27/482 · Secondary Market Transactions in Government Securities Directions, 2026 (21 Dec 2026)",
+        "page": "Para 7(3), 7(5), 21",
+        "date": "21 Dec 2026"
+      },
+      "prop": "rupee",
+      "caption": "Aap par asar: individual ke liye Retail Direct Gilt Account ya demat account (Stock Broker Connect) route hai. Aapne kabhi G-Sec liya hai? Comment karo!",
+      "tts": "आप पर असर. Individual के लिए Retail Direct Gilt Account या demat account, यानी Stock Broker Connect, का route है. आपने कभी G-Sec लिया है? Comment करो!",
+      "seconds": 10
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par. Subscribe Unpaper — Decode What Matters.",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर. Subscribe करो Unpaper — Decode What Matters.",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Aapne kabhi government security (G-Sec) kharidi hai?",
+    "commentAt": 37,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: ek aur RBI / SEBI document",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Sarkari Bond (G-Sec) Kaise Kharidein? RBI Directions #shorts",
+    "description": "RBI/FMRD/2026-27/482 (21 Dec 2026), in force with immediate effect: the Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026. Any person resident in India, including individuals, is eligible; an individual with a Retail Direct Gilt Account transacts on NDS-OM under the RBI Retail Direct Scheme; an individual with a demat account may use the Stock Broker Connect facility; in the 'When Issued' market resident individuals, HUFs, NRIs and OCIs may take only long positions.\nOfficial RBI source: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13794&Mode=0\nInstagram: https://www.instagram.com/unpaper.ai\nFacebook: https://www.facebook.com/profile.php?id=61596651637282\nInformation only, not financial or legal advice.\n#RBI #GSec #Unpaper",
+    "tags": [
+      "RBI government securities directions",
+      "G-Sec retail investors",
+      "Retail Direct Gilt Account",
+      "RBI Retail Direct",
+      "Stock Broker Connect NDS-OM",
+      "When Issued market",
+      "RBI December 2026",
+      "secondary market G-Sec",
+      "government bonds India",
+      "RBI FMRD directions",
+      "Fine Print",
+      "Unpaper",
+      "Decode What Matters"
+    ],
+    "caption": "Sarkari bond (G-Sec) mein individual ka route? 🏦 RBI (21 Dec 2026, immediate effect): individuals eligible, Retail Direct Gilt Account ya demat (Stock Broker Connect) se NDS-OM par transaction, aur ‘When Issued’ market mein individuals sirf long positions.\n\nSave karo, share karo. Full breakdown YouTube pe: @Unpaper\nOfficial RBI source: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13794&Mode=0\n#RBI #GSec #GovernmentSecurities #RetailDirect #Bonds #FixedIncome #PersonalFinance #MoneyTips #IndiaFinance #FinancialLiteracy #Investing #SafeInvestment #BondMarket #RBIRules #Unpaper #DecodeWhatMatters",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Source (RBI): https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13794&Mode=0 | Instagram: https://www.instagram.com/unpaper.ai | Kaunsa document decode karein? Comment karo."
+}

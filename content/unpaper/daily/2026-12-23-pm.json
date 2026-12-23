@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-23",
+  "slot": "pm",
+  "id": "ep-2026-12-23-pm-sc-toll-unfinished-highway",
+  "series": "Fine Print",
+  "title": "Toll Toota Highway Pe? SC Ka 20% Order #shorts",
+  "sourceUrl": "https://www.verdictum.in/pdf_upload/2026/12/19/16294202513150177303judgement18-dec-2026watermark-1789718.pdf",
+  "source": {
+    "title": "National Highways Authority of India v. Sugandha Sawhney & Ors. (2026 INSC 1397)",
+    "date": "18 Dec 2026",
+    "issuer": "Supreme Court of India"
+  },
+  "script": {
+    "hook": {
+      "number": "20%",
+      "line": "Toota Highway, Toll Sirf 20%?",
+      "caption": "Highway adhoori ya kharab ho toh poora toll kyun? Supreme Court ne 18 Dec 2026 ko 20% wala order barkarar rakha.",
+      "tts": "Highway अधूरा या खराब हो तो पूरा toll क्यों? Supreme Court ने अट्ठारह December दो हज़ार छब्बीस को बीस percent वाला order बरकरार रखा.",
+      "seconds": 5,
+      "proof": {
+        "source": "Supreme Court, NHAI v. Sugandha Sawhney, 2026 INSC 1397 (18 Dec 2026)",
+        "page": "Page 67, Para 81.1",
+        "date": "18 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "SC Judgment: NHAI v. Sugandha Sawhney",
+      "issuer": "Supreme Court of India",
+      "date": "18 Dec 2026",
+      "image": "daily/2026-12-23-pm/doc-1.jpg",
+      "caption": "Supreme Court judgment (2026 INSC 1397), 18 Dec 2026: National Highway par toll kab liya ja sakta hai.",
+      "tts": "यह Supreme Court का judgment है, अट्ठारह December दो हज़ार छब्बीस का — National Highway पर toll कब लिया जा सकता है.",
+      "seconds": 6,
+      "proof": {
+        "source": "Supreme Court, NHAI v. Sugandha Sawhney, 2026 INSC 1397 (18 Dec 2026)",
+        "page": "Page 1",
+        "date": "18 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Toll Sirf Bani, Maintained Road Par",
+        "page": "daily/2026-12-23-pm/doc-2.jpg",
+        "box": [
+          0.25,
+          0.2165,
+          0.6325,
+          0.1451
+        ],
+        "quote": "A toll can be levied on a constructed, complete and maintained road. When the road or a section thereof is under construction, incomplete or not maintained, there is no consideration that is offered for the levy of fee.",
+        "decoded": "Toll constructed, complete aur maintained road par; adhoori ya kharab road par fee ka consideration nahi",
+        "proof": {
+          "source": "Supreme Court, NHAI v. Sugandha Sawhney, 2026 INSC 1397 (18 Dec 2026)",
+          "page": "Page 63, Para 78(iii)",
+          "date": "18 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 1: Toll constructed, complete aur maintained road par lag sakta hai. Adhoori ya kharab road par fee ka consideration nahi.",
+        "tts": "पहला point. Toll constructed, complete और maintained road पर लग सकता है. अधूरी या खराब road पर fee का कोई consideration नहीं है.",
+        "seconds": 9
+      },
+      {
+        "title": "Remedy: Toll Suspend Ya Kam",
+        "page": "daily/2026-12-23-pm/doc-2.jpg",
+        "box": [
+          0.25,
+          0.4756,
+          0.6326,
+          0.1036
+        ],
+        "quote": "The appropriate remedy is suspension of toll (or reduction of toll proportionately) until the road meets the prescribed standard.",
+        "decoded": "Sahi remedy: toll suspend ya proportionately kam, jab tak road standard par na aaye",
+        "proof": {
+          "source": "Supreme Court, NHAI v. Sugandha Sawhney, 2026 INSC 1397 (18 Dec 2026)",
+          "page": "Page 63, Para 78(iv)",
+          "date": "18 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 2: Sahi remedy — toll suspend ya proportionately kam, jab tak road prescribed standard par na aa jaye.",
+        "tts": "दूसरा point. सही remedy — toll suspend या proportionately कम, जब तक road prescribed standard पर न आ जाए.",
+        "seconds": 9
+      },
+      {
+        "title": "Lakhanpur-Bann: Sirf 20% Toll",
+        "page": "daily/2026-12-23-pm/doc-3.jpg",
+        "box": [
+          0.1765,
+          0.2994,
+          0.7057,
+          0.1453
+        ],
+        "quote": "levy only 20 percent of the toll fee at the Lakhanpur Toll Plaza and Bann Toll Plaza till the national highway from Lakhanpur to Udhampur gets fully operational, we are of the considered view that the same is fully justified",
+        "decoded": "Lakhanpur aur Bann toll plaza par sirf 20 percent toll, jab tak highway fully operational na ho — SC ne justified maana",
+        "proof": {
+          "source": "Supreme Court, NHAI v. Sugandha Sawhney, 2026 INSC 1397 (18 Dec 2026)",
+          "page": "Page 67, Para 81.1",
+          "date": "18 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 3: Lakhanpur aur Bann toll plaza par sirf 20 percent toll, jab tak highway fully operational na ho. SC: fully justified.",
+        "tts": "तीसरा point. Lakhanpur और Bann toll plaza पर सिर्फ बीस percent toll, जब तक highway fully operational न हो. SC: fully justified.",
+        "seconds": 10
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Toll ka consideration: bani aur maintained road",
+        "Adhoori ya kharab road: toll suspend ya proportionate kam",
+        "Lakhanpur-Bann par 20% wala order barkarar"
+      ],
+      "proof": {
+        "source": "Supreme Court, NHAI v. Sugandha Sawhney, 2026 INSC 1397 (18 Dec 2026)",
+        "page": "Page 63 & 67, Para 78, 81.1",
+        "date": "18 Dec 2026"
+      },
+      "prop": "house",
+      "caption": "Aap par asar: SC ke hisaab se toll ka matlab bani aur maintained road. Aapke route par kharab road mili? Comment karo!",
+      "tts": "आप पर असर. SC के हिसाब से toll का मतलब है बनी और maintained road. अधूरी या खराब road पर toll suspend या proportionately कम होना चाहिए. आपके route पर खराब road मिली? Comment करो!",
+      "seconds": 11
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par. Subscribe Unpaper — Decode What Matters.",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर. Subscribe करो Unpaper — Decode What Matters.",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Aapke route pe kharab highway pe toll laga?",
+    "commentAt": 37,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: RBI ka government securities ka naya rulebook",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Toll Toota Highway Pe? SC Ka 20% Order #shorts",
+    "description": "Supreme Court, NHAI v. Sugandha Sawhney (2026 INSC 1397, 18 Dec 2026): a toll can be levied on a constructed, complete and maintained road; where a road or section is under construction, incomplete or not maintained, there is no consideration for the fee, and the appropriate remedy is suspension of toll or proportionate reduction until the road meets the prescribed standard. The Court upheld the direction to levy only 20 percent of the toll at the Lakhanpur and Bann Toll Plazas till the highway is fully operational.\nJudgment copy: https://www.verdictum.in/pdf_upload/2026/12/19/16294202513150177303judgement18-dec-2026watermark-1789718.pdf\nInstagram: https://www.instagram.com/unpaper.ai\nFacebook: https://www.facebook.com/profile.php?id=61596651637282\nInformation only, not legal advice.\n#SupremeCourt #Toll #Unpaper",
+    "tags": [
+      "Supreme Court toll ruling",
+      "NHAI toll",
+      "toll on broken highway",
+      "NHAI v Sugandha Sawhney",
+      "Lakhanpur Bann toll plaza",
+      "toll 20 percent",
+      "2026 INSC 1397",
+      "national highway toll rules",
+      "toll suspension",
+      "Supreme Court December 2026",
+      "Fine Print",
+      "Unpaper",
+      "Decode What Matters"
+    ],
+    "caption": "Toota ya adhoora highway, poora toll? 🛣️ Supreme Court (18 Dec 2026): toll constructed, complete aur maintained road par; remedy = toll suspend ya proportionately kam. Lakhanpur-Bann plazas par 20% wala order barkarar.\n\nSave karo, share karo. Full breakdown YouTube pe: @Unpaper\nJudgment: https://www.verdictum.in/pdf_upload/2026/12/19/16294202513150177303judgement18-dec-2026watermark-1789718.pdf\n#SupremeCourt #Toll #NHAI #Highway #Fastag #RoadSafety #ConsumerRights #CourtOrder #IndiaNews #LegalAwareness #Travel #RoadTrip #PublicInterest #KnowYourRights #Unpaper #DecodeWhatMatters",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Source (SC judgment, 2026 INSC 1397): https://www.verdictum.in/pdf_upload/2026/12/19/16294202513150177303judgement18-dec-2026watermark-1789718.pdf | Instagram: https://www.instagram.com/unpaper.ai | Kaunsa document decode karein? Comment karo."
+}
