@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-25",
+  "slot": "am",
+  "id": "ep-2026-12-25-am-rbi-raai-bank-ai-rules",
+  "series": "Rule Badla",
+  "title": "Bank AI Ne Loan Reject Kiya? RBI Ka Naya Rule #shorts",
+  "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0",
+  "source": {
+    "title": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026 (RBI/2026-27/327)",
+    "date": "10 Dec 2026",
+    "issuer": "Reserve Bank of India (RBI)"
+  },
+  "script": {
+    "hook": {
+      "number": "AI RULE",
+      "line": "Bank AI Galti Kare Toh?",
+      "caption": "Bank ke AI ne loan reject kiya ya chatbot pe atke ho? RBI ne 10 Dec 2026 ko banks ke liye AI rulebook nikali — par asli haq kya hai?",
+      "tts": "Bank के AI ने loan reject किया या chatbot पर अटके हो? RBI ने दस December दो हज़ार छब्बीस को banks के लिए AI rulebook निकाली — पर असली हक़ क्या है?",
+      "seconds": 4,
+      "proof": {
+        "source": "RBI/2026-27/327 · RAAI Guidance (10 Dec 2026)",
+        "page": "Guidance VIII, Para 149-152",
+        "date": "10 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "RBI RAAI Guidance, 2026",
+      "issuer": "Reserve Bank of India",
+      "date": "10 Dec 2026",
+      "image": "daily/2026-12-25-am/doc-1.jpg",
+      "caption": "Official RBI Guidance (RBI/2026-27/327, 10 Dec 2026): Banks, NBFCs aur FinTechs ke liye Responsible AI rules.",
+      "tts": "यह RBI का official document है, दस December दो हज़ार छब्बीस का — banks, NBFCs और FinTechs के AI इस्तेमाल पर.",
+      "seconds": 6,
+      "proof": {
+        "source": "RBI/2026-27/327 · RAAI Guidance (10 Dec 2026)",
+        "page": "Header & Part A",
+        "date": "10 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "AI Bataye Aur Reason Bhi De",
+        "page": "daily/2026-12-25-am/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.2569,
+          0.8163,
+          0.0428
+        ],
+        "quote": "Where AI materially influences a decision that affects a customer, the Entity should provide an understandable explanation of the principal factors underlying the outcome.",
+        "decoded": "Bank ko batana hoga ki aap AI se baat kar rahe ho, aur AI decision ke main factors samjhane honge",
+        "proof": {
+          "source": "RBI/2026-27/327 · RAAI Guidance (10 Dec 2026)",
+          "page": "Guidance VIII, Para 149-150",
+          "date": "10 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 1: Bank ko clearly batana hoga ki aap AI se baat kar rahe ho — aur loan jaise decision ka main reason samjhana hoga. Par agar AI na samjhe toh?",
+        "tts": "पहला point. Bank को clearly बताना होगा कि आप AI से बात कर रहे हो — और बड़े decision के main factors भी समझाने होंगे. पर अगर AI आपकी बात न समझे तो?",
+        "seconds": 9
+      },
+      {
+        "title": "Twist: Human Review Maango",
+        "page": "daily/2026-12-25-am/doc-3.jpg",
+        "box": [
+          0.0655,
+          0.1542,
+          0.8622,
+          0.0621
+        ],
+        "quote": "Customers should have access to appropriate human assistance where an AI System is unable to adequately address their needs, or where human intervention is requested. Customers should be provided a choice to interact through conventional, non-AI channels.",
+        "decoded": "Customer human review aur non-AI channel chunn sakta hai — aur officer AI outcome badal sakta hai",
+        "proof": {
+          "source": "RBI/2026-27/327 · RAAI Guidance (10 Dec 2026)",
+          "page": "Guidance VIII, Para 151-152",
+          "date": "10 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Yahi sabse bada twist hai! Agar AI help na kare ya aap chaho, toh bank ko human assistance aur non-AI channel dena hoga — jo AI decision override kar sake.",
+        "tts": "यही सबसे बड़ा twist है! अगर AI आपकी मदद न करे या आप चाहो, तो bank को human assistance और non-AI channel देना होगा — और officer AI के फैसले को बदल भी सकता है.",
+        "seconds": 10
+      },
+      {
+        "title": "AI Ki Galti = Bank Zimmedar",
+        "page": "daily/2026-12-25-am/doc-3.jpg",
+        "box": [
+          0.0655,
+          0.312,
+          0.8553,
+          0.0621
+        ],
+        "quote": "Entities remain responsible for services provided using Generative AI and should establish appropriate processes for identifying, addressing and remedying errors or adverse outcomes arising from their use, in a manner consistent with the treatment of human errors.",
+        "decoded": "GenAI ki galti par bhi bank ya fintech utna hi zimmedar jitna human error par hota hai",
+        "proof": {
+          "source": "RBI/2026-27/327 · RAAI Guidance (10 Dec 2026)",
+          "page": "Guidance VII, Para 132",
+          "date": "10 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 3: Bank yeh nahi bol sakta ki AI ne galti ki — Generative AI ke error ki zimmedari bhi human error jaisi hi hogi.",
+        "tts": "तीसरा point. Bank यह कहकर नहीं बच सकता कि ग़लती AI की थी — Generative AI की ग़लती भी human error की तरह ठीक करनी होगी.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "AI chat/decision mein transparency aur explanation maango",
+        "Chatbot pe atko toh human review aur non-AI channel chuno",
+        "Comment karo: aapka bank chatbot kaam karta hai ya nahi?"
+      ],
+      "proof": {
+        "source": "RBI/2026-27/327 · RAAI Guidance (10 Dec 2026)",
+        "page": "Guidance VIII, Para 149-153",
+        "date": "10 Dec 2026"
+      },
+      "prop": "rupee",
+      "caption": "Aap par asar: RBI AI Guidance mein aapko explanation, human escalation aur grievance redressal ka haq mila hai. Comment karo: bank chatbot se pareshaan hue ho?",
+      "tts": "आप पर असर. RBI की guidance के तहत आप human review, explanation और complaint escalation मांग सकते हैं. Comment में बताओ — क्या bank chatbot ने कभी आपका time खराब किया?",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Subscribe Unpaper — kyunki agar...",
+      "tts": "Subscribe करो Unpaper और यह video share करो — क्योंकि अगर...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Bank AI chatbot ne kabhi aapko frustrate kiya?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: Supreme Court ka cheque bounce par naya order",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Bank AI Ne Loan Reject Kiya? RBI Ka Naya Rule #shorts",
+    "description": "RBI's RAAI Guidance (RBI/2026-27/327, 10 Dec 2026) sets customer-protection rules for AI in banks, NBFCs, and FinTechs: clear disclosure when interacting with AI and understandable explanations for AI-driven decisions.\nCustomers must have access to human assistance, conventional non-AI channels, human override on escalation, and error remedies equal to human mistakes — Official source: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0\nInformation only, not legal or financial advice. #RBI #BankingAI #ConsumerRights #FinTechIndia #Unpaper",
+    "tags": [
+      "RBI AI guidelines 2026",
+      "RBI RAAI guidance",
+      "bank AI loan rejection",
+      "bank chatbot human support",
+      "RBI customer protection",
+      "generative AI banking India",
+      "RBI Dec 2026",
+      "Unpaper"
+    ],
+    "caption": "Bank AI ne loan reject kiya ya chatbot pe atke ho? 🤖 RBI (10 Dec 2026) RAAI Guidance: explanation maango, human review aur non-AI channel chuno — aur AI error ke liye bank hi zimmedar!\nOfficial RBI link: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0\n#RBI #BankingAI #ConsumerRights #FinTechIndia #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "TRUST?"
+}

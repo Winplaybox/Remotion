@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-25",
+  "slot": "pm",
+  "id": "ep-2026-12-25-pm-sc-cheque-bounce-cirp-directors",
+  "series": "Fine Print",
+  "title": "Cheque Bounce Pe Director Safe? SC Order #shorts",
+  "sourceUrl": "https://www.verdictum.in/pdf_upload/2026/12/21/62639202617150377145judgement14-dec-2026watermark-1789836.pdf",
+  "source": {
+    "title": "Sri Ravindra Banthia & Anr. v. M/s Sree Minerals (2026 INSC 1352)",
+    "date": "14 Dec 2026",
+    "issuer": "Supreme Court of India"
+  },
+  "script": {
+    "hook": {
+      "number": "SEC 138",
+      "line": "Cheque Bounce: Director Bache?",
+      "caption": "Company ka ₹25 lakh ka cheque bounce hua, phir bhi Supreme Court ne directors par criminal case quash kar diya — kyun?",
+      "tts": "Company का पच्चीस लाख का cheque bounce हुआ, फिर भी Supreme Court ने directors पर criminal case quash कर दिया — क्यों?",
+      "seconds": 4,
+      "proof": {
+        "source": "Supreme Court, 2026 INSC 1352 (14 Dec 2026)",
+        "page": "Page 24 & 34, Para 49",
+        "date": "14 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "SC: Ravindra Banthia v. Sree Minerals",
+      "issuer": "Supreme Court of India",
+      "date": "14 Dec 2026",
+      "image": "daily/2026-12-25-pm/doc-1.jpg",
+      "caption": "Supreme Court judgment (2026 INSC 1352), 14 Dec 2026: IBC insolvency ke dauran Sec 138 NI Act cheque bounce liability.",
+      "tts": "यह चौदह December दो हज़ार छब्बीस का Supreme Court judgment है — दो हज़ार छब्बीस INSC एक तीन पाँच दो.",
+      "seconds": 6,
+      "proof": {
+        "source": "Supreme Court, 2026 INSC 1352 (14 Dec 2026)",
+        "page": "Page 1",
+        "date": "14 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Sirf Director Hona Kaafi Nahi",
+        "page": "daily/2026-12-25-pm/doc-2.jpg",
+        "box": [
+          0.2052,
+          0.6555,
+          0.6275,
+          0.1414
+        ],
+        "quote": "The statutory language makes it clear that the mere holding of an office in the company does not automatically attract criminal liability. The person sought to be prosecuted must fall within the description contemplated by the relevant sub-section.",
+        "decoded": "Sirf director ki post hone se Sec 141 criminal liability nahi lagti — complaint mein active role dikhana zaroori",
+        "proof": {
+          "source": "Supreme Court, 2026 INSC 1352 (14 Dec 2026)",
+          "page": "Page 19, Para 30",
+          "date": "14 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 1: Sirf company mein director hone se automatically Sec 141 criminal case nahi banta. Par asli twist kab aata hai jab company insolvency mein jaye?",
+        "tts": "पहला point. सिर्फ़ company में director होने से automatically Section एक सौ इकतालीस की criminal liability नहीं लगती. पर असली twist तब आता है जब company insolvency में जाए!",
+        "seconds": 9
+      },
+      {
+        "title": "Twist: Account Control IRP Ke Paas",
+        "page": "daily/2026-12-25-pm/doc-3.jpg",
+        "box": [
+          0.2052,
+          0.2565,
+          0.6277,
+          0.2
+        ],
+        "quote": "even if the erstwhile director was willing to repay the amount due, or genuinely intended to honour the financial commitment undertaken by the company, such willingness or intention alone could not enable him to effect payment in the absence of the requisite authority over the company’s affairs and bank accounts.",
+        "decoded": "15-day notice khatam hone se pehle CIRP/IRP aa gaya toh director bank account se payment nahi kar sakta",
+        "proof": {
+          "source": "Supreme Court, 2026 INSC 1352 (14 Dec 2026)",
+          "page": "Page 16, Para 26",
+          "date": "14 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Yahi sabse bada twist hai! Agar 15-day notice khatam hone se pehle company IRP ke control mein aa gayi, toh director chah kar bhi bank se pay nahi kar sakta.",
+        "tts": "यही सबसे बड़ा twist है! अगर पंद्रह दिन का notice पूरा होने से पहले company का control IRP के पास चला गया, तो director चाह कर भी bank account से payment नहीं कर सकता.",
+        "seconds": 10
+      },
+      {
+        "title": "Personal Cheque Hua Toh No Relief",
+        "page": "daily/2026-12-25-pm/doc-3.jpg",
+        "box": [
+          0.2052,
+          0.6958,
+          0.6277,
+          0.112
+        ],
+        "quote": "The situation, however, would be different if the cheque in question had been issued by the Director concerned drawn on his own bank account.",
+        "decoded": "Lekin agar director ne khud ke personal bank account se cheque diya hota, toh relief nahi milta",
+        "proof": {
+          "source": "Supreme Court, 2026 INSC 1352 (14 Dec 2026)",
+          "page": "Page 16, Para 26",
+          "date": "14 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 3: SC ne clear kiya — agar cheque director ke apne bank account ka hota toh sthiti alag hoti, aur company ka debt bhi khatam nahi hota.",
+        "tts": "तीसरा point. Court ने साफ किया — अगर cheque director के अपने personal bank account का होता तो यह relief नहीं मिलता, और company की देनदारी भी खत्म नहीं होती.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Company cheque bounce case mein date of CIRP & IRP check karo",
+        "Non-signatory directors par bina specific role case nahi",
+        "Comment karo: yeh rule fair hai ya lenders ke liye tough?"
+      ],
+      "proof": {
+        "source": "Supreme Court, 2026 INSC 1352 (14 Dec 2026)",
+        "page": "Page 16, 19 & 33",
+        "date": "14 Dec 2026"
+      },
+      "prop": "rupee",
+      "caption": "Aap par asar: business payments mein company ka cheque lete waqt NCLT/CIRP status zaroor check karo. Comment karo: yeh faisla fair hai?",
+      "tts": "आप पर असर. Business payments में company का cheque लेते समय उसका NCLT और CIRP status ज़रूर check करें. Comment में बताओ — क्या यह फैसला fair है?",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Subscribe Unpaper — kyunki agar...",
+      "tts": "Subscribe करो Unpaper और यह video share करो — क्योंकि अगर...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Cheque bounce case mein directors ko protection fair hai?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: AI Hindi mein English se zyada unsafe kyun?",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Cheque Bounce Pe Director Safe? SC Order #shorts",
+    "description": "Supreme Court in Sri Ravindra Banthia v. M/s Sree Minerals (2026 INSC 1352, 14 Dec 2026) quashed Sec 138/141 NI Act proceedings against non-signatory directors where CIRP began before the 15-day statutory demand notice expired.\nOnce management and bank accounts vest in the IRP under IBC, erstwhile directors lack authority to pay — unless the cheque was drawn on a personal account — Official judgment: https://www.verdictum.in/pdf_upload/2026/12/21/62639202617150377145judgement14-dec-2026watermark-1789836.pdf\nInformation only, not legal advice. #SupremeCourt #ChequeBounce #NIAct #BusinessLawIndia #Unpaper",
+    "tags": [
+      "Supreme Court cheque bounce",
+      "Section 138 NI Act",
+      "Section 141 director liability",
+      "IBC CIRP cheque bounce",
+      "2026 INSC 1352",
+      "Ravindra Banthia",
+      "business law India",
+      "Unpaper"
+    ],
+    "caption": "Company ka ₹25L cheque bounce hua, par SC ne directors par case quash kar diya! ⚖️ 2026 INSC 1352 (14 Dec 2026): agar 15-day notice khatam hone se pehle CIRP/IRP aa jaye, toh non-signatory director par Sec 138 vicarious liability nahi (jab tak personal cheque na ho).\nJudgment: https://www.verdictum.in/pdf_upload/2026/12/21/62639202617150377145judgement14-dec-2026watermark-1789836.pdf\n#SupremeCourt #ChequeBounce #NIAct #BusinessLawIndia #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "FAIR?"
+}

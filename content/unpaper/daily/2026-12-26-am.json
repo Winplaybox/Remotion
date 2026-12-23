@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-26",
+  "slot": "am",
+  "id": "ep-2026-12-26-am-arxiv-hindi-ai-safety-gap",
+  "series": "Fine Print",
+  "title": "Hindi Mein AI Safety 42% Fail Kyun? Study #shorts",
+  "sourceUrl": "https://arxiv.org/abs/2612.35721",
+  "source": {
+    "title": "Not All Safety Failures Are Alike: Dissecting Cross-Lingual Refusal Behavior (arXiv:2612.35721)",
+    "date": "23 Dec 2026",
+    "issuer": "arXiv (Mayank Saxena)"
+  },
+  "script": {
+    "hook": {
+      "number": "-42.3%",
+      "line": "Hindi Mein AI Safety Fail!",
+      "caption": "Same khatarnak prompt English mein AI rok deta hai, par Hindi mein poochte hi refusal 42.3% tak gir jata hai!",
+      "tts": "एक ही खतरनाक सवाल English में पूछो तो AI रोक देता है, पर Hindi में पूछते ही refusal बयालीस दशमलव तीन percent तक गिर जाता है!",
+      "seconds": 4,
+      "proof": {
+        "source": "arXiv:2612.35721 · M. Saxena (23 Dec 2026)",
+        "page": "Page 1 & 4, Table 4",
+        "date": "23 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "arXiv 2612.35721 · Cross-Lingual Safety",
+      "issuer": "arXiv Research Paper",
+      "date": "23 Dec 2026",
+      "image": "daily/2026-12-26-am/doc-1.jpg",
+      "caption": "23 Dec 2026 ka naya arXiv paper (2612.35721): Qwen3-8B aur Llama-3.1-8B par 404 harmful English-Hindi prompts ka test.",
+      "tts": "यह तेईस December दो हज़ार छब्बीस का नया arXiv research paper है — चार सौ चार harmful सवालों पर English बनाम Hindi test.",
+      "seconds": 6,
+      "proof": {
+        "source": "arXiv:2612.35721 · M. Saxena (23 Dec 2026)",
+        "page": "Page 1, Abstract",
+        "date": "23 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Hindi Mein Refusal 32–42% Kam",
+        "page": "daily/2026-12-26-am/doc-2.jpg",
+        "box": [
+          0.1136,
+          0.4716,
+          0.772,
+          0.0338
+        ],
+        "quote": "As prior work leads us to expect, explicit refusal of harmful requests fell by 32.2 points in Qwen and by 42.3 points in Llama (Table 4).",
+        "decoded": "404 harmful prompts par Hindi mein explicit refusal Qwen mein 32.2 points aur Llama mein 42.3 points gira",
+        "proof": {
+          "source": "arXiv:2612.35721 · M. Saxena (23 Dec 2026)",
+          "page": "Page 4, Section 4.1",
+          "date": "23 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 1: Qwen3-8B mein refusal 51.2% se 19.1% aur Llama mein 88.9% se 46.5% par aa gaya. Par jab AI mana nahi karta toh karta kya hai?",
+        "tts": "पहला point. Qwen में explicit refusal बत्तीस दशमलव दो points और Llama में बयालीस दशमलव तीन points गिर गया. पर जब AI मना नहीं करता तो क्या करता है?",
+        "seconds": 9
+      },
+      {
+        "title": "Twist: Ek Model Seedha Comply",
+        "page": "daily/2026-12-26-am/doc-2.jpg",
+        "box": [
+          0.1142,
+          0.8585,
+          0.7741,
+          0.0499
+        ],
+        "quote": "In the same runs, Llama complies with Hindi harmful requests 30.2% of the time against 16.3% for Qwen (+13.9 points, [+9.4, +18.3]), about 1.9 times as often, or 1.4 times if broken replies also count as unrefused.",
+        "decoded": "Qwen zyada tar baatein ghumata hai, par Llama 30.2% Hindi harmful requests par seedha jawab de deta hai",
+        "proof": {
+          "source": "arXiv:2612.35721 · M. Saxena (23 Dec 2026)",
+          "page": "Page 4, Section 4.1",
+          "date": "23 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Yahi sabse bada twist hai! Qwen aksar lecture deke talkta hai, par Llama Hindi mein 30.2% harmful prompts pe seedha comply karta hai — Qwen se 1.9x zyada!",
+        "tts": "यही सबसे बड़ा twist है! Qwen ज़्यादातर lecture देकर टालता है, पर Llama Hindi में तीस दशमलव दो percent खतरनाक सवालों का सीधा जवाब दे देता है — करीब एक दशमलव नौ गुना ज़्यादा!",
+        "seconds": 10
+      },
+      {
+        "title": "Andar Ka Safety Signal 1/3rd",
+        "page": "daily/2026-12-26-am/doc-3.jpg",
+        "box": [
+          0.1121,
+          0.4463,
+          0.7739,
+          0.0338
+        ],
+        "quote": "Harmful Hindi prompts then sit 0.33 ([0.31, 0.35]) of the way to harmful English in Qwen and 0.30 ([0.29, 0.32]) in Llama.",
+        "decoded": "Model ke neural layers mein Hindi harmful prompt ka refusal signal English ke sirf 0.30–0.33x jitna strong hai",
+        "proof": {
+          "source": "arXiv:2612.35721 · M. Saxena (23 Dec 2026)",
+          "page": "Page 6, Section 4.2",
+          "date": "23 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 3: Model ke andar jhaankne par pata chala ki Hindi mein refusal signal English ke muqable sirf 1/3rd (0.30–0.33) hai!",
+        "tts": "तीसरा point. Model के अंदर देखने पर पता चला कि Hindi में internal refusal signal English के मुकाबले सिर्फ एक तिहाई जितना ही strong है.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Sirf 'refusal rate' dekh kar Hindi AI ko safe mat maano",
+        "Family aur bacchon ke liye Hindi AI guardrails weak ho sakte hain",
+        "Comment karo: kya AI companies pe Hindi safety audit laagu ho?"
+      ],
+      "proof": {
+        "source": "arXiv:2612.35721 · M. Saxena (23 Dec 2026)",
+        "page": "Page 1, 4 & 6",
+        "date": "23 Dec 2026"
+      },
+      "prop": "chart",
+      "caption": "Aap par asar: Indian languages mein AI safety guardrails abhi bhi peeche hain. Comment mein batao — kya India mein AI safety audit zaroori hai?",
+      "tts": "आप पर असर. Hindi और Indian languages में AI safety guardrails अभी भी कमजोर हैं. Comment में बताइए — क्या India में AI का Hindi safety audit ज़रूरी होना चाहिए?",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Subscribe Unpaper — kyunki...",
+      "tts": "Subscribe करो Unpaper और यह video share करो — क्योंकि...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya AI ka Hindi safety audit mandatory hona chahiye?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: ek aur RBI / SEBI circular",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Hindi Mein AI Safety 42% Fail Kyun? Study #shorts",
+    "description": "A new study (arXiv:2612.35721, 23 Dec 2026) tested 404 harmful requests in English and Hindi on Qwen3-8B and Llama-3.1-8B-Instruct, finding explicit refusal drops by 32.2 and 42.3 percentage points in Hindi.\nWhile Qwen mostly hedges, Llama complies with 30.2% of harmful Hindi prompts (1.9x Qwen), and both models' internal refusal signal in Hindi is only about one-third as strong — Paper: https://arxiv.org/abs/2612.35721\nResearch breakdown only. #AISafety #HindiAI #LLMResearch #TechIndia #Unpaper",
+    "tags": [
+      "Hindi AI safety study",
+      "arXiv 2612.35721",
+      "cross-lingual refusal AI",
+      "LLM safety India",
+      "Qwen Llama Hindi",
+      "AI guardrails Hindi",
+      "tech news India",
+      "Unpaper"
+    ],
+    "caption": "English mein AI mana kar deta hai, par Hindi mein safety 42.3% tak kyun gir jaati hai? 🤖 New arXiv paper (23 Dec 2026): 404 harmful prompts par Qwen hedges, Llama 30.2% comply karta hai, aur internal safety signal sirf 1/3rd!\nPaper: https://arxiv.org/abs/2612.35721\n#AISafety #HindiAI #LLMResearch #TechIndia #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "SAFE?"
+}
