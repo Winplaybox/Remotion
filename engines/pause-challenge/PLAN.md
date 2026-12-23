@@ -9,9 +9,9 @@ Check each food or animal "day" once on the web before naming it in a caption; i
 | 11 | 2 Jan | Perfect Fit | golden key | keyhole on a front door | KEY IT IN | Can You Nail The Perfect Key Fit? 🔑 | done (`key.py`) |
 | 12 | 3 Jan | Tiny Rescue | seed packet | empty spot in a garden bed | GROW IT! | Can You Plant It In The Perfect Spot? 🌱 | done (`seeds.py`) |
 | 13 | 4 Jan | Satisfy the Scene | crouton | spot on a bowl of tomato soup | SOUP'S ON! | Can You Complete This Bowl Of Soup? 🍲 | done (`soup.py`) |
-| 14 | 5 Jan | Seasonal Switch | feather | feather-shaped space in a bird's nest (National Bird Day) | BIRD TIME! | Can You Complete This Bird's Nest? 🪶 | |
-| 15 | 6 Jan | Cozy Moments | slipper | matching outline beside a fireplace | GET COZY! | Can You Park The Slipper Perfectly? 🏠 | |
-| 16 | 7 Jan | Perfect Fit | paintbrush | brush outline in a paint jar | BRUSH FIT! | Can You Put The Brush In Its Place? 🎨 | |
+| 14 | 5 Jan | Seasonal Switch | feather | feather-shaped space in a bird's nest (National Bird Day) | BIRD TIME! | Can You Complete This Bird's Nest? 🪶 | done (`feather.py`) |
+| 15 | 6 Jan | Cozy Moments | slipper | matching outline beside a fireplace | GET COZY! | Can You Park The Slipper Perfectly? 🏠 | done (`slipper.py`) |
+| 16 | 7 Jan | Perfect Fit | paintbrush | brush outline in a paint jar | BRUSH FIT! | Can You Put The Brush In Its Place? 🎨 | done (`brush.py`) |
 | 17 | 8 Jan | Tiny Rescue | raindrop | drop outline above a thirsty flower | SAVE THE FLOWER | Can You Give This Flower A Drop? 🌧️ | |
 | 18 | 9 Jan | Satisfy the Scene | lemon wedge | rim of a lemonade glass | LEMON DROP! | Can You Nail The Lemon Placement? 🍋 | |
 | 19 | 10 Jan | Seasonal Switch | carrot nose | snowman's face | NOSE IT! | Can You Complete This Snowman? ⛄ | |
