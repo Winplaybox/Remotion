@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-25",
+  "slot": "pm",
+  "id": "ep-2026-12-25-pm-rbi-digital-payments-penalty",
+  "series": "Rule Badla",
+  "title": "UPI Fail? Bank Dega ₹100/Day Auto-Penalty #shorts",
+  "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0",
+  "source": {
+    "title": "Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026 (RBI/DPSS/2026-27/484)",
+    "date": "24 Dec 2026",
+    "issuer": "Reserve Bank of India (DPSS)"
+  },
+  "script": {
+    "hook": {
+      "number": "₹100/day",
+      "line": "UPI Fail? Bina Maange Penalty!",
+      "caption": "UPI ya ATM se paisa kata par transaction fail ho gaya? RBI ke 24 Dec 2026 rule se bank ko har din ₹100 dene honge!",
+      "tts": "UPI या ATM से पैसा कटा पर transaction fail हो गया? RBI के चौबीस December दो हज़ार छब्बीस rule से bank को हर दिन सौ रुपये देने होंगे!",
+      "seconds": 4,
+      "proof": {
+        "source": "RBI/DPSS/2026-27/484 · Digital Payments – Customer Protection Directions, 2026 (24 Dec 2026)",
+        "page": "Para 4.1 & Table 1",
+        "date": "24 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "RBI Digital Payments Protection, 2026",
+      "issuer": "Reserve Bank of India",
+      "date": "24 Dec 2026",
+      "image": "daily/2026-12-25-pm/doc-1.jpg",
+      "caption": "Official RBI Directions (24 Dec 2026): failed digital payments ka auto-reversal time aur customer compensation turant lagu.",
+      "tts": "यह चौबीस December दो हज़ार छब्बीस की official RBI Directions हैं — failed digital payments के auto-reversal और compensation पर, तुरंत लागू.",
+      "seconds": 6,
+      "proof": {
+        "source": "RBI/DPSS/2026-27/484 · Digital Payments – Customer Protection Directions, 2026 (24 Dec 2026)",
+        "page": "Para 1.1 & 2.1",
+        "date": "24 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "UPI/IMPS T+1, ATM T+5 Limit",
+        "page": "daily/2026-12-25-pm/doc-1.jpg",
+        "box": [
+          0.0655,
+          0.2282,
+          0.8606,
+          0.0417
+        ],
+        "quote": "If unable to credit the beneficiary account, auto reversal (R) by the Beneficiary bank latest on T + 1 day. ₹100/- per day if delay is beyond T + 1 day.",
+        "decoded": "UPI/IMPS transfer T+1 day (merchant/ATM T+5 days) mein reverse nahi toh ₹100/day penalty",
+        "proof": {
+          "source": "RBI/DPSS/2026-27/484 · Digital Payments – Customer Protection Directions, 2026 (24 Dec 2026)",
+          "page": "Table 1, Sl. 1, 3 & 4",
+          "date": "24 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 1: UPI transfer mein T+1 day aur merchant/ATM mein T+5 days ke baad delay par ₹100/day penalty. Par kya aapko complaint karni padegi?",
+        "tts": "पहला point. UPI transfer में T plus 1 day और merchant या ATM में T plus 5 days के बाद delay पर सौ रुपये रोज़ penalty. पर क्या इसके लिए आपको complaint करनी पड़ेगी?",
+        "seconds": 9
+      },
+      {
+        "title": "Bina Complaint Suo Moto Credit",
+        "page": "daily/2026-12-25-pm/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.1198,
+          0.8361,
+          0.0414
+        ],
+        "quote": "Wherever financial compensation is involved, the same shall be effected to the customer’s account suo moto, without waiting for a complaint or claim from the customer.",
+        "decoded": "Bank bina customer ki complaint ke khud (suo moto) ₹100/day penalty credit karega",
+        "proof": {
+          "source": "RBI/DPSS/2026-27/484 · Digital Payments – Customer Protection Directions, 2026 (24 Dec 2026)",
+          "page": "Para 4.8",
+          "date": "24 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2: Yahi sabse bada twist hai! Bank ko bina aapki complaint ya claim ke suo moto compensation account mein daalna hoga.",
+        "tts": "यही सबसे बड़ा twist है! दूसरा point — bank को बिना आपकी complaint या claim के अपने आप यानि suo moto compensation account में डालना होगा.",
+        "seconds": 10
+      },
+      {
+        "title": "Same App Mein Dispute Button",
+        "page": "daily/2026-12-25-pm/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.2505,
+          0.8424,
+          0.0604
+        ],
+        "quote": "in case of mobile phone-based systems like Unified Payments Interface (UPI), third party app providers (TPAPs) shall also provide customers with a facility to lodge disputes and grievances through the same mobile app used for making payments",
+        "decoded": "UPI third-party apps ko usi payment app mein ODR dispute facility deni hogi",
+        "proof": {
+          "source": "RBI/DPSS/2026-27/484 · Digital Payments – Customer Protection Directions, 2026 (24 Dec 2026)",
+          "page": "Para 5.5(b) & 5.4(c)",
+          "date": "24 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 3: UPI apps ko usi app mein dispute tracking deni hogi. 1 mahine mein hal na ho toh RBI Integrated Ombudsman jaa sakte ho.",
+        "tts": "तीसरा point. UPI apps को उसी app में dispute और tracking देनी होगी. एक महीने में हल न हो तो RBI Integrated Ombudsman जा सकते हो.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "UPI transfer T+1, ATM/PoS T+5 ke baad ₹100/day",
+        "Compensation suo moto — bina complaint ke",
+        "1 month pending? RBI Ombudsman mein seedhi complaint"
+      ],
+      "proof": {
+        "source": "RBI/DPSS/2026-27/484 · Digital Payments – Customer Protection Directions, 2026 (24 Dec 2026)",
+        "page": "Para 4.8, 4.9 & Table 1",
+        "date": "24 Dec 2026"
+      },
+      "prop": "rupee",
+      "caption": "Aap par asar: Paisa atke toh date note karo aur suo moto ₹100/day check karo. Kya aapka kabhi UPI paisa atka hai? Comment mein batao!",
+      "tts": "आप पर असर. पैसा अटके तो तारीख note करो और अपने आप मिलने वाला सौ रुपये रोज़ check करो. क्या आपका कभी UPI पैसा अटका है? Comment में बताओ!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Subscribe karo Unpaper aur share karo — kyunki agli baar jab bhi...",
+      "tts": "Subscribe करो Unpaper और यह video share करो, क्योंकि अगली बार जब भी...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya aapka kabhi UPI ya ATM paisa atka hai?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: SEBI ne SME IPO entry ₹2L se ₹1L kar di",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "UPI Fail? Bank Dega ₹100/Day Auto-Penalty #shorts",
+    "description": "RBI/DPSS/2026-27/484 (24 Dec 2026): Failed UPI/IMPS transfers must auto-reverse by T+1 day (T+5 for ATM/PoS/merchant UPI) or banks pay ₹100/day suo moto without a claim.\nOfficial RBI source: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0\n#RBI #UPI #DigitalPayments #CustomerRights #Unpaper",
+    "tags": [
+      "RBI UPI rule 2026",
+      "UPI failed transaction penalty",
+      "100 rupees per day RBI",
+      "RBI digital payments protection",
+      "suo moto bank compensation",
+      "ATM cash not dispensed",
+      "RBI Ombudsman 2026",
+      "Unpaper"
+    ],
+    "caption": "UPI ya ATM fail hone par ₹100/day penalty! 🏦 RBI (24 Dec 2026): T+1 (UPI/IMPS) ya T+5 (ATM/PoS) ke baad delay par bank bina complaint suo moto ₹100/day dega.\n\nSave & share karo! 👇\n#RBI #UPI #DigitalPayments #CustomerRights #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "FAIR?"
+}

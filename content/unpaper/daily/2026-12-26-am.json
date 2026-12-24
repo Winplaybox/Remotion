@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-26",
+  "slot": "am",
+  "id": "ep-2026-12-26-am-sebi-sme-ipo-1-lakh",
+  "series": "Rule Badla",
+  "title": "₹2 Lakh Nahi, Ab ₹1 Lakh Mein SME IPO! SEBI #shorts",
+  "sourceUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798102768606.pdf",
+  "source": {
+    "title": "SEBI PR No. 85/2026: Key decisions taken in the SEBI Board Meeting dated 22nd December, 2026",
+    "date": "22 Dec 2026",
+    "issuer": "Securities and Exchange Board of India (SEBI)"
+  },
+  "script": {
+    "hook": {
+      "number": "₹2L → ₹1L",
+      "line": "SME IPO Entry Hui Aadhi!",
+      "caption": "SME IPO mein lagane ke liye ₹2 lakh chahiye the? SEBI ke 22 Dec 2026 Board faisle ne entry seedhi aadhi kar di!",
+      "tts": "SME IPO में लगाने के लिए दो लाख रुपये चाहिए थे? SEBI के बाईस December दो हज़ार छब्बीस Board फैसले ने entry सीधी आधी कर दी!",
+      "seconds": 4,
+      "proof": {
+        "source": "SEBI PR No. 85/2026 · 216th SEBI Board Meeting (22 Dec 2026)",
+        "page": "Page 2, Para 1.2.3.1",
+        "date": "22 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "SEBI Board Decisions (PR 85/2026)",
+      "issuer": "SEBI · Mumbai",
+      "date": "22 Dec 2026",
+      "image": "daily/2026-12-26-am/doc-1.jpg",
+      "caption": "Official SEBI Press Release (22 Dec 2026): 216th Board Meeting mein SME IPO rules ka poora framework badal diya gaya.",
+      "tts": "यह बाईस December दो हज़ार छब्बीस की official SEBI Press Release है — SME IPO rules में बड़े बदलाव.",
+      "seconds": 6,
+      "proof": {
+        "source": "SEBI PR No. 85/2026 · 216th SEBI Board Meeting (22 Dec 2026)",
+        "page": "Page 1",
+        "date": "22 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Min Application Ab ₹1 Lakh",
+        "page": "daily/2026-12-26-am/doc-2.jpg",
+        "box": [
+          0.2313,
+          0.667,
+          0.6732,
+          0.0522
+        ],
+        "quote": "The minimum application value for SME IPOs was reduced from ₹2 lakh to ₹1 lakh, comprising four lots of ₹25,000 each.",
+        "decoded": "SME IPO minimum application ₹2 lakh se ghatkar ₹1 lakh (₹25,000 ke 4 lots)",
+        "proof": {
+          "source": "SEBI PR No. 85/2026 · 216th SEBI Board Meeting (22 Dec 2026)",
+          "page": "Page 2, Para 1.2.3.1",
+          "date": "22 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 1: SME IPO ki minimum application ₹2 lakh se ghatkar ₹1 lakh (4 lots of ₹25,000) ho gayi. Par kya retail investor ko allotment milega?",
+        "tts": "पहला point. SME IPO की minimum application दो लाख से घटकर एक लाख रुपये हो गई, पच्चीस हज़ार के चार lots. पर क्या retail investor को allotment मिलेगा?",
+        "seconds": 9
+      },
+      {
+        "title": "1 Minimum Lot & 500 Allottees",
+        "page": "daily/2026-12-26-am/doc-2.jpg",
+        "box": [
+          0.2313,
+          0.7326,
+          0.6737,
+          0.085
+        ],
+        "quote": "Allotment of at least one minimum lot to each Retail Individual Investor (“RII”), subject to availability, was provided for, with any remaining shares allotted on a proportionate basis.",
+        "decoded": "Har retail investor ko kam se kam 1 minimum lot allotment, aur min allottees 200 se 500",
+        "proof": {
+          "source": "SEBI PR No. 85/2026 · 216th SEBI Board Meeting (22 Dec 2026)",
+          "page": "Page 2, Para 1.2.3.2 & 1.2.3.3",
+          "date": "22 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2: Yahi sabse bada twist hai! Har retail investor ko kam se kam 1 lot allotment rule aur minimum allottees 200 se badhakar 500 kiye.",
+        "tts": "यही सबसे बड़ा twist है! दूसरा point — हर retail investor को कम से कम एक lot allotment का नियम और minimum allottees दो सौ से बढ़ाकर पाँच सौ किए.",
+        "seconds": 10
+      },
+      {
+        "title": "Listing Pe 1 Share Bhi Trade",
+        "page": "daily/2026-12-26-am/doc-3.jpg",
+        "box": [
+          0.2313,
+          0.1425,
+          0.6732,
+          0.0522
+        ],
+        "quote": "The minimum trading lot for securities listed on the SME Platform was reduced to one share.",
+        "decoded": "Listing ke baad SME shares ka minimum trading lot ghatkar sirf 1 share",
+        "proof": {
+          "source": "SEBI PR No. 85/2026 · 216th SEBI Board Meeting (22 Dec 2026)",
+          "page": "Page 3, Para 1.2.4.1",
+          "date": "22 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 3: Listing ke baad poora lot bechna zaroori nahi — SME platform par minimum trading lot sirf 1 share kar diya gaya hai.",
+        "tts": "तीसरा point. Listing के बाद पूरा lot बेचना ज़रूरी नहीं — SME platform पर minimum trading lot सिर्फ एक share कर दिया गया है.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "SME IPO entry aadhi: ₹2L se ₹1L (4 lots x ₹25,000)",
+        "Company bar: ₹3 crore avg operating profit (3 yrs)",
+        "Exit easy: secondary market mein 1 share bhi trade"
+      ],
+      "proof": {
+        "source": "SEBI PR No. 85/2026 · 216th SEBI Board Meeting (22 Dec 2026)",
+        "page": "Page 2-3, Para 1.2.2–1.2.4",
+        "date": "22 Dec 2026"
+      },
+      "prop": "rupee",
+      "caption": "Aap par asar: Kam paise mein SME IPO entry aur 1-share exit, par risk bhi high hota hai. Kya aap ₹1L SME IPO mein apply karoge? Comment karo!",
+      "tts": "आप पर असर. कम पैसे में SME IPO entry और एक share exit, पर risk भी high होता है. क्या आप एक लाख वाले SME IPO में apply करोगे? Comment करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Subscribe karo Unpaper aur share karo — kyunki agli baar jab bhi...",
+      "tts": "Subscribe करो Unpaper और यह video share करो, क्योंकि अगली बार जब भी...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya aap ₹1 lakh wale SME IPO mein apply karoge?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: SC ne Magistrate ki salary se ₹1 lakh fine kaata",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "₹2 Lakh Nahi, Ab ₹1 Lakh Mein SME IPO! SEBI #shorts",
+    "description": "SEBI Board Meeting PR 85/2026 (22 Dec 2026): Minimum SME IPO application cut from ₹2 lakh to ₹1 lakh, 1-share minimum trading lot, and 500 minimum allottees.\nOfficial SEBI PDF: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798102768606.pdf\n#SEBI #SMEIPO #StockMarketIndia #IPO #Unpaper",
+    "tags": [
+      "SEBI SME IPO new rule",
+      "SME IPO 1 lakh",
+      "SEBI board meeting Dec 2026",
+      "SME IPO 1 share lot",
+      "retail IPO allotment",
+      "Indian stock market rules",
+      "SEBI PR 85 2026",
+      "Unpaper"
+    ],
+    "caption": "SME IPO ab ₹2 lakh nahi, ₹1 lakh mein! 📈 SEBI (22 Dec 2026): 4 lots of ₹25,000, kam se kam 500 allottees, aur listing ke baad minimum trading lot sirf 1 share.\n\nSave & share karo! 👇\n#SEBI #SMEIPO #StockMarketIndia #IPO #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "APPLY?"
+}
