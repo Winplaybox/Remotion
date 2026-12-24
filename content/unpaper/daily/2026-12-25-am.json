@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-25",
+  "slot": "am",
+  "id": "ep-2026-12-25-am-sc-casual-worker-compensation",
+  "series": "Fine Print",
+  "title": "Wrongful Termination: SC Ka ₹5 Lakh Order #shorts",
+  "sourceUrl": "https://www.verdictum.in/pdf_upload/2026/12/18/rajeshbhai-dangar-v-the-dicisional-manager-1789680.pdf",
+  "source": {
+    "title": "Rajeshbhai Danabhai Dangar v. The Divisional Manager (2026 INSC 1386)",
+    "date": "10 Dec 2026",
+    "issuer": "Supreme Court of India"
+  },
+  "script": {
+    "hook": {
+      "number": "₹5 lakh",
+      "line": "Galat Nikala, Par Naukri Wapas Nahi?",
+      "caption": "Tribunal ne nikalna unjustified maana, phir bhi Supreme Court ne reinstatement nahi, ₹5 lakh compensation diya. Order 10 Dec 2026 ka.",
+      "tts": "Tribunal ने निकालना unjustified माना, फिर भी Supreme Court ने reinstatement नहीं, पाँच लाख रुपये compensation दिया. Order दस December दो हज़ार छब्बीस का.",
+      "seconds": 6,
+      "proof": {
+        "source": "Supreme Court, Rajeshbhai Danabhai Dangar v. The Divisional Manager, 2026 INSC 1386 (10 Dec 2026)",
+        "page": "Page 13, Para 24",
+        "date": "10 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "SC Order: Dangar v. Divisional Manager",
+      "issuer": "Supreme Court of India",
+      "date": "10 Dec 2026",
+      "caption": "Document: Supreme Court ka 13 page ka order (2026 INSC 1386). Ek peon-cum-sweeper ka industrial dispute — reinstatement ya compensation?",
+      "tts": "Document है Supreme Court का तेरह page का order. एक peon-cum-sweeper का industrial dispute. Reinstatement या compensation?",
+      "seconds": 6,
+      "image": "daily/2026-12-25-am/doc-1.jpg",
+      "proof": {
+        "source": "Supreme Court, Rajeshbhai Danabhai Dangar v. The Divisional Manager, 2026 INSC 1386 (10 Dec 2026)",
+        "page": "Page 1",
+        "date": "10 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Regular Recruitment Nahi Tha",
+        "page": "daily/2026-12-25-am/doc-2.jpg",
+        "box": [
+          0.1468,
+          0.6518,
+          0.7289,
+          0.1507
+        ],
+        "quote": "He was not engaged in the service of the respondent following any regular recruitment process. Had it been a case of regular employment, question of reinstatement would have had that much more force.",
+        "decoded": "Regular recruitment se engage nahi; regular employment hota toh reinstatement ka sawaal zyada majboot",
+        "proof": {
+          "source": "Supreme Court, Rajeshbhai Danabhai Dangar v. The Divisional Manager, 2026 INSC 1386 (10 Dec 2026)",
+          "page": "Page 9, Para 18",
+          "date": "10 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 1: Court: worker regular recruitment process se engage nahi tha. Regular employment hota toh reinstatement ka sawaal zyada majboot hota.",
+        "tts": "पहला point. Court: worker regular recruitment process से engage नहीं था. Regular employment होता तो reinstatement का सवाल ज़्यादा मज़बूत होता.",
+        "seconds": 10
+      },
+      {
+        "title": "Purana Judgment Absolute Rule Nahi",
+        "page": "daily/2026-12-25-am/doc-3.jpg",
+        "box": [
+          0.1468,
+          0.2245,
+          0.7283,
+          0.1508
+        ],
+        "quote": "a two Judge Bench of this Court, referred to the above extract of Surendra Kumar Verma and noted that no law in absolute terms had been laid down in the said decision.",
+        "decoded": "Surendra Kumar Verma mein absolute terms mein koi law laid down nahi hua (Brassware bench ne noted)",
+        "proof": {
+          "source": "Supreme Court, Rajeshbhai Danabhai Dangar v. The Divisional Manager, 2026 INSC 1386 (10 Dec 2026)",
+          "page": "Page 11, Para 20",
+          "date": "10 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2: Court ne yaad dilaya — Surendra Kumar Verma mein absolute terms mein koi law laid down nahi hua tha.",
+        "tts": "दूसरा point. Court ने याद दिलाया, Surendra Kumar Verma में absolute terms में कोई law laid down नहीं हुआ था.",
+        "seconds": 10
+      },
+      {
+        "title": "₹5 Lakh + 7% Interest",
+        "page": "daily/2026-12-25-am/doc-4.jpg",
+        "box": [
+          0.1468,
+          0.4424,
+          0.7285,
+          0.1114
+        ],
+        "quote": "Thus, we hold that appellant would be entitled to a sum of Rs.5,00,000/- (inclusive of Rs.2,00,000/-) with interest at the rate of 7% on the said amount from 14.12.2023.",
+        "decoded": "Total Rs.5,00,000 (Rs.2,00,000 included) plus 7% interest, 14.12.2023 se",
+        "proof": {
+          "source": "Supreme Court, Rajeshbhai Danabhai Dangar v. The Divisional Manager, 2026 INSC 1386 (10 Dec 2026)",
+          "page": "Page 13, Para 24",
+          "date": "10 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 3: Worker ko Rs.5,00,000 (jisme pehle ke Rs.2,00,000 shamil), plus 7% interest 14.12.2023 se.",
+        "tts": "तीसरा point. Worker को पाँच लाख रुपये, जिसमें पहले के दो लाख शामिल, और सात percent interest, चौदह December दो हज़ार तेईस से.",
+        "seconds": 10
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Final faisla casual worker ke case ka",
+        "Reinstatement ka rule har case mein absolute nahi",
+        "Compensation: Rs.5,00,000 + 7% interest"
+      ],
+      "prop": "rupee",
+      "caption": "Aap par asar: Yeh ek casual worker ke facts par order hai, har kaam ke case ka rule nahi. Aapke saath aisa hua? Comment karo!",
+      "tts": "आप पर असर. यह एक casual worker के facts पर order है, हर नौकरी के case का rule नहीं. आपके साथ ऐसा हुआ? Comment करो!",
+      "seconds": 10,
+      "proof": {
+        "source": "Supreme Court, Rajeshbhai Danabhai Dangar v. The Divisional Manager, 2026 INSC 1386 (10 Dec 2026)",
+        "page": "Page 9-13, Para 18, 20, 24",
+        "date": "10 Dec 2026"
+      }
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par. Subscribe Unpaper — Decode What Matters.",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर. Subscribe करो Unpaper — Decode What Matters.",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Aapke kaam ya naukri mein aisa kuch hua?",
+    "nextTeaser": "Next: ek aur court / RBI document",
+    "commentAt": 37,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Wrongful Termination: SC Ka ₹5 Lakh Order #shorts",
+    "description": "Supreme Court, Rajeshbhai Danabhai Dangar v. The Divisional Manager (2026 INSC 1386, order dated 10 Dec 2026): the Industrial Tribunal's finding that discontinuing the workman's service was not justified had attained finality; the workman was not engaged through any regular recruitment process; the Court noted that Surendra Kumar Verma did not lay down law in absolute terms, and held the workman entitled to Rs.5,00,000 (inclusive of the earlier Rs.2,00,000) with interest at 7% from 14.12.2023.\nOrder copy: https://www.verdictum.in/pdf_upload/2026/12/18/rajeshbhai-dangar-v-the-dicisional-manager-1789680.pdf\nInstagram: https://www.instagram.com/unpaper.ai\nFacebook: https://www.facebook.com/profile.php?id=61596651637282\nInformation only, not legal advice; the order turns on its own facts.\n#SupremeCourt #LabourLaw #Unpaper",
+    "tags": [
+      "Supreme Court wrongful termination",
+      "reinstatement vs compensation",
+      "casual worker Supreme Court",
+      "2026 INSC 1386",
+      "Rajeshbhai Danabhai Dangar",
+      "Surendra Kumar Verma",
+      "industrial dispute compensation",
+      "workman rights India",
+      "Supreme Court December 2026",
+      "labour law India",
+      "Fine Print",
+      "Unpaper",
+      "Decode What Matters"
+    ],
+    "caption": "Galat nikala, par naukri wapas nahi? ⚖️ Supreme Court (order 10 Dec 2026): casual worker ko reinstatement nahi, Rs.5,00,000 (pehle ke Rs.2,00,000 shamil) + 7% interest. Yeh order us case ke facts par hai.\n\nSave karo, share karo. Full breakdown YouTube pe: @Unpaper\nOrder: https://www.verdictum.in/pdf_upload/2026/12/18/rajeshbhai-dangar-v-the-dicisional-manager-1789680.pdf\n#SupremeCourt #LabourLaw #WorkersRights #Employment #Termination #CourtOrder #IndiaNews #LegalAwareness #KnowYourRights #Naukri #JobRights #Compensation #EmployeeRights #Unpaper #DecodeWhatMatters",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Source: https://www.verdictum.in/pdf_upload/2026/12/18/rajeshbhai-dangar-v-the-dicisional-manager-1789680.pdf | Instagram: https://www.instagram.com/unpaper.ai | Kaunsa document decode karein? Comment karo."
+}

@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-24",
+  "slot": "pm",
+  "id": "ep-2026-12-24-pm-sebi-bullion-vault-rules",
+  "series": "Rule Badla",
+  "title": "Gold ETF Ka Sona Safe? SEBI Ka 7 Jan Vault Rule #shorts",
+  "sourceUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797421603889.pdf",
+  "source": {
+    "title": "SEBI Circular: Framework for Electronic Gold Receipts and SOPs for Vaulting Services for bullion underlying bullion related instruments",
+    "date": "16 Dec 2026",
+    "issuer": "Securities and Exchange Board of India"
+  },
+  "script": {
+    "hook": {
+      "number": "7 Jan 2027",
+      "line": "Gold ETF Ke Sone Ka Vault Rule",
+      "caption": "Bullion ETF ke peeche ka sona vault mein rehta hai. SEBI ke 16 Dec 2026 circular ke naye vault rules 7 Jan 2027 se lagu.",
+      "tts": "Bullion ETF के पीछे का सोना vault में रहता है. SEBI के सोलह December दो हज़ार छब्बीस के circular के नए vault rules, सात January दो हज़ार सत्ताईस से लागू.",
+      "seconds": 5,
+      "proof": {
+        "source": "SEBI Circular HO/47/16/13(18)2026-MRD-POD1/I/27778/2026 (16 Dec 2026)",
+        "page": "Page 1, Para 3",
+        "date": "16 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "SEBI Circular: Bullion Vaulting SOP",
+      "issuer": "Securities and Exchange Board of India",
+      "date": "16 Dec 2026",
+      "caption": "Document: SEBI ka 25 page ka circular — Electronic Gold Receipts aur bullion ETF/derivatives ke vault ki standard operating procedure.",
+      "tts": "Document है SEBI का पच्चीस page का circular. Electronic Gold Receipts और bullion ETF व derivatives के vault की standard operating procedure.",
+      "seconds": 7,
+      "image": "daily/2026-12-24-pm/doc-1.jpg",
+      "proof": {
+        "source": "SEBI Circular HO/47/16/13(18)2026-MRD-POD1/I/27778/2026 (16 Dec 2026)",
+        "page": "Page 1",
+        "date": "16 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Vault Ki Ginti: Har Fortnight",
+        "page": "daily/2026-12-24-pm/doc-2.jpg",
+        "box": [
+          0.1725,
+          0.1431,
+          0.7146,
+          0.0649
+        ],
+        "quote": "The CCs shall ensure that physical verification of the bullion stored in recognized vaults belonging to the Vault Manager, is carried out at least once in a fortnight by the CC.",
+        "decoded": "Clearing corporation recognised vault ke bullion ki physical verification kam se kam ek baar fortnight mein karega",
+        "proof": {
+          "source": "SEBI Circular HO/47/16/13(18)2026-MRD-POD1/I/27778/2026 (16 Dec 2026)",
+          "page": "Page 12, Para 2.6.1",
+          "date": "16 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 1: Clearing corporation ko recognised vault mein rakhe bullion ki physical verification kam se kam ek baar fortnight mein karni hogi.",
+        "tts": "पहला point. Clearing corporation को recognised vault में रखे bullion की physical verification, कम से कम एक बार fortnight में करनी होगी.",
+        "seconds": 9
+      },
+      {
+        "title": "Fully Insured At All Times",
+        "page": "daily/2026-12-24-pm/doc-3.jpg",
+        "box": [
+          0.1606,
+          0.8029,
+          0.727,
+          0.0648
+        ],
+        "quote": "The Vault manager to ensure that the value of bullion underlying SEBI specified bullion related instruments and stored in registered vaults, should be fully insured at all times.",
+        "decoded": "Vault manager ko bullion ki value fully insured at all times rakhni hogi",
+        "proof": {
+          "source": "SEBI Circular HO/47/16/13(18)2026-MRD-POD1/I/27778/2026 (16 Dec 2026)",
+          "page": "Page 13, Para 3.2.1",
+          "date": "16 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 2: Vault manager ko registered vault mein rakhe bullion ki value fully insured at all times rakhni hogi.",
+        "tts": "दूसरा point. Vault manager को registered vault में रखे bullion की value, fully insured at all times रखनी होगी.",
+        "seconds": 9
+      },
+      {
+        "title": "Loss Ho Toh 30 Din",
+        "page": "daily/2026-12-24-pm/doc-4.jpg",
+        "box": [
+          0.1725,
+          0.7275,
+          0.7149,
+          0.0838
+        ],
+        "quote": "ensure that the vault manager makes good the loss in the manner specified as above within 30 days of identification/ crystallization of the lost/ damaged bullion failing which appropriate action shall be taken by these aforementioned entities.",
+        "decoded": "Loss/damage identify hone ke 30 din ke andar vault manager bharpai karega, warna action",
+        "proof": {
+          "source": "SEBI Circular HO/47/16/13(18)2026-MRD-POD1/I/27778/2026 (16 Dec 2026)",
+          "page": "Page 20, Para 4.2.5.4",
+          "date": "16 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 3: Bullion lost ya damaged ho toh vault manager ko identification ke 30 din ke andar loss makes good karna hoga, warna action.",
+        "tts": "तीसरा point. Bullion lost या damaged हो तो vault manager को identification के तीस दिन के अंदर loss की भरपाई करनी होगी, वरना action.",
+        "seconds": 10
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Naye vault rules 7 Jan 2027 se lagu",
+        "Insurance: AMC/custodian aur vault manager milke tay karenge",
+        "Loss ka 30 din wala rule"
+      ],
+      "prop": "rupee",
+      "caption": "Aap par asar: Gold ETF ya e-gold hai? Circular vault ke rules tay karta hai, par kisi ETF ka sona kahan rakha hai yeh nahi batata. AMC se poochho. Aapke paas gold ETF hai? Comment karo!",
+      "tts": "आप पर असर. Gold ETF या e-gold है? Circular vault के rules तय करता है, पर किस ETF का सोना कहाँ रखा है, यह नहीं बताता. AMC से पूछो. आपके पास gold ETF है? Comment करो!",
+      "seconds": 11,
+      "proof": {
+        "source": "SEBI Circular HO/47/16/13(18)2026-MRD-POD1/I/27778/2026 (16 Dec 2026)",
+        "page": "Para 3, 3.2.1, 4.2.5.4",
+        "date": "16 Dec 2026"
+      }
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par. Subscribe Unpaper — Decode What Matters.",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर. Subscribe करो Unpaper — Decode What Matters.",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Aapke paas gold ETF ya digital gold hai?",
+    "nextTeaser": "Next: ek aur RBI / SEBI document",
+    "commentAt": 37,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Gold ETF Ka Sona Safe? SEBI Ka 7 Jan Vault Rule #shorts",
+    "description": "SEBI circular HO/47/16/13(18)2026-MRD-POD1/I/27778/2026 (16 Dec 2026), effective Jan 07, 2027: framework for Electronic Gold Receipts and standard operating procedures for vaulting services for bullion underlying SEBI specified bullion related instruments, including bullion ETFs and derivatives on bullion. Clearing corporations must ensure physical verification of bullion in recognised vaults at least once in a fortnight; the vault manager must ensure bullion is fully insured at all times; lost or damaged bullion must be made good within 30 days of identification/crystallization, failing which appropriate action is taken.\nOfficial SEBI circular: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797421603889.pdf\nInstagram: https://www.instagram.com/unpaper.ai\nFacebook: https://www.facebook.com/profile.php?id=61596651637282\nInformation only, not financial or legal advice.\n#SEBI #GoldETF #Unpaper",
+    "tags": [
+      "SEBI gold ETF vault rules",
+      "SEBI bullion vault circular",
+      "gold ETF safety",
+      "electronic gold receipts EGR",
+      "vault manager regulations",
+      "bullion ETF insurance",
+      "SEBI December 2026",
+      "gold ETF India",
+      "SEBI circular 7 January 2027",
+      "physical verification fortnight",
+      "Rule Badla",
+      "Unpaper",
+      "Decode What Matters"
+    ],
+    "caption": "Gold ETF ke peeche ka sona kaun ginta hai? 🪙 SEBI (16 Dec 2026, lagu 7 Jan 2027): clearing corporation vault mein physical verification kam se kam ek baar fortnight mein, bullion fully insured at all times, aur loss ka 30 din ke andar bharpai.\n\nSave karo, share karo. Full breakdown YouTube pe: @Unpaper\nOfficial SEBI circular: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797421603889.pdf\n#SEBI #GoldETF #Gold #ETF #Investing #PersonalFinance #IndiaFinance #MutualFunds #SafeInvestment #FinancialLiteracy #MoneyTips #SEBIRules #Bullion #DigitalGold #Unpaper #DecodeWhatMatters",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Source: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797421603889.pdf | Instagram: https://www.instagram.com/unpaper.ai | Kaunsa document decode karein? Comment karo."
+}
