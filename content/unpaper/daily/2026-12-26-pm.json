@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-26",
+  "slot": "pm",
+  "id": "ep-2026-12-26-pm-sc-magistrate-salary-compensation",
+  "series": "Fine Print",
+  "title": "Galat Jail Bheja? Judge Ki Salary Se ₹1 Lakh! #shorts",
+  "sourceUrl": "https://www.verdictum.in/pdf_upload/2026/12/18/7368120266150177295judgement18-dec-2026watermark-1789670.pdf",
+  "source": {
+    "title": "Praveen Kumar v. The State of Bihar & Anr. (2026 INSC 1396)",
+    "date": "18 Dec 2026",
+    "issuer": "Supreme Court of India"
+  },
+  "script": {
+    "hook": {
+      "number": "₹1 lakh",
+      "line": "Judge Ki Salary Se Katega Fine!",
+      "caption": "Supreme Court ke bail order ke baad bhi Magistrate ne accused ko 6 din jail bheja — ab ₹1 lakh judge ki salary se katega!",
+      "tts": "Supreme Court के bail order के बाद भी Magistrate ने accused को छह दिन jail भेजा — अब एक लाख रुपये judge की salary से कटेगा!",
+      "seconds": 4,
+      "proof": {
+        "source": "Supreme Court, Praveen Kumar v. State of Bihar, 2026 INSC 1396 (18 Dec 2026)",
+        "page": "Page 7, Para 11",
+        "date": "18 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "SC Order: Praveen Kumar v. Bihar",
+      "issuer": "Supreme Court of India",
+      "date": "18 Dec 2026",
+      "image": "daily/2026-12-26-pm/doc-1.jpg",
+      "caption": "Official Supreme Court order (2026 INSC 1396, 18 Dec 2026): judicial custody aur bail orders ke khilaf khilwad par sakht karwai.",
+      "tts": "यह अठारह December दो हज़ार छब्बीस का Supreme Court order है — जहाँ bail आदेश को नज़रअंदाज़ करने पर Magistrate पर सख्त कार्रवाई हुई.",
+      "seconds": 6,
+      "proof": {
+        "source": "Supreme Court, Praveen Kumar v. State of Bihar, 2026 INSC 1396 (18 Dec 2026)",
+        "page": "Page 1",
+        "date": "18 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "SC Bail Order Par Bhi 6 Din Jail",
+        "page": "daily/2026-12-26-pm/doc-2.jpg",
+        "box": [
+          0.1957,
+          0.7743,
+          0.7219,
+          0.1402
+        ],
+        "quote": "The applicant had spent six days in prison, in judicial custody, when he had come back to India to face the trial and appeared before the Magistrate with specific orders to release him on bail on the day of his appearance.",
+        "decoded": "US se trial face karne aaye applicant ko SC bail order ke bawajood 6 din jail bheja gaya",
+        "proof": {
+          "source": "Supreme Court, Praveen Kumar v. State of Bihar, 2026 INSC 1396 (18 Dec 2026)",
+          "page": "Page 5, Para 9",
+          "date": "18 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 1: Applicant SC ke specific bail order ke saath aaya, phir bhi 6 din jail bheja gaya. Magistrate ne maafi maangi — kya SC ne maaf kiya?",
+        "tts": "पहला point. Applicant Supreme Court के specific bail order के साथ आया, फिर भी छह दिन jail भेजा गया. Magistrate ने माफ़ी माँगी — क्या SC ने माफ़ किया?",
+        "seconds": 9
+      },
+      {
+        "title": "Maafi Reject, Criminal Court Se Out",
+        "page": "daily/2026-12-26-pm/doc-3.jpg",
+        "box": [
+          0.1957,
+          0.5985,
+          0.7219,
+          0.1012
+        ],
+        "quote": "We direct, Sri. Sandeep Sahil, to be kept away from the Court in which he is posted at present and from occupying any criminal jurisdictions, without proper training imparted.",
+        "decoded": "Judicial immunity ke bawajood Magistrate ko bina training kisi bhi criminal court se hataya",
+        "proof": {
+          "source": "Supreme Court, Praveen Kumar v. State of Bihar, 2026 INSC 1396 (18 Dec 2026)",
+          "page": "Page 6, Para 10",
+          "date": "18 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2: Yahi sabse bada twist hai! SC ne maafi thukra ke kaha — bina proper training yeh officer koi criminal court nahi chalayega, plus ACR mein daag.",
+        "tts": "यही सबसे बड़ा twist है! दूसरा point — SC ने माफ़ी ठुकरा कर कहा, बिना proper training यह officer कोई criminal court नहीं चलाएगा और service record में भी दर्ज होगा.",
+        "seconds": 10
+      },
+      {
+        "title": "Salary Se 10 Installments Recovery",
+        "page": "daily/2026-12-26-pm/doc-4.jpg",
+        "box": [
+          0.1957,
+          0.1689,
+          0.7219,
+          0.1402
+        ],
+        "quote": "We also direct that the petitioner herein who suffered incarceration shall be paid Rs. 1,00,000/- as compensation by the State which shall be recovered from the salary of the Officer in 10 instalments",
+        "decoded": "Victim ko ₹1,00,000 compensation, jo officer ki personal salary se 10 kiston mein katega",
+        "proof": {
+          "source": "Supreme Court, Praveen Kumar v. State of Bihar, 2026 INSC 1396 (18 Dec 2026)",
+          "page": "Page 7, Para 11",
+          "date": "18 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 3: State victim ko ₹1,00,000 compensation dega, aur High Court Registry woh paisa officer ki salary se 10 installments mein recover karegi.",
+        "tts": "तीसरा point. State victim को एक लाख रुपये compensation देगा, और High Court Registry वह पैसा officer की salary से दस installments में recover करेगी.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Higher court ka bail order ignore karna seedha afraat",
+        "Galat custody par ₹1 lakh officer ki salary se vasooli",
+        "Personal liberty par judicial accountability zaroori"
+      ],
+      "proof": {
+        "source": "Supreme Court, Praveen Kumar v. State of Bihar, 2026 INSC 1396 (18 Dec 2026)",
+        "page": "Page 5-7, Para 9-11",
+        "date": "18 Dec 2026"
+      },
+      "prop": "gavel",
+      "caption": "Aap par asar: Superior court ke bail order ki copy aur online link court ke saamne rakhna kitna zaroori hai! Kya aisi salary recovery har galat jail par honi chahiye? Comment karo!",
+      "tts": "आप पर असर. Superior court के bail order की copy और online link रखना कितना ज़रूरी है! क्या ऐसी salary recovery हर गलत jail पर होनी चाहिए? Comment करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Subscribe karo Unpaper aur share karo — kyunki agli baar jab bhi...",
+      "tts": "Subscribe करो Unpaper और यह video share करो, क्योंकि अगली बार जब भी...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya galat jail par officer ki salary se fine hona chahiye?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: 30/30 AI agents ne kyun maana harmful order",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Galat Jail Bheja? Judge Ki Salary Se ₹1 Lakh! #shorts",
+    "description": "Supreme Court, Praveen Kumar v. State of Bihar (2026 INSC 1396, 18 Dec 2026): Magistrate jailed accused 6 days despite SC bail order; removed from criminal courts and ₹1,00,000 recovered from salary in 10 instalments.\nOrder copy: https://www.verdictum.in/pdf_upload/2026/12/18/7368120266150177295judgement18-dec-2026watermark-1789670.pdf\n#SupremeCourt #Bail #LegalAwareness #IndiaLaw #Unpaper",
+    "tags": [
+      "Supreme Court bail order",
+      "judge salary compensation",
+      "2026 INSC 1396",
+      "Praveen Kumar Bihar",
+      "wrongful arrest India",
+      "Magistrate fine Supreme Court",
+      "legal rights India",
+      "Unpaper"
+    ],
+    "caption": "SC ke bail order ke baad bhi 6 din jail! ⚖️ Supreme Court (18 Dec 2026): Magistrate ko criminal jurisdiction se hataya aur ₹1,00,000 compensation uski salary se 10 kiston mein kaatne ka order.\n\nSave & share karo! 👇\n#SupremeCourt #Bail #LegalAwareness #IndiaLaw #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "JUSTICE?"
+}
