@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-26",
+  "slot": "am",
+  "id": "ep-2026-12-26-am-sebi-sme-ipo-one-lakh",
+  "series": "Fine Print",
+  "title": "SME IPO ₹1 Lakh Minimum: SEBI Board Ka Faisla #shorts",
+  "sourceUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798102768606.pdf",
+  "source": {
+    "title": "SEBI PR No. 85/2026: Key decisions taken in the SEBI Board Meeting dated 22nd December, 2026",
+    "date": "22 Dec 2026",
+    "issuer": "Securities and Exchange Board of India"
+  },
+  "script": {
+    "hook": {
+      "number": "₹1 lakh",
+      "line": "SME IPO: Minimum ₹2 Lakh Se ₹1 Lakh",
+      "caption": "SEBI Board (22 Dec 2026) ne SME IPO ki minimum application value ₹2 lakh se ghata kar ₹1 lakh karne ka faisla liya.",
+      "tts": "SEBI Board ने बाईस December दो हज़ार छब्बीस को SME IPO की minimum application value, दो लाख रुपये से घटाकर एक लाख रुपये करने का फैसला लिया.",
+      "seconds": 5,
+      "proof": {
+        "source": "SEBI Press Release PR No. 85/2026 · Key decisions of the 216th SEBI Board Meeting (22 Dec 2026)",
+        "page": "Page 2, Para 1.2.3.1",
+        "date": "22 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "SEBI Press Release: Board Meeting Decisions",
+      "issuer": "Securities and Exchange Board of India",
+      "date": "22 Dec 2026",
+      "caption": "Document: SEBI ki Press Release PR No. 85/2026 — 216th Board Meeting ke key decisions, jisme SME IPO framework ka review shamil hai.",
+      "tts": "Document है SEBI की Press Release, PR number पचासी, दो हज़ार छब्बीस. दो सौ सोलहवीं Board Meeting के key decisions, जिसमें SME IPO framework का review शामिल है.",
+      "seconds": 7,
+      "image": "daily/2026-12-26-am/doc-1.jpg",
+      "proof": {
+        "source": "SEBI Press Release PR No. 85/2026 · Key decisions of the 216th SEBI Board Meeting (22 Dec 2026)",
+        "page": "Page 1",
+        "date": "22 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Application: ₹2 Lakh Se ₹1 Lakh",
+        "page": "daily/2026-12-26-am/doc-2.jpg",
+        "box": [
+          0.23,
+          0.6618,
+          0.6702,
+          0.0627
+        ],
+        "quote": "The minimum application value for SME IPOs was reduced from ₹2 lakh to ₹1 lakh, comprising four lots of ₹25,000 each.",
+        "decoded": "SME IPO minimum application ₹2 lakh se ₹1 lakh, chaar lots of ₹25,000 each",
+        "proof": {
+          "source": "SEBI Press Release PR No. 85/2026 · Key decisions of the 216th SEBI Board Meeting (22 Dec 2026)",
+          "page": "Page 2, Para 1.2.3.1",
+          "date": "22 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 1: SME IPO ki minimum application value ₹2 lakh se ghat kar ₹1 lakh — chaar lots of ₹25,000 each.",
+        "tts": "पहला point. SME IPO की minimum application value, दो लाख रुपये से घटकर एक लाख रुपये. चार lots, हर lot पच्चीस हज़ार रुपये का.",
+        "seconds": 9
+      },
+      {
+        "title": "Retail Ko Kam Se Kam 1 Lot",
+        "page": "daily/2026-12-26-am/doc-2.jpg",
+        "box": [
+          0.23,
+          0.7301,
+          0.6708,
+          0.0927
+        ],
+        "quote": "Allotment of at least one minimum lot to each Retail Individual Investor (“RII”), subject to availability, was provided for, with any remaining shares allotted on a proportionate basis.",
+        "decoded": "Har Retail Individual Investor ko at least one minimum lot, subject to availability; baaki proportionate",
+        "proof": {
+          "source": "SEBI Press Release PR No. 85/2026 · Key decisions of the 216th SEBI Board Meeting (22 Dec 2026)",
+          "page": "Page 2, Para 1.2.3.2",
+          "date": "22 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 2: Har Retail Individual Investor ko at least one minimum lot, subject to availability. Baaki shares proportionate basis par.",
+        "tts": "दूसरा point. हर Retail Individual Investor को at least one minimum lot, subject to availability. बाकी shares proportionate basis पर.",
+        "seconds": 9
+      },
+      {
+        "title": "Trading Lot: Sirf 1 Share",
+        "page": "daily/2026-12-26-am/doc-3.jpg",
+        "box": [
+          0.23,
+          0.14,
+          0.6702,
+          0.06
+        ],
+        "quote": "The minimum trading lot for securities listed on the SME Platform was reduced to one share.",
+        "decoded": "SME Platform par minimum trading lot ek share",
+        "proof": {
+          "source": "SEBI Press Release PR No. 85/2026 · Key decisions of the 216th SEBI Board Meeting (22 Dec 2026)",
+          "page": "Page 3, Para 1.2.4.1",
+          "date": "22 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 3: SME Platform par listed securities ka minimum trading lot ek share. Date alag circular mein batayi jayegi.",
+        "tts": "तीसरा point. SME Platform पर listed securities का minimum trading lot, एक share. Date अलग circular में बताई जाएगी.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Abhi yeh Board ka approval hai",
+        "Revised framework Official Gazette mein notify hoga",
+        "1-share lot ki date alag circular mein"
+      ],
+      "prop": "rupee",
+      "caption": "Aap par asar: Yeh Board ke faisle hain. Framework Official Gazette mein notify hoga, 1-share trading ki date alag circular se. Aap SME IPO mein invest karte ho? Comment karo!",
+      "tts": "आप पर असर. ये Board के फैसले हैं. Framework Official Gazette में notify होगा, एक share trading की date अलग circular से. आप SME IPO में invest करते हो? Comment करो!",
+      "seconds": 11,
+      "proof": {
+        "source": "SEBI Press Release PR No. 85/2026 · Key decisions of the 216th SEBI Board Meeting (22 Dec 2026)",
+        "page": "Page 3, Para 1.2.4.2; Page 5, Para 5",
+        "date": "22 Dec 2026"
+      }
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par. Subscribe Unpaper — Decode What Matters.",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर. Subscribe करो Unpaper — Decode What Matters.",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Aap SME IPO mein invest karte ho?",
+    "nextTeaser": "Next: ek aur RBI / SEBI document",
+    "commentAt": 37,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "SME IPO ₹1 Lakh Minimum: SEBI Board Ka Faisla #shorts",
+    "description": "SEBI Press Release PR No. 85/2026, key decisions of the 216th SEBI Board Meeting dated 22 December 2026: SME IPO framework review. The minimum application value for SME IPOs was reduced from Rs 2 lakh to Rs 1 lakh, comprising four lots of Rs 25,000 each; at least one minimum lot to each Retail Individual Investor, subject to availability; the minimum trading lot for securities listed on the SME Platform was reduced to one share, applicable from the date specified in a separate circular. The revised framework will be notified in the Official Gazette.\nOfficial SEBI press release: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798102768606.pdf\nInstagram: https://www.instagram.com/unpaper.ai\nFacebook: https://www.facebook.com/profile.php?id=61596651637282\nInformation only, not financial or legal advice.\n#SEBI #SMEIPO #Unpaper",
+    "tags": [
+      "SEBI SME IPO new rules",
+      "SME IPO minimum application 1 lakh",
+      "SEBI board meeting 22 December 2026",
+      "SME IPO one share lot",
+      "SEBI PR 85/2026",
+      "SME IPO retail investor lot",
+      "SME platform trading lot",
+      "SEBI ICDR amendment SME",
+      "SME IPO India 2026",
+      "SEBI board decisions",
+      "Fine Print",
+      "Unpaper",
+      "Decode What Matters"
+    ],
+    "caption": "SME IPO mein ab ₹2 lakh nahi? 📄 SEBI Board (22 Dec 2026): minimum application ₹2 lakh se ₹1 lakh (4 lots of ₹25,000), retail investor ko at least one minimum lot, aur SME Platform par trading lot ek share. Abhi Board ka faisla hai, Gazette notification baaki.\n\nSave karo, share karo. Full breakdown YouTube pe: @Unpaper\nOfficial SEBI press release: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798102768606.pdf\n#SEBI #SMEIPO #IPO #StockMarket #Investing #PersonalFinance #IndiaFinance #SmallCap #RetailInvestor #FinancialLiteracy #MoneyTips #SEBIRules #ShareMarket #Unpaper #DecodeWhatMatters",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Source: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798102768606.pdf | Instagram: https://www.instagram.com/unpaper.ai | Kaunsa document decode karein? Comment karo."
+}

@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-25",
+  "slot": "pm",
+  "id": "ep-2026-12-25-pm-rbi-failed-digital-payment-compensation",
+  "series": "Rule Badla",
+  "title": "Failed UPI/ATM Payment? RBI Ka ₹100/Din Rule #shorts",
+  "sourceUrl": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13807&Mode=0",
+  "source": {
+    "title": "Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026",
+    "date": "24 Dec 2026",
+    "issuer": "Reserve Bank of India"
+  },
+  "script": {
+    "hook": {
+      "number": "₹100/din",
+      "line": "Payment Fail? RBI Dega ₹100 Per Day",
+      "caption": "Paisa kata par payment fail? RBI ke 24 Dec 2026 Directions: TAT ke baad delay ke har din ₹100/- compensation.",
+      "tts": "पैसा कटा पर payment fail? RBI के चौबीस December दो हज़ार छब्बीस के Directions: TAT के बाद देरी के हर दिन के सौ रुपये compensation.",
+      "seconds": 5,
+      "proof": {
+        "source": "RBI/DPSS/2026-27/484 · Digital Payments – Customer Protection Directions, 2026 (24 Dec 2026)",
+        "page": "Page 1, Para 4.1; Table 1",
+        "date": "24 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "RBI: Digital Payments – Customer Protection Directions",
+      "issuer": "Reserve Bank of India",
+      "date": "24 Dec 2026",
+      "caption": "Document: RBI ke Digital Payments – Customer Protection Directions, 2026. Effective immediately from the date of issuance.",
+      "tts": "Document है RBI के Digital Payments – Customer Protection Directions, दो हज़ार छब्बीस. Date of issuance से effective immediately.",
+      "seconds": 6,
+      "image": "daily/2026-12-25-pm/doc-1.jpg",
+      "proof": {
+        "source": "RBI/DPSS/2026-27/484 · Digital Payments – Customer Protection Directions, 2026 (24 Dec 2026)",
+        "page": "Para 1.1",
+        "date": "24 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "ATM: Cash Nahi Nikla, T + 5 Days",
+        "page": "daily/2026-12-25-pm/doc-2.jpg",
+        "box": [
+          0.0661,
+          0.2125,
+          0.8674,
+          0.0695
+        ],
+        "quote": "Customer’s account debited but cash not dispensed. Pro-active reversal (R) of failed transaction within a maximum of T + 5 days. ₹100/- per day of delay beyond T + 5 days, to the credit of the account holder.",
+        "decoded": "ATM mein account debit par cash nahi nikla: T + 5 days mein reversal, uske baad ₹100/- per day",
+        "proof": {
+          "source": "RBI/DPSS/2026-27/484 · Digital Payments – Customer Protection Directions, 2026 (24 Dec 2026)",
+          "page": "Table 1, Sl. 1(a)",
+          "date": "24 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 1: ATM mein account debit par cash nahi nikla? T + 5 days mein reversal, uske baad har din ₹100/- (T = transaction ka din).",
+        "tts": "पहला point. ATM में account debit हुआ पर cash नहीं निकला? T plus पाँच दिन में reversal, उसके बाद हर दिन के सौ रुपये.",
+        "seconds": 10
+      },
+      {
+        "title": "UPI Transfer: T + 1 Day",
+        "page": "daily/2026-12-25-pm/doc-3.jpg",
+        "box": [
+          0.0661,
+          0.1692,
+          0.8539,
+          0.0912
+        ],
+        "quote": "Account debited but the beneficiary account is not credited (transfer of funds). If unable to credit the beneficiary account, auto reversal (R) by the Beneficiary bank latest on T + 1 day. ₹100/- per day if delay is beyond T + 1 day.",
+        "decoded": "UPI transfer mein account debit par beneficiary account credit nahi: T + 1 day mein auto reversal, delay par ₹100/- per day",
+        "proof": {
+          "source": "RBI/DPSS/2026-27/484 · Digital Payments – Customer Protection Directions, 2026 (24 Dec 2026)",
+          "page": "Table 1, Sl. 4(a)",
+          "date": "24 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2: UPI transfer mein paisa kata par beneficiary ko credit nahi hua? T + 1 day mein auto reversal, delay par ₹100/- per day.",
+        "tts": "दूसरा point. UPI transfer में paisa कटा पर beneficiary को credit नहीं हुआ? T plus एक दिन में auto reversal, देरी पर हर दिन के सौ रुपये.",
+        "seconds": 10
+      },
+      {
+        "title": "Compensation Bina Claim Ke",
+        "page": "daily/2026-12-25-pm/doc-4.jpg",
+        "box": [
+          0.0661,
+          0.2342,
+          0.8667,
+          0.0695
+        ],
+        "quote": "Wherever financial compensation is involved, the same shall be effected to the customer’s account suo moto, without waiting for a complaint or claim from the customer.",
+        "decoded": "Compensation suo moto, bina complaint ya claim ka intezaar kiye",
+        "proof": {
+          "source": "RBI/DPSS/2026-27/484 · Digital Payments – Customer Protection Directions, 2026 (24 Dec 2026)",
+          "page": "Page 4, Para 4.8",
+          "date": "24 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 3: Jahan compensation banta hai, woh suo moto customer ke account mein — complaint ya claim ka wait kiye bina.",
+        "tts": "तीसरा point. जहाँ compensation बनता है, वह suo moto customer के account में, complaint या claim का wait किए बिना.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Directions effective immediately (Para 1.1)",
+        "Compensation: suo moto, claim ki zaroorat nahi",
+        "Redress na mile toh Integrated Ombudsman Scheme, 2026"
+      ],
+      "prop": "rupee",
+      "caption": "Aap par asar: Failed payment ka TAT ab tay hai. Redress na mile toh Reserve Bank – Integrated Ombudsman Scheme, 2026 mein complaint kar sakte ho. Aapka payment kabhi fail hua? Comment karo!",
+      "tts": "आप पर असर. Failed payment का TAT अब तय है. Redress न मिले तो Reserve Bank – Integrated Ombudsman Scheme, दो हज़ार छब्बीस में complaint कर सकते हो. आपका payment कभी fail हुआ? Comment करो!",
+      "seconds": 11,
+      "proof": {
+        "source": "RBI/DPSS/2026-27/484 · Digital Payments – Customer Protection Directions, 2026 (24 Dec 2026)",
+        "page": "Para 1.1, 4.8, 4.9",
+        "date": "24 Dec 2026"
+      }
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par. Subscribe Unpaper — Decode What Matters.",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर. Subscribe करो Unpaper — Decode What Matters.",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Aapka UPI ya ATM payment kabhi fail hua?",
+    "nextTeaser": "Next: ek aur RBI / SEBI document",
+    "commentAt": 37,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Failed UPI/ATM Payment? RBI Ka ₹100/Din Rule #shorts",
+    "description": "RBI (Digital Payments – Customer Protection) Directions, 2026, RBI/DPSS/2026-27/484, dated 24 Dec 2026, effective immediately from the date of issuance. Operators and participants of authorised payment systems must resolve failed transactions within the TAT and pay compensation for delay beyond it as per Table 1: ATM debited but cash not dispensed, reversal within T + 5 days, Rs.100/- per day of delay beyond T + 5 days; UPI account debited but beneficiary not credited, auto reversal latest on T + 1 day, Rs.100/- per day if delay is beyond T + 1 day. Compensation is effected to the customer's account suo moto, without waiting for a complaint or claim.\nOfficial RBI Directions: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13807&Mode=0\nInstagram: https://www.instagram.com/unpaper.ai\nFacebook: https://www.facebook.com/profile.php?id=61596651637282\nInformation only, not financial or legal advice.\n#RBI #UPI #Unpaper",
+    "tags": [
+      "RBI failed transaction compensation",
+      "UPI failed transaction refund",
+      "ATM cash not dispensed refund",
+      "RBI digital payments customer protection",
+      "RBI Rs 100 per day compensation",
+      "UPI paisa kata credit nahi hua",
+      "RBI directions December 2026",
+      "T+1 T+5 reversal",
+      "Integrated Ombudsman Scheme 2026",
+      "failed payment TAT",
+      "Rule Badla",
+      "Unpaper",
+      "Decode What Matters"
+    ],
+    "caption": "UPI ya ATM se paisa kata par kaam nahi hua? 💸 RBI (24 Dec 2026, effective immediately): TAT ke baad delay ke har din ₹100/- compensation, aur compensation suo moto, bina claim ke. ATM: T + 5 days; UPI transfer: T + 1 day.\n\nSave karo, share karo. Full breakdown YouTube pe: @Unpaper\nOfficial RBI Directions: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13807&Mode=0\n#RBI #UPI #ATM #DigitalPayments #FailedTransaction #Refund #PersonalFinance #BankingRules #ConsumerRights #IndiaFinance #MoneyTips #RBIRules #UPIPayments #FinancialLiteracy #Unpaper #DecodeWhatMatters",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Source: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13807&Mode=0 | Instagram: https://www.instagram.com/unpaper.ai | Kaunsa document decode karein? Comment karo."
+}
