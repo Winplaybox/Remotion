@@ -10,6 +10,7 @@
  *     [--ebs-token C:/path/token.json]             # OR: reuse colab-YT's EpicBharatSaga token.json (google-auth authorized_user)
  *     [--only-ebs]                                 # skip the puzzle channels
  *     [--only-jasoos --client C:/path/client_secret.json]   # connect ONLY Jasoos Bhai Cases -> YT_TOKEN_LIAR_LINEUP (pick @JasoosBhaiCases)
+ *     [--only-seeti --client C:/path/client_secret.json --start 2026-12-24]   # connect ONLY Science Ki Seeti and switch it on from that date
  *     [--ebs-silent]                               # let EpicBharatSaga post with captions until IndicF5 narration exists
  *
  *   Move AllTrainReels / Indian Horror Tapes / MindNest Tales over from colab-YT (no new sign-in needed):
@@ -133,6 +134,23 @@ async function main() {
     // The refresh token only works with the OAuth client that issued it, so store that client next to it.
     setSecret("YT_TOKEN_LIAR_LINEUP_CLIENT", clientJson);
     console.log("\nDone: YT_TOKEN_LIAR_LINEUP and YT_TOKEN_LIAR_LINEUP_CLIENT set. Next: set repo variables START_LIAR_LINEUP and LIVE_LIAR_LINEUP=true.");
+    return;
+  }
+  if (flag("only-seeti")) {
+    const clientPath = arg("client");
+    const start = arg("start");
+    if (!clientPath) throw new Error("--client path/to/client_secret.json is required");
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(start ?? "")) throw new Error("--start YYYY-MM-DD (first posting date) is required");
+    const clientJson = fs.readFileSync(clientPath, "utf8");
+    clientOf(clientJson);
+    let tokens = null;
+    for (let attempt = 0; attempt < 3 && !tokens; attempt++) tokens = await consent(clientJson, "Science Ki Seeti", 53682 + attempt);
+    if (!tokens) throw new Error("Could not connect Science Ki Seeti");
+    setSecret("YT_TOKEN_SCIENCE_KI_SEETI", JSON.stringify(tokens));
+    setSecret("YT_TOKEN_SCIENCE_KI_SEETI_CLIENT", clientJson);
+    setVar("START_SCIENCE_KI_SEETI", start);
+    setVar("LIVE_SCIENCE_KI_SEETI", "true");
+    console.log(`\nDone: Science Ki Seeti posts daily at 20:30 IST from ${start}.`);
     return;
   }
   if (!flag("only-ebs")) {

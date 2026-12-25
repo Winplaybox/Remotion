@@ -1,0 +1,7 @@
+*.ttf
+*.jpg
+*.png
+*.wav
+*.json
+!meta/*.json
+__pycache__/

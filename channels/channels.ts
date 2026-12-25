@@ -87,6 +87,11 @@ export interface ChannelConfig {
   requireNarration?: boolean;
   /** false = never use the render-queue branch (no pre-voiced / pre-rendered files); the publish job renders fresh. */
   renderQueue?: boolean;
+  /**
+   * Finished video + its own metadata both come from the render-queue branch (video/<channel>/post-NNN.mp4 and
+   * meta/<channel>/post-NNN.json). Either one missing = the slot fails and nothing is published; never rendered here.
+   */
+  queueOnly?: boolean;
   /** StoryVisualEngine V2 preset (MindNest V2 episodes). */
   storyStyle?: string;
   /** Answer comment posted on the video once it is public (pin it in YouTube Studio). */
@@ -527,6 +532,25 @@ export const CHANNELS = {
     meta: (n) => stickRiddleMeta(n),
     answer: (n) => stickRiddleAnswer(n),
     answerInNextFrom: 1
+  },
+  // Science Ki Seeti — Hinglish kitchen/daily-life science, drawn in Python (engines/science-cutaway). Videos and titles
+  // are made by Claude and wait on render-queue. DISABLED until START_/LIVE_SCIENCE_KI_SEETI are set
+  // (node scripts/publish/setup-secrets.mjs --only-seeti ... does both).
+  "science-ki-seeti": {
+    name: "Science Ki Seeti",
+    composition: "EpicBharatSaga", // never rendered here (queueOnly)
+    startDate: "2099-01-01",
+    slots: ["20:30"],
+    narrated: false,
+    queueOnly: true,
+    autoPublish: false,
+    youtubeTokenSecret: "YT_TOKEN_SCIENCE_KI_SEETI",
+    metaSecretPrefix: "META_SCIENCE_KI_SEETI",
+    youtubeHandle: "@ScienceKiSeeti",
+    pinterestSecretPrefix: "PINTEREST_SCIENCE_KI_SEETI",
+    resolve: () => ({}),
+    // Placeholder for reports only: post.ts replaces it with meta/science-ki-seeti/post-NNN.json or refuses to publish.
+    meta: (n) => ({ title: `Science Ki Seeti #${n}`, description: "", tags: [], caption: "", language: "hi", categoryId: "28" })
   },
   "unpaper-short": {
     name: "Unpaper",
