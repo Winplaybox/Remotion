@@ -57,6 +57,28 @@ S={
 "The gas turns back to liquid, and goes around again.",
 "So the warm air behind your fridge? Some of that heat was in your milk.",
 "Be honest. What's the oldest thing in yours?"]),
+'gearbox':('am_michael',1.08,[
+"An automatic car changes gear. But its gears never let go of each other.",
+"One sun gear. Planets around it. And a ring around them all.",
+"The engine spins the sun. Your speed depends on which part you stop.",
+"Squeeze a band around the ring, and it freezes.",
+"Now the planets crawl around it. Three engine turns, one turn out.",
+"To go faster, oil squeezes these plates together.",
+"They lock the ring to the sun, and it all spins as one.",
+"Freeze the planets' frame instead, and the ring runs backwards. That's reverse.",
+"Same gears. The car just picks which one to hold.",
+"So, automatic or manual?"]),
+'vending':('am_michael',1.08,[
+"Your snack is stuck. Don't shake the machine. It may already know.",
+"Behind the glass, every row sits in a steel spiral.",
+"You pay, and a motor at the back turns your spiral.",
+"One full turn moves every snack forward by one gap.",
+"So the front one runs out of spiral, and drops.",
+"But sometimes a corner catches, and it just hangs there.",
+"Here's the secret. A curtain of invisible light crosses the bottom.",
+"A falling snack breaks it. No break? The machine knows you got nothing.",
+"So many machines keep turning until it falls. And if it never does, you get your money back.",
+"Has one ever eaten your money?"]),
 }
 if __name__=='__main__':
     k=Kokoro('kokoro-v1.0.onnx','voices-v1.0.bin')
