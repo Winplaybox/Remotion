@@ -12,9 +12,9 @@ Check each food or animal "day" once on the web before naming it in a caption; i
 | 14 | 5 Jan | Seasonal Switch | feather | feather-shaped space in a bird's nest (National Bird Day) | BIRD TIME! | Can You Complete This Bird's Nest? 🪶 | done (`feather.py`) |
 | 15 | 6 Jan | Cozy Moments | slipper | matching outline beside a fireplace | GET COZY! | Can You Park The Slipper Perfectly? 🏠 | done (`slipper.py`) |
 | 16 | 7 Jan | Perfect Fit | paintbrush | brush outline in a paint jar | BRUSH FIT! | Can You Put The Brush In Its Place? 🎨 | done (`brush.py`) |
-| 17 | 8 Jan | Tiny Rescue | raindrop | drop outline above a thirsty flower | SAVE THE FLOWER | Can You Give This Flower A Drop? 🌧️ | |
-| 18 | 9 Jan | Satisfy the Scene | lemon wedge | rim of a lemonade glass | LEMON DROP! | Can You Nail The Lemon Placement? 🍋 | |
-| 19 | 10 Jan | Seasonal Switch | carrot nose | snowman's face | NOSE IT! | Can You Complete This Snowman? ⛄ | |
+| 17 | 8 Jan | Tiny Rescue | raindrop | drop outline above a thirsty flower | SAVE THE FLOWER | Can You Give This Flower A Drop? 🌧️ | done (`raindrop.py`) |
+| 18 | 9 Jan | Satisfy the Scene | lemon wedge | rim of a lemonade glass | LEMON DROP! | Can You Nail The Lemon Placement? 🍋 | done (`lemon.py`) |
+| 19 | 10 Jan | Seasonal Switch | carrot nose | snowman's face | NOSE IT! | Can You Complete This Snowman? ⛄ | done (`snowman.py`) |
 | 20 | 11 Jan | Cozy Moments | glass of milk | spot next to a plate of cookies (National Milk Day) | MILK IT! | Can You Land The Perfect Glass? 🥛 | |
 | 21 | 12 Jan | Perfect Fit | toy rocket | dock of a space station (ChatGPT's plug and socket is out: children copy it) | DOCK IT! | Can You Dock The Rocket? 🚀 | |
 | 22 | 13 Jan | Tiny Rescue | star sticker | empty spot on a decorated notebook (National Sticker Day) | STICK IT! | Can You Place This Sticker Perfectly? ⭐ | |
