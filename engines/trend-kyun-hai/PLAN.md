@@ -7,7 +7,7 @@ Unused rows stay available for later. Every fact still needs two reliable source
 |---|---|---|---|
 | 4 | 26 Dec 2026 | Tech | Phone fast charging: watt ka matlab kya hai? |
 | 5 | 27 Dec 2026 | Cricket | DRS: third umpire faisla kaise leta hai? |
-| 6 | 28 Dec 2026 | Yojana | DBT: sarkari paisa bank khate tak kaise pahunchta hai? (Aadhaar-NPCI mapper) |
+| 6 | 28 Dec 2026 | Yojana | DBT: sarkari paisa bank khate tak kaise pahunchta hai? (Aadhaar-NPCI mapper) (used: post 6) |
 | 7 | 29 Dec 2026 | Parda | Green screen: hara background gayab kaise hota hai? |
 | 8 | 30 Dec 2026 | Gaadi | Scooter CVT: bina gear badle speed kaise badhti hai? (automatic clutch hota hai, 'clutch nahi' mat bolna) |
 | 9 | 31 Dec 2026 | Tech | eSIM: bina plastic SIM network kaise? |
@@ -28,7 +28,7 @@ Unused rows stay available for later. Every fact still needs two reliable source
 | 24 | 15 Jan 2027 | Tech | App ko camera/mic permission: kaun kab sun sakta hai? |
 | 25 | 16 Jan 2027 | Cricket | Non-striker run out: crease chhodna out kyun? |
 | 26 | 17 Jan 2027 | Yojana | Masked Aadhaar kya hai, kab dena chahiye? (uidai.gov.in) |
-| 27 | 18 Jan 2027 | Parda | Box office gross vs net: producer ko kitna milta hai? |
+| 27 | 18 Jan 2027 | Parda | Box office gross vs net: producer ko kitna milta hai? (used: post 7 covers it, pick another) |
 | 28 | 19 Jan 2027 | Gaadi | Tyre mein hawa kam to mileage kyun girta hai? |
 | 29 | 20 Jan 2027 | Cricket | Boundary catch kab six ban jata hai? (used: post 5 covers it, pick another) |
 | 30 | 21 Jan 2027 | Tech | RAM aur storage: dono alag kyun? |
