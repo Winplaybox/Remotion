@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-28",
+  "slot": "am",
+  "id": "ep-2026-12-28-am-sc-school-sanitation-audit",
+  "series": "Rule Badla",
+  "title": "3.75 Lakh Schools Mein Safai Nahi! SC Order #shorts",
+  "sourceUrl": "https://www.verdictum.in/pdf_upload/2026/12/24/350232022630277216judgement14-dec-2026watermark-1790021.pdf",
+  "source": {
+    "title": "Jaya Thakur v. Government of India & Ors. (2026 INSC 1417)",
+    "date": "14 Dec 2026",
+    "issuer": "Supreme Court of India"
+  },
+  "script": {
+    "hook": {
+      "number": "3.75 Lakh",
+      "line": "Schools Mein Cleaner Hi Nahi!",
+      "caption": "India ke 3,75,595 schools mein toilet saaf karne wala ek bhi cleaner nahi! Supreme Court ke 14 Dec 2026 audit ne pol khol di!",
+      "tts": "India के तीन लाख पिचहत्तर हज़ार पाँच सौ पिचानवे schools में एक भी cleaner नहीं है! Supreme Court के चौदह December दो हज़ार छब्बीस के audit ने पूरी सच्चाई सामने रख दी!",
+      "seconds": 4,
+      "proof": {
+        "source": "Supreme Court · 2026 INSC 1417 (Jaya Thakur v. UOI)",
+        "page": "Page 9, Para 10",
+        "date": "14 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "Supreme Court Order: 2026 INSC 1417",
+      "issuer": "Supreme Court of India",
+      "date": "14 Dec 2026",
+      "image": "daily/2026-12-28-am/doc-1.jpg",
+      "caption": "Reportable Supreme Court Order (14 Dec 2026): Govt, Aided aur Private schools mein MHM, toilets aur hygiene compliance audit.",
+      "tts": "यह है Supreme Court का चौदह December दो हज़ार छब्बीस का Reportable Order, जिसमें देश के सभी सरकारी, aided और private schools का sanitation audit दर्ज है.",
+      "seconds": 6,
+      "proof": {
+        "source": "Supreme Court · 2026 INSC 1417 (Jaya Thakur v. UOI)",
+        "page": "Page 1 & Page 4, Para 13",
+        "date": "14 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Toilets, Handwash, Bins Gaps",
+        "page": "daily/2026-12-28-am/doc-2.jpg",
+        "box": [
+          0.1747,
+          0.2779,
+          0.7187,
+          0.1696
+        ],
+        "quote": "the aggregate gaps look small for functional gender-segregated toilets (32,983 schools, about 2.3%), for handwashing facilities (42,358 schools, about 3%) and for covered dustbins (51,546, about 3.6%), yet these figures mean that lakhs of girl students study in schools lacking the bare minimum for menstrual hygiene.",
+        "decoded": "32,983 schools mein functional girls toilets nahi, 42,358 mein handwashing nahi, 51,546 mein covered bins nahi",
+        "proof": {
+          "source": "Supreme Court · 2026 INSC 1417 (Jaya Thakur v. UOI)",
+          "page": "Page 8, Para 8",
+          "date": "14 Dec 2026"
+        },
+        "prop": "house",
+        "caption": "Point 1: Govt, aided aur private schools mein 32,983 mein functional girls toilets nahi, 42,358 mein handwash nahi, aur 51,546 mein covered dustbins nahi! Par safai aur zero-gap states ka sach kya nikla?",
+        "tts": "पहला point. सरकारी और private schools में बत्तीस हज़ार नौ सौ तिरासी में functional girls toilets नहीं, बयालीस हज़ार में handwash नहीं, और इक्यावन हज़ार में covered dustbins नहीं! पर सफ़ाई और zero-gap वाले states का सच क्या निकला?",
+        "seconds": 9
+      },
+      {
+        "title": "3,75,595 Schools: Zero Cleaners",
+        "page": "daily/2026-12-28-am/doc-3.jpg",
+        "box": [
+          0.1747,
+          0.6588,
+          0.7185,
+          0.0521
+        ],
+        "quote": "Thirdly, as regards cleaners or janitors, the table shows that 3,75,595 schools roughly one-fourth of the total have none.",
+        "decoded": "Twist: Lagbhag 25% schools (3,75,595) mein ek bhi cleaner/janitor nahi — aur CwSN accessible toilets har school mein mandatory!",
+        "proof": {
+          "source": "Supreme Court · 2026 INSC 1417 (Jaya Thakur v. UOI)",
+          "page": "Page 9, Para 9-10",
+          "date": "14 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! Lagbhag ek-chauthai yaani 3,75,595 schools mein cleaner hi nahi — bina safai ke bane hue toilets bhi unusable ho jaate hain!",
+        "tts": "यही सबसे बड़ा twist है! देश के लगभग एक-चौथाई यानी तीन लाख पिचहत्तर हज़ार पाँच सौ पिचानवे schools में cleaner ही नहीं हैं — बिना सफ़ाई के बने हुए toilets भी बेकार हो जाते हैं!",
+        "seconds": 10
+      },
+      {
+        "title": "Surprise DEO Raids On '0' Claims",
+        "page": "daily/2026-12-28-am/doc-4.jpg",
+        "box": [
+          0.1747,
+          0.1023,
+          0.7183,
+          0.0816
+        ],
+        "quote": "For the next quarter, we direct the respective DEOs to verify, through surprise inspection, the data for the States which have reported ‘0’ across any or all parameters.",
+        "decoded": "Jis State ne '0' gap report kiya, wahan DEOs surprise inspection karenge — agla check 31 March 2027 ko",
+        "proof": {
+          "source": "Supreme Court · 2026 INSC 1417 (Jaya Thakur v. UOI)",
+          "page": "Page 13, Para 17 & 19",
+          "date": "14 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 3: Jin States ne kagaz par '0' gap dikhaya, Supreme Court ne DEOs ko wahan surprise inspection ka order diya hai — aur agla quarterly review 31 March 2027 ko hoga!",
+        "tts": "तीसरा point. जिन States ने कागज़ पर zero gap दिखाया, Supreme Court ने DEOs को वहाँ surprise inspection करने का order दिया है, और अगली सुनवाई इकतीस March दो हज़ार सत्ताईस को होगी!",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Order applies to Govt, Aided AND Private schools (Class 6-12)",
+        "Har state ko next quarter mein gaps kam karke dikhana hoga",
+        "Kya aapke area ke schools mein yeh facilities hain? Comment karo"
+      ],
+      "proof": {
+        "source": "Supreme Court · 2026 INSC 1417 (Jaya Thakur v. UOI)",
+        "page": "Page 4, Para 13; Page 11, Para 13",
+        "date": "14 Dec 2026"
+      },
+      "prop": "gavel",
+      "caption": "Aap par asar: Yeh rules government aur private dono schools par laagu hain — parents aur students basic hygiene audit maang sakte hain! Kya aapke area ke schools mein yeh facilities hain? Comment karo!",
+      "tts": "आप पर असर. यह order सरकारी और private दोनों schools पर लागू है, इसलिए parents और students सफ़ाई और basic hygiene की माँग कर सकते हैं! क्या आपके area के schools में ये facilities हैं? Comment करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — kyunki Supreme Court ke audit mein...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — क्योंकि Supreme Court के audit में...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya aapke area ke schools mein yeh facilities hain?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: ek aur RBI / SEBI / SC document",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "3.75 Lakh Schools Mein Safai Nahi! SC Order #shorts",
+    "description": "Supreme Court of India order in Jaya Thakur v. Government of India & Ors. (2026 INSC 1417, 14 Dec 2026) audits school toilets and menstrual hygiene compliance.\nThe Court flags 3,75,595 schools with no cleaners, 51,546 without covered dustbins, and orders surprise DEO inspections where States reported '0' gaps ahead of 31.03.2027.\nOfficial Judgment PDF: https://www.verdictum.in/pdf_upload/2026/12/24/350232022630277216judgement14-dec-2026watermark-1790021.pdf\n#SupremeCourt #IndianSchools #EducationIndia #ChildRights #Unpaper",
+    "tags": [
+      "Supreme Court school order 2026",
+      "2026 INSC 1417 Jaya Thakur",
+      "3.75 lakh schools no cleaners",
+      "school sanitation menstrual hygiene India",
+      "DEO surprise inspection schools",
+      "Unpaper"
+    ],
+    "caption": "3,75,595 schools mein ek bhi cleaner nahi! 🏫⚖️ Supreme Court (2026 INSC 1417, 14 Dec 2026) ne Govt aur Private schools ke MHM audit mein gaps pakde — aur '0' gap dikhane wale states mein surprise DEO inspection ka order diya!\n\nOfficial Judgment PDF: https://www.verdictum.in/pdf_upload/2026/12/24/350232022630277216judgement14-dec-2026watermark-1790021.pdf\n#SupremeCourt #IndianSchools #EducationIndia #ChildRights #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "ACCOUNTABLE?"
+}
