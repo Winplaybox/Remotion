@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-27",
+  "slot": "am",
+  "id": "ep-2026-12-27-am-pib-ecommerce-rules-jan-2027",
+  "series": "Rule Badla",
+  "title": "Online Discount Fake? 1 Jan 2027 Se Naya E-Commerce Rule #shorts",
+  "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2308759",
+  "source": {
+    "title": "Government amends E-Commerce Rules to strengthen consumer protection and promote transparency (PIB Release ID 2308759)",
+    "date": "10 Sep 2026",
+    "issuer": "Ministry of Consumer Affairs, Food & Public Distribution (PIB)"
+  },
+  "script": {
+    "hook": {
+      "number": "30 din",
+      "line": "Fake Discount? Ab Prior Price Dikhega",
+      "caption": "1 January 2027 se discount ke saath prior price bhi dikhana hoga — pichhle 30 din ka lowest price.",
+      "tts": "एक January दो हज़ार सत्ताईस से discount के साथ prior price भी दिखाना होगा. पिछले तीस दिन का lowest price.",
+      "seconds": 5,
+      "proof": {
+        "source": "PIB Release ID 2308759 · Consumer Protection (E-Commerce) (Amendment) Rules, 2026 (10 Sep 2026)",
+        "page": "Key Amendments: Price reductions",
+        "date": "10 Sep 2026"
+      }
+    },
+    "doc": {
+      "name": "PIB: E-Commerce Rules Amendment",
+      "issuer": "Dept. of Consumer Affairs (PIB)",
+      "date": "10 Sep 2026",
+      "caption": "Document: PIB release — Consumer Protection (E-Commerce) (Amendment) Rules, 2026. Rules January 1, 2027 se lagu hongi.",
+      "tts": "Document है PIB की release. Consumer Protection E-Commerce Amendment Rules, दो हज़ार छब्बीस. एक January दो हज़ार सत्ताईस से लागू.",
+      "seconds": 6,
+      "image": "daily/2026-12-27-am/doc-1.jpg",
+      "proof": {
+        "source": "PIB Release ID 2308759 · Consumer Protection (E-Commerce) (Amendment) Rules, 2026 (10 Sep 2026)",
+        "page": "Page 1",
+        "date": "10 Sep 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Discount: Prior Price Bhi Dikhao",
+        "page": "daily/2026-12-27-am/doc-2.jpg",
+        "box": [
+          0.0661,
+          0.3071,
+          0.8598,
+          0.0912
+        ],
+        "quote": "Where a price reduction is announced, the reduced price and prior price shall both be displayed. The “prior price” means the lowest price at which the goods or services were offered during the 30 days preceding the announcement.",
+        "decoded": "Price reduction announce ho toh reduced price aur prior price dono; prior price = pichhle 30 din ka lowest",
+        "proof": {
+          "source": "PIB Release ID 2308759 · Consumer Protection (E-Commerce) (Amendment) Rules, 2026 (10 Sep 2026)",
+          "page": "Key Amendments: Price reductions",
+          "date": "10 Sep 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 1: Price reduction announce ho toh reduced price aur prior price dono dikhane honge. Prior price = announcement se pehle 30 din ka lowest price.",
+        "tts": "पहला point. Price reduction announce हो तो reduced price और prior price दोनों दिखाने होंगे. Prior price यानी announcement से पहले तीस दिन का lowest price.",
+        "seconds": 10
+      },
+      {
+        "title": "Sponsored Listing Clearly Marked",
+        "page": "daily/2026-12-27-am/doc-2.jpg",
+        "box": [
+          0.0661,
+          0.249,
+          0.8303,
+          0.0479
+        ],
+        "quote": "Sponsored listings shall be identified through clear and prominent disclosures.",
+        "decoded": "Sponsored listings clear aur prominent disclosure ke saath",
+        "proof": {
+          "source": "PIB Release ID 2308759 · Consumer Protection (E-Commerce) (Amendment) Rules, 2026 (10 Sep 2026)",
+          "page": "Key Amendments: Sponsored listings",
+          "date": "10 Sep 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2: Sponsored listings ko clear aur prominent disclosure ke saath dikhana hoga.",
+        "tts": "दूसरा point. Sponsored listings को clear और prominent disclosure के साथ दिखाना होगा.",
+        "seconds": 8
+      },
+      {
+        "title": "Complaint Ki Copy Milegi",
+        "page": "daily/2026-12-27-am/doc-3.jpg",
+        "box": [
+          0.0661,
+          0.1328,
+          0.8228,
+          0.0695
+        ],
+        "quote": "Every e-commerce entity shall provide the complainant with a copy of the complaint as recorded by its grievance officer.",
+        "decoded": "Har e-commerce entity complainant ko grievance officer ke record ki hui complaint ki copy dega",
+        "proof": {
+          "source": "PIB Release ID 2308759 · Consumer Protection (E-Commerce) (Amendment) Rules, 2026 (10 Sep 2026)",
+          "page": "Key Amendments: Consumer complaints",
+          "date": "10 Sep 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 3: Har e-commerce entity ko complainant ko wohi complaint ki copy deni hogi jo grievance officer ne record ki.",
+        "tts": "तीसरा point. हर e-commerce entity को complainant को वही complaint की copy देनी होगी जो grievance officer ने record की.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Rules 1 January 2027 se lagu",
+        "Dark patterns: yearly self-audit + compliance certificate",
+        "Marketplace: return/refund, warranty, delivery details dikhani hongi"
+      ],
+      "prop": "rupee",
+      "caption": "Aap par asar: Online shopping mein discount ka price history check karna aasaan hoga. Platforms ko dark patterns par yearly self-audit aur compliance certificate dikhana hoga. Aapne kabhi fake discount dekha? Comment karo!",
+      "tts": "आप पर असर. Online shopping में discount की price history check करना आसान होगा. Platforms को dark patterns पर yearly self-audit और compliance certificate दिखाना होगा. आपने कभी fake discount देखा? Comment करो!",
+      "seconds": 11,
+      "proof": {
+        "source": "PIB Release ID 2308759 · Consumer Protection (E-Commerce) (Amendment) Rules, 2026 (10 Sep 2026)",
+        "page": "Key Amendments: Dark patterns, Seller and product information; last para",
+        "date": "10 Sep 2026"
+      }
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par. Subscribe Unpaper — Decode What Matters.",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर. Subscribe करो Unpaper — Decode What Matters.",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Aapne kabhi fake discount dekha?",
+    "nextTeaser": "Next: ek aur RBI / SEBI document",
+    "commentAt": 37,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Online Discount Fake? 1 Jan 2027 Se Naya E-Commerce Rule #shorts",
+    "description": "PIB (Ministry of Consumer Affairs, Food & Public Distribution), 10 Sep 2026: the Consumer Protection (E-Commerce) (Amendment) Rules, 2026 shall come into force from January 1, 2027. Where a price reduction is announced, the reduced price and prior price shall both be displayed (prior price: the lowest price at which the goods or services were offered during the 30 days preceding the announcement); sponsored listings shall be identified through clear and prominent disclosures; every e-commerce entity shall provide the complainant with a copy of the complaint as recorded by its grievance officer. Consumer Affairs Secretary reconfirmed the 1 January start on 24 Dec 2026.\nOfficial PIB release: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2308759\nInstagram: https://www.instagram.com/unpaper.ai\nFacebook: https://www.facebook.com/profile.php?id=61596651637282\nInformation only, not legal advice.\n#ConsumerRights #Ecommerce #Unpaper",
+    "tags": [
+      "new e-commerce rules 1 January 2027",
+      "Consumer Protection E-Commerce Amendment Rules 2026",
+      "prior price 30 days discount",
+      "fake discount rule India",
+      "sponsored listing disclosure",
+      "dark patterns e-commerce India",
+      "online shopping rules India 2027",
+      "Department of Consumer Affairs",
+      "PIB e-commerce rules",
+      "e-commerce complaint copy grievance officer",
+      "Rule Badla",
+      "Unpaper",
+      "Decode What Matters"
+    ],
+    "caption": "Online 'big discount' ka sach? 🛒 PIB (Consumer Affairs): 1 Jan 2027 se discount ke saath prior price dikhana hoga (pichhle 30 din ka lowest), sponsored listings clearly marked, aur complaint ki copy milegi.\n\nSave karo, share karo. Full breakdown YouTube pe: @Unpaper\nOfficial PIB release: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2308759\n#ConsumerRights #Ecommerce #OnlineShopping #Discount #DarkPatterns #PersonalFinance #IndiaConsumer #ConsumerAffairs #MoneyTips #ShoppingTips #Amazon #Flipkart #FinancialLiteracy #Unpaper #DecodeWhatMatters",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2308759 | Instagram: https://www.instagram.com/unpaper.ai | Kaunsa document decode karein? Comment karo."
+}

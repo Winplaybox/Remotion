@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-26",
+  "slot": "pm",
+  "id": "ep-2026-12-26-pm-rbi-fastag-upi-offline",
+  "series": "Rule Badla",
+  "title": "FASTag UPI Se Link? RBI Ka Naya Rule 24 Dec #shorts",
+  "sourceUrl": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13808&Mode=0",
+  "source": {
+    "title": "Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026",
+    "date": "24 Dec 2026",
+    "issuer": "Reserve Bank of India"
+  },
+  "script": {
+    "hook": {
+      "number": "FASTag + UPI",
+      "line": "FASTag Ab UPI Se Link Hoga?",
+      "caption": "RBI ke 24 Dec 2026 Directions: FASTag ke saath non-bank PPIs, cards aur UPI link karne ki permission.",
+      "tts": "RBI के चौबीस December दो हज़ार छब्बीस के Directions: FASTag के साथ non-bank PPIs, cards और UPI link करने की permission.",
+      "seconds": 5,
+      "proof": {
+        "source": "RBI/DPSS/2026-27/485 · Payment Systems – Miscellaneous Directions, 2026 (24 Dec 2026)",
+        "page": "Para 10.1",
+        "date": "24 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "RBI: Payment Systems – Miscellaneous Directions",
+      "issuer": "Reserve Bank of India",
+      "date": "24 Dec 2026",
+      "caption": "Document: RBI ke Payment Systems – Miscellaneous Directions, 2026. Effective immediately from the date of issuance.",
+      "tts": "Document है RBI के Payment Systems – Miscellaneous Directions, दो हज़ार छब्बीस. Date of issuance से effective immediately.",
+      "seconds": 6,
+      "image": "daily/2026-12-26-pm/doc-1.jpg",
+      "proof": {
+        "source": "RBI/DPSS/2026-27/485 · Payment Systems – Miscellaneous Directions, 2026 (24 Dec 2026)",
+        "page": "Para 1.1",
+        "date": "24 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "FASTag: UPI, Cards, PPIs Link",
+        "page": "daily/2026-12-26-pm/doc-2.jpg",
+        "box": [
+          0.0661,
+          0.2274,
+          0.867,
+          0.1128
+        ],
+        "quote": "In order to further broad base the NETC system by allowing more payment choices, all authorised payment systems and instruments [non-bank PPIs, cards and Unified Payments Interface (UPI)] shall be permitted for linking with the FASTags, which can be used for various types of payments (vehicle toll, parking fee, etc.).",
+        "decoded": "FASTag se non-bank PPIs, cards aur UPI link karne ki permission (toll, parking fee etc.)",
+        "proof": {
+          "source": "RBI/DPSS/2026-27/485 · Payment Systems – Miscellaneous Directions, 2026 (24 Dec 2026)",
+          "page": "Para 10.1",
+          "date": "24 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 1: FASTag ke saath non-bank PPIs, cards aur UPI link ho sakte hain — toll, parking fee wagairah ke liye.",
+        "tts": "पहला point. FASTag के साथ non-bank PPIs, cards और UPI link हो सकते हैं. Toll, parking fee वगैरह के लिए.",
+        "seconds": 9
+      },
+      {
+        "title": "UPI Par Credit Line",
+        "page": "daily/2026-12-26-pm/doc-3.jpg",
+        "box": [
+          0.0661,
+          0.1544,
+          0.8571,
+          0.1345
+        ],
+        "quote": "Under this facility, payments through a pre-sanctioned credit line issued by a Scheduled Commercial Bank (excluding Payment Banks and Regional Rural Banks) to individuals, with prior consent of the individual customer, are enabled for transactions using UPI.",
+        "decoded": "Pre-sanctioned credit line se UPI payment, individual ki prior consent ke saath; Payment Banks aur RRBs excluded",
+        "proof": {
+          "source": "RBI/DPSS/2026-27/485 · Payment Systems – Miscellaneous Directions, 2026 (24 Dec 2026)",
+          "page": "Para 11.1",
+          "date": "24 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 2: Scheduled Commercial Bank ki pre-sanctioned credit line se UPI payment, customer ki prior consent ke saath. Payment Banks aur RRBs excluded.",
+        "tts": "दूसरा point. Scheduled Commercial Bank की pre-sanctioned credit line से UPI payment, customer की prior consent के साथ. Payment Banks और Regional Rural Banks excluded.",
+        "seconds": 10
+      },
+      {
+        "title": "Offline Payment: ₹500 / ₹2,000",
+        "page": "daily/2026-12-26-pm/doc-4.jpg",
+        "box": [
+          0.0661,
+          0.1909,
+          0.8439,
+          0.0695
+        ],
+        "quote": "The upper limit of an offline payment transaction shall be ₹500. The total limit for offline transactions on a payment instrument shall be ₹2,000 at any point in time.",
+        "decoded": "Offline payment: upper limit ₹500 per transaction, total limit ₹2,000 at any point in time",
+        "proof": {
+          "source": "RBI/DPSS/2026-27/485 · Payment Systems – Miscellaneous Directions, 2026 (24 Dec 2026)",
+          "page": "Para 6.1(e)",
+          "date": "24 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 3: Offline payment ki upper limit ₹500 per transaction, aur payment instrument par total limit ₹2,000 at any point in time.",
+        "tts": "तीसरा point. Offline payment की upper limit पाँच सौ रुपये per transaction, और payment instrument पर total limit दो हज़ार रुपये at any point in time.",
+        "seconds": 10
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Directions effective immediately (Para 1.1)",
+        "FASTag (NETC): AFA / pre-transaction alert ki zaroorat nahi",
+        "Credit line terms: bank ki Board-approved policy"
+      ],
+      "prop": "rupee",
+      "caption": "Aap par asar: FASTag transactions bina Additional Factor of Authentication ho sakte hain. UPI credit line ke terms bank ki Board-approved policy se tay honge. Aap FASTag kaise recharge karte ho? Comment karo!",
+      "tts": "आप पर असर. FASTag transactions बिना Additional Factor of Authentication हो सकते हैं. UPI credit line के terms bank की Board approved policy से तय होंगे. आप FASTag कैसे recharge करते हो? Comment करो!",
+      "seconds": 11,
+      "proof": {
+        "source": "RBI/DPSS/2026-27/485 · Payment Systems – Miscellaneous Directions, 2026 (24 Dec 2026)",
+        "page": "Para 1.1, 10.3, 11.2",
+        "date": "24 Dec 2026"
+      }
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par. Subscribe Unpaper — Decode What Matters.",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर. Subscribe करो Unpaper — Decode What Matters.",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Aap FASTag kaise recharge karte ho?",
+    "nextTeaser": "Next: ek aur RBI / SEBI document",
+    "commentAt": 37,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "FASTag UPI Se Link? RBI Ka Naya Rule 24 Dec #shorts",
+    "description": "RBI (Payment Systems – Miscellaneous) Directions, 2026, RBI/DPSS/2026-27/485, dated 24 Dec 2026, effective immediately from the date of issuance. Para 10.1: all authorised payment systems and instruments (non-bank PPIs, cards and UPI) shall be permitted for linking with FASTags. Para 11.1: payments through a pre-sanctioned credit line issued by a Scheduled Commercial Bank (excluding Payment Banks and Regional Rural Banks) to individuals, with prior consent, are enabled for UPI transactions. Para 6.1(e): the upper limit of an offline payment transaction shall be Rs 500, and the total limit for offline transactions on a payment instrument Rs 2,000 at any point in time.\nOfficial RBI Directions: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13808&Mode=0\nInstagram: https://www.instagram.com/unpaper.ai\nFacebook: https://www.facebook.com/profile.php?id=61596651637282\nInformation only, not financial or legal advice.\n#RBI #FASTag #Unpaper",
+    "tags": [
+      "RBI FASTag UPI link",
+      "FASTag linked to UPI",
+      "RBI payment systems miscellaneous directions 2026",
+      "UPI credit line RBI",
+      "UPI offline payment limit 500",
+      "RBI directions 24 December 2026",
+      "NETC FASTag new rule",
+      "UPI Lite offline limit",
+      "pre-sanctioned credit line UPI",
+      "RBI new rules December 2026",
+      "Rule Badla",
+      "Unpaper",
+      "Decode What Matters"
+    ],
+    "caption": "FASTag ab UPI ya card se link? 🚗 RBI (24 Dec 2026, effective immediately): FASTag ke liye non-bank PPIs, cards aur UPI allowed; UPI par pre-sanctioned credit line; offline payment ₹500 per transaction, total ₹2,000.\n\nSave karo, share karo. Full breakdown YouTube pe: @Unpaper\nOfficial RBI Directions: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13808&Mode=0\n#RBI #FASTag #UPI #DigitalPayments #Toll #CreditLine #PersonalFinance #BankingRules #IndiaFinance #MoneyTips #RBIRules #UPIPayments #FinancialLiteracy #Unpaper #DecodeWhatMatters",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Source: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13808&Mode=0 | Instagram: https://www.instagram.com/unpaper.ai | Kaunsa document decode karein? Comment karo."
+}
