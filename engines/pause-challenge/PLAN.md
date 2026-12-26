@@ -15,9 +15,9 @@ Check each food or animal "day" once on the web before naming it in a caption; i
 | 17 | 8 Jan | Tiny Rescue | raindrop | drop outline above a thirsty flower | SAVE THE FLOWER | Can You Give This Flower A Drop? 🌧️ | done (`raindrop.py`) |
 | 18 | 9 Jan | Satisfy the Scene | lemon wedge | rim of a lemonade glass | LEMON DROP! | Can You Nail The Lemon Placement? 🍋 | done (`lemon.py`) |
 | 19 | 10 Jan | Seasonal Switch | carrot nose | snowman's face | NOSE IT! | Can You Complete This Snowman? ⛄ | done (`snowman.py`) |
-| 20 | 11 Jan | Cozy Moments | glass of milk | spot next to a plate of cookies (National Milk Day) | MILK IT! | Can You Land The Perfect Glass? 🥛 | |
-| 21 | 12 Jan | Perfect Fit | toy rocket | dock of a space station (ChatGPT's plug and socket is out: children copy it) | DOCK IT! | Can You Dock The Rocket? 🚀 | |
-| 22 | 13 Jan | Tiny Rescue | star sticker | empty spot on a decorated notebook (National Sticker Day) | STICK IT! | Can You Place This Sticker Perfectly? ⭐ | |
+| 20 | 11 Jan | Cozy Moments | glass of milk | spot next to a plate of cookies (National Milk Day) | MILK IT! | Can You Land The Perfect Glass? 🥛 | done (`milk.py`) |
+| 21 | 12 Jan | Perfect Fit | toy rocket | dock of a space station (ChatGPT's plug and socket is out: children copy it) | DOCK IT! | Can You Dock The Rocket? 🚀 | done (`rocket.py`) |
+| 22 | 13 Jan | Tiny Rescue | star sticker | empty spot on a decorated notebook (National Sticker Day) | STICK IT! | Can You Place This Sticker Perfectly? ⭐ | done (`sticker.py`) |
 | 23 | 14 Jan | Satisfy the Scene | meatball | top of a spaghetti plate | PASTA TIME! | Can You Land The Perfect Meatball? 🍝 | |
 | 24 | 15 Jan | Seasonal Switch | bagel | centre of a breakfast plate (National Bagel Day) | BAGEL FIT! | Can You Land The Bagel Perfectly? 🥯 | |
 | 25 | 16 Jan | Cozy Moments | bookmark | inside an open book | BOOK IT! | Can You Place The Bookmark Just Right? 📖 | |
