@@ -9,7 +9,7 @@ Swap the order when results show which kind holds viewers best.
 | 5 (done) | Refrigerator: the cooling loop | A fridge does not make cold, it moves heat |
 | 6 (done) | Automatic transmission: planetary gears | It changes gear without ever letting go |
 | 7 (done) | Vending machine: the coil | How it knows your snack dropped |
-| 8 | Toilet flush: the siphon | No motor, no power, still that strong |
+| 8 (done) | Toilet flush: the siphon | One bucket and it flushes itself |
 | 9 | Jet engine | Most of the air never touches fire |
 | 10 | Ballpoint pen click | The tiny cam you press every day |
 | 11 | Car differential | In a turn your wheels cannot spin alike |

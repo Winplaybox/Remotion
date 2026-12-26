@@ -33,5 +33,6 @@ Real 3D in three.js, filmed frame by frame in headless Chromium. Voice = Kokoro 
 | 5 | fridge |
 | 6 | gearbox |
 | 7 | vending |
+| 8 | toilet |
 
 Next topics: `PLAN.md`.

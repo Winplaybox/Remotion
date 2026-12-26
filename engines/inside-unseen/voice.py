@@ -79,6 +79,17 @@ S={
 "A falling snack breaks it. No break? The machine knows you got nothing.",
 "So many machines keep turning until it falls. And if it never does, you get your money back.",
 "Has one ever eaten your money?"]),
+'toilet':('am_michael',1.08,[
+"Pour a bucket into a toilet, and it flushes itself. No handle.",
+"No motor. No power. So what's pulling?",
+"Look behind the bowl. The drain climbs up, over a hump, then drops.",
+"Add just a cup, and it dribbles over. No flush.",
+"But pour fast, and water fills the whole tube. The air gets shoved out.",
+"Now the water falling down the back drags the rest up and over. That's a siphon.",
+"The bowl empties, until the tube gulps air. That's the gurgle.",
+"Your handle does the same trick, with a whole tank at once.",
+"And the water left behind? It blocks the smell from the sewer.",
+"So, lid up or lid down when you flush?"]),
 }
 if __name__=='__main__':
     k=Kokoro('kokoro-v1.0.onnx','voices-v1.0.bin')
