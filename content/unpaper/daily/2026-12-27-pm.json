@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-27",
+  "slot": "pm",
+  "id": "ep-2026-12-27-pm-rbi-wilful-defaulter-50l",
+  "series": "Rule Badla",
+  "title": "30% Defaulters = Sirf 0.6% Paisa? RBI Rule #shorts",
+  "sourceUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64107",
+  "source": {
+    "title": "Draft Reserve Bank of India (Commercial Banks - Treatment of Wilful Defaulters and Large Defaulters) Directions, 2026",
+    "date": "02 Dec 2026",
+    "issuer": "Reserve Bank of India"
+  },
+  "script": {
+    "hook": {
+      "number": "30% = 0.6%",
+      "line": "RBI Defaulter Rule Badla!",
+      "caption": "30% loan defaulters ke paas sirf 0.6% paisa? RBI 27 saal purana rule badal raha hai!",
+      "tts": "तीस percent loan defaulters के पास सिर्फ़ zero point six percent पैसा? RBI सत्ताईस साल पुराना rule बदलने जा रहा है!",
+      "seconds": 4,
+      "proof": {
+        "source": "RBI PR 2026-2027/1629",
+        "page": "Para 2 · 02 Dec 2026",
+        "date": "02 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "RBI: Draft Wilful Defaulters Directions, 2026",
+      "issuer": "Reserve Bank of India",
+      "date": "02 Dec 2026",
+      "image": "daily/2026-12-27-pm/doc-1.jpg",
+      "caption": "Official RBI Press Release (02 Dec 2026): April 1, 1999 ke baad pehli baar Wilful Defaulter threshold aur process badalne ka draft.",
+      "tts": "यह RBI की official press release है, दो December दो हज़ार छब्बीस की, जिसमें Wilful Defaulter rule बदलने का draft जारी किया गया.",
+      "seconds": 6,
+      "proof": {
+        "source": "RBI PR 2026-2027/1629",
+        "page": "Para 1 · 02 Dec 2026",
+        "date": "02 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "1999 Se ₹25 Lakh Limit Fixed Thi",
+        "page": "daily/2026-12-27-pm/doc-1.jpg",
+        "box": [
+          0.0655,
+          0.2282,
+          0.7934,
+          0.0414
+        ],
+        "quote": "The extant threshold of ₹25 lakh for classification of a borrower as wilful defaulter has remained unchanged since 1999.",
+        "decoded": "1999 se ₹25 lakh par stuck Wilful Defaulter limit ab 1 April 2027 se ₹50 lakh karne ka proposal",
+        "proof": {
+          "source": "RBI PR 2026-2027/1629",
+          "page": "Para 2",
+          "date": "02 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 1: 1999 se kisi bhi ₹25 lakh default par Wilful Defaulter tag lag sakta tha — par RBI ab limit ₹50 lakh karne ja raha hai. Kyun?",
+        "tts": "पहला point. उन्नीस सौ निन्यानवे से पच्चीस लाख रुपये पर Wilful Defaulter tag लग सकता था — पर अब limit पचास लाख करने का proposal है. आख़िर क्यों?",
+        "seconds": 9
+      },
+      {
+        "title": "Twist: 30% Cases Mein Sirf 0.6% Paisa!",
+        "page": "daily/2026-12-27-pm/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.1198,
+          0.8499,
+          0.0987
+        ],
+        "quote": "Further, data indicates that wilful defaulters with outstanding amounts below ₹50 lakh constitute about 30 per cent of total cases by number but account for only about 0.6 per cent of the total outstanding liabilities of wilful defaulters. Taking this into account, along with the operational challenges faced by banks, the draft Directions propose to raise the threshold for classification and reporting of wilful defaulters from ₹25 lakh to ₹50 lakh prospectively, with effect from April 1, 2027.",
+        "decoded": "Twist: ₹50L se kam cases sankhya mein 30% hain par kul bakaya paise mein sirf 0.6%! Isliye 1 Apr 2027 se ₹50L limit",
+        "proof": {
+          "source": "RBI PR 2026-2027/1629",
+          "page": "Para 2",
+          "date": "02 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! ₹50 lakh se kam defaulters total cases mein 30% hain, par total defaulted paise mein sirf 0.6%!",
+        "tts": "यही सबसे बड़ा twist है! पचास लाख से कम वाले defaulters संख्या में तीस percent हैं, पर कुल बकाया पैसे में सिर्फ़ zero point six percent!",
+        "seconds": 10
+      },
+      {
+        "title": "2-Stage Committee Khatam, Fast Action",
+        "page": "daily/2026-12-27-pm/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.3075,
+          0.8026,
+          0.0794
+        ],
+        "quote": "The existing two-stage process involving Identification Committee and Review Committee will be replaced with a one stage process involving a Competent Authority designated under the RE's Board-approved policy, with suitable safeguards to ensure the principles of natural justice; and A Special Committee of the Board will review material cases of wilful default.",
+        "decoded": "2-stage committee ki jagah 1-stage Competent Authority + bade cases ke liye Board ki Special Committee",
+        "proof": {
+          "source": "RBI PR 2026-2027/1629",
+          "page": "Para 3",
+          "date": "02 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 3: Purani two-stage Identification & Review Committee khatam — ab ek Competent Authority decision legi aur Board ki Special Committee bade cases dekhegi.",
+        "tts": "तीसरा point. पुरानी two-stage committee ख़त्म करके अब एक Competent Authority फैसला लेगी और बड़े cases Board की Special Committee देखेगी.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "1 April 2027 se ₹50 lakh+ bade defaulters par banks ka pura focus",
+        "28 December 2026 tak aap RBI Connect 2 Regulate par feedback de sakte ho",
+        "Kya ₹50 lakh limit badhana sahi hai? Comment karo"
+      ],
+      "proof": {
+        "source": "RBI PR 2026-2027/1629",
+        "page": "Para 2–5",
+        "date": "02 Dec 2026"
+      },
+      "prop": "rupee",
+      "caption": "Aap par asar: Banks chhote ₹25-50L paperwork ki jagah bade defaulters par focus kar payenge, aur 28 Dec 2026 tak public comments khule hain. Kya ₹50 lakh limit badhana sahi hai? Comment karo!",
+      "tts": "आप पर असर. अब banks बड़े defaulters पर तेज़ी से action ले पाएँगे, और अट्ठाईस December तक आप भी अपना feedback दे सकते हैं. क्या पचास लाख limit बढ़ाना सही है? Comment करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — kyunki kya aapko pata hai...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — क्योंकि क्या आपको पता है...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya ₹50 lakh limit badhana sahi hai?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: ₹546 Cr Trading Academy Court Case!",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "30% Defaulters = Sirf 0.6% Paisa? RBI Rule #shorts",
+    "description": "RBI Press Release 2026-2027/1629 (02 Dec 2026) proposes raising the Wilful Defaulter threshold from Rs 25 lakh (unchanged since 1999) to Rs 50 lakh from 1 April 2027, because sub-Rs 50L cases are 30% by count but just 0.6% of dues.\nThe draft also replaces the two-stage Identification/Review Committee process with a single-stage Competent Authority and Board Special Committee review, with public comments open until 28 Dec 2026.\nOfficial RBI Release: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64107 #RBI #WilfulDefaulter #BankLoan #FinanceIndia #Unpaper",
+    "tags": [
+      "RBI wilful defaulter new rule 2026",
+      "wilful defaulter limit 50 lakh",
+      "RBI draft directions 2026",
+      "bank loan defaulter India",
+      "RBI 30 percent 0.6 percent",
+      "Unpaper"
+    ],
+    "caption": "30% loan defaulters ke paas sirf 0.6% paisa! 📊🏦 RBI ne 1999 se fixed ₹25 lakh Wilful Defaulter limit ko 1 April 2027 se ₹50 lakh karne ka draft nikala hai.\n\nOfficial RBI Release: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64107\n#RBI #WilfulDefaulter #BankLoan #FinanceIndia #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "FAIR?"
+}

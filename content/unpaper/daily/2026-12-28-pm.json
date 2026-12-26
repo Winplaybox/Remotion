@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-28",
+  "slot": "pm",
+  "id": "ep-2026-12-28-pm-sc-magistrate-salary-compensation",
+  "series": "Fine Print",
+  "title": "Judge Ki Salary Se ₹1 Lakh Fine! SC Ka Order #shorts",
+  "sourceUrl": "https://www.verdictum.in/pdf_upload/2026/12/18/7368120266150177295judgement18-dec-2026watermark-1789670.pdf",
+  "source": {
+    "title": "Praveen Kumar v. The State of Bihar & Anr. (2026 INSC 1396 · MA No. 3628 of 2026 in SLP (Crl) No. 18205 of 2026)",
+    "date": "18 Dec 2026",
+    "issuer": "Supreme Court of India (J.B. Pardiwala & K. Vinod Chandran, JJ.)"
+  },
+  "script": {
+    "hook": {
+      "number": "₹1,00,000",
+      "line": "Magistrate Ki Salary Se Fine!",
+      "caption": "Supreme Court ka bail order hone ke baad bhi 6 din jail? SC ne seedha Magistrate ki salary se ₹1 lakh vasoolne ka order diya!",
+      "tts": "Supreme Court का bail order होने के बाद भी छह दिन jail? अब Supreme Court ने सीधा Magistrate की salary से एक लाख रुपये वसूलने का order दिया!",
+      "seconds": 4,
+      "proof": {
+        "source": "SC · 2026 INSC 1396",
+        "page": "p.7 · Para 11",
+        "date": "18 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "Praveen Kumar v. State of Bihar (SC)",
+      "issuer": "Supreme Court of India · 2026 INSC 1396",
+      "date": "18 Dec 2026",
+      "image": "daily/2026-12-28-pm/doc-1.jpg",
+      "caption": "Official SC Judgment (18 Dec 2026, 2026 INSC 1396): US-based engineer ko bail order ke bawajood jail bhejne par Magistrate par bada action.",
+      "tts": "यह Supreme Court का अठारह December दो हज़ार छब्बीस का landmark order है, जिसमें एक Magistrate द्वारा SC का bail order न मानने पर सख़्त कार्रवाई हुई.",
+      "seconds": 6,
+      "proof": {
+        "source": "SC · 2026 INSC 1396",
+        "page": "Cover · p.1",
+        "date": "18 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "SC Bail Order Ke Bawajood 6 Din Jail",
+        "page": "daily/2026-12-28-pm/doc-2.jpg",
+        "box": [
+          0.1957,
+          0.1298,
+          0.7218,
+          0.1012
+        ],
+        "quote": "observing that the conduct of the applicant indicates that he is not willing to face trial or cooperate in the trial, the bail application was rejected; clearly in contempt of our orders.",
+        "decoded": "SC ne surrender par bail order diya tha, par Magistrate ne order quote karke bhi bail reject ki — 6 din jail",
+        "proof": {
+          "source": "SC · 2026 INSC 1396",
+          "page": "p.3–5 · Para 3, 7–8",
+          "date": "18 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 1: US se lautne par SC ne bail order diya tha. Magistrate ne order ka quote khud likha, phir bhi 19 Nov ko bail reject kar 6 din jail bheja! SC mein Magistrate ne kya kaha?",
+        "tts": "पहला point. America से लौटने पर SC ने bail order दिया था. Magistrate ने खुद वो order अपने फैसले में लिखा, फिर भी छह दिन के लिए jail भेज दिया! पर SC में उन्होंने क्या बहाना दिया?",
+        "seconds": 9
+      },
+      {
+        "title": "Twist: Court Mein Imperious Silence!",
+        "page": "daily/2026-12-28-pm/doc-3.jpg",
+        "box": [
+          0.1957,
+          0.247,
+          0.7218,
+          0.1793
+        ],
+        "quote": "When we pointed out that the order was referred to in the application filed for bail, the operative portion of which he had also extracted in his order he had absolutely no explanation for his conduct and confronted us with an imperious silence.",
+        "decoded": "Twist: Pehle kaha order nahi mila, jab SC ne unhi ka likha quote dikhaya toh Magistrate bilkul chup!",
+        "proof": {
+          "source": "SC · 2026 INSC 1396",
+          "page": "p.3 · Para 4",
+          "date": "18 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! Pehle Magistrate bole order communicate nahi hua — jab SC ne unhi ke order mein likha quote dikhaya, toh woh chup ho gaye!",
+        "tts": "यही सबसे बड़ा twist है! पहले Magistrate बोले order मिला नहीं था — पर जब SC ने उन्हीं के फैसले में लिखा quote दिखाया, तो उनके पास कोई जवाब नहीं था!",
+        "seconds": 10
+      },
+      {
+        "title": "Salary Se ₹1 Lakh + Criminal Court Se Bahar",
+        "page": "daily/2026-12-28-pm/doc-4.jpg",
+        "box": [
+          0.1957,
+          0.1689,
+          0.7219,
+          0.1402
+        ],
+        "quote": "We also direct that the petitioner herein who suffered incarceration shall be paid Rs. 1,00,000/- as compensation by the State which shall be recovered from the salary of the Officer in 10 instalments",
+        "decoded": "Magistrate criminal court se hataaye gaye, training order, aur ₹1 lakh compensation 10 salary kiston mein vasooli",
+        "proof": {
+          "source": "SC · 2026 INSC 1396",
+          "page": "p.6–7 · Para 10–11",
+          "date": "18 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 3: SC ne Magistrate ko bina training criminal jurisdiction se hataya, service record mein note lagaya, aur ₹1 lakh compensation unki salary se 10 kiston mein kaatne ka order diya!",
+        "tts": "तीसरा point. SC ने Magistrate को criminal court से हटाकर training पर भेजा, service record में सख़्त टिप्पणी दर्ज की, और एक लाख रुपये उनकी salary से काटने का order दिया!",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Bail application mein hamesha SC/HC order number aur website copy attach karein",
+        "Galat custody par ab personal judicial accountability aur compensation possible hai",
+        "Kya galat jail bhejne par salary se compensation hona chahiye? Comment karo"
+      ],
+      "proof": {
+        "source": "SC · 2026 INSC 1396",
+        "page": "p.6–7 · Para 9–11",
+        "date": "18 Dec 2026"
+      },
+      "prop": "gavel",
+      "caption": "Aap par asar: Superior court ka order ignore hona rule of law ke khilaf hai — hamesha uploaded order copy saath rakhein. Kya galat custody par salary se compensation hona chahiye? Comment karo!",
+      "tts": "आप पर असर. किसी भी court के सामने SC या HC का order रखते वक्त certified copy ज़रूर लगाएँ. क्या गलत custody पर salary से compensation मिलना चाहिए? Comment करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — kyunki agar kisi ko...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — क्योंकि अगर किसी को...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya galat custody par salary se compensation hona chahiye?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: Free Offline AI vs Cloud AI — 45x Shock!",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Judge Ki Salary Se ₹1 Lakh Fine! SC Ka Order #shorts",
+    "description": "Supreme Court of India (2026 INSC 1396, Praveen Kumar v. State of Bihar, 18 Dec 2026) ordered Rs 1,00,000 compensation to an accused jailed for 6 days despite an SC bail direction, to be recovered from the Magistrate's salary in 10 instalments.\nThe Bench also removed SDJM Sandeep Sahil from criminal jurisdiction pending judicial training and placed condemnation on his Confidential Record.\nOfficial SC PDF: https://www.verdictum.in/pdf_upload/2026/12/18/7368120266150177295judgement18-dec-2026watermark-1789670.pdf #SupremeCourt #BailOrder #JudicialAccountability #IndianLaw #Unpaper",
+    "tags": [
+      "Supreme Court magistrate salary fine",
+      "Praveen Kumar State of Bihar 2026 INSC 1396",
+      "SC 1 lakh compensation magistrate",
+      "bail order contempt India",
+      "judicial accountability Supreme Court",
+      "Unpaper"
+    ],
+    "caption": "Supreme Court ka bail order hone ke baad bhi 6 din jail! ⚖️🚫 SC (2026 INSC 1396) ne Magistrate ko criminal court se hataya aur ₹1,00,000 compensation unki salary se 10 kiston mein vasoolne ka order diya.\n\nOfficial SC PDF: https://www.verdictum.in/pdf_upload/2026/12/18/7368120266150177295judgement18-dec-2026watermark-1789670.pdf\n#SupremeCourt #BailOrder #JudicialAccountability #IndianLaw #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "JUST?"
+}
