@@ -19,16 +19,34 @@ describe("metaCreds", () => {
   const env = { ...process.env };
   const realFetch = global.fetch;
   let graphOk: Record<string, boolean>;
+  let linkedAccount: string | undefined;
+  let linkedStatus: number;
+  let linkedNetworkError: boolean;
+  let linkedCalls: string[];
   beforeEach(() => {
     Object.assign(process.env, { SUPABASE_URL: "https://sb.test", SUPABASE_SERVICE_ROLE_KEY: "sk", T_PAGE_ID: "p-secret", T_IG_USER_ID: "ig-secret", T_PAGE_TOKEN: "secret-tok" });
     graphOk = { "secret-tok": false, "dash-tok": true };
+    linkedAccount = "ig-secret";
+    linkedStatus = 200;
+    linkedNetworkError = false;
+    linkedCalls = [];
     global.fetch = (async (url: string) => {
       if (url.includes("/rpc/videobot_social_get")) return new Response(JSON.stringify({ page_id: "p-dash", ig_user_id: "ig-dash", board_id: "", token_enc: seal("dash-tok"), refresh_enc: "", expires_at: null }));
-      const tok = new URL(url).searchParams.get("access_token")!;
-      return graphOk[tok] ? new Response(JSON.stringify({ id: "1" })) : new Response(JSON.stringify({ error: { code: 190, message: "Session has expired" } }), { status: 400 });
+      const request = new URL(url);
+      const tok = request.searchParams.get("access_token")!;
+      if (request.pathname.endsWith("/me")) {
+        return graphOk[tok] ? new Response(JSON.stringify({ id: "1" })) : new Response(JSON.stringify({ error: { code: 190, message: "Session has expired" } }), { status: 400 });
+      }
+      if (request.searchParams.get("fields") === "instagram_business_account") {
+        linkedCalls.push(url);
+        if (linkedNetworkError) throw new Error("network unavailable");
+        if (linkedStatus !== 200) return new Response(JSON.stringify({ error: { message: "Graph unavailable" } }), { status: linkedStatus });
+        return new Response(JSON.stringify(linkedAccount ? { instagram_business_account: { id: linkedAccount } } : { id: request.pathname.slice(1) }));
+      }
+      return new Response(JSON.stringify({ id: "1" }));
     }) as typeof fetch;
   });
-  afterEach(() => { process.env = { ...env }; global.fetch = realFetch; });
+  afterEach(() => { process.env = { ...env }; global.fetch = realFetch; jest.restoreAllMocks(); });
 
   it("uses a working secret token", async () => {
     graphOk["secret-tok"] = true;
@@ -37,8 +55,9 @@ describe("metaCreds", () => {
   });
 
   it("falls back to the dashboard connection when the secret token has expired", async () => {
+    linkedAccount = "ig-dash-linked";
     const { metaCreds } = await import("../scripts/publish/social-accounts");
-    expect(await metaCreds("chakra-puzzle", { metaSecretPrefix: "T" })).toMatchObject({ pageToken: "dash-tok", pageId: "p-dash", igUserId: "ig-dash", source: "dashboard" });
+    expect(await metaCreds("chakra-puzzle", { metaSecretPrefix: "T" })).toMatchObject({ pageToken: "dash-tok", pageId: "p-dash", igUserId: "ig-dash-linked", source: "dashboard" });
   });
 
   it("reports no account when every token is dead, instead of failing after the wait", async () => {
@@ -47,5 +66,56 @@ describe("metaCreds", () => {
     const m = await metaCreds("chakra-puzzle", { metaSecretPrefix: "T" });
     expect(m.pageToken).toBeUndefined();
     expect(m.source).toMatch(/expired/);
+  });
+
+  it("uses the linked Instagram account when the configured secret ID is stale", async () => {
+    graphOk["secret-tok"] = true;
+    linkedAccount = "ig-linked";
+    const warn = jest.spyOn(console, "warn").mockImplementation(() => {});
+    const { metaCreds } = await import("../scripts/publish/social-accounts");
+
+    const m = await metaCreds("chakra-puzzle", { metaSecretPrefix: "T" });
+
+    expect(m.igUserId).toBe("ig-linked");
+    expect(warn).toHaveBeenCalledWith("[social] configured Instagram account isn't the one linked to the Facebook page — using the linked account");
+  });
+
+  it("leaves Instagram unavailable when the page has no linked account", async () => {
+    graphOk["secret-tok"] = true;
+    linkedAccount = undefined;
+    const warn = jest.spyOn(console, "warn").mockImplementation(() => {});
+    const { metaCreds } = await import("../scripts/publish/social-accounts");
+
+    const m = await metaCreds("chakra-puzzle", { metaSecretPrefix: "T" });
+
+    expect(m.igUserId).toBeUndefined();
+    expect(warn).toHaveBeenCalledWith("[social] no Instagram account is linked to the Facebook page");
+  });
+
+  it("keeps the configured Instagram ID when Graph returns an error", async () => {
+    graphOk["secret-tok"] = true;
+    linkedStatus = 500;
+    const { metaCreds } = await import("../scripts/publish/social-accounts");
+
+    expect((await metaCreds("chakra-puzzle", { metaSecretPrefix: "T" })).igUserId).toBe("ig-secret");
+  });
+
+  it("keeps the configured Instagram ID when the linked-account lookup has a network error", async () => {
+    graphOk["secret-tok"] = true;
+    linkedNetworkError = true;
+    const { metaCreds } = await import("../scripts/publish/social-accounts");
+
+    expect((await metaCreds("chakra-puzzle", { metaSecretPrefix: "T" })).igUserId).toBe("ig-secret");
+  });
+
+  it("does not look up a linked account when the secret has no page ID", async () => {
+    graphOk["secret-tok"] = true;
+    delete process.env.T_PAGE_ID;
+    const { metaCreds } = await import("../scripts/publish/social-accounts");
+
+    const m = await metaCreds("chakra-puzzle", { metaSecretPrefix: "T" });
+
+    expect(m).toMatchObject({ pageToken: "secret-tok", igUserId: "ig-secret", source: "secrets" });
+    expect(linkedCalls).toHaveLength(0);
   });
 });

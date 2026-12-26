@@ -45,6 +45,28 @@ export async function metaTokenAlive(token: string): Promise<boolean> {
   } catch { return true; }
 }
 
+async function linkedIgUser(pageId: string | undefined, token: string, configuredIgUserId: string | undefined): Promise<string | undefined> {
+  if (!pageId) return configuredIgUserId;
+  const v = process.env.META_GRAPH_API_VERSION ?? "v25.0";
+  try {
+    const r = await fetch(`https://graph.facebook.com/${v}/${encodeURIComponent(pageId)}?fields=instagram_business_account&access_token=${encodeURIComponent(token)}`, { signal: AbortSignal.timeout(20_000) });
+    if (!r.ok) return configuredIgUserId;
+    const d = (await r.json()) as { error?: unknown; instagram_business_account?: { id?: string } };
+    if (d.error) return configuredIgUserId;
+    const linkedId = d.instagram_business_account?.id;
+    if (!linkedId) {
+      console.warn("[social] no Instagram account is linked to the Facebook page");
+      return undefined;
+    }
+    if (configuredIgUserId && linkedId !== configuredIgUserId) {
+      console.warn("[social] configured Instagram account isn't the one linked to the Facebook page — using the linked account");
+    }
+    return linkedId;
+  } catch {
+    return configuredIgUserId;
+  }
+}
+
 /**
  * Secrets first (manual override), then the dashboard connection — but a secret token Meta has expired is skipped,
  * so an old secret can never shadow a fresh dashboard connection. If no live token is left, nothing is posted and
@@ -55,14 +77,22 @@ export async function metaCreds(channel: string, cfg: Pick<ChannelConfig, "metaS
   const dead: string[] = [];
   const secret = process.env[`${p}_PAGE_TOKEN`];
   if (secret) {
-    if (await metaTokenAlive(secret)) return { pageId: process.env[`${p}_PAGE_ID`], igUserId: process.env[`${p}_IG_USER_ID`], pageToken: secret, source: "secrets" };
+    if (await metaTokenAlive(secret)) {
+      const pageId = process.env[`${p}_PAGE_ID`];
+      const configuredIgUserId = process.env[`${p}_IG_USER_ID`];
+      return { pageId, igUserId: await linkedIgUser(pageId, secret, configuredIgUserId), pageToken: secret, source: "secrets" };
+    }
     console.warn(`[social] ${p}_PAGE_TOKEN secret has expired — trying the dashboard connection`);
     dead.push("secret");
   }
   const r = await row(channel, "meta").catch((e: Error) => { console.warn(`[social] ${e.message}`); return null; });
   if (r?.token_enc) {
     const token = unseal(r.token_enc);
-    if (await metaTokenAlive(token)) return { pageId: r.page_id || undefined, igUserId: r.ig_user_id || undefined, pageToken: token, source: "dashboard" };
+    if (await metaTokenAlive(token)) {
+      const pageId = r.page_id || undefined;
+      const configuredIgUserId = r.ig_user_id || undefined;
+      return { pageId, igUserId: await linkedIgUser(pageId, token, configuredIgUserId), pageToken: token, source: "dashboard" };
+    }
     console.warn(`[social] dashboard Meta connection for ${channel} has expired — reconnect it (dashboard → Social)`);
     dead.push("dashboard");
   }

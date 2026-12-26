@@ -27,7 +27,9 @@ describe("social fan-out", () => {
   const realFetch = global.fetch;
   beforeEach(() => {
     // Meta token check (metaTokenAlive): the token is alive.
-    global.fetch = jest.fn(async () => new Response(JSON.stringify({ id: "1" }))) as unknown as typeof fetch;
+    global.fetch = jest.fn(async (url: string) => url.includes("fields=instagram_business_account")
+      ? new Response(JSON.stringify({ instagram_business_account: { id: "ig" } }))
+      : new Response(JSON.stringify({ id: "1" }))) as unknown as typeof fetch;
     jest.useFakeTimers({ doNotFake: ["nextTick", "setImmediate"] });
     jest.setSystemTime(Date.parse("2026-11-09T01:00:00Z"));
     Object.assign(process.env, { META_CHAKRA_PAGE_TOKEN: "t", META_CHAKRA_IG_USER_ID: "ig", META_CHAKRA_PAGE_ID: "pg" });
