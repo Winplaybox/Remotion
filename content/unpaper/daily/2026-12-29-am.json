@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-29",
+  "slot": "am",
+  "id": "ep-2026-12-29-am-arxiv-local-llm-vs-cloud",
+  "series": "Fine Print",
+  "title": "Free Offline AI vs Cloud AI: 45x Shock! #shorts",
+  "sourceUrl": "https://arxiv.org/abs/2612.39960",
+  "source": {
+    "title": "Local Large Language Models on a Consumer Mac Approach Cloud Accuracy but Lag on Long Contexts (arXiv:2612.39960)",
+    "date": "23 Dec 2026",
+    "issuer": "arXiv (cs.CL · Kazakh-British Technical University)"
+  },
+  "script": {
+    "hook": {
+      "number": "55 / 56",
+      "line": "Free Offline AI vs Cloud AI",
+      "caption": "Zero rupee offline AI ne laptop par 55/56 score kiya — aur Cloud AI se pehle jawab shuru kiya! Par ek bada catch hai...",
+      "tts": "Zero रुपये के offline AI ने laptop पर छप्पन में से पचपन score किया — और Cloud AI से पहले जवाब शुरू किया! पर एक बड़ा catch है...",
+      "seconds": 4,
+      "proof": {
+        "source": "arXiv:2612.39960",
+        "page": "p.1 · Abstract",
+        "date": "23 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "Local LLMs on Consumer Mac vs Cloud",
+      "issuer": "arXiv:2612.39960",
+      "date": "23 Dec 2026",
+      "image": "daily/2026-12-29-am/doc-1.jpg",
+      "caption": "Official arXiv Paper (23 Dec 2026): 3 local models (Apple M4 Pro 48GB) aur 7 cloud models (Claude Opus 5.5, GPT-6 Astra, DeepSeek) ka 57 tasks par head-to-head test.",
+      "tts": "यह तेईस December दो हज़ार छब्बीस का arXiv research paper है, जिसमें एक normal laptop AI को सात cloud AI models के सामने सत्तावन tasks पर test किया गया.",
+      "seconds": 6,
+      "proof": {
+        "source": "arXiv:2612.39960",
+        "page": "Cover · p.1",
+        "date": "23 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Laptop AI Scored 55/56 at $0 Cost",
+        "page": "daily/2026-12-29-am/doc-1.jpg",
+        "box": [
+          0.0735,
+          0.4591,
+          0.4233,
+          0.0563
+        ],
+        "quote": "The best local configuration got 55/56 of the graded tasks correct (the best hosted models got 56/56), and returned the first token in 0.19–0.35 s (all hosted models took 0.86–2.30 s).",
+        "decoded": "Local AI: 55/56 score (Cloud 56/56), 0.19–0.35s first token (Cloud 0.86–2.30s), aur $0 per request",
+        "proof": {
+          "source": "arXiv:2612.39960",
+          "page": "p.1 & p.5 · Table III",
+          "date": "23 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 1: Local Qwen3.6 35B-A3B ne 55/56 score kiya (Opus/GPT-6: 56/56) aur 0.25s mein first token diya — woh bhi $0 mein! Par lambi PDF par kya hua?",
+        "tts": "पहला point. Local AI ने पचपन बटा छप्पन score किया और cloud से तीन से चार गुना जल्दी जवाब शुरू किया — वह भी ज़ीरो रुपये में! पर जब लंबी PDF दी गई तो क्या हुआ?",
+        "seconds": 9
+      },
+      {
+        "title": "Twist: 32k Docs Par 19–45x Slow!",
+        "page": "daily/2026-12-29-am/doc-2.jpg",
+        "box": [
+          0.0735,
+          0.4724,
+          0.4233,
+          0.0272
+        ],
+        "quote": "The local configurations (dark) are 19 to 45 times slower than the hosted models (light).",
+        "decoded": "Twist: 32,000-token PDF par local AI 70–89s mein atka jabki cloud 2.0–3.7s mein (19–45x slow!)",
+        "proof": {
+          "source": "arXiv:2612.39960",
+          "page": "p.5 · Table III & Fig. 4",
+          "date": "23 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2 (Twist): Yahi sabse bada twist hai! 32k-token document par local AI ko 70–89 seconds lage, jabki cloud sirf 2.0–3.7 seconds mein nipat gaya — 19 se 45 guna slow!",
+        "tts": "यही सबसे बड़ा twist है! बत्तीस हज़ार token वाले document पर local AI को सत्तर से नवासी seconds लगे, जबकि cloud ने सिर्फ़ दो से चार seconds में जवाब दे दिया!",
+        "seconds": 10
+      },
+      {
+        "title": "MoE Architecture 6.1x Tez Kyun Hai",
+        "page": "daily/2026-12-29-am/doc-3.jpg",
+        "box": [
+          0.0735,
+          0.48,
+          0.4233,
+          0.034
+        ],
+        "quote": "The MoE model was 6.1x faster at generating text (83.7 vs 13.7 tokens/s) and 14x faster at reading an 8k-token prompt.",
+        "decoded": "MoE (3B active params) dense 27B se 6.1x tez generate aur 14x tez prompt read karta hai",
+        "proof": {
+          "source": "arXiv:2612.39960",
+          "page": "p.4 · Table II",
+          "date": "23 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 3: Kyun? MoE model har token pe sirf 3B parameters active rakhta hai — isliye dense 27B se 6.1x tez generate karta hai, par 32k compute limit laptop par heavy padti hai.",
+        "tts": "तीसरा point. Mixture-of-Experts model हर token पर कम parameters चलाता है, इसलिए dense model से छह गुना तेज़ है — पर लंबी PDF में laptop का compute कम पड़ जाता है.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Private docs, coding & overnight batch kaam: offline MoE AI best & ₹0",
+        "Heavy 32k+ PDFs aur instant speed: cloud API abhi bhi 19–45x aage",
+        "Privacy ke liye offline AI ya speed ke liye cloud? Comment karo"
+      ],
+      "proof": {
+        "source": "arXiv:2612.39960",
+        "page": "p.5–6 · Sec IV.F & V.D",
+        "date": "23 Dec 2026"
+      },
+      "prop": "rupee",
+      "caption": "Aap par asar: Confidential files aur coding agents ke liye ek laptop hi ₹0 private AI server ban sakta hai — bas giant PDFs cloud par rakho. Aap offline AI loge ya cloud? Comment karo!",
+      "tts": "आप पर असर. Private files और coding के लिए एक laptop ही ज़ीरो रुपये का AI server बन सकता है — बस भारी PDF के लिए cloud बेहतर है. आप offline AI चुनोगे या cloud? Comment करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par — kyunki sochein agar...",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर — क्योंकि सोचें अगर...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Aap privacy ke liye offline AI chunoge ya speed ke liye cloud?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: naya official RBI / SEBI document",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Free Offline AI vs Cloud AI: 45x Shock! #shorts",
+    "description": "arXiv:2612.39960 (23 Dec 2026) benchmarks a 4-bit MoE local LLM on a 48GB Apple M4 Pro against 7 cloud models across 57 tasks: local scored 55/56 (vs 56/56 cloud) with 0.19-0.35s first-token latency at $0/request.\nHowever, on 32k-token long-context retrieval, local models took 70-89s compared to 2.0-3.7s in the cloud (19-45x slower).\nOfficial Paper: https://arxiv.org/abs/2612.39960 #LocalAI #LLM #PrivacyTech #AIResearch #Unpaper",
+    "tags": [
+      "local LLM vs cloud LLM 2026",
+      "offline AI on laptop Mac M4 Pro",
+      "arXiv 2612.39960",
+      "MoE vs dense LLM speed",
+      "private AI free offline",
+      "Unpaper"
+    ],
+    "caption": "Laptop pe ₹0 Offline AI ne 55/56 score kiya — aur Cloud AI se pehle jawab shuru kiya! 💻⚡ Par 32k-token PDF par 19-45x slow ho gaya! arXiv:2612.39960 decoded.\n\nOfficial Paper: https://arxiv.org/abs/2612.39960\n#LocalAI #LLM #PrivacyTech #AIResearch #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "OFFLINE?"
+}
