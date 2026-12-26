@@ -1675,6 +1675,195 @@ const FABLES: Fable[] = [
           }
     }
   }
+  ,{
+    id: "chintu-and-the-giant-shadow",
+    skies: [DAY, DAY, DUSK, DAY, DAY], night: [false, false, false, false, false],
+    scenes: [
+      () => [...meadow(), CHINTU(320, 1580)],
+      () => [...meadow(), CHINTU(300, 1580, "proud")],
+      () => [...meadow(), CHINTU(300, 1580, "sad")],
+      () => [...meadow(), CHINTU(300, 1580, "happy")],
+      () => [...meadow(), CHINTU(280, 1600), P("moralCard", 540, 1020, { depth: 0.8, at: 0.3, enter: "pop" }) as StoryLayer]
+    ],
+    text: {
+          "hi": {
+                "title": [
+                      "चिंटू और",
+                      "बड़ा साया"
+                ],
+                "moral": [
+                      "डरने से पहले",
+                      "सच जानो"
+                ],
+                "s": [
+                      "गुफा की दीवार पर एक विशालकाय, डरावना साया नाच रहा था!",
+                      "चिंटू डर के मारे ज़ोर से गुर्राया और पीछे की ओर भागने लगा।",
+                      "लेकिन तभी साया हंस पड़ा—सामने सिर्फ नन्हा जुगनू अपनी लालटेन लिए खड़ा था!",
+                      "चिंटू खिलखिला उठा, और दोनों ने मिलकर गुफा के अंधेरे को रोशन कर दिया।"
+                ]
+          },
+          "es": {
+                "title": [
+                      "Chintu y la",
+                      "gran sombra"
+                ],
+                "moral": [
+                      "Mira de cerca",
+                      "antes de temer"
+                ],
+                "s": [
+                      "¡Una sombra gigante y temible bailaba sobre la pared de la cueva!",
+                      "Chintu rugió asustado y dio un gran salto hacia atrás.",
+                      "Pero la sombra soltó una risita: ¡era solo la diminuta luciérnaga Jugnu!",
+                      "Chintu rio aliviado y juntos iluminaron todo el oscuro camino."
+                ]
+          },
+          "ar": {
+                "title": [
+                      "شينتو",
+                      "والظل الكبير"
+                ],
+                "moral": [
+                      "افحص الخوف",
+                      "قبل أن تهرب"
+                ],
+                "s": [
+                      "رقص ظل عملاق ومخيف فجأة على جدار الكهف المظلم!",
+                      "زمجر شينتو من الخوف وتراجع مسرعاً إلى الخلف.",
+                      "لكن الظل ضحك بلطف—إنه فقط اليراع الصغير جوغنو بمصباحه الدافئ!",
+                      "ابتسم شينتو براحة، ومضيا معاً ينيران دروب الغابة المظلمة."
+                ]
+          },
+          "de": {
+                "title": [
+                      "Chintu und",
+                      "der Schatten"
+                ],
+                "moral": [
+                      "Hingeschaut,",
+                      "Angst vergeht"
+                ],
+                "s": [
+                      "Ein riesiger, unheimlicher Schatten tanzte an der dunklen Höhlenwand!",
+                      "Erschrocken knurrte Chintu und sprang mit großen Sätzen rückwärts.",
+                      "Doch der Schatten kicherte: Es war nur das winzige Glühwürmchen Jugnu!",
+                      "Chintu lachte erleichtert auf, und gemeinsam erhellten sie den finsteren Pfad."
+                ]
+          },
+          "ja": {
+                "title": [
+                      "チントゥと",
+                      "おおきなかげ"
+                ],
+                "moral": [
+                      "ちかづけば",
+                      "こわくない"
+                ],
+                "s": [
+                      "ほらあなの壁に、巨大でぶきみな影がゆらゆらと現れました！",
+                      "チントゥはびっくりしてうなり声をあげ、後ろへとび退きました。",
+                      "ところが影がくすくす笑います。正体は小さなホタルのジュグヌでした！",
+                      "チントゥはほっと笑い、ふたりで夜の道を明るくてらしました。"
+                ]
+          },
+          "ko": {
+                "title": [
+                      "친투와",
+                      "거대한 그림자"
+                ],
+                "moral": [
+                      "가까이 보면",
+                      "안 무서워요"
+                ],
+                "s": [
+                      "어두운 동굴 벽에 거대하고 무시무시한 그림자가 춤추고 있었어요!",
+                      "깜짝 놀란 친투는 으르렁거리며 펄쩍 뒤로 물러섰지요.",
+                      "그런데 그림자가 킥킥 웃었어요. 알고 보니 작은 반딧불이 주그누였답니다!",
+                      "친투는 안도의 미소를 지으며, 함께 밤길을 환하게 밝혔어요."
+                ]
+          },
+          "fil": {
+                "title": [
+                      "Si Chintu at",
+                      "ang Anino"
+                ],
+                "moral": [
+                      "Huwag matakot,",
+                      "alamin muna"
+                ],
+                "s": [
+                      "Isang dambuhala at nakakatakot na anino ang sumayaw sa pader ng kuweba!",
+                      "Umatungal si Chintu sa takot at mabilis na tumalon paatras.",
+                      "Ngunit humagikgik ang anino—ang munting alitaptap lang pala na si Jugnu!",
+                      "Natawa nang masaya si Chintu, at magkasama nilang niliwanagan ang dilim."
+                ]
+          },
+          "vi": {
+                "title": [
+                      "Chintu và",
+                      "bóng khổng lồ"
+                ],
+                "moral": [
+                      "Đừng vội sợ,",
+                      "hãy nhìn kĩ"
+                ],
+                "s": [
+                      "Một bóng đen khổng lồ đáng sợ đang nhảy múa trên vách hang tối!",
+                      "Chintu giật mình gầm lên rồi vội vã lùi lại phía sau.",
+                      "Nhưng cái bóng bỗng khúc khích cười—thì ra chỉ là đom đóm Jugnu bé xíu!",
+                      "Chintu thở phào bật cười, rồi cả hai cùng thắp sáng lối đi tăm tối."
+                ]
+          },
+          "en": {
+                "title": [
+                      "Chintu and the",
+                      "Giant Shadow"
+                ],
+                "moral": [
+                      "Look closer,",
+                      "fear disappears"
+                ],
+                "s": [
+                      "A giant, monstrous shadow danced across the dark cave wall!",
+                      "Chintu growled in fear and took a nervous leap backward.",
+                      "Suddenly the shadow giggled—it was just tiny Jugnu the firefly!",
+                      "Chintu beamed with relief, and together they lit up the whole dark trail."
+                ]
+          },
+          "pt": {
+                "title": [
+                      "Chintu e a",
+                      "Grande Sombra"
+                ],
+                "moral": [
+                      "Olhe de perto,",
+                      "o medo some"
+                ],
+                "s": [
+                      "Uma sombra gigante e assustadora dançava na parede da caverna!",
+                      "Chintu rosnou assustado e deu um salto ligeiro para trás.",
+                      "Mas a sombra deu uma risadinha: era só o pequeno vaga-lume Jugnu!",
+                      "Chintu riu aliviado, e juntos iluminaram todo o caminho escuro."
+                ]
+          },
+          "fr": {
+                "title": [
+                      "Chintu et la",
+                      "Grande Ombre"
+                ],
+                "moral": [
+                      "Regarde bien,",
+                      "la peur s'en va"
+                ],
+                "s": [
+                      "Une ombre géante et terrifiante dansait sur le mur de la grotte !",
+                      "Pris de panique, Chintu grogna et bondit en arrière.",
+                      "Mais l'ombre ricana doucement : ce n'était que Jugnu, la minuscule luciole !",
+                      "Chintu sourit, rassuré, et ensemble ils éclairèrent la nuit noire."
+                ]
+          }
+    }
+  }
 ];
 
 const PAL = { paper: "#FFF8EA", ink: "#2A2018", accent: "#E8553A", accent2: "#F6B93B", accent3: "#4BB37A" };
