@@ -1864,6 +1864,195 @@ const FABLES: Fable[] = [
           }
     }
   }
+  ,{
+    id: "chintu-and-the-hidden-friend",
+    skies: [DAY, DAY, DUSK, DAY, DAY], night: [false, false, false, false, false],
+    scenes: [
+      () => [...meadow(), CHINTU(320, 1580)],
+      () => [...meadow(), CHINTU(300, 1580, "proud")],
+      () => [...meadow(), CHINTU(300, 1580, "sad"), A("turtle", 760, 1600, { mood: "sad" })],
+      () => [...meadow(), A("turtle", 760, 1600, { mood: "happy" }), CHINTU(300, 1580, "happy")],
+      () => [...meadow(), CHINTU(280, 1600), A("turtle", 760, 1600, { mood: "happy" }), P("moralCard", 540, 1020, { depth: 0.8, at: 0.3, enter: "pop" }) as StoryLayer]
+    ],
+    text: {
+          "hi": {
+                "title": [
+                      "चिंटू और",
+                      "छिपा दोस्त"
+                ],
+                "moral": [
+                      "शांत नजर से",
+                      "सब दिखता है।"
+                ],
+                "s": [
+                      "चिंटू ने घमंड से कहा कि उसकी तेज़ आँखें जंगल में किसी को भी एक पल में ढूँढ सकती हैं!",
+                      "वह झाड़ियों और पत्थरों के बीच तेज़ी से दौड़ा, लेकिन पास से ही एक नटखट हँसी गूँजती रही।",
+                      "लेकिन तभी कुछ अजीब हुआ—पेड़ की सूखी भूरी डाली ने आँखें झपकाईं और वह अचानक चमकीली हरी हो गई!",
+                      "रंगू मुस्कुराया और चिंटू समझ गया कि भागने से नहीं, शांत होकर देखने से ही असली जादू दिखता है।"
+                ]
+          },
+          "es": {
+                "title": [
+                      "Chintu y",
+                      "El Amigo Oculto"
+                ],
+                "moral": [
+                      "Ojos en calma",
+                      "ven maravillas."
+                ],
+                "s": [
+                      "¡Chintu presumió que con su vista veloz podía encontrar a cualquiera en el bosque al instante!",
+                      "Corrió entre arbustos y rocas a toda prisa, pero una risita juguetona sonaba muy cerca de él.",
+                      "De repente, ocurrió algo asombroso: ¡una rama seca parpadeó y se volvió de un verde brillante ante sus ojos!",
+                      "El camaleón Rangoo sonrió, enseñándole a Chintu que la prisa ciega, mientras que la calma revela la verdadera magia."
+                ]
+          },
+          "ar": {
+                "title": [
+                      "شينتو و",
+                      "الصديق الخفي"
+                ],
+                "moral": [
+                      "الهدوء يكشف",
+                      "أجمل الأسرار."
+                ],
+                "s": [
+                      "تفاخر شينتو في الغابة بأن عينيه الثاقبتين قادرتان على العثور على أي شخص في غمضة عين!",
+                      "ركض بين الشجيرات والصخور بسرعة فائقة، ومع ذلك ظلت ضحكة خافتة تتردد بجانبه تماماً.",
+                      "ولكن فجأة حدث شيء مدهش؛ رفّ غصن بني جاف بعينين ذهبيتين وتحول فجأة إلى لون أخضر زاهٍ!",
+                      "ابتسم رانغو، ليتعلم شينتو أن التسرع يعمي البصر، بينما الهدوء هو ما يكشف عجائب الدنيا الخفية."
+                ]
+          },
+          "de": {
+                "title": [
+                      "Chintu und der",
+                      "Geheime Freund"
+                ],
+                "moral": [
+                      "Ruhige Blicke",
+                      "sehen Wunder."
+                ],
+                "s": [
+                      "Chintu prahlte, dass seine scharfen Gepardenaugen jeden im Dschungel blitzschnell entdecken könnten!",
+                      "Er raste im Sturmlauf durch Büsche und Felsen, doch direkt neben ihm kicherte eine geheimnisvolle Stimme.",
+                      "Doch dann geschah ein Wunder: Ein trockener brauner Ast blinzelte plötzlich und färbte sich leuchtend grün!",
+                      "Chamäleon Rangoo lächelte und lehrte Chintu, dass Hektik blind macht, während ruhiges Hinsehen die schönsten Geheimnisse zeigt."
+                ]
+          },
+          "ja": {
+                "title": [
+                      "チントゥと",
+                      "かくれんぼ"
+                ],
+                "moral": [
+                      "しずかなめに",
+                      "みえるもの。"
+                ],
+                "s": [
+                      "チントゥは自慢の目で、森の誰でもすぐに見つけられると胸を張りました！",
+                      "風のように茂みや岩場を駆け回りましたが、すぐそばから小さな笑い声が聞こえます。",
+                      "すると不思議なことが起きました。茶色い小枝がパチパチとまばたきし、あざやかな緑に変わったのです！",
+                      "カメレオンのランゴが微笑み、慌てて走るより静かに見つめることで本当の美しさが見えるとチントゥは知りました。"
+                ]
+          },
+          "ko": {
+                "title": [
+                      "친투와",
+                      "숨은 친구"
+                ],
+                "moral": [
+                      "차분한 눈에",
+                      "보이는 비밀."
+                ],
+                "s": [
+                      "친투는 빠른 눈으로 숲속의 누구든 순식간에 찾아낼 수 있다고 큰소리쳤어요!",
+                      "친투는 덤불과 바위 사이를 전속력으로 달렸지만, 바로 곁에서 장난스러운 웃음소리가 들려왔습니다.",
+                      "그런데 그때 놀라운 일이 벌어졌어요. 마른 나뭇가지가 눈을 깜빡이더니 순식간에 선명한 초록색으로 변한 거예요!",
+                      "카멜레온 랑구는 미소 지으며, 서두르기보다 마음을 가라앉혀야 숨겨진 진짜 마법을 볼 수 있다는 걸 친투에게 알려주었답니다."
+                ]
+          },
+          "fil": {
+                "title": [
+                      "Si Chintu at",
+                      "Lihim na Kasama"
+                ],
+                "moral": [
+                      "Sa katahimikan,",
+                      "makikita lahat."
+                ],
+                "s": [
+                      "Ipinagmalaki ni Chintu na kayang makita ng matalas niyang mga mata ang sinuman sa gubat!",
+                      "Buong bilis siyang tumakbo sa mga damuhan at bato, ngunit may munting tawa na maririnig sa mismong tabi niya.",
+                      "Ngunit biglang may kakaibang nangyari—isang tuyong sanga ang kumurap at biglang naging matingkad na berde!",
+                      "Ngumiti ang hunyango na si Rangoo, at natutunan ni Chintu na ang pagmamadali ay nakabubulag, ngunit sa pananahimik natutuklasan ang hiwaga."
+                ]
+          },
+          "vi": {
+                "title": [
+                      "Chintu và",
+                      "Bạn Ẩn Mình"
+                ],
+                "moral": [
+                      "Tâm bình yên",
+                      "thấy điều lạ."
+                ],
+                "s": [
+                      "Chintu tự hào khoe rằng đôi mắt tinh anh của cậu có thể tìm thấy bất kỳ ai trong rừng chỉ trong chớp mắt!",
+                      "Cậu lao vút qua các bụi rậm và vách đá, nhưng một tiếng cười khúc khích vẫn vang lên ngay sát bên cạnh.",
+                      "Nhưng rồi điều kỳ lạ xảy ra—một cành cây khô bỗng chớp mắt và biến thành màu xanh biếc rực rỡ ngay trước mặt cậu!",
+                      "Chú tắc kè Rangoo mỉm cười, giúp Chintu hiểu rằng vội vàng sẽ khiến mắt ta mờ đi, chỉ khi tĩnh lặng mới thấy được điều kỳ diệu."
+                ]
+          },
+          "en": {
+                "title": [
+                      "Chintu and",
+                      "The Hidden Pal"
+                ],
+                "moral": [
+                      "Still eyes see",
+                      "hidden wonders."
+                ],
+                "s": [
+                      "Chintu boasted to the jungle that his sharp cheetah eyes could spot anyone in a heartbeat!",
+                      "He dashed across bushes and rocks at lightning speed, yet a tiny giggle echoed right beside him.",
+                      "But then, something strange happened—a dry brown branch blinked twice and turned dazzling green before his nose!",
+                      "Rangoo the chameleon smiled, showing Chintu that rushing blinds us, while calm eyes reveal every hidden wonder."
+                ]
+          },
+          "pt": {
+                "title": [
+                      "Chintu e o",
+                      "Amigo Oculto"
+                ],
+                "moral": [
+                      "Olhos calmos",
+                      "veem maravilhas."
+                ],
+                "s": [
+                      "Chintu se gabou de que seus olhos rápidos de guepardo podiam encontrar qualquer um na floresta em segundos!",
+                      "Ele correu velozmente por arbustos e pedras, mas uma risadinha sapeca continuava ecoando bem ao seu lado.",
+                      "De repente, algo incrível aconteceu: um galho seco piscou duas vezes e virou um verde brilhante diante de seu focinho!",
+                      "O camaleão Rangoo sorriu, ensinando a Chintu que a pressa cega os olhos, enquanto a calma revela todas as maravilhas escondidas."
+                ]
+          },
+          "fr": {
+                "title": [
+                      "Chintu et",
+                      "L'Ami Caché"
+                ],
+                "moral": [
+                      "L'œil apaisé",
+                      "voit l'invisible."
+                ],
+                "s": [
+                      "Chintu se vantait que ses yeux vifs de guépard pouvaient repérer n'importe qui dans la jungle en un éclair!",
+                      "Il s'élança à toute allure à travers les buissons et les rochers, mais un petit rire malicieux résonnait tout près de lui.",
+                      "Mais soudain, une chose étrange arriva: une branche sèche cligna des yeux et devint d'un vert éclatant sous son museau!",
+                      "Rangoo le caméléon sourit, montrant à Chintu que la précipitation nous aveugle, alors que le calme révèle les merveilles cachées."
+                ]
+          }
+    }
+  }
 ];
 
 const PAL = { paper: "#FFF8EA", ink: "#2A2018", accent: "#E8553A", accent2: "#F6B93B", accent3: "#4BB37A" };
