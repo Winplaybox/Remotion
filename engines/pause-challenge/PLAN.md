@@ -18,9 +18,9 @@ Check each food or animal "day" once on the web before naming it in a caption; i
 | 20 | 11 Jan | Cozy Moments | glass of milk | spot next to a plate of cookies (National Milk Day) | MILK IT! | Can You Land The Perfect Glass? 🥛 | done (`milk.py`) |
 | 21 | 12 Jan | Perfect Fit | toy rocket | dock of a space station (ChatGPT's plug and socket is out: children copy it) | DOCK IT! | Can You Dock The Rocket? 🚀 | done (`rocket.py`) |
 | 22 | 13 Jan | Tiny Rescue | star sticker | empty spot on a decorated notebook (National Sticker Day) | STICK IT! | Can You Place This Sticker Perfectly? ⭐ | done (`sticker.py`) |
-| 23 | 14 Jan | Satisfy the Scene | meatball | top of a spaghetti plate | PASTA TIME! | Can You Land The Perfect Meatball? 🍝 | |
-| 24 | 15 Jan | Seasonal Switch | bagel | centre of a breakfast plate (National Bagel Day) | BAGEL FIT! | Can You Land The Bagel Perfectly? 🥯 | |
-| 25 | 16 Jan | Cozy Moments | bookmark | inside an open book | BOOK IT! | Can You Place The Bookmark Just Right? 📖 | |
+| 23 | 14 Jan | Satisfy the Scene | meatball | top of a spaghetti plate | PASTA TIME! | Can You Land The Perfect Meatball? 🍝 | done (`pasta.py`) |
+| 24 | 15 Jan | Seasonal Switch | bagel | centre of a breakfast plate (National Bagel Day) | BAGEL FIT! | Can You Land The Bagel Perfectly? 🥯 | done (`bagel.py`) |
+| 25 | 16 Jan | Cozy Moments | bookmark | inside an open book | BOOK IT! | Can You Place The Bookmark Just Right? 📖 | done (`bookmark.py`) |
 | 26 | 17 Jan | Perfect Fit | gear | gap in a wind-up toy | CLICK IT! | Can You Fix This Toy? ⚙️ | |
 | 27 | 18 Jan | Tiny Rescue | kindness envelope | slot of a community care box (MLK Day: service only, no portrait, no quote) | SHARE KINDNESS | Can You Deliver This Kind Note? 💌 | |
 | 28 | 19 Jan | Satisfy the Scene | popcorn piece | gap in a popcorn bucket (National Popcorn Day) | POP IT! | Can You Catch The Perfect Popcorn? 🍿 | |
