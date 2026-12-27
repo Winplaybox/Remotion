@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-28",
+  "slot": "am",
+  "id": "ep-2026-12-28-am-rbi-fraud-compensation-25000",
+  "series": "Rule Badla",
+  "title": "Online Fraud Mein ₹25,000 Tak Wapas? RBI Ka Naya Rule #shorts",
+  "sourceUrl": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13543",
+  "source": {
+    "title": "Reserve Bank of India (Commercial Banks – Responsible Business Conduct) Third Amendment Directions, 2026",
+    "date": "24 Jun 2026",
+    "issuer": "Reserve Bank of India"
+  },
+  "script": {
+    "hook": {
+      "number": "₹25,000",
+      "line": "Online Fraud Mein ₹25,000 Tak Wapas?",
+      "caption": "RBI Directions (24 Jun 2026): 1 Jan 2027 ya baad ke transactions par ₹25,000 tak compensation ka rule.",
+      "tts": "Online fraud में पच्चीस हज़ार रुपये तक compensation? RBI का rule, एक January दो हज़ार सत्ताईस से.",
+      "seconds": 5,
+      "proof": {
+        "source": "RBI/2026-27/167 · Commercial Banks – Responsible Business Conduct Third Amendment Directions, 2026 (24 Jun 2026)",
+        "page": "Para 76T(1)",
+        "date": "24 Jun 2026"
+      }
+    },
+    "doc": {
+      "name": "RBI: Responsible Business Conduct Third Amendment Directions",
+      "issuer": "Reserve Bank of India",
+      "date": "24 Jun 2026",
+      "caption": "Document: RBI/2026-27/167. Apply hoga electronic banking transactions par, jo 1 January 2027 ya uske baad ho.",
+      "tts": "Document है RBI के Responsible Business Conduct Third Amendment Directions, चौबीस June दो हज़ार छब्बीस. लागू होंगे एक January दो हज़ार सत्ताईस या बाद के electronic banking transactions पर.",
+      "seconds": 6,
+      "image": "daily/2026-12-28-am/doc-1.jpg",
+      "proof": {
+        "source": "RBI/2026-27/167 · Commercial Banks – Responsible Business Conduct Third Amendment Directions, 2026 (24 Jun 2026)",
+        "page": "Para 3(2)",
+        "date": "24 Jun 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "₹25,000 Tak Compensation",
+        "page": "daily/2026-12-28-am/doc-2.jpg",
+        "box": [
+          0.0661,
+          0.1704,
+          0.8677,
+          0.1766
+        ],
+        "quote": "(1) A bona fide victim, being an individual person, including a sole proprietor, and having lodged a complaint involving gross loss of an amount up to ₹50,000 on account of fraudulent EBT(s) covered under paragraph 76N above, shall be compensated 85 per cent of the net loss amount (calculated after reducing recoveries made, whether before or after paying the compensation, from the gross loss amount), or ₹25,000, whichever is less, once during her / his lifetime, subject to the following:",
+        "decoded": "Gross loss ₹50,000 tak: net loss ka 85% ya ₹25,000, jo kam ho, zindagi mein ek baar",
+        "proof": {
+          "source": "RBI/2026-27/167 · Commercial Banks – Responsible Business Conduct Third Amendment Directions, 2026 (24 Jun 2026)",
+          "page": "Para 76T(1)",
+          "date": "24 Jun 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 1: Gross loss ₹50,000 tak ho to net loss ka 85 per cent ya ₹25,000, jo kam ho — once during lifetime.",
+        "tts": "पहला point. Gross loss पचास हज़ार रुपये तक हो, तो net loss का पचासी per cent या पच्चीस हज़ार रुपये, जो कम हो, मिलेगा. ज़िंदगी में सिर्फ़ एक बार.",
+        "seconds": 10
+      },
+      {
+        "title": "5 Din Mein Report Zaroori",
+        "page": "daily/2026-12-28-am/doc-3.jpg",
+        "box": [
+          0.0661,
+          0.192,
+          0.8677,
+          0.0684
+        ],
+        "quote": "(b) the victim has reported the fraudulent EBT(s) on the National Cyber Crime Reporting Portal or National Cyber Crime Helpline (1930) and to the bank within five calendar days from its occurrence.",
+        "decoded": "Fraud ke 5 calendar days ke andar cyber portal / 1930 aur bank dono ko report",
+        "proof": {
+          "source": "RBI/2026-27/167 · Commercial Banks – Responsible Business Conduct Third Amendment Directions, 2026 (24 Jun 2026)",
+          "page": "Para 76T(1)(b)",
+          "date": "24 Jun 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2: Shart — five calendar days ke andar National Cyber Crime Portal ya 1930 helpline par, aur bank ko report.",
+        "tts": "दूसरा point. शर्त: पाँच calendar days के अंदर National Cyber Crime Portal या वन नाइन थ्री ज़ीरो helpline पर, और bank को report करो.",
+        "seconds": 10
+      },
+      {
+        "title": "Bank Ki Galti: Zero Liability",
+        "page": "daily/2026-12-28-am/doc-4.jpg",
+        "box": [
+          0.0661,
+          0.192,
+          0.8677,
+          0.09
+        ],
+        "quote": "A customer shall be entitled to zero liability and reversal of the transaction in cases where the fraudulent EBT occurs due to negligence / deficiency on the part of the bank, irrespective of whether the transaction is reported by the customer or not.",
+        "decoded": "Bank ki negligence / deficiency se fraud: zero liability + reversal, report ho ya na ho",
+        "proof": {
+          "source": "RBI/2026-27/167 · Commercial Banks – Responsible Business Conduct Third Amendment Directions, 2026 (24 Jun 2026)",
+          "page": "Para 76L",
+          "date": "24 Jun 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 3: Bank ki negligence / deficiency se fraud ho to zero liability aur reversal, chahe customer ne report kiya ho ya nahi.",
+        "tts": "तीसरा point. अगर fraud bank की negligence या deficiency से हुआ, तो zero liability और reversal, चाहे आपने report किया हो या नहीं.",
+        "seconds": 10
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Sirf 1 Jan 2027 ya baad ke transactions par",
+        "Compensation sirf ek baar, poori zindagi mein",
+        "Loss bona fide ho, bank ki policy ke hisaab se"
+      ],
+      "prop": "rupee",
+      "caption": "Aap par asar: 1 Jan 2027 ya baad ke transactions par lagu; loss bona fide hona chahiye. Aapne kabhi scam call jhela hai? Comment karo!",
+      "tts": "आप पर असर. यह एक January दो हज़ार सत्ताईस या बाद के transactions पर लागू है, और loss bona fide होना चाहिए. आपने कभी scam call झेला है? Comment करो!",
+      "seconds": 11,
+      "proof": {
+        "source": "RBI/2026-27/167 · Commercial Banks – Responsible Business Conduct Third Amendment Directions, 2026 (24 Jun 2026)",
+        "page": "Para 3(2), 76T(1)(a)",
+        "date": "24 Jun 2026"
+      }
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par. Subscribe Unpaper — Decode What Matters.",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर. Subscribe करो Unpaper — Decode What Matters.",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Aapne kabhi scam call jhela hai?",
+    "nextTeaser": "Next: ek aur RBI / SEBI document",
+    "commentAt": 38,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Online Fraud Mein ₹25,000 Tak Wapas? RBI Ka Naya Rule #shorts",
+    "description": "RBI (Commercial Banks – Responsible Business Conduct) Third Amendment Directions, 2026, RBI/2026-27/167, dated June 24, 2026. Para 3(2): the Directions apply to electronic banking transactions undertaken by customers of a bank on or after January 1, 2027. Para 76T(1): a bona fide victim (an individual, including a sole proprietor) who lodged a complaint involving gross loss up to ₹50,000 shall be compensated 85 per cent of the net loss amount, or ₹25,000, whichever is less, once during her / his lifetime. Para 76T(1)(b): the fraud must be reported on the National Cyber Crime Reporting Portal or Helpline (1930) and to the bank within five calendar days from its occurrence. Para 76L: zero liability and reversal where the fraud occurs due to negligence / deficiency on the part of the bank. These Directions are for commercial banks other than Small Finance Banks, Payments Banks, Regional Rural Banks and Local Area Banks.\nOfficial RBI Directions: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13543\nInstagram: https://www.instagram.com/unpaper.ai\nFacebook: https://www.facebook.com/profile.php?id=61596651637282\nInformation only, not financial or legal advice.\n#RBI #DigitalFraud #Unpaper",
+    "tags": [
+      "RBI digital fraud compensation",
+      "RBI 25000 fraud compensation",
+      "RBI third amendment directions 2026",
+      "unauthorised electronic banking transactions",
+      "zero liability bank fraud",
+      "report cyber fraud 5 days 1930",
+      "RBI new rules 1 January 2027",
+      "online fraud refund India",
+      "UPI fraud compensation RBI",
+      "limiting customer liability RBI",
+      "Rule Badla",
+      "Unpaper",
+      "Decode What Matters"
+    ],
+    "caption": "Online fraud mein ₹25,000 tak compensation? 🛡️ RBI Directions (24 Jun 2026, 1 Jan 2027 ya baad ke electronic banking transactions par): ₹50,000 tak gross loss par net loss ka 85% ya ₹25,000, jo kam ho, sirf ek baar. Shart: 5 calendar days mein 1930 / cyber portal aur bank ko report.\n\nSave karo, share karo. Full breakdown YouTube pe: @Unpaper\nOfficial RBI Directions: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13543\n#RBI #DigitalFraud #UPIFraud #CyberCrime #BankingRules #OnlineFraud #CustomerProtection #PersonalFinance #IndiaFinance #MoneyTips #RBIRules #Cyber1930 #FinancialLiteracy #Unpaper #DecodeWhatMatters",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Source: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13543 | Instagram: https://www.instagram.com/unpaper.ai | Kaunsa document decode karein? Comment karo."
+}

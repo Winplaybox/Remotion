@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-27",
+  "slot": "pm",
+  "id": "ep-2026-12-27-pm-gst-amendment-bill-lok-sabha",
+  "series": "Rule Badla",
+  "title": "GST Bill: Arrest Dhara Hati, ₹10,000 Se Kam Notice Nahi #shorts",
+  "sourceUrl": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedLoksabha/as%20passed%20ls1224202645726PM.pdf?source=legislation",
+  "source": {
+    "title": "The Central Goods and Services Tax (Amendment) Bill, 2026 (as passed by Lok Sabha)",
+    "date": "24 Dec 2026",
+    "issuer": "Lok Sabha, Parliament of India"
+  },
+  "script": {
+    "hook": {
+      "number": "Section 69 omitted",
+      "line": "GST Bill: Arrest Wali Dhara Hati!",
+      "caption": "Lok Sabha ne 24.12.2026 ko CGST (Amendment) Bill, 2026 pass kiya: section 69 omitted, chapter heading se ARREST hata.",
+      "tts": "GST में arrest वाली धारा हटेगी? Lok Sabha का चौबीस December दो हज़ार छब्बीस का Bill.",
+      "seconds": 5,
+      "proof": {
+        "source": "CGST (Amendment) Bill, 2026 · Bill No. 163-C of 2026 (as passed by Lok Sabha, 24.12.2026)",
+        "page": "Cl. 18(a),(c)",
+        "date": "24 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "CGST (Amendment) Bill, 2026",
+      "issuer": "Lok Sabha, Parliament of India",
+      "date": "24 Dec 2026",
+      "caption": "Document: Central Goods and Services Tax (Amendment) Bill, 2026, Bill No. 163-C, as passed by Lok Sabha. Commencement: 1st April, 2027, save as otherwise provided.",
+      "tts": "Document है Central Goods and Services Tax Amendment Bill, दो हज़ार छब्बीस, Lok Sabha से पास. Commencement एक April दो हज़ार सत्ताईस, जहाँ otherwise provided न हो.",
+      "seconds": 6,
+      "image": "daily/2026-12-27-pm/doc-1.jpg",
+      "proof": {
+        "source": "CGST (Amendment) Bill, 2026 · Bill No. 163-C of 2026 (as passed by Lok Sabha, 24.12.2026)",
+        "page": "Cl. 1(2)",
+        "date": "24 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Arrest Dhara (Sec 69) Omitted",
+        "page": "daily/2026-12-27-pm/doc-2.jpg",
+        "box": [
+          0.0661,
+          0.1339,
+          0.8677,
+          0.0467
+        ],
+        "quote": "(a) in the Chapter heading, for the words “, SEIZURE AND ARREST”, the words “AND SEIZURE” shall be substituted;",
+        "decoded": "Chapter XIV heading se ARREST hata; section 69 bhi omitted (clause 18(c))",
+        "proof": {
+          "source": "CGST (Amendment) Bill, 2026 · Bill No. 163-C of 2026 (as passed by Lok Sabha, 24.12.2026)",
+          "page": "Cl. 18(a),(c)",
+          "date": "24 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 1: Chapter XIV ka heading “SEIZURE AND ARREST” se badalkar “AND SEIZURE”; aur section 69 shall be omitted.",
+        "tts": "पहला point. Chapter चौदह का heading SEIZURE AND ARREST से बदलकर AND SEIZURE होगा, और section उनहत्तर omit.",
+        "seconds": 10
+      },
+      {
+        "title": "₹10,000 Se Kam Tax: No Notice",
+        "page": "daily/2026-12-27-pm/doc-3.jpg",
+        "box": [
+          0.0661,
+          0.2285,
+          0.8677,
+          0.09
+        ],
+        "quote": "(1A) Notwithstanding anything contained in sub-section (1), no notice shall be issued, where the tax which has not been paid or short paid or erroneously refunded or where input tax credit has been wrongly availed or utilised for any reason, is less than ten thousand rupees.",
+        "decoded": "Section 74A: tax ten thousand rupees se kam ho to notice issue nahi hoga",
+        "proof": {
+          "source": "CGST (Amendment) Bill, 2026 · Bill No. 163-C of 2026 (as passed by Lok Sabha, 24.12.2026)",
+          "page": "Cl. 21 · s.74A(1A)",
+          "date": "24 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 2: Section 74A mein naya (1A): jahan tax ten thousand rupees se kam hai, wahan no notice shall be issued.",
+        "tts": "दूसरा point. Section चौहत्तर A में नया sub-section: जहाँ tax दस हज़ार रुपये से कम है, वहाँ notice issue नहीं होगा.",
+        "seconds": 10
+      },
+      {
+        "title": "30 Din Mein 5% Penalty: Case Band",
+        "page": "daily/2026-12-27-pm/doc-4.jpg",
+        "box": [
+          0.0661,
+          0.2285,
+          0.8677,
+          0.1117
+        ],
+        "quote": "(9A) Where any person served with an order issued under sub-section (9), pays the tax along with interest payable thereon under section 50 and a penalty equivalent to five per cent. of such tax within thirty days of communication of the order, all proceedings in respect of the said notice shall be deemed to be concluded",
+        "decoded": "Section 73: order ke 30 din mein tax + interest + 5% penalty bharo to proceedings concluded",
+        "proof": {
+          "source": "CGST (Amendment) Bill, 2026 · Bill No. 163-C of 2026 (as passed by Lok Sabha, 24.12.2026)",
+          "page": "Cl. 19(c) · s.73(9A)",
+          "date": "24 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 3: Section 73 (9A): order ke thirty days ke andar tax, interest aur five per cent penalty bharo, to proceedings deemed concluded.",
+        "tts": "तीसरा point. Section तिहत्तर में नया (9A): order के तीस दिन के अंदर tax, interest और पाँच per cent penalty भरो, तो proceedings concluded.",
+        "seconds": 10
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Abhi Lok Sabha se pass Bill hai, Act nahi",
+        "Zyada tar badlav 1 April 2027 se (Cl. 1(2))",
+        "₹10,000 se kam tax par notice nahi (s.74A)"
+      ],
+      "prop": "rupee",
+      "caption": "Aap par asar: yeh abhi Bill hai, Act nahi. Chhote tax demand par notice nahi (s.74A). Aapko kabhi GST notice mila hai? Comment karo!",
+      "tts": "आप पर असर. अभी यह Bill है, Act नहीं. छोटे tax demand पर notice नहीं होगा. आपको कभी GST notice मिला है? Comment करो!",
+      "seconds": 11,
+      "proof": {
+        "source": "CGST (Amendment) Bill, 2026 · Bill No. 163-C of 2026 (as passed by Lok Sabha, 24.12.2026)",
+        "page": "Cl. 1(2), 19(c), 21",
+        "date": "24 Dec 2026"
+      }
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par. Subscribe Unpaper — Decode What Matters.",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर. Subscribe करो Unpaper — Decode What Matters.",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Aapko kabhi GST notice mila hai?",
+    "nextTeaser": "Next: ek aur RBI / SEBI document",
+    "commentAt": 38,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "GST Bill: Arrest Dhara Hati, ₹10,000 Se Kam Notice Nahi #shorts",
+    "description": "The Central Goods and Services Tax (Amendment) Bill, 2026 (Bill No. 163-C of 2026), as passed by Lok Sabha on 24.12.2026. It is a Bill, not yet an Act; Para 1(2): save as otherwise provided, it comes into force on the 1st April, 2027. Clause 18: in the Chapter XIV heading the words “, SEIZURE AND ARREST” are substituted by “AND SEIZURE”, and section 69 shall be omitted. Clause 21 (section 74A): no notice shall be issued where the tax is less than ten thousand rupees. Clause 19 (section 73): a person served with an order who pays the tax with interest under section 50 and a penalty equivalent to five per cent. of such tax within thirty days of communication of the order gets all proceedings in respect of the said notice deemed concluded.\nOfficial Bill text (Lok Sabha, sansad.in): https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedLoksabha/as%20passed%20ls1224202645726PM.pdf?source=legislation\nInstagram: https://www.instagram.com/unpaper.ai\nFacebook: https://www.facebook.com/profile.php?id=61596651637282\nInformation only, not tax or legal advice.\n#GST #Unpaper #RuleBadla",
+    "tags": [
+      "GST amendment bill 2026",
+      "CGST amendment bill Lok Sabha",
+      "GST arrest power section 69 omitted",
+      "GST notice less than 10000",
+      "GST show cause notice limit",
+      "GST penalty 5 percent 30 days",
+      "GST new rules 1 April 2027",
+      "Lok Sabha GST bill 24 December 2026",
+      "GST section 73 74 74A",
+      "GST for small traders",
+      "Rule Badla",
+      "Unpaper",
+      "Decode What Matters"
+    ],
+    "caption": "GST Bill: arrest wali dhara hat rahi? 🧾 Lok Sabha ne 24.12.2026 ko CGST (Amendment) Bill, 2026 pass kiya: section 69 omitted, ₹10,000 se kam tax par notice nahi, aur order ke 30 din mein tax + interest + 5% penalty bharo to proceedings conclude. Yeh abhi Bill hai, Act nahi.\n\nSave karo, share karo. Full breakdown YouTube pe: @Unpaper\nOfficial Bill text: https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedLoksabha/as%20passed%20ls1224202645726PM.pdf?source=legislation\n#GST #GSTBill #CGST #LokSabha #Taxation #SmallBusiness #Traders #TaxNews #IndiaBusiness #GSTUpdate #Unpaper #DecodeWhatMatters #RuleBadla #PersonalFinance #BudgetIndia",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Source: https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedLoksabha/as%20passed%20ls1224202645726PM.pdf?source=legislation | Instagram: https://www.instagram.com/unpaper.ai | Kaunsa document decode karein? Comment karo."
+}
