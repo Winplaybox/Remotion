@@ -90,6 +90,17 @@ S={
 "Your handle does the same trick, with a whole tank at once.",
 "And the water left behind? It blocks the smell from the sewer.",
 "So, lid up or lid down when you flush?"]),
+'jet':('am_michael',1.08,[
+"Most of the air entering this jet engine never touches the fire.",
+"About nine parts in ten go around it.",
+"The giant fan throws that air out the back, and that's most of the push.",
+"So why burn anything? Something has to spin the fan.",
+"The rest goes down the middle, where rows of blades squeeze it tight.",
+"Add fuel, and it burns nonstop.",
+"Now the gas is hotter than the melting point of these blades.",
+"So cooler air leaks from tiny holes, and wraps them like a blanket.",
+"The gas spins the last wheels. One long shaft turns the fan.",
+"Fire turns the fan. The fan moves you. Window, or aisle?"]),
 }
 if __name__=='__main__':
     k=Kokoro('kokoro-v1.0.onnx','voices-v1.0.bin')
