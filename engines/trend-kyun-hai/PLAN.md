@@ -11,7 +11,7 @@ Unused rows stay available for later. Every fact still needs two reliable source
 | 7 | 29 Dec 2026 | Parda | Green screen: hara background gayab kaise hota hai? |
 | 8 | 30 Dec 2026 | Gaadi | Scooter CVT: bina gear badle speed kaise badhti hai? (automatic clutch hota hai, 'clutch nahi' mat bolna) |
 | 9 | 31 Dec 2026 | Tech | eSIM: bina plastic SIM network kaise? |
-| 10 | 01 Jan 2027 | Cricket | Free hit kyun milti hai? |
+| 10 | 01 Jan 2027 | Cricket | Free hit kyun milti hai? (partly used: post 9 covers beamer + free hit, pick another) |
 | 11 | 02 Jan 2027 | Yojana | DigiLocker: Issued aur Uploaded document mein fark |
 | 12 | 03 Jan 2027 | Parda | Netflix views kaise ginte hain? (hours / runtime) |
 | 13 | 04 Jan 2027 | Gaadi | Bike ABS: hard braking mein wheel lock kaise rukta hai? |

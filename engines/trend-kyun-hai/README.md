@@ -21,6 +21,8 @@ new scenes per episode; never name a real domain as fake unless two news sources
 | 5 | boundary | sri lanka vs india (boundary catch rule) |
 | 6 | dbt | pfms dbt (NPCI mapper) |
 | 7 | ticket | King box office collection (gross vs net; not seen on Google Trends itself) |
+| 8 | rollout | oppo coloros 17 december update (phased rollout) |
+| 9 | beamer | india vs sri lanka (33-run over; beamer no-ball rule, free hit) |
 
 ## Topic order
 First the checked ChatGPT brief `queue/brief/trend-kyun-hai/post-NNN.md` (how it is made: `CHATGPT.md`). Without one: Google Trends. `PLAN.md` holds one backup topic per date (series: Tech, Cricket, Yojana, Parda, Gaadi): use the row when no bigger
