@@ -170,7 +170,7 @@ Return ONLY valid JSON wrapped in \`\`\`json ... \`\`\`:
 {
   "id": "unique-kebab-slug",
   "cast": ["chintu", "existing-id-or-new-id"],
-  "newCharacters": [{ "id": "kebab-id", "name": "Name", "names": { "hi": "Name exactly as written in the hi text", "ar": "... ar text", "ja": "... ja text", "ko": "... ko text" }, "species": "one of: ${LEGACY_KINDS.join(", ")} (or another animal)", "look": "one-line visual design: colours, one accessory" }],
+  "newCharacters": [{ "id": "kebab-id", "name": "Name", "names": { "hi": "Name exactly as written in the hi text", "ar": "... ar text", "ja": "... ja text", "ko": "... ko text" }, "species": "the exact animal species identified in the story text; never substitute a different legacy sprite species", "look": "one-line visual design that names and describes the same species" }],
   "text": {
     "hi": { "title": ["line1", "line2"], "moral": ["line1", "line2"], "s": ["s1", "s2", "s3", "s4"] },
     "es": { "title": ["line1", "line2"], "moral": ["line1", "line2"], "s": ["s1", "s2", "s3", "s4"] },

@@ -234,6 +234,19 @@
       "legacyKind": null,
       "ref": "cast/jugnu.webp",
       "look": "Tiny golden-winged firefly glowing with warm emerald light, wearing a little acorn cap."
+    },
+    "rangoo": {
+      "name": "Rangoo",
+      "names": {
+        "hi": "रंगू",
+        "ar": "رانغو",
+        "ja": "ランゴ",
+        "ko": "랑구"
+      },
+      "species": "chameleon",
+      "legacyKind": null,
+      "ref": "cast/rangoo.webp",
+      "look": "lime-green chameleon, curled golden spiral tail, cone-shaped turret eyes, small head crest, no shell, no scarf, no clothing"
     }
   },
   "fables": {
@@ -300,6 +313,10 @@
     "chintu-and-the-giant-shadow": [
       "chintu",
       "jugnu"
+    ],
+    "chintu-and-the-hidden-friend": [
+      "chintu",
+      "rangoo"
     ]
   }
 }
