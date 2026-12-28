@@ -10,6 +10,56 @@ function nonEmptyString(value) {
   return typeof value === "string" && Boolean(value.trim());
 }
 
+const SPECIES_WORDS = [
+  ["cheetah", ["cheetah"]],
+  ["lion", ["lion"]],
+  ["fox", ["fox"]],
+  ["rabbit", ["rabbit", "bunny", "hare"]],
+  ["elephant", ["elephant"]],
+  ["monkey", ["monkey"]],
+  ["crow", ["crow"]],
+  ["owl", ["owl"]],
+  ["deer", ["deer"]],
+  ["bear", ["bear"]],
+  ["mouse", ["mouse", "mice"]],
+  ["turtle", ["turtle", "tortoise"]],
+  ["squirrel", ["squirrel"]],
+  ["hedgehog", ["hedgehog"]],
+  ["porcupine", ["porcupine"]],
+  ["otter", ["otter"]],
+  ["firefly", ["firefly"]],
+  ["chameleon", ["chameleon"]],
+  ["lizard", ["lizard"]],
+  ["gecko", ["gecko"]],
+  ["butterfly", ["butterfly"]],
+  ["bee", ["bee"]],
+  ["frog", ["frog"]],
+  ["snake", ["snake"]],
+  ["raccoon", ["raccoon"]],
+  ["wolf", ["wolf"]],
+  ["tiger", ["tiger"]],
+  ["panda", ["panda"]],
+  ["duck", ["duck"]],
+  ["horse", ["horse"]],
+  ["goat", ["goat"]],
+  ["cow", ["cow"]],
+  ["pig", ["pig"]],
+  ["dog", ["dog", "puppy"]],
+  ["cat", ["cat", "kitten"]]
+];
+
+function mentionedSpecies(value) {
+  const text = String(value ?? "").toLowerCase();
+  return SPECIES_WORDS
+    .filter(([, words]) => words.some((word) => new RegExp(`\\b${word}\\b`).test(text)))
+    .map(([species]) => species);
+}
+
+function speciesLookConflicts(species, look) {
+  const declared = new Set(mentionedSpecies(species));
+  return mentionedSpecies(look).filter((speciesName) => !declared.has(speciesName));
+}
+
 export function scriptProblems(generated, options = {}) {
   const { characters = {}, fableIds = [], langs = [] } = options ?? {};
   const existingCharacters = isRecord(characters) ? characters : {};
@@ -67,6 +117,15 @@ export function scriptProblems(generated, options = {}) {
     const missing = ["name", "species", "look"].filter((field) => !nonEmptyString(character[field]));
     if (!isRecord(character.names)) missing.push("names");
     if (missing.length) problems.push(`newCharacters "${character.id}" is missing: ${missing.join(", ")}`);
+  }
+
+  for (const castId of castIds) {
+    const character = existingCharacters[castId] ?? newCharacters.find((entry) => isRecord(entry) && entry.id === castId);
+    if (!isRecord(character) || !nonEmptyString(character.species) || !nonEmptyString(character.look)) continue;
+    const conflicts = speciesLookConflicts(character.species, character.look);
+    if (conflicts.length) {
+      problems.push(`Cast character "${castId}" species "${character.species}" contradicts look (mentions ${conflicts.join(", ")})`);
+    }
   }
 
   return problems;

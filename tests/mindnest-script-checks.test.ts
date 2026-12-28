@@ -86,6 +86,29 @@ describe("MindNest generated script checks", () => {
     }))).toEqual([]);
   });
 
+  it("rejects a species that contradicts the new character look", () => {
+    expect(check(validScript({
+      cast: ["rangoo"],
+      newCharacters: [{
+        id: "rangoo",
+        name: "Rangoo",
+        names: { hi: "रंगू" },
+        species: "turtle",
+        look: "lime-green chameleon with a curled golden spiral tail"
+      }]
+    }))).toContain('Cast character "rangoo" species "turtle" contradicts look (mentions chameleon)');
+    expect(check(validScript({
+      cast: ["rangoo"],
+      newCharacters: [{
+        id: "rangoo",
+        name: "Rangoo",
+        names: { hi: "रंगू" },
+        species: "chameleon",
+        look: "lime-green chameleon with a curled golden spiral tail"
+      }]
+    }))).toEqual([]);
+  });
+
   it("reports cast characters that are neither existing nor defined in newCharacters", () => {
     const problems = check(validScript({ cast: ["bhalu"] }));
     expect(problems.join("; ")).toContain('Cast id "bhalu"');

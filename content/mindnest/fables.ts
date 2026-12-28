@@ -1870,9 +1870,9 @@ const FABLES: Fable[] = [
     scenes: [
       () => [...meadow(), CHINTU(320, 1580)],
       () => [...meadow(), CHINTU(300, 1580, "proud")],
-      () => [...meadow(), CHINTU(300, 1580, "sad"), A("turtle", 760, 1600, { mood: "sad" })],
-      () => [...meadow(), A("turtle", 760, 1600, { mood: "happy" }), CHINTU(300, 1580, "happy")],
-      () => [...meadow(), CHINTU(280, 1600), A("turtle", 760, 1600, { mood: "happy" }), P("moralCard", 540, 1020, { depth: 0.8, at: 0.3, enter: "pop" }) as StoryLayer]
+      () => [...meadow(), CHINTU(300, 1580, "sad")],
+      () => [...meadow(), CHINTU(300, 1580, "happy")],
+      () => [...meadow(), CHINTU(280, 1600), P("moralCard", 540, 1020, { depth: 0.8, at: 0.3, enter: "pop" }) as StoryLayer]
     ],
     text: {
           "hi": {

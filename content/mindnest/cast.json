@@ -243,10 +243,10 @@
         "ja": "ランゴ",
         "ko": "랑구"
       },
-      "species": "turtle",
-      "legacyKind": "turtle",
+      "species": "chameleon",
+      "legacyKind": null,
       "ref": "cast/rangoo.webp",
-      "look": "Vibrant lime-green chameleon with a golden spiral tail and big curious swiveling eyes."
+      "look": "lime-green chameleon, curled golden spiral tail, cone-shaped turret eyes, small head crest, no shell, no scarf, no clothing"
     }
   },
   "fables": {
