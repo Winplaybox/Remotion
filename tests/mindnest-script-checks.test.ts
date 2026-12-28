@@ -109,6 +109,19 @@ describe("MindNest generated script checks", () => {
     }))).toEqual([]);
   });
 
+  it("allows other species to be mentioned when the declared species is present", () => {
+    expect(check(validScript({
+      cast: ["rangoo"],
+      newCharacters: [{
+        id: "rangoo",
+        name: "Rangoo",
+        names: { hi: "रंगू" },
+        species: "owl",
+        look: "brown owl with a fox-shaped pendant"
+      }]
+    }))).toEqual([]);
+  });
+
   it("reports cast characters that are neither existing nor defined in newCharacters", () => {
     const problems = check(validScript({ cast: ["bhalu"] }));
     expect(problems.join("; ")).toContain('Cast id "bhalu"');

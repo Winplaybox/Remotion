@@ -57,7 +57,8 @@ function mentionedSpecies(value) {
 
 function speciesLookConflicts(species, look) {
   const declared = new Set(mentionedSpecies(species));
-  return mentionedSpecies(look).filter((speciesName) => !declared.has(speciesName));
+  const mentioned = mentionedSpecies(look);
+  return mentioned.some((speciesName) => declared.has(speciesName)) ? [] : mentioned;
 }
 
 export function scriptProblems(generated, options = {}) {
