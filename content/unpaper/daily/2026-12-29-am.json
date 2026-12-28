@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-29",
+  "slot": "am",
+  "id": "ep-2026-12-29-am-pib-one-pensioner-one-portal",
+  "series": "Rule Badla",
+  "title": "One Pensioner One Portal: ₹83 Cr Scheme, Ek Login #shorts",
+  "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355311",
+  "source": {
+    "title": "‘One Pensioner, One Portal’ to Bring Multiple Pension Services Under One Digital Platform (PIB Release ID 2355311)",
+    "date": "25 Dec 2026",
+    "issuer": "Ministry of Personnel, Public Grievances & Pensions (PIB)"
+  },
+  "script": {
+    "hook": {
+      "number": "₹83 crore",
+      "line": "Pension Ke Liye Ab Ek Hi Portal?",
+      "caption": "‘One Pensioner, One Portal’: ₹83 crore ki scheme, ek user ID, single sign-on. PIB, 25 Dec 2026.",
+      "tts": "One Pensioner, One Portal. तिरासी करोड़ रुपये की scheme, एक user ID, single sign on. PIB, पच्चीस December दो हज़ार छब्बीस.",
+      "seconds": 5,
+      "proof": {
+        "source": "PIB Release ID 2355311 · One Pensioner, One Portal (25 Dec 2026)",
+        "page": "Para 2",
+        "date": "25 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "PIB: One Pensioner, One Portal",
+      "issuer": "Ministry of Personnel & Pensions (PIB)",
+      "date": "25 Dec 2026",
+      "caption": "Document: PIB release — Pension reforms, ‘One Pensioner, One Portal’. Central Civil Ministries, Railways aur Defence ke pensioners ke liye.",
+      "tts": "Document है PIB की release. Pension reforms, One Pensioner One Portal. Central Civil Ministries, Railways और Defence के pensioners के लिए.",
+      "seconds": 6,
+      "image": "daily/2026-12-29-am/doc-1.jpg",
+      "proof": {
+        "source": "PIB Release ID 2355311 · One Pensioner, One Portal (25 Dec 2026)",
+        "page": "Page 1",
+        "date": "25 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Ek User ID, Single Sign-On",
+        "page": "daily/2026-12-29-am/doc-2.jpg",
+        "box": [
+          0.0661,
+          0.1328,
+          0.8334,
+          0.0695
+        ],
+        "quote": "The ₹83-crore Central Sector Scheme, approved for 2026–27 to 2030–31, will provide pensioners with a unique user ID and single sign-on access to multiple services.",
+        "decoded": "₹83 crore ki Central Sector Scheme (2026–27 se 2030–31): unique user ID + single sign-on",
+        "proof": {
+          "source": "PIB Release ID 2355311 · One Pensioner, One Portal (25 Dec 2026)",
+          "page": "Para 2",
+          "date": "25 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 1: ₹83 crore ki Central Sector Scheme, 2026–27 se 2030–31 tak. Pensioners ko unique user ID aur multiple services ke liye single sign-on milega.",
+        "tts": "पहला point. तिरासी करोड़ रुपये की Central Sector Scheme. Pensioners को unique user ID और single sign on मिलेगा.",
+        "seconds": 10
+      },
+      {
+        "title": "Voice Access, 22 Languages",
+        "page": "daily/2026-12-29-am/doc-2.jpg",
+        "box": [
+          0.0661,
+          0.2707,
+          0.8587,
+          0.0695
+        ],
+        "quote": "Equipped with Artificial Intelligence and Bhashini technology, it will support all 22 Scheduled Indian Languages, including voice-based interaction and natural-language queries.",
+        "decoded": "AI + Bhashini: 22 Scheduled Indian Languages, voice aur natural-language queries",
+        "proof": {
+          "source": "PIB Release ID 2355311 · One Pensioner, One Portal (25 Dec 2026)",
+          "page": "Para 2",
+          "date": "25 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2: AI aur Bhashini technology se sabhi 22 Scheduled Indian Languages mein support — voice-based interaction aur natural-language queries bhi.",
+        "tts": "दूसरा point. AI और Bhashini technology से सभी बाईस Scheduled Indian Languages में support. Voice based interaction और natural language queries भी.",
+        "seconds": 10
+      },
+      {
+        "title": "Phased Rollout: Mar 2027 Se",
+        "page": "daily/2026-12-29-am/doc-3.jpg",
+        "box": [
+          0.0661,
+          0.1544,
+          0.8323,
+          0.0695
+        ],
+        "quote": "The implementation roadmap provides for the Next Generation Bhavishya Portal by March 2027, integration with CPENGRAMS by September 2027 and all 19 Pension Disbursing Banks by December 2027.",
+        "decoded": "Next Gen Bhavishya Mar 2027; CPENGRAMS Sep 2027; 19 pension disbursing banks Dec 2027",
+        "proof": {
+          "source": "PIB Release ID 2355311 · One Pensioner, One Portal (25 Dec 2026)",
+          "page": "Roadmap para",
+          "date": "25 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 3: Rollout phased hai — Next Generation Bhavishya Portal March 2027 tak, CPENGRAMS September 2027 tak, aur sabhi 19 Pension Disbursing Banks December 2027 tak.",
+        "tts": "तीसरा point. Rollout phased है. Next Generation Bhavishya Portal March दो हज़ार सत्ताईस तक, CPENGRAMS September दो हज़ार सत्ताईस तक, और सभी उन्नीस Pension Disbursing Banks December दो हज़ार सत्ताईस तक.",
+        "seconds": 11
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Phased rollout: sab kuch aaj live nahi",
+        "Pehla step: Next Gen Bhavishya, March 2027",
+        "Central Civil, Railways, Defence pensioners ke liye"
+      ],
+      "prop": "rupee",
+      "caption": "Aap par asar: ghar mein koi central pensioner hai? Abhi purane portals hi chalenge — naya single portal phase-wise aayega. Aapke ghar mein pension ka sabse bada jhanjhat kya hai? Comment karo!",
+      "tts": "आप पर असर. घर में कोई central pensioner है? अभी पुराने portals ही चलेंगे, नया portal phase wise आएगा. Pension का सबसे बड़ा झंझट क्या है? Comment करो!",
+      "seconds": 10,
+      "proof": {
+        "source": "PIB Release ID 2355311 · One Pensioner, One Portal (25 Dec 2026)",
+        "page": "Para 1-2 and roadmap",
+        "date": "25 Dec 2026"
+      }
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par. Subscribe Unpaper — Decode What Matters.",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर. Subscribe करो Unpaper — Decode What Matters.",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Pension ka sabse bada jhanjhat kya hai?",
+    "nextTeaser": "Next: ek aur RBI / SEBI document",
+    "commentAt": 37,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "One Pensioner One Portal: ₹83 Cr Scheme, Ek Login #shorts",
+    "description": "PIB (Ministry of Personnel, Public Grievances & Pensions), 25 Dec 2026, Release ID 2355311: 'One Pensioner, One Portal' to integrate pension-related services across Central Civil Ministries and Departments, including Railways and Defence. The Rs 83-crore Central Sector Scheme (2026-27 to 2030-31) will provide a unique user ID and single sign-on; with AI and Bhashini it will support all 22 Scheduled Indian Languages. Roadmap: Next Generation Bhavishya Portal by March 2027, CPENGRAMS integration by September 2027, all 19 Pension Disbursing Banks by December 2027 (phased; not all live today).\nOfficial PIB release: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355311\nInstagram: https://www.instagram.com/unpaper.ai\nFacebook: https://www.facebook.com/profile.php?id=61596651637282\nInformation only, not legal or financial advice.\n#Pension #Pensioners #Unpaper",
+    "tags": [
+      "One Pensioner One Portal",
+      "pension portal India 2026",
+      "Bhavishya portal pension",
+      "CPENGRAMS pension grievance",
+      "Digital Life Certificate pensioners",
+      "pensioners single sign-on",
+      "central government pensioners",
+      "Department of Pension and Pensioners Welfare",
+      "Jitendra Singh pension reform",
+      "PIB pension reforms",
+      "Rule Badla",
+      "Unpaper",
+      "Decode What Matters"
+    ],
+    "caption": "Pension ke liye alag-alag portal? Ab 'One Pensioner, One Portal' 🧓 PIB (25 Dec 2026): ₹83 crore ki scheme — unique user ID, single sign-on, 22 Indian languages mein voice access.\n\n⚠️ Phased rollout: Next Generation Bhavishya Portal by March 2027; sab kuch aaj live nahi hai.\nSave karo, share karo. Full breakdown YouTube pe: @Unpaper\nOfficial PIB release: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355311\n#Pension #Pensioners #OnePensionerOnePortal #DigitalIndia #SeniorCitizens #CentralGovernment #PIB #PensionReform #Bhavishya #DigitalLifeCertificate #PersonalFinance #RetirementPlanning #KnowYourRights #Unpaper #DecodeWhatMatters",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355311 | Instagram: https://www.instagram.com/unpaper.ai | Kaunsa document decode karein? Comment karo."
+}

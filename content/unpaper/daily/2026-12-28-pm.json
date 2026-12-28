@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-28",
+  "slot": "pm",
+  "id": "ep-2026-12-28-pm-pib-legal-metrology",
+  "series": "Rule Badla",
+  "title": "Shampoo Pe Green Dot Hata? Legal Metrology Naya Rule #shorts",
+  "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355636",
+  "source": {
+    "title": "Legal Metrology Reforms Strengthen Consumer Protection and Ease of Doing Business (PIB Release ID 2355636)",
+    "date": "27 Dec 2026",
+    "issuer": "Ministry of Consumer Affairs, Food & Public Distribution (PIB)"
+  },
+  "script": {
+    "hook": {
+      "number": "G.S.R. 826(E)",
+      "line": "Shampoo Pe Green Dot Ab Zaroori Nahi?",
+      "caption": "Soaps, shampoos, toothpastes pe green ya red/brown dot ki requirement hata di gayi — PIB, 27 Dec 2026.",
+      "tts": "Soaps, shampoos, toothpastes पर green या red brown dot की requirement हटा दी गई. PIB, सत्ताईस December दो हज़ार छब्बीस.",
+      "seconds": 5,
+      "proof": {
+        "source": "PIB Release ID 2355636 · Legal Metrology Reforms (27 Dec 2026)",
+        "page": "Packaged goods: Voluntary symbols",
+        "date": "27 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "PIB: Legal Metrology Reforms",
+      "issuer": "Dept. of Consumer Affairs (PIB)",
+      "date": "27 Dec 2026",
+      "caption": "Document: PIB release — Legal Metrology Reforms 2026. Consumer protection aur packaged goods ke naye changes.",
+      "tts": "Document है PIB की release. Legal Metrology Reforms, दो हज़ार छब्बीस. Consumer protection और packaged goods के नए changes.",
+      "seconds": 6,
+      "image": "daily/2026-12-28-pm/doc-1.jpg",
+      "proof": {
+        "source": "PIB Release ID 2355636 · Legal Metrology Reforms (27 Dec 2026)",
+        "page": "Page 1",
+        "date": "27 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Edible Oil: Volume + Weight",
+        "page": "daily/2026-12-28-pm/doc-2.jpg",
+        "box": [
+          0.0661,
+          0.2125,
+          0.762,
+          0.0479
+        ],
+        "quote": "When the label states the quantity by volume, it must also show the equivalent weight.",
+        "decoded": "Edible oil label volume mein ho toh equivalent weight bhi dikhana hoga; pack size 200 g/ml se 20 kg/litre",
+        "proof": {
+          "source": "PIB Release ID 2355636 · Legal Metrology Reforms (27 Dec 2026)",
+          "page": "Packaged goods: Edible oils",
+          "date": "27 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 1: Edible oil ke uniform pack sizes — 200 g se 20 kg ya 200 ml se 20 litres. Label volume mein ho toh equivalent weight bhi dikhana hoga.",
+        "tts": "पहला point. Edible oil के uniform pack sizes, दो सौ gram से बीस kg या दो सौ ml से बीस litres. Label में volume हो तो equivalent weight भी दिखाना होगा.",
+        "seconds": 10
+      },
+      {
+        "title": "Green/Red Dot Requirement Hata",
+        "page": "daily/2026-12-28-pm/doc-2.jpg",
+        "box": [
+          0.0661,
+          0.3288,
+          0.8496,
+          0.0912
+        ],
+        "quote": "Notification G.S.R. 826(E) dated 21 September 2026 removed the requirement under the packaged commodities rules to display a green or red/brown dot on soaps, shampoos, toothpastes, cosmetics and toiletries.",
+        "decoded": "Soaps, shampoos, toothpastes, cosmetics, toiletries par dot ki requirement nahi; veg/non-veg voluntarily bata sakte hain",
+        "proof": {
+          "source": "PIB Release ID 2355636 · Legal Metrology Reforms (27 Dec 2026)",
+          "page": "Packaged goods: Voluntary symbols",
+          "date": "27 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2: Notification G.S.R. 826(E), 21 September 2026 — soaps, shampoos, toothpastes, cosmetics, toiletries par dot ki requirement hat gayi. Veg ya non-veg voluntarily bata sakte hain.",
+        "tts": "दूसरा point. Notification G.S.R. आठ सौ छब्बीस E, इक्कीस September दो हज़ार छब्बीस. Soaps, shampoos, toothpastes, cosmetics और toiletries पर dot की requirement हट गई. Veg या non veg voluntarily बता सकते हैं.",
+        "seconds": 11
+      },
+      {
+        "title": "Fuel Dispenser Verification: 2 Saal",
+        "page": "daily/2026-12-28-pm/doc-3.jpg",
+        "box": [
+          0.0661,
+          0.1328,
+          0.8396,
+          0.0479
+        ],
+        "quote": "The interval between routine verifications increased from one year to two years.",
+        "decoded": "Routine verification ka interval 1 saal se 2 saal; State authorities risk wale outlets par focus karenge",
+        "proof": {
+          "source": "PIB Release ID 2355636 · Legal Metrology Reforms (27 Dec 2026)",
+          "page": "Simpler verification: Fuel dispensers",
+          "date": "27 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 3: Fuel dispensers ki routine verification ka interval ek saal se do saal. PIB ke mutabiq State authorities ab zyada risk wale outlets par inspection focus karenge.",
+        "tts": "तीसरा point. Fuel dispensers की routine verification का interval एक साल से बढ़कर दो साल. PIB के मुताबिक State authorities अब ज़्यादा risk वाले outlets पर inspection focus करेंगी.",
+        "seconds": 11
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Edible oil: volume label ke saath equivalent weight",
+        "Edible oil SOP: 3 mahine ka transition period",
+        "200 g/ml se chhote pack aur minor oils outside"
+      ],
+      "prop": "rupee",
+      "caption": "Aap par asar: edible oil packs weight aur volume dono mein compare karna aasaan hoga. Par SOP mein three-month transition period hai, aur 200 g/ml se chhote pack aur minor edible oils bahar hain. Aap oil kaise compare karte ho? Comment karo!",
+      "tts": "आप पर असर. Edible oil packs को weight और volume दोनों में compare करना आसान होगा. पर SOP में तीन महीने का transition period है. आप oil कैसे compare करते हो? Comment करो!",
+      "seconds": 9,
+      "proof": {
+        "source": "PIB Release ID 2355636 · Legal Metrology Reforms (27 Dec 2026)",
+        "page": "Packaged goods: Edible oils",
+        "date": "27 Dec 2026"
+      }
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par. Subscribe Unpaper — Decode What Matters.",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर. Subscribe करो Unpaper — Decode What Matters.",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Aap oil kaise compare karte ho?",
+    "nextTeaser": "Next: ek aur RBI / SEBI document",
+    "commentAt": 37,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Shampoo Pe Green Dot Hata? Legal Metrology Naya Rule #shorts",
+    "description": "PIB (Ministry of Consumer Affairs, Food & Public Distribution), 27 Dec 2026, Release ID 2355636: Legal Metrology reforms in 2026. Edible oils: uniform pack sizes from 200 g to 20 kg or from 200 ml to 20 litres; when the label states the quantity by volume, it must also show the equivalent weight (three-month transition period). Notification G.S.R. 826(E) dated 21 September 2026 removed the requirement to display a green or red/brown dot on soaps, shampoos, toothpastes, cosmetics and toiletries; manufacturers may continue to indicate vegetarian or non-vegetarian origin voluntarily. Fuel dispensers: the interval between routine verifications increased from one year to two years.\nOfficial PIB release: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355636\nInstagram: https://www.instagram.com/unpaper.ai\nFacebook: https://www.facebook.com/profile.php?id=61596651637282\nInformation only, not legal advice.\n#ConsumerRights #LegalMetrology #Unpaper",
+    "tags": [
+      "legal metrology reforms 2026",
+      "green dot red dot soap shampoo removed",
+      "G.S.R. 826(E)",
+      "edible oil pack size rule",
+      "edible oil label equivalent weight",
+      "fuel dispenser verification two years",
+      "Department of Consumer Affairs",
+      "PIB consumer protection",
+      "packaged commodities rules 2026",
+      "consumer rights India",
+      "Rule Badla",
+      "Unpaper",
+      "Decode What Matters"
+    ],
+    "caption": "Shampoo, soap pe green/red dot ab zaroori nahi? 🧴 PIB (Consumer Affairs, 27 Dec 2026): G.S.R. 826(E) ne dot ki requirement hata di; edible oil pack mein volume ke saath equivalent weight bhi dikhana hoga; fuel dispenser verification ab 2 saal mein.\n\n⚠️ Manufacturers veg/non-veg voluntarily bata sakte hain.\nSave karo, share karo. Full breakdown YouTube pe: @Unpaper\nOfficial PIB release: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355636\n#ConsumerRights #LegalMetrology #EdibleOil #Shampoo #Soap #FuelPump #PackagedGoods #ConsumerAffairs #PIB #IndiaConsumer #MoneyTips #ShoppingTips #KnowYourRights #FinancialLiteracy #Unpaper #DecodeWhatMatters",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355636 | Instagram: https://www.instagram.com/unpaper.ai | Kaunsa document decode karein? Comment karo."
+}
