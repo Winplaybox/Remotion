@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-30",
+  "slot": "am",
+  "id": "ep-2026-12-30-am-sebi-kyc-kra-onboarding",
+  "series": "Rule Badla",
+  "title": "SEBI KYC Rule 24 Dec Se: Demat/MF Onboarding Aasan #shorts",
+  "sourceUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795605346389.pdf",
+  "source": {
+    "title": "SEBI Circular: Simplification of client on-boarding and rationalisation of risk management framework at KYC Registration Agencies (HO/38/14/(25)2026-MIRSD-POD3)",
+    "date": "25 Nov 2026",
+    "issuer": "Securities and Exchange Board of India (SEBI)"
+  },
+  "script": {
+    "hook": {
+      "number": "24 Dec 2026",
+      "line": "Demat/MF KYC: Baar-Baar Same Details Nahi?",
+      "caption": "SEBI ka naya KYC circular 24 Dec 2026 se lagu: common supplementary info ab KRA level par centralise. SEBI circular, 25 Nov 2026.",
+      "tts": "SEBI का नया KYC circular चौबीस December दो हज़ार छब्बीस से लागू. Common supplementary info अब KRA level पर centralise. SEBI circular, पच्चीस November दो हज़ार छब्बीस.",
+      "seconds": 5,
+      "proof": {
+        "source": "SEBI Circular HO/38/14/(25)2026-MIRSD-POD3 · KYC client on-boarding (25 Nov 2026)",
+        "page": "Page 10, Para 6",
+        "date": "25 Nov 2026"
+      }
+    },
+    "doc": {
+      "name": "SEBI Circular: KYC On-boarding at KRAs",
+      "issuer": "Securities and Exchange Board of India",
+      "date": "25 Nov 2026",
+      "caption": "Document: SEBI ka circular — client on-boarding ki simplification aur KYC Registration Agencies (KRA) ka risk management framework.",
+      "tts": "Document है SEBI का circular. Client on-boarding की simplification और KYC Registration Agencies, यानी KRA, का risk management framework.",
+      "seconds": 6,
+      "image": "daily/2026-12-30-am/doc-1.jpg",
+      "proof": {
+        "source": "SEBI Circular HO/38/14/(25)2026-MIRSD-POD3 · KYC client on-boarding (25 Nov 2026)",
+        "page": "Page 1",
+        "date": "25 Nov 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Common Info Ab KRA Level Par",
+        "page": "daily/2026-12-30-am/doc-2.jpg",
+        "box": [
+          0.1824,
+          0.1787,
+          0.7016,
+          0.0918
+        ],
+        "quote": "Some of the supplementary information being submitted by a client in Part – II of the account opening form (AOF), which is common across intermediaries shall now be centralised at KRA level.",
+        "decoded": "Account opening form Part II ki common supplementary info ab KRA level par centralise",
+        "proof": {
+          "source": "SEBI Circular HO/38/14/(25)2026-MIRSD-POD3 · KYC client on-boarding (25 Nov 2026)",
+          "page": "Page 2, Para 3.1",
+          "date": "25 Nov 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 1: Account opening form ke Part II ki jo supplementary info sab intermediaries mein common hai, woh ab KRA level par centralise hogi.",
+        "tts": "पहला point. Account opening form के Part II की जो supplementary info सब intermediaries में common है, वह अब KRA level पर centralise होगी.",
+        "seconds": 10
+      },
+      {
+        "title": "Aadhaar-Seeded Mobile: Verification Optional",
+        "page": "daily/2026-12-30-am/doc-3.jpg",
+        "box": [
+          0.2352,
+          0.594,
+          0.6501,
+          0.0698
+        ],
+        "quote": "If the client mobile number is tagged by KRA as seeded with Aadhaar and verified, verification of such mobile number shall be optional for the intermediary accessing the information from the KRA database.",
+        "decoded": "KRA mein mobile Aadhaar-seeded aur verified tagged ho, to intermediary ke liye verification optional",
+        "proof": {
+          "source": "SEBI Circular HO/38/14/(25)2026-MIRSD-POD3 · KYC client on-boarding (25 Nov 2026)",
+          "page": "Page 4, Para 3.3.1",
+          "date": "25 Nov 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 2: Agar KRA mein mobile number Aadhaar-seeded aur verified tagged hai, to intermediary ke liye us mobile ki verification optional hogi.",
+        "tts": "दूसरा point. अगर KRA में mobile number Aadhaar seeded और verified tagged है, तो intermediary के लिए उस mobile की verification optional होगी.",
+        "seconds": 11
+      },
+      {
+        "title": "KYC Update: Aapko Confirm Option",
+        "page": "daily/2026-12-30-am/doc-3.jpg",
+        "box": [
+          0.2352,
+          0.3016,
+          0.65,
+          0.0425
+        ],
+        "quote": "The intermediary shall provide option to the clients to confirm the update in their KYC records.",
+        "decoded": "KRA/CKYCRR se update aaye to intermediary client ko confirm karne ka option dega",
+        "proof": {
+          "source": "SEBI Circular HO/38/14/(25)2026-MIRSD-POD3 · KYC client on-boarding (25 Nov 2026)",
+          "page": "Page 4, Para 3.2.1",
+          "date": "25 Nov 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 3: KRA ya CKYCRR se KYC update aaye, to intermediary ko client ko us update ko confirm karne ka option dena hoga.",
+        "tts": "तीसरा point. KRA या CKYCRR से KYC update आए, तो intermediary को client को उस update को confirm करने का option देना होगा.",
+        "seconds": 10
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Intermediary 3 working days mein info KRA ko upload karega",
+        "Naye broker/MF par jaane par onboarding aasan karna maqsad",
+        "KYC update aaye to confirm option aapke paas"
+      ],
+      "prop": "rupee",
+      "caption": "Aap par asar: naya account kholte waqt paperwork kam karna maqsad hai. Intermediary KYC ke tin working days ke andar info KRA ko upload karega. Aapka sabse bada KYC jhanjhat kya raha? Comment karo!",
+      "tts": "आप पर असर. नया account खोलते समय paperwork कम करना मक़सद है. Intermediary KYC पूरा होने के तीन working days के अंदर info KRA को upload करेगा. आपका सबसे बड़ा KYC झंझट क्या रहा? Comment करो!",
+      "seconds": 10,
+      "proof": {
+        "source": "SEBI Circular HO/38/14/(25)2026-MIRSD-POD3 · KYC client on-boarding (25 Nov 2026)",
+        "page": "Page 2-3, Para 3.1, 3.1.2",
+        "date": "25 Nov 2026"
+      }
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par. Subscribe Unpaper — Decode What Matters.",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर. Subscribe करो Unpaper — Decode What Matters.",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "KYC ka sabse bada jhanjhat kya raha?",
+    "nextTeaser": "Next: ek aur RBI / SEBI document",
+    "commentAt": 37,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "SEBI KYC Rule 24 Dec Se: Demat & MF Onboarding Easy #shorts",
+    "description": "SEBI circular HO/38/14/(25)2026-MIRSD-POD3, 25 Nov 2026: Simplification of client on-boarding and rationalisation of risk management framework at KYC Registration Agencies (KRAs). Common supplementary information from Part II of the account opening form is centralised at KRA level; intermediaries upload specified information to the KRA within three working days of completing KYC; verification of an Aadhaar-seeded, verified mobile number is optional; clients get an option to confirm KYC updates. Provisions come into force December 24, 2026 unless specified otherwise.\nOfficial SEBI circular: https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795605346389.pdf\nInstagram: https://www.instagram.com/unpaper.ai\nFacebook: https://www.facebook.com/profile.php?id=61596651637282\nInformation only, not legal or financial advice.\n#SEBI #KYC #Unpaper",
+    "tags": [
+      "SEBI KYC circular",
+      "SEBI KRA KYC rules 2026",
+      "demat account KYC new rule",
+      "mutual fund KYC KRA",
+      "KYC Registration Agency SEBI",
+      "Aadhaar seeded mobile KYC",
+      "SEBI circular November 2026",
+      "client onboarding SEBI",
+      "CKYC DIGIPIN",
+      "Rule Badla",
+      "Unpaper",
+      "Decode What Matters"
+    ],
+    "caption": "Demat ya mutual fund KYC mein baar-baar same details? 📄 SEBI (25 Nov 2026): common supplementary info ab KRA level par centralise — 24 Dec 2026 se lagu.\n\n⚠️ Circular intermediaries ke liye hai; apne broker/AMC ka process alag ho sakta hai.\nSave karo, share karo. Full breakdown YouTube pe: @Unpaper\nOfficial SEBI circular: https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795605346389.pdf\n#SEBI #KYC #SEBICircular #DematAccount #MutualFunds #KRA #Investing #PersonalFinance #StockMarket #CKYC #Aadhaar #KnowYourRights #IndianInvestors #Unpaper #DecodeWhatMatters",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Source: https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795605346389.pdf | Instagram: https://www.instagram.com/unpaper.ai | Kaunsa document decode karein? Comment karo."
+}

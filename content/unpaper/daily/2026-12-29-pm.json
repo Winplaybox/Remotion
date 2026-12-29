@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-29",
+  "slot": "pm",
+  "id": "ep-2026-12-29-pm-sebi-common-advertisement-code",
+  "series": "Fine Print",
+  "title": "Celebrity Ad Pe SEBI Ka Naya Code: Approval Pehle #shorts",
+  "sourceUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797592530615.pdf",
+  "source": {
+    "title": "SEBI Circular: Common Advertisement Code for Specified SEBI Regulated Entities (HO/38/14/(8)2026-MIRSD-POD/I/28230/2026)",
+    "date": "18 Dec 2026",
+    "issuer": "Securities and Exchange Board of India (SEBI)"
+  },
+  "script": {
+    "hook": {
+      "number": "8 April 2027",
+      "line": "Celebrity Wale Investment Ad: Ab Approval Pehle",
+      "caption": "SEBI ka Common Advertisement Code: 08 April 2027 se celebrity wale ads ko approval ke baad hi chalna hoga. SEBI circular, 18 Dec 2026.",
+      "tts": "SEBI का Common Advertisement Code. आठ April दो हज़ार सत्ताईस से celebrity वाले ads को approval के बाद ही चलना होगा. SEBI circular, अठारह December दो हज़ार छब्बीस.",
+      "seconds": 5,
+      "proof": {
+        "source": "SEBI Circular HO/38/14/(8)2026-MIRSD-POD/I/28230/2026 · Common Advertisement Code (18 Dec 2026)",
+        "page": "Page 5, Para 15",
+        "date": "18 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "SEBI Circular: Common Advertisement Code",
+      "issuer": "Securities and Exchange Board of India",
+      "date": "18 Dec 2026",
+      "caption": "Document: SEBI ka circular — stock brokers, mutual funds, investment advisers, research analysts aur portfolio managers ke ads ke liye ek common code.",
+      "tts": "Document है SEBI का circular. Stock brokers, mutual funds, investment advisers, research analysts और portfolio managers के ads के लिए एक common code.",
+      "seconds": 6,
+      "image": "daily/2026-12-29-pm/doc-1.jpg",
+      "proof": {
+        "source": "SEBI Circular HO/38/14/(8)2026-MIRSD-POD/I/28230/2026 · Common Advertisement Code (18 Dec 2026)",
+        "page": "Page 1",
+        "date": "18 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Celebrity Ad: Disclaimer Zaroori",
+        "page": "daily/2026-12-29-pm/doc-2.jpg",
+        "box": [
+          0.1808,
+          0.7709,
+          0.7048,
+          0.0698
+        ],
+        "quote": "Celebrity appearance is for brand promotion only and should not be construed as investment advice, recommendation, or endorsement of any specific product, service or investment outcome.",
+        "decoded": "Celebrity wale ad mein likhna hoga: yeh sirf brand promotion hai, investment advice ya endorsement nahi",
+        "proof": {
+          "source": "SEBI Circular HO/38/14/(8)2026-MIRSD-POD/I/28230/2026 · Common Advertisement Code (18 Dec 2026)",
+          "page": "Page 2, Para 4(ii)",
+          "date": "18 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 1: Celebrity wale ad mein disclaimer zaroori — celebrity ki appearance sirf brand promotion ke liye hai, investment advice ya endorsement nahi.",
+        "tts": "पहला point. Celebrity वाले ad में disclaimer ज़रूरी. Celebrity की appearance सिर्फ़ brand promotion के लिए है, investment advice या endorsement नहीं.",
+        "seconds": 10
+      },
+      {
+        "title": "Celebrity Ad: Draft Approval Pehle",
+        "page": "daily/2026-12-29-pm/doc-3.jpg",
+        "box": [
+          0.1443,
+          0.7593,
+          0.7417,
+          0.0671
+        ],
+        "quote": "In case of advertisements featuring a celebrity, the specified regulated entities shall submit the draft advertisements to their respective supervisory bodies for approval before issuance.",
+        "decoded": "Celebrity wale ad ka draft pehle supervisory body ko bhejna hoga, approval ke baad hi issue",
+        "proof": {
+          "source": "SEBI Circular HO/38/14/(8)2026-MIRSD-POD/I/28230/2026 · Common Advertisement Code (18 Dec 2026)",
+          "page": "Page 3, Para 7",
+          "date": "18 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 2: Celebrity wale ad ka draft pehle supervisory body ko bhejna hoga — approval ke baad hi ad issue ho sakta hai.",
+        "tts": "दूसरा point. Celebrity वाले ad का draft पहले supervisory body को भेजना होगा. Approval के बाद ही ad issue हो सकता है.",
+        "seconds": 10
+      },
+      {
+        "title": "Har Ad Mein Market Risk Warning",
+        "page": "daily/2026-12-29-pm/doc-2.jpg",
+        "box": [
+          0.1808,
+          0.6899,
+          0.7047,
+          0.0453
+        ],
+        "quote": "Investment in securities market are subject to market risks. Read all relevant documents carefully before investing.",
+        "decoded": "Jahan alag warning tay nahi, wahan standard warning: market risks, documents dhyan se padho",
+        "proof": {
+          "source": "SEBI Circular HO/38/14/(8)2026-MIRSD-POD/I/28230/2026 · Common Advertisement Code (18 Dec 2026)",
+          "page": "Page 2, Para 4(i)",
+          "date": "18 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 3: Jahan koi alag standard warning tay nahi, wahan yeh warning lagegi — securities market mein investment market risks ke adheen hai.",
+        "tts": "तीसरा point. जहाँ कोई अलग standard warning तय नहीं, वहाँ यह warning लगेगी. Securities market में investment market risks के अधीन है. Documents ध्यान से पढ़ो.",
+        "seconds": 10
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Naya code 08 April 2027 se lagu hoga",
+        "Celebrity ads: draft approval ke baad hi issue",
+        "Ad dekh kar nahi, document padh kar invest karo"
+      ],
+      "prop": "chart",
+      "caption": "Aap par asar: ye code 08 April 2027 se lagu hoga. Celebrity ke bharose nahi, document padh kar invest karo. Kis ad ne aapko attract kiya? Comment karo!",
+      "tts": "आप पर असर. यह code आठ April दो हज़ार सत्ताईस से लागू होगा. Celebrity के भरोसे नहीं, document पढ़कर invest करो. कौन सा ad आपको attract किया? Comment करो!",
+      "seconds": 10,
+      "proof": {
+        "source": "SEBI Circular HO/38/14/(8)2026-MIRSD-POD/I/28230/2026 · Common Advertisement Code (18 Dec 2026)",
+        "page": "Page 5, Para 15",
+        "date": "18 Dec 2026"
+      }
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par. Subscribe Unpaper — Decode What Matters.",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर. Subscribe करो Unpaper — Decode What Matters.",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kaunsa investment ad aapko sabse zyada attract karta hai?",
+    "nextTeaser": "Next: ek aur RBI / SEBI document",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "SEBI Celebrity Ad Rule: Approval Pehle, Disclaimer Zaroori #shorts",
+    "description": "SEBI circular HO/38/14/(8)2026-MIRSD-POD/I/28230/2026, 18 Dec 2026: Common Advertisement Code for stock brokers, depository participants, investment advisers, research analysts, online bond platform providers, portfolio managers and mutual funds/AMCs. Ads featuring a celebrity must be submitted to the supervisory body for approval before issuance and must carry the prescribed disclaimer. All ads carry a standard warning. The circular comes into force on April 08, 2027.\nOfficial SEBI circular: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797592530615.pdf\nInstagram: https://www.instagram.com/unpaper.ai\nFacebook: https://www.facebook.com/profile.php?id=61596651637282\nInformation only, not legal or financial advice.\n#SEBI #Advertisement #Unpaper",
+    "tags": [
+      "SEBI Common Advertisement Code",
+      "SEBI celebrity ad rule",
+      "SEBI advertisement code 2027",
+      "celebrity investment ads SEBI",
+      "mutual fund ads rules",
+      "stock broker advertisement SEBI",
+      "SEBI circular December 2026",
+      "finfluencer ads rules",
+      "investment ad disclaimer",
+      "Fine Print",
+      "Unpaper",
+      "Decode What Matters"
+    ],
+    "caption": "Celebrity wala investment ad dekha? 🎬 SEBI (18 Dec 2026): Common Advertisement Code — celebrity ads ko pehle approval, aur disclaimer: 'brand promotion only, not investment advice'.\n\n⚠️ Lagu hoga 08 April 2027 se, abhi nahi.\nSave karo, share karo. Full breakdown YouTube pe: @Unpaper\nOfficial SEBI circular: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797592530615.pdf\n#SEBI #SEBICircular #Advertisement #CelebrityAds #MutualFunds #StockMarket #Investing #PersonalFinance #InvestorProtection #Finfluencer #KnowYourRights #MoneyTips #IndianStockMarket #Unpaper #DecodeWhatMatters",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Source: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797592530615.pdf | Instagram: https://www.instagram.com/unpaper.ai | Kaunsa document decode karein? Comment karo."
+}
