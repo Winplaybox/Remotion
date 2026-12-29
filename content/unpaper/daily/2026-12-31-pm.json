@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-31",
+  "slot": "pm",
+  "id": "ep-2026-12-31-pm-sc-cheque-date-void-138",
+  "series": "Fine Print",
+  "title": "Cheque Ki Date Badli? Poora Cheque VOID! SC #shorts",
+  "sourceUrl": "https://www.verdictum.in/pdf_upload/2026/12/08/2890320232026-12-07watermark-1789049.pdf",
+  "source": {
+    "title": "Supreme Court of India: M/s. RMH Control System v. M/s. Indo Swiss Electricals and Enterprises (2026 INSC 1322)",
+    "date": "07 Dec 2026",
+    "issuer": "Supreme Court of India"
+  },
+  "script": {
+    "hook": {
+      "number": "3 Months = VOID",
+      "line": "Purane Cheque Ki Date Mat Badalna",
+      "caption": "₹16.26 lakh ka cheque bounce case jeetne ke baad bhi radd ho gaya — sirf ek date change karne par!",
+      "tts": "सोलह लाख छब्बीस हज़ार रुपये का cheque bounce case जीतने के बाद भी रद्द हो गया, सिर्फ़ एक date change करने पर!",
+      "seconds": 4,
+      "proof": {
+        "source": "Supreme Court · 2026 INSC 1322 · RMH Control System (07 Dec 2026)",
+        "page": "Page 2 & 18",
+        "date": "07 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "Supreme Court: 2026 INSC 1322 (NI Act S.138)",
+      "issuer": "Supreme Court of India",
+      "date": "07 Dec 2026",
+      "image": "daily/2026-12-31-pm/doc-1.jpg",
+      "caption": "Document: Supreme Court ka 07 Dec 2026 judgment — Justices Sandeep Mehta aur Devendra Kumar Upadhyaya.",
+      "tts": "Document है Supreme Court का सात December दो हज़ार छब्बीस का judgment, Justices Sandeep Mehta और Devendra Kumar Upadhyaya की bench.",
+      "seconds": 6,
+      "proof": {
+        "source": "Supreme Court · 2026 INSC 1322 · RMH Control System (07 Dec 2026)",
+        "page": "Page 1 & 18",
+        "date": "07 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Cheque Sirf 3 Mahine Valid",
+        "page": "daily/2026-12-31-pm/doc-2.jpg",
+        "box": [
+          0.2052,
+          0.3737,
+          0.6275,
+          0.2
+        ],
+        "quote": "Under proviso (a) to Section 138 of the NI Act, read with the Reserve Bank of India Notification dated 4th November, 2011 (effective from 1st April, 2012), a cheque is required to be presented to the bank within a period of three months from the date on which it is drawn, i.e., within the period of its validity.",
+        "decoded": "Section 138 NI Act + RBI rule: cheque drawn date se sirf 3 months tak valid hota hai",
+        "proof": {
+          "source": "Supreme Court · 2026 INSC 1322 · RMH Control System (07 Dec 2026)",
+          "page": "Page 15, Para 27",
+          "date": "07 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 1: Cheque sirf 3 mahine tak valid hota hai. Par agar 3 mahine beet gaye aur kisi ne purani date kaat kar nayi date daal di, toh kya hoga?",
+        "tts": "पहला point. Cheque सिर्फ़ तीन महीने तक valid होता है. पर अगर तीन महीने बीत गए और किसी ने पुरानी date काटकर नई date डाल दी, तो क्या होगा?",
+        "seconds": 9
+      },
+      {
+        "title": "Bina Consent Date Change Illegal",
+        "page": "daily/2026-12-31-pm/doc-2.jpg",
+        "box": [
+          0.2052,
+          0.5786,
+          0.6279,
+          0.1706
+        ],
+        "quote": "By the time the cheque was presented on 9th November, 2015, its statutory validity period of three months had long expired, and the respondent-complainant could not have unilaterally altered the date without the consent of the accused-appellant to revalidate a stale instrument.",
+        "decoded": "Drawer ki consent ke bina unilaterally date badal kar stale cheque revalidate nahi ho sakta",
+        "proof": {
+          "source": "Supreme Court · 2026 INSC 1322 · RMH Control System (07 Dec 2026)",
+          "page": "Page 15, Para 28",
+          "date": "07 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Yahi sabse bada twist hai: Supreme Court ne kaha — drawer ki consent ke bina aap stale cheque ki date khud badal kar use revalidate nahi kar sakte!",
+        "tts": "यही सबसे बड़ा twist है. Supreme Court ने कहा, drawer की consent के बिना आप stale cheque की date खुद बदलकर उसे revalidate नहीं कर सकते.",
+        "seconds": 10
+      },
+      {
+        "title": "Section 87: Poora Cheque Void",
+        "page": "daily/2026-12-31-pm/doc-3.jpg",
+        "box": [
+          0.2052,
+          0.4615,
+          0.6275,
+          0.112
+        ],
+        "quote": "although a drawer may voluntarily revalidate a cheque, any material alteration of the date made without the consent of the drawer renders the instrument void as against the drawer.",
+        "decoded": "Section 87 NI Act: bina consent date ki material alteration cheque ko VOID bana deti hai",
+        "proof": {
+          "source": "Supreme Court · 2026 INSC 1322 · RMH Control System (07 Dec 2026)",
+          "page": "Page 16, Para 30",
+          "date": "07 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 3: Section 87 NI Act ke tahat bina consent date badalne se poora cheque void ho jata hai — aur High Court ki 6-month jail waali saza radd ho gayi!",
+        "tts": "तीसरा point. Section सत्तासी NI Act के तहत बिना consent date बदलने से पूरा cheque void हो जाता है, और High Court की छह महीने जेल वाली सज़ा रद्द हो गई.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Cheque 3 mahine mein bank mein zaroor lagao",
+        "Expire ho toh khud date mat kaato — void ho jayega",
+        "Sirf drawer naya cheque de ya countersign kare"
+      ],
+      "proof": {
+        "source": "Supreme Court · 2026 INSC 1322 · RMH Control System (07 Dec 2026)",
+        "page": "Page 15–18, Para 27–38",
+        "date": "07 Dec 2026"
+      },
+      "prop": "gavel",
+      "caption": "Aap par asar: purana cheque expire ho toh drawer se naya cheque lo, khud overwrite mat karo. Kya aapne kabhi post-dated cheque liya hai? Comment karo!",
+      "tts": "आप पर असर. पुराना cheque expire हो तो drawer से नया cheque लो, खुद overwrite मत करो. क्या आपने कभी post-dated cheque लिया है? Comment करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Subscribe karo Unpaper aur yeh video share karo, warna...",
+      "tts": "Subscribe करो Unpaper और यह video share करो, वरना...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya aapne kabhi post-dated cheque liya hai?",
+    "commentAt": 37,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: arXiv AI Study",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Cheque Ki Date Badli? Poora Cheque VOID! SC #shorts",
+    "description": "Supreme Court (2026 INSC 1322, 07 Dec 2026) in M/s RMH Control System v. M/s Indo Swiss Electricals quashed a Rs 16.26 lakh Sec 138 NI Act conviction.\nUnilaterally altering the date on an expired 3-month cheque without the drawer's consent is a material alteration under Section 87, making the cheque void.\nSource: https://www.verdictum.in/pdf_upload/2026/12/08/2890320232026-12-07watermark-1789049.pdf\n#SupremeCourt #ChequeBounce #Section138 #LegalRightsIndia #Unpaper",
+    "tags": [
+      "Supreme Court cheque bounce",
+      "Section 138 NI Act",
+      "Section 87 material alteration",
+      "cheque validity 3 months",
+      "2026 INSC 1322",
+      "Fine Print",
+      "Unpaper"
+    ],
+    "caption": "Purane cheque par date kaat kar nayi date likhi? ⚖️ Supreme Court (2026 INSC 1322): bina drawer ki consent date badalna cheque ko VOID kar deta hai — ₹16.26L case radd!\nSource: https://www.verdictum.in/pdf_upload/2026/12/08/2890320232026-12-07watermark-1789049.pdf\nFull video YouTube pe: @Unpaper\n#SupremeCourt #ChequeBounce #Section138 #LegalRightsIndia #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "VOID?"
+}
