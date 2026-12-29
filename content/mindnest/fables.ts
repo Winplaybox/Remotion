@@ -2053,6 +2053,195 @@ const FABLES: Fable[] = [
           }
     }
   }
+  ,{
+    id: "chintu-and-the-little-bat",
+    skies: [DAY, DAY, DUSK, DAY, DAY], night: [false, false, false, false, false],
+    scenes: [
+      () => [...meadow(), CHINTU(320, 1580)],
+      () => [...meadow(), CHINTU(300, 1580, "proud")],
+      () => [...meadow(), CHINTU(300, 1580, "sad")],
+      () => [...meadow(), CHINTU(300, 1580, "happy")],
+      () => [...meadow(), CHINTU(280, 1600), P("moralCard", 540, 1020, { depth: 0.8, at: 0.3, enter: "pop" }) as StoryLayer]
+    ],
+    text: {
+          "hi": {
+                "title": [
+                      "चिंटू और",
+                      "नन्हा बातू"
+                ],
+                "moral": [
+                      "जब आँखें न देखें",
+                      "तब दिल से सुनो"
+                ],
+                "s": [
+                      "शाम ढलते ही चिंटू खेलते-खेलते एक अंधेरी और गहरी पथरीली गुफा में भटक गया!",
+                      "वह घबराकर तेज़ी से इधर-उधर दौड़ा, पर हर मोड़ पर नुकीली चट्टानों से टकराने लगा।",
+                      "तभी हवा में पंखों की सरसराहट हुई, और नन्हा चमगादड़ बातू चिंटू की नाक के पास आकर रुका!",
+                      "बातू ने कहा, 'आँखें बंद करो और हवा की सरगोशी सुनो', और चिंटू को सुरक्षित बाहर पहुँचा दिया।"
+                ]
+          },
+          "es": {
+                "title": [
+                      "Chintu y el",
+                      "Murciélago"
+                ],
+                "moral": [
+                      "Si no puedes ver",
+                      "Escucha bien"
+                ],
+                "s": [
+                      "¡Al caer la tarde, Chintu se perdió dentro de un desfiladero rocoso y muy oscuro!",
+                      "Asustado, corrió a toda velocidad a ciegas, pero solo chocaba contra piedras duras.",
+                      "De repente, un suave aleteo brilló arriba y el pequeño murciélago Batu bajó volando.",
+                      "Batu le susurró que cerrara los ojos y escuchara la brisa, guiándolo a salvo hasta casa."
+                ]
+          },
+          "ar": {
+                "title": [
+                      "شينتو",
+                      "والخفاش الصغير"
+                ],
+                "moral": [
+                      "حين يغيب النور",
+                      "استمع بقلبك"
+                ],
+                "s": [
+                      "مع غروب الشمس، ضل شينتو طريقه داخل وادٍ صخري مظلم وموحش للغاية!",
+                      "أسرع شينتو بالركض مذعوراً باحثاً عن المخرج، لكنه اصطدم بالصخور الباردة.",
+                      "وفجأة، سُمع رفرفة أجنحة لطيفة في العتمة، وهبط الخفاش الصغير باتو أمامه مباشرة!",
+                      "همس باتو له أن يغمض عينيه وينصت لنسيم الرياح، وقاده برقة وأمان إلى النور."
+                ]
+          },
+          "de": {
+                "title": [
+                      "Chintu und die",
+                      "Fledermaus"
+                ],
+                "moral": [
+                      "Siehst du nichts",
+                      "Hör genau hin"
+                ],
+                "s": [
+                      "Als die Dämmerung hereinbrach, verirrte sich Chintu in einer stockdunklen Schlucht!",
+                      "Voller Panik rannte er blindlings los, stieß sich aber nur an den harten Felsen.",
+                      "Plötzlich raschelten kleine Flügel in der Luft, und die Fledermaus Batu landete sanft vor ihm.",
+                      "Batu flüsterte ihm zu, die Augen zu schließen und dem Wind zu lauschen, und führte ihn sicher heim."
+                ]
+          },
+          "ja": {
+                "title": [
+                      "チントゥと",
+                      "ここうもり"
+                ],
+                "moral": [
+                      "みえないとき",
+                      "こころできこう"
+                ],
+                "s": [
+                      "夕暮れどき、チントゥは暗くて深い谷底へ落ちてしまいました！",
+                      "暗闇の中であわてて走り回ると、ごつごつした岩にぶつかってしまいます。",
+                      "そのとき、パタパタと羽音がして、小さなコウモリのバトゥが現れました！",
+                      "バトゥは目を閉じて風を信じるようささやき、チントゥをお家へ導きました。"
+                ]
+          },
+          "ko": {
+                "title": [
+                      "친투와",
+                      "아기 박쥐"
+                ],
+                "moral": [
+                      "앞이 어두울 땐",
+                      "귀를 기울여요"
+                ],
+                "s": [
+                      "어스름이 내리자, 친투는 어둡고 깊은 바위 골짜기에서 길을 잃고 말았어요!",
+                      "당황한 친투는 서둘러 뛰었지만, 뾰족하고 차가운 바위에 부딪히기만 했지요.",
+                      "바로 그때, 귓가에 부드러운 날갯짓 소리가 들리며 아기 박쥐 바투가 내려앉았어요!",
+                      "바투는 눈을 감고 바람 소리에 귀를 기울이라고 말하며 친투를 안전하게 이끌어 주었답니다."
+                ]
+          },
+          "fil": {
+                "title": [
+                      "Si Chintu at",
+                      "Ang Paniki"
+                ],
+                "moral": [
+                      "Kung madilim",
+                      "Makinig maigi"
+                ],
+                "s": [
+                      "Paglubog ng araw, naligaw si Chintu sa loob ng isang madilim at mababatong bangin!",
+                      "Natarantang tumakbo nang mabilis si Chintu ngunit nabangga lang sa matitigas na bato.",
+                      "Biglang may narinig na malumanay na pagaspas, at lumapag sa harap niya ang munting paniki na si Batu!",
+                      "Ibinulong ni Batu na ipikit ang mga mata at pakinggan ang ihip ng hangin, at naiuwi siya nang ligtas."
+                ]
+          },
+          "vi": {
+                "title": [
+                      "Chintu Và",
+                      "Chú Dơi Nhỏ"
+                ],
+                "moral": [
+                      "Khi mắt mờ đi",
+                      "Hãy lắng nghe"
+                ],
+                "s": [
+                      "Khi hoàng hôn buông xuống, Chintu vô tình lạc vào một hẻm núi đá tối tăm mịt mù!",
+                      "Chintu hoảng sợ chạy vội vã tìm lối ra, nhưng chỉ va phải những vách đá lạnh buốt.",
+                      "Bỗng nhiên có tiếng đập cánh khẽ khàng, và chú dơi nhỏ Batu nhẹ nhàng đáp xuống trước mũi cậu!",
+                      "Batu thì thầm bảo cậu hãy nhắm mắt và lắng nghe tiếng gió, rồi ân cần dẫn Chintu về nhà bình an."
+                ]
+          },
+          "en": {
+                "title": [
+                      "Chintu And",
+                      "The Little Bat"
+                ],
+                "moral": [
+                      "When eyes cannot",
+                      "Listen closely"
+                ],
+                "s": [
+                      "As dusk fell, Chintu took a wrong leap and tumbled into a dark, shadowy ravine!",
+                      "Panicking in the gloom, he dashed left and right, only to bump painfully into jagged stones.",
+                      "Suddenly, gentle wings fluttered overhead, and tiny Batu the fruit bat hovered right before his nose!",
+                      "Batu whispered to close his eyes and trust the whispering breeze, guiding Chintu safely home."
+                ]
+          },
+          "pt": {
+                "title": [
+                      "Chintu e o",
+                      "Morceguinho"
+                ],
+                "moral": [
+                      "Se não puder ver",
+                      "Escute com calma"
+                ],
+                "s": [
+                      "Ao cair da tarde, Chintu se perdeu dentro de uma garganta rochosa e muito escura!",
+                      "Assustado, ele correu às cegas procurando a saída, mas só bateu nas pedras pontiagudas.",
+                      "De repente, um suave bater de asas soou no ar, e o pequeno morcego Batu pousou ao seu lado!",
+                      "Batu sussurrou para fechar os olhos e escutar o som do vento, guiando Chintu com segurança de volta."
+                ]
+          },
+          "fr": {
+                "title": [
+                      "Chintu et la",
+                      "Chauve-souris"
+                ],
+                "moral": [
+                      "Quand tout est",
+                      "Écoute ton cœur"
+                ],
+                "s": [
+                      "Au crépuscule, Chintu fit un faux pas et s'égara dans un ravin rocheux plongé dans le noir!",
+                      "Paniqué, il courut dans tous les sens pour fuir, mais ne fit que heurter de froides pierres.",
+                      "Soudain, un doux battement d'ailes résonna, et la petite chauve-souris Batu vint se poser devant lui!",
+                      "Batu lui murmura de fermer les yeux et d'écouter la brise, le guidant en toute quiétude vers la sortie."
+                ]
+          }
+    }
+  }
 ];
 
 const PAL = { paper: "#FFF8EA", ink: "#2A2018", accent: "#E8553A", accent2: "#F6B93B", accent3: "#4BB37A" };
