@@ -1,0 +1,151 @@
+{
+  "date": "2027-01-01",
+  "slot": "am",
+  "id": "ep-2027-01-01-am-arxiv-ai-calculator-learning",
+  "series": "Fine Print",
+  "title": "AI = Naya Calculator? 39 Studies Ne Pol Kholi #shorts",
+  "sourceUrl": "https://arxiv.org/abs/2612.45142",
+  "source": {
+    "title": "Is AI the new calculator? Gains with the tool and learning without it (arXiv:2612.45142)",
+    "date": "28 Dec 2026",
+    "issuer": "arXiv (cs.CY)"
+  },
+  "script": {
+    "hook": {
+      "number": "0.56 vs 0.08",
+      "line": "AI Hatte Hi Marks Gayab?",
+      "caption": "Log bolte hain AI naya calculator hai — par 39 studies ki nayi research ne exam ka sach khol diya!",
+      "tts": "लोग बोलते हैं AI नया calculator है, पर उनतालीस studies की नई research ने exam का सच खोल दिया!",
+      "seconds": 4,
+      "proof": {
+        "source": "arXiv:2612.45142 · Is AI the new calculator? (28 Dec 2026)",
+        "page": "Page 1, Abstract",
+        "date": "28 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "arXiv: Is AI the new calculator?",
+      "issuer": "arXiv (cs.CY)",
+      "date": "28 Dec 2026",
+      "image": "daily/2027-01-01-am/doc-1.jpg",
+      "caption": "Document: 28 Dec 2026 ka arXiv meta-analysis — AI ke saath score aur bina AI asli learning ka fark.",
+      "tts": "Document है अट्ठाईस December दो हज़ार छब्बीस का arXiv meta-analysis, AI के साथ score और बिना AI असली learning का फ़र्क़.",
+      "seconds": 6,
+      "proof": {
+        "source": "arXiv:2612.45142 · Is AI the new calculator? (28 Dec 2026)",
+        "page": "Page 1",
+        "date": "28 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "39 Studies: Bina AI Gain Near Zero",
+        "page": "daily/2027-01-01-am/doc-1.jpg",
+        "box": [
+          0.1746,
+          0.4466,
+          0.6482,
+          0.0749
+        ],
+        "quote": "Study 1 synthesized 39 randomized and quasi-experimental studies. AI raised scores on tests that allowed it (Hedges’ g = 0.56), but its effect on tests without it was small and uncertain (g = 0.08, 95% CI [−0.11, 0.26]).",
+        "decoded": "39 studies: AI allowed tests mein score badha (g = 0.56), par bina AI gain lagbhag zero (g = 0.08)",
+        "proof": {
+          "source": "arXiv:2612.45142 · Is AI the new calculator? (28 Dec 2026)",
+          "page": "Page 1, Study 1",
+          "date": "28 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 1: 39 studies mein AI ke saath score jump hua (g = 0.56), par bina AI test mein effect sirf 0.08 raha. Aur jab 839 students ko AI tutor diya gaya, tab kya hua?",
+        "tts": "पहला point. उनतालीस studies में AI के साथ score jump हुआ, g equals zero point five six, पर बिना AI test में effect सिर्फ़ zero point zero eight रहा. और जब आठ सौ उनतालीस students को AI tutor दिया गया, तब क्या हुआ?",
+        "seconds": 9
+      },
+      {
+        "title": "839 Students: Exam Mein Tutor Bhi Fail",
+        "page": "daily/2027-01-01-am/doc-1.jpg",
+        "box": [
+          0.1746,
+          0.6655,
+          0.6482,
+          0.1022
+        ],
+        "quote": "Study 2 reanalyzed a field experiment with 839 high school mathematics students. Unrestricted AI and a tutor version that withheld answers both raised practice scores, but neither improved scores on the closed-book exam.",
+        "decoded": "839 students: normal AI aur answer-chhupane wala AI tutor dono closed-book exam score nahi badha paaye",
+        "proof": {
+          "source": "arXiv:2612.45142 · Is AI the new calculator? (28 Dec 2026)",
+          "page": "Page 1, Study 2",
+          "date": "28 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Yahi sabse bada twist hai: 839 students par answer chhupane wale AI tutor ne bhi practice score badhaya, par closed-book exam mein dono fail rahe!",
+        "tts": "यही सबसे बड़ा twist है. आठ सौ उनतालीस students पर answer छुपाने वाले AI tutor ने भी practice score बढ़ाया, पर closed-book exam में दोनों fail रहे!",
+        "seconds": 10
+      },
+      {
+        "title": "AI Score = Real Skill Nahi",
+        "page": "daily/2027-01-01-am/doc-2.jpg",
+        "box": [
+          0.1746,
+          0.2417,
+          0.6482,
+          0.0749
+        ],
+        "quote": "Scores earned with AI do not show what learners can do without it, and evaluations of AI in education should include an assessment completed without the tool.",
+        "decoded": "AI ke saath aaye marks bina AI ki capability nahi dikhate — bina tool ke test zaroori hai",
+        "proof": {
+          "source": "arXiv:2612.45142 · Is AI the new calculator? (28 Dec 2026)",
+          "page": "Page 2, Abstract",
+          "date": "28 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 3: Paper ka verdict — AI ke saath aaye marks aapki asli tayari nahi dikhate, isliye bina tool ke test hona zaroori hai!",
+        "tts": "तीसरा point. Paper का verdict, AI के साथ आए marks आपकी असली तैयारी नहीं दिखाते, इसलिए बिना tool के test होना ज़रूरी है.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Exam aur coding interview mein AI saath nahi hoga",
+        "AI se concept samjho, par khud pen-paper solve karo",
+        "Mock test hamesha bina AI timer ke saath do"
+      ],
+      "proof": {
+        "source": "arXiv:2612.45142 · Is AI the new calculator? (28 Dec 2026)",
+        "page": "Page 1–2",
+        "date": "28 Dec 2026"
+      },
+      "prop": "chart",
+      "caption": "Aap par asar: practice mein AI use karne se confidence illusion banta hai — bina AI mock test zaroor do. Kya aap bina AI ke tough sawal solve kar lete ho? Comment karo!",
+      "tts": "आप पर असर. Practice में AI use करने से confidence illusion बनता है, बिना AI mock test ज़रूर दो. क्या आप बिना AI के tough सवाल solve कर लेते हो? Comment करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Subscribe karo Unpaper aur yeh video share karo, kyunki...",
+      "tts": "Subscribe करो Unpaper और यह video share करो, क्योंकि...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Bina AI ke tough sawal solve kar lete ho?",
+    "commentAt": 37,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: naya RBI / SEBI / SC document",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "AI = Naya Calculator? 39 Studies Ne Pol Kholi #shorts",
+    "description": "New arXiv meta-analysis (2612.45142, 28 Dec 2026) tests whether generative AI works like a calculator across 39 studies and 839 students.\nAI boosted assisted scores (g = 0.56) but had near-zero effect on unaided closed-book tests (g = 0.08).\nSource: https://arxiv.org/abs/2612.45142\n#AIinEducation #ChatGPT #StudyTips #arXiv #Unpaper",
+    "tags": [
+      "AI in education study",
+      "is AI the new calculator",
+      "ChatGPT exam performance",
+      "arXiv 2612.45142",
+      "cognitive offloading AI",
+      "Fine Print",
+      "Unpaper"
+    ],
+    "caption": "Kya AI padhai ke liye naya calculator hai? 🧠 39 studies + 839 students par nayi arXiv research (28 Dec 2026): AI ke saath score jump (g=0.56), bina AI closed-book exam mein lagbhag ZERO gain (g=0.08)!\nSource: https://arxiv.org/abs/2612.45142\nFull video YouTube pe: @Unpaper\n#AIinEducation #ChatGPT #StudyTips #arXiv #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "TRAP?"
+}

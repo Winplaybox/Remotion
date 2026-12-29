@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-31",
+  "slot": "am",
+  "id": "ep-2026-12-31-am-sebi-obpp-bond-ad-code",
+  "series": "Fine Print",
+  "title": "Bond Apps Pe 'Fixed Return' Trap? SEBI Rule #shorts",
+  "sourceUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798549832009.pdf",
+  "source": {
+    "title": "SEBI Circular: Advertisement Code for Online Bond Platform Providers (OBPPs) (HO/17/48/(7)2026-DDHS-SEC1/I/29183/2026)",
+    "date": "29 Dec 2026",
+    "issuer": "Securities and Exchange Board of India (SEBI)"
+  },
+  "script": {
+    "hook": {
+      "number": "NOT Guaranteed",
+      "line": "Fixed Return = Guaranteed Nahi!",
+      "caption": "Online bond apps par 11-12% 'Fixed Return' dekh kar paisa laga rahe ho? SEBI ne 29 Dec ko bada warning rule nikala—",
+      "tts": "Online bond apps पर ग्यारह बारह percent Fixed Return देखकर पैसा लगा रहे हो? SEBI ने उन्तीस December को बड़ा warning rule निकाला—",
+      "seconds": 4,
+      "proof": {
+        "source": "SEBI Circular HO/17/48/(7)2026-DDHS-SEC1/I/29183/2026 (29 Dec 2026)",
+        "page": "Page 3, Para 2",
+        "date": "29 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "SEBI Circular: OBPP Advertisement Code",
+      "issuer": "Securities and Exchange Board of India",
+      "date": "29 Dec 2026",
+      "image": "daily/2026-12-31-am/doc-1.jpg",
+      "caption": "Document: SEBI ka 29 Dec 2026 circular — Online Bond Platform Providers (OBPPs) ke ads par naya code.",
+      "tts": "Document है SEBI का उन्तीस December दो हज़ार छब्बीस का circular, Online Bond Platform Providers के ads पर नया code.",
+      "seconds": 6,
+      "proof": {
+        "source": "SEBI Circular HO/17/48/(7)2026-DDHS-SEC1/I/29183/2026 (29 Dec 2026)",
+        "page": "Page 1",
+        "date": "29 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Fixed Returns Guaranteed Nahi",
+        "page": "daily/2026-12-31-am/doc-2.jpg",
+        "box": [
+          0.1858,
+          0.3601,
+          0.7052,
+          0.0534
+        ],
+        "quote": "Fixed returns are not guaranteed returns. Investments in debt securities are subject to market, credit and default risks. Read all offer related documents carefully.",
+        "decoded": "Har debt ad mein warning zaroori: fixed returns guaranteed nahi, default risk hota hai",
+        "proof": {
+          "source": "SEBI Circular HO/17/48/(7)2026-DDHS-SEC1/I/29183/2026 (29 Dec 2026)",
+          "page": "Page 3, Para 2",
+          "date": "29 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 1: Har bond ad mein likhna hoga — 'Fixed returns are not guaranteed returns', kyunki default risk hota hai. Par un ads ka kya jo '14% tak' bada-bada dikhati hain?",
+        "tts": "पहला point. हर bond ad में लिखना होगा, Fixed returns are not guaranteed returns, क्योंकि default risk होता है. पर उन ads का क्या जो चौदह percent तक बड़ा बड़ा दिखाती हैं?",
+        "seconds": 9
+      },
+      {
+        "title": "High Return Rate Bada Font Ban",
+        "page": "daily/2026-12-31-am/doc-3.jpg",
+        "box": [
+          0.1858,
+          0.4712,
+          0.7055,
+          0.0534
+        ],
+        "quote": "Whenever a range of fixed returns is mentioned in the advertisement, the range shall be presented in the same font size and format, without highlighting or giving undue prominence to the higher limit",
+        "decoded": "Return range same font size aur format mein hogi — higher limit highlight karna mana",
+        "proof": {
+          "source": "SEBI Circular HO/17/48/(7)2026-DDHS-SEC1/I/29183/2026 (29 Dec 2026)",
+          "page": "Page 4, Para 8",
+          "date": "29 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Yahi sabse bada twist hai: return range ek hi font size aur format mein likhni hogi — higher limit ko bada highlight karna ban!",
+        "tts": "यही सबसे बड़ा twist है. Return range एक ही font size और format में लिखनी होगी, higher limit को बड़ा highlight करना ban!",
+        "seconds": 10
+      },
+      {
+        "title": "Ad Mein Bond Inventory Claim Mana",
+        "page": "daily/2026-12-31-am/doc-3.jpg",
+        "box": [
+          0.1977,
+          0.6188,
+          0.6938,
+          0.0383
+        ],
+        "quote": "Advertisements shall not contain any representation regarding the inventory or holdings of the OBPP in any debt security ISINs.",
+        "decoded": "Ads mein platform apni bond inventory/holdings nahi dikha sakta; 8 Apr 2027 se lagu",
+        "proof": {
+          "source": "SEBI Circular HO/17/48/(7)2026-DDHS-SEC1/I/29183/2026 (29 Dec 2026)",
+          "page": "Page 4, Para 9",
+          "date": "29 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 3: Ads mein platform apni bond inventory ya holdings ka claim nahi dikha sakta, aur Credit Risk-o-meter zaroori — 8 April 2027 se lagu!",
+        "tts": "तीसरा point. Ads में platform अपनी bond inventory या holdings का claim नहीं दिखा सकता, और Credit Risk-o-meter ज़रूरी. आठ April दो हज़ार सत्ताईस से लागू.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Fixed return ≠ guaranteed return (default risk hai)",
+        "Bond ad par Credit Risk-o-meter & rating link dekho",
+        "Secured hai ya unsecured — pehle check karo"
+      ],
+      "proof": {
+        "source": "SEBI Circular HO/17/48/(7)2026-DDHS-SEC1/I/29183/2026 (29 Dec 2026)",
+        "page": "Page 2–3, Para 5",
+        "date": "29 Dec 2026"
+      },
+      "prop": "rupee",
+      "caption": "Aap par asar: bond app par sirf % return dekh kar mat lagao — credit rating aur secured status dekho. Kya aapne bond app use kiya hai? Comment karo!",
+      "tts": "आप पर असर. Bond app पर सिर्फ़ percent return देखकर मत लगाओ, credit rating और secured status देखो. क्या आपने bond app use किया है? Comment करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Subscribe karo Unpaper aur yeh video save karo, kyunki...",
+      "tts": "Subscribe करो Unpaper और यह video save करो, क्योंकि...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya aapne bond app use kiya hai?",
+    "commentAt": 37,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: Supreme Court Cheque Order",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Bond Apps Pe 'Fixed Return' Trap? SEBI Rule #shorts",
+    "description": "SEBI Circular (29 Dec 2026) sets strict ad rules for Online Bond Platform Providers (OBPPs) from April 08, 2027.\nAll debt ads must warn 'Fixed returns are not guaranteed returns', ban unequal font sizes on return ranges, and bar inventory claims.\nSource: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798549832009.pdf\n#SEBI #CorporateBonds #FixedIncome #PersonalFinanceIndia #Unpaper",
+    "tags": [
+      "SEBI OBPP circular",
+      "online bond platform rules",
+      "fixed return bonds risk",
+      "SEBI advertisement code 2027",
+      "corporate bonds India",
+      "Fine Print",
+      "Unpaper"
+    ],
+    "caption": "Bond apps par 12% 'Fixed Return' dekh kar invest kiya? ⚠️ SEBI (29 Dec 2026): 'Fixed returns are not guaranteed returns' warning zaroori + high rate highlight ban!\nSource: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798549832009.pdf\nFull video YouTube pe: @Unpaper\n#SEBI #CorporateBonds #FixedIncome #PersonalFinanceIndia #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "SAFE?"
+}

@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-30",
+  "slot": "pm",
+  "id": "ep-2026-12-30-pm-rbi-forex-customer-service",
+  "series": "Rule Badla",
+  "title": "Bahar Paisa Bheja? RBI Ne Bank Fee Roki! #shorts",
+  "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13809&Mode=0",
+  "source": {
+    "title": "Customer Service by Authorised Persons – Cross-border Transactions (RBI/2026-27/350, A.P. (DIR Series) Circular No. 32)",
+    "date": "29 Dec 2026",
+    "issuer": "Reserve Bank of India"
+  },
+  "script": {
+    "hook": {
+      "number": "15 Jan 2027",
+      "line": "Forex Fee Chhupana Band!",
+      "caption": "Bahar paisa bhejte waqt bank hidden fee aur delay charge kaat lete the? 15 Jan 2027 se RBI ne naya rule lagu kar diya—",
+      "tts": "बाहर पैसा भेजते वक्त bank hidden fee और delay charge काट लेते थे? पंद्रह January दो हज़ार सत्ताईस से RBI ने नया rule लागू कर दिया—",
+      "seconds": 4,
+      "proof": {
+        "source": "RBI/2026-27/350 · A.P. (DIR Series) Circular No. 32 (29 Dec 2026)",
+        "page": "Para 3",
+        "date": "29 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "RBI Circular: Cross-border Customer Service",
+      "issuer": "Reserve Bank of India",
+      "date": "29 Dec 2026",
+      "image": "daily/2026-12-30-pm/doc-1.jpg",
+      "caption": "Document: RBI ka 29 Dec 2026 FEMA circular — cross-border transactions aur forex customer service ke liye.",
+      "tts": "Document है RBI का उन्तीस December दो हज़ार छब्बीस का FEMA circular, cross-border transactions और forex customer service के लिए.",
+      "seconds": 6,
+      "proof": {
+        "source": "RBI/2026-27/350 · A.P. (DIR Series) Circular No. 32 (29 Dec 2026)",
+        "page": "Para 1",
+        "date": "29 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "15 Jan Tak Sab Charges Website Par",
+        "page": "daily/2026-12-30-pm/doc-1.jpg",
+        "box": [
+          0.0655,
+          0.2282,
+          0.8566,
+          0.0414
+        ],
+        "quote": "On the same lines as above, it has now been decided that all APs shall ensure similar disclosures on their websites by January 15, 2027.",
+        "decoded": "Har Authorised Person 15 Jan 2027 tak charges, docs, timelines aur escalation website par dalega",
+        "proof": {
+          "source": "RBI/2026-27/350 · A.P. (DIR Series) Circular No. 32 (29 Dec 2026)",
+          "page": "Para 3",
+          "date": "29 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 1: Har bank aur forex dealer ko 15 Jan 2027 tak website par charges, docs aur timelines public karne honge — par agar FEMA compliance mein delay ho jaye, toh kya uska fine aap bharoge?",
+        "tts": "पहला point. हर bank और forex dealer को पंद्रह January दो हज़ार सत्ताईस तक website पर charges, documents और timelines public करने होंगे. पर अगर FEMA compliance में delay हो जाए, तो क्या उसका fine आप भरोगे?",
+        "seconds": 9
+      },
+      {
+        "title": "FEMA Delay Par Zero Customer Fee",
+        "page": "daily/2026-12-30-pm/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.1198,
+          0.8617,
+          0.0414
+        ],
+        "quote": "It shall also be ensured that no charges are levied by APs on the customers for delays in adherence to any regulatory guidelines prescribed under FEMA, 1999.",
+        "decoded": "FEMA guidelines ke delay par customer se koi bhi charge lena bilkul mana hai",
+        "proof": {
+          "source": "RBI/2026-27/350 · A.P. (DIR Series) Circular No. 32 (29 Dec 2026)",
+          "page": "Para 4",
+          "date": "29 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Yahi sabse bada twist hai: RBI ne saaf mana kiya — FEMA 1999 ke compliance delay par customer se koi bhi charge nahi liya ja sakta!",
+        "tts": "यही सबसे बड़ा twist है. RBI ने साफ़ मना किया, FEMA उन्नीस सौ निन्यानवे के compliance delay पर customer से कोई भी charge नहीं लिया जा सकता.",
+        "seconds": 10
+      },
+      {
+        "title": "Har Forex Branch Mein Walk-in Helpdesk",
+        "page": "daily/2026-12-30-pm/doc-2.jpg",
+        "box": [
+          0.0655,
+          0.2505,
+          0.8315,
+          0.0414
+        ],
+        "quote": "to establish helpdesks at each branch dealing with forex and cross border services as well as at the FX centralized processing centres for walk-in customers / public interaction.",
+        "decoded": "Har forex branch aur FX processing centre par sab working days walk-in helpdesk zaroori",
+        "proof": {
+          "source": "RBI/2026-27/350 · A.P. (DIR Series) Circular No. 32 (29 Dec 2026)",
+          "page": "Para 5",
+          "date": "29 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 3: Har forex branch aur FX processing centre mein sab working days par walk-in helpdesk rakhna compulsory hoga!",
+        "tts": "तीसरा point. हर forex branch और FX processing centre में सभी working days पर walk-in helpdesk रखना compulsory होगा.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "FEDAI website par banks ke FX charges compare karo",
+        "FEMA delay fee maange toh Para 4 dikhao",
+        "15 Jan 2027 tak har AP ki site par timelines"
+      ],
+      "proof": {
+        "source": "RBI/2026-27/350 · A.P. (DIR Series) Circular No. 32 (29 Dec 2026)",
+        "page": "Para 2–5",
+        "date": "29 Dec 2026"
+      },
+      "prop": "rupee",
+      "caption": "Aap par asar: student fees, LRS ya freelance payment par ab charges aur timelines pehle se dikhengi. Kya aapse kabhi forex par extra fee li gayi? Comment karo!",
+      "tts": "आप पर असर. Student fees, LRS या freelance payment पर अब charges और timelines पहले से दिखेंगी. क्या आपसे कभी forex पर extra fee ली गई है? Comment करो!",
+      "seconds": 9
+    },
+    "outro": {
+      "caption": "Subscribe karo Unpaper aur yeh video share karo, kyunki...",
+      "tts": "Subscribe करो Unpaper और यह video share करो, क्योंकि...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya aapse kabhi forex par extra fee li gayi?",
+    "commentAt": 37,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: SEBI Bond Apps Circular",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Bahar Paisa Bheja? RBI Ne Bank Fee Roki! #shorts",
+    "description": "RBI Circular RBI/2026-27/350 (29 Dec 2026) bans Authorised Persons from charging customers for FEMA regulatory delays.\nAll forex dealers must publish charges, docs, timelines & grievance escalation online by Jan 15, 2027, plus run walk-in helpdesks.\nSource: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13809&Mode=0\n#RBI #ForexRules #RemittanceIndia #FEMA #Unpaper",
+    "tags": [
+      "RBI forex rules 2027",
+      "cross border transaction fee",
+      "RBI circular December 2026",
+      "FEMA remittance rules",
+      "FEDAI FX charges",
+      "Rule Badla",
+      "Unpaper"
+    ],
+    "caption": "Bahar paisa bhejne ya freelance USD mangwane par hidden forex fee? 💸 RBI (29 Dec 2026) ne FEMA delay fee par rok lagayi + 15 Jan 2027 tak sab charges online!\nSource: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13809&Mode=0\nFull video YouTube pe: @Unpaper\n#RBI #ForexRules #RemittanceIndia #FEMA #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "FAIR?"
+}
