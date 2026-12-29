@@ -25,10 +25,6 @@ function sceneActors(page, index, characters) {
     friendCount++;
   }
 
-  if (!actors.length) {
-    actors.push({ id: "chintu" });
-  }
-
   const friends = actors.filter((actor) => actor.id !== "chintu");
   const friendXs = friends.length === 1 ? [actors.some((actor) => actor.id === "chintu") ? 760 : 540] :
     actors.some((actor) => actor.id === "chintu") ? [620, 920] : [320, 790];
@@ -49,6 +45,6 @@ export function legacySceneSources(pages, characters) {
   return Array.from({ length: 5 }, (_, index) => {
     const layers = sceneActors(pages[index], index, characters);
     if (index === 4) layers.push('P("moralCard", 540, 1020, { depth: 0.8, at: 0.3, enter: "pop" }) as StoryLayer');
-    return `() => [...meadow(), ${layers.join(", ")}]`;
+    return `() => [...meadow()${layers.length ? `, ${layers.join(", ")}` : ""}]`;
   });
 }

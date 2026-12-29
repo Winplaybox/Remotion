@@ -34,11 +34,18 @@ describe("MindNest legacy scene generation", () => {
     expect(scenes[0]).not.toContain('A("cheetah"');
   });
 
-  it("skips friends without a legacy kind and falls back to Chintu", () => {
+  it("skips friends without a legacy kind and draws no animal", () => {
     const scenes = runLegacySceneSources([page(["dragon"]), page([]), page([]), page([]), page([])], {
       dragon: { species: "dragon", legacyKind: null }
     });
-    expect(scenes[0]).toBe("() => [...meadow(), CHINTU(320, 1580)]");
+    expect(scenes[0]).toBe("() => [...meadow()]");
+  });
+
+  it("draws only the moral card when every page cast has no legacy kind", () => {
+    const scenes = runLegacySceneSources([page(["dragon"]), page(["dragon"]), page(["dragon"]), page(["dragon"]), page(["dragon"])], {
+      dragon: { species: "dragon", legacyKind: null }
+    });
+    expect(scenes[4]).toBe('() => [...meadow(), P("moralCard", 540, 1020, { depth: 0.8, at: 0.3, enter: "pop" }) as StoryLayer]');
   });
 
   it("caps each page at two non-Chintu actors in cast order", () => {

@@ -260,6 +260,19 @@
       "legacyKind": null,
       "ref": "cast/batu.webp",
       "look": "A tiny, adorable fruit bat with velvety golden-brown fur, oversized listening ears, and glossy translucent wings."
+    },
+    "baya": {
+      "name": "Baya",
+      "names": {
+        "hi": "बाया",
+        "ar": "بايا",
+        "ja": "バヤ",
+        "ko": "바야"
+      },
+      "species": "weaver bird",
+      "legacyKind": null,
+      "ref": "cast/baya.webp",
+      "look": "A tiny golden-yellow weaver bird with a warm chest and bright caring eyes."
     }
   },
   "fables": {
@@ -334,6 +347,10 @@
     "chintu-and-the-little-bat": [
       "chintu",
       "batu"
+    ],
+    "chintu-and-the-broken-nest": [
+      "chintu",
+      "baya"
     ]
   }
 }
