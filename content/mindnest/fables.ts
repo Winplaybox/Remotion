@@ -2242,6 +2242,195 @@ const FABLES: Fable[] = [
           }
     }
   }
+  ,{
+    id: "chintu-and-the-broken-nest",
+    skies: [DAY, DAY, DUSK, DAY, DAY], night: [false, false, false, false, false],
+    scenes: [
+      () => [...meadow(), CHINTU(320, 1580)],
+      () => [...meadow(), CHINTU(300, 1580, "proud")],
+      () => [...meadow(), CHINTU(300, 1580, "sad")],
+      () => [...meadow(), CHINTU(300, 1580, "happy")],
+      () => [...meadow(), CHINTU(280, 1600), P("moralCard", 540, 1020, { depth: 0.8, at: 0.3, enter: "pop" }) as StoryLayer]
+    ],
+    text: {
+          "hi": {
+                "title": [
+                      "चिंटू और",
+                      "टूटा घोंसला"
+                ],
+                "moral": [
+                      "गलती मानना ही",
+                      "असली हिम्मत है।"
+                ],
+                "s": [
+                      "पेड़ की डाली पर बाया चिड़िया तिनका-तिनका जोड़कर अपना सुंदर झूला-घोंसला बुन रही थी।",
+                      "चिंटू तितली पकड़ने के चक्कर में इतनी ज़ोर से उछला कि डाली टूट गई और घोंसला नीचे गिर पड़ा!",
+                      "चिंटू डर के मारे भागने ही वाला था, लेकिन तभी बाया की भीगी आँखें देखकर उसके कदम रुक गए।",
+                      "चिंटू ने भागने के बजाय सॉरी कहा, सबसे मुलायम घास लाकर दी और दोनों ने मिलकर घोंसला फिर से सजा दिया।"
+                ]
+          },
+          "es": {
+                "title": [
+                      "Chintu y el",
+                      "Nido Roto"
+                ],
+                "moral": [
+                      "Reconocer el error",
+                      "es valentía."
+                ],
+                "s": [
+                      "En una rama alta, la pequeña Baya tejía con cuidado una hermosa cuna de hierba dorada.",
+                      "¡Chintu saltó jugando tras una hoja brillante y chocó con la rama, rompiendo el delicado nido!",
+                      "Chintu sintió miedo y quiso huir, pero al ver los ojos tristes de Baya, sus patitas se frenaron.",
+                      "En vez de escapar, Chintu pidió perdón, trajo ramitas suaves y juntos repararon el nido con amor."
+                ]
+          },
+          "ar": {
+                "title": [
+                      "شينتو",
+                      "والعش المكسور"
+                ],
+                "moral": [
+                      "الاعتراف بالخطأ",
+                      "هو الشجاعة."
+                ],
+                "s": [
+                      "على غصنٍ عالي، كانت بايا عصفورة الحباك تنسج مهداً رائعاً من خيوط العشب الذهبية.",
+                      "قفز شينتو بحماس ليطارد ورقة متطايرة، فاصطدم بالغصن وسقط العش الصغير مكسوراً!",
+                      "كاد شينتو يهرب خائفاً، لكنه حين رأى دموع بايا الحزينة توقفت خطواته فجأة.",
+                      "بدل أن يهرب، اعتذر شينتو وجمع أنعم الأعشاب، وساعد بايا في إعادة بناء عشهما الجميل."
+                ]
+          },
+          "de": {
+                "title": [
+                      "Chintu und das",
+                      "kaputte Nest"
+                ],
+                "moral": [
+                      "Fehler einzusehen",
+                      "zeigt wahren Mut."
+                ],
+                "s": [
+                      "Hoch auf einem Zweig webte Webervogel Baya geduldig eine zarte Wiege aus goldenem Gras.",
+                      "Chintu sprang übermütig nach einem Blatt, stieß gegen den Ast und riss das kleine Nest entzwei!",
+                      "Chintu wollte voller Schreck weglaufen, doch Bayas traurige Augen ließen ihn plötzlich innehalten.",
+                      "Statt zu fliehen bat Chintu um Entschuldigung, sammelte weiche Halme und half Baya, das Nest zu flicken."
+                ]
+          },
+          "ja": {
+                "title": [
+                      "チントゥと",
+                      "こわれた巣"
+                ],
+                "moral": [
+                      "まちがいを認める",
+                      "それが本当の勇気。"
+                ],
+                "s": [
+                      "木の枝の上で、ハタオリドリのバヤが草をあんで大切なお部屋を作っていました。",
+                      "チントゥが葉っぱを追って大ジャンプすると、枝にぶつかり巣が破れて落ちてしまいました！",
+                      "こわくなって逃げようとしたチントゥでしたが、バヤの悲しそうな瞳を見て足が止まりました。",
+                      "チントゥは逃げずに謝り、やわらかい草を集めて、ふたりでもとの巣より強く直しました。"
+                ]
+          },
+          "ko": {
+                "title": [
+                      "친투와",
+                      "부서진 둥지"
+                ],
+                "moral": [
+                      "실수를 인정하는 것,",
+                      "진짜 용기예요."
+                ],
+                "s": [
+                      "높은 나뭇가지 위에서 베짜기새 바야가 황금빛 풀로 아늑한 둥지를 엮고 있었어요.",
+                      "친투가 잎사귀를 쫓아 신나게 뛰어오르다 나뭇가지에 부딪혀 둥지를 부수고 말았어요!",
+                      "겁이 난 친투는 도망치려 했지만, 슬퍼하는 바야의 눈망울을 보고 그 자리에 멈춰 섰어요.",
+                      "친투는 도망치는 대신 사과하고, 부드러운 풀잎을 모아와 바야와 함께 둥지를 더 튼튼하게 고쳤답니다."
+                ]
+          },
+          "fil": {
+                "title": [
+                      "Si Chintu at",
+                      "ang Pugad"
+                ],
+                "moral": [
+                      "Ang pag-amin sa mali",
+                      "ay tunay na tapang."
+                ],
+                "s": [
+                      "Sa mataas na sanga, masusing hinahabi ng ibong si Baya ang kanyang duyang gawa sa damo.",
+                      "Tumalon si Chintu sa tuwa para hulihin ang dahon, ngunit nabangga niya ang sanga at nasira ang pugad!",
+                      "Nais tumakbo ni Chintu sa takot, ngunit nang makita ang luha ni Baya ay napahinto ang kanyang mga paa.",
+                      "Sa halip na tumakbo, humingi ng tawad si Chintu, nag-ipon ng malalambot na damo, at sama-sama nilang inayos ang pugad."
+                ]
+          },
+          "vi": {
+                "title": [
+                      "Chintu và",
+                      "Tổ Chim Nhỏ"
+                ],
+                "moral": [
+                      "Dũng cảm nhận lỗi",
+                      "mới là trưởng thành."
+                ],
+                "s": [
+                      "Trên cành cây cao, chú chim thợ dệt Baya đang cần mẫn đan một chiếc tổ êm ái bằng cỏ vàng.",
+                      "Chintu mải nhảy bắt chiếc lá bay, vô tình va mạnh vào cành cây làm chiếc tổ rách toạc!",
+                      "Chintu định co chân bỏ chạy vì sợ hãi, nhưng nhìn ánh mắt buồn bã của Baya, cậu liền dừng lại.",
+                      "Thay vì trốn chạy, Chintu xin lỗi, đi gom những cọng cỏ mềm nhất để cùng Baya đan lại chiếc tổ bền chắc."
+                ]
+          },
+          "en": {
+                "title": [
+                      "Chintu and the",
+                      "Broken Nest"
+                ],
+                "moral": [
+                      "Admitting a mistake",
+                      "is true courage."
+                ],
+                "s": [
+                      "High on a breezy branch, little Baya the weaver bird was knitting a delicate cradle of grass.",
+                      "Chintu leaped excitedly chasing a glowing leaf, crashing straight into the branch and tearing the nest!",
+                      "Chintu wanted to run and hide, but seeing Baya’s tearful eyes stopped him right in his tracks.",
+                      "Instead of running, Chintu said sorry, gathered soft golden stems, and helped Baya weave it stronger than before."
+                ]
+          },
+          "pt": {
+                "title": [
+                      "Chintu e o",
+                      "Ninho Quebrado"
+                ],
+                "moral": [
+                      "Reconhecer o erro",
+                      "é verdadeira coragem."
+                ],
+                "s": [
+                      "Em um galho alto, a tecelã Baya trançava com carinho um berço dourado feito de folhas.",
+                      "Chintu pulou correndo atrás de uma folha e bateu forte no galho, derrubando o ninho delicado!",
+                      "Com medo, Chintu quase fugiu para se esconder, mas o olhar triste de Baya o fez parar no mesmo instante.",
+                      "Em vez de fugir, Chintu pediu desculpas, buscou ramos macios e ajudou Baya a tecer tudo de novo."
+                ]
+          },
+          "fr": {
+                "title": [
+                      "Chintu et",
+                      "le Nid Cassé"
+                ],
+                "moral": [
+                      "Avouer son erreur",
+                      "est un vrai courage."
+                ],
+                "s": [
+                      "Sur une haute branche, le tisserin Baya tressait avec soin un joli berceau d'herbes dorées.",
+                      "Chintu sauta pour attraper une feuille volante, heurta la branche et déchira le fragile petit nid !",
+                      "Pris de peur, Chintu voulut s'enfuir, mais le regard mouillé de Baya l'arrêta net dans son élan.",
+                      "Au lieu de fuir, Chintu demanda pardon, rapporta des brins très doux et aida Baya à tout réparer."
+                ]
+          }
+    }
+  }
 ];
 
 const PAL = { paper: "#FFF8EA", ink: "#2A2018", accent: "#E8553A", accent2: "#F6B93B", accent3: "#4BB37A" };
