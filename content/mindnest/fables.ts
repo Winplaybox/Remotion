@@ -2246,7 +2246,7 @@ const FABLES: Fable[] = [
     id: "chintu-and-the-broken-nest",
     skies: [DAY, DAY, DUSK, DAY, DAY], night: [false, false, false, false, false],
     scenes: [
-      () => [...meadow(), CHINTU(320, 1580)],
+      () => [...meadow()],
       () => [...meadow(), CHINTU(300, 1580, "proud")],
       () => [...meadow(), CHINTU(300, 1580, "sad")],
       () => [...meadow(), CHINTU(300, 1580, "happy")],
