@@ -247,6 +247,19 @@
       "legacyKind": null,
       "ref": "cast/rangoo.webp",
       "look": "lime-green chameleon, curled golden spiral tail, cone-shaped turret eyes, small head crest, no shell, no scarf, no clothing"
+    },
+    "batu": {
+      "name": "Batu",
+      "names": {
+        "hi": "बातू",
+        "ar": "باتو",
+        "ja": "バトゥ",
+        "ko": "바투"
+      },
+      "species": "fruit bat",
+      "legacyKind": null,
+      "ref": "cast/batu.webp",
+      "look": "A tiny, adorable fruit bat with velvety golden-brown fur, oversized listening ears, and glossy translucent wings."
     }
   },
   "fables": {
@@ -317,6 +330,10 @@
     "chintu-and-the-hidden-friend": [
       "chintu",
       "rangoo"
+    ],
+    "chintu-and-the-little-bat": [
+      "chintu",
+      "batu"
     ]
   }
 }
