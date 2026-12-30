@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-31",
+  "slot": "am",
+  "id": "ep-2026-12-31-am-sebi-obpp-bond-ad-code",
+  "series": "Fine Print",
+  "title": "Bond Ad Mein 'Fixed Returns'? SEBI Ki Warning Zaroori #shorts",
+  "sourceUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798549832009.pdf",
+  "source": {
+    "title": "SEBI Circular: Advertisement Code for Online Bond Platform Providers (OBPPs) (HO/17/48/(7)2026-DDHS-SEC1/I/29183/2026)",
+    "date": "29 Dec 2026",
+    "issuer": "Securities and Exchange Board of India (SEBI)"
+  },
+  "script": {
+    "hook": {
+      "number": "8 April 2027",
+      "line": "Bond Ad Mein 'Fixed Returns'? Warning Zaroori",
+      "caption": "SEBI ka naya OBPP Advertisement Code: 08 April 2027 se bond ads mein warning dikhani hogi. SEBI circular, 29 Dec 2026.",
+      "tts": "SEBI का नया OBPP Advertisement Code. आठ April दो हज़ार सत्ताईस से bond ads में warning दिखानी होगी. SEBI circular, उनतीस December दो हज़ार छब्बीस.",
+      "seconds": 5,
+      "proof": {
+        "source": "SEBI Circular HO/17/48/(7)2026-DDHS-SEC1/I/29183/2026 · Advertisement Code for OBPPs (29 Dec 2026)",
+        "page": "Page 2, Para 5",
+        "date": "29 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "SEBI Circular: OBPP Advertisement Code",
+      "issuer": "Securities and Exchange Board of India",
+      "date": "29 Dec 2026",
+      "caption": "Document: SEBI ka circular — Online Bond Platform Providers (OBPPs) ke ads ke liye additional requirements, Common Advertisement Code ke upar.",
+      "tts": "Document है SEBI का circular. Online Bond Platform Providers, यानी OBPPs, के ads के लिए additional requirements, Common Advertisement Code के ऊपर.",
+      "seconds": 6,
+      "image": "daily/2026-12-31-am/doc-1.jpg",
+      "proof": {
+        "source": "SEBI Circular HO/17/48/(7)2026-DDHS-SEC1/I/29183/2026 · Advertisement Code for OBPPs (29 Dec 2026)",
+        "page": "Page 1, Para 3",
+        "date": "29 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Fixed Returns Guaranteed Nahi",
+        "page": "daily/2026-12-31-am/doc-2.jpg",
+        "box": [
+          0.1858,
+          0.3601,
+          0.6998,
+          0.0534
+        ],
+        "quote": "Fixed returns are not guaranteed returns. Investments in debt securities are subject to market, credit and default risks. Read all offer related documents carefully.",
+        "decoded": "Debt securities ke har ad mein standard warning: fixed returns guaranteed nahi, market/credit/default risk",
+        "proof": {
+          "source": "SEBI Circular HO/17/48/(7)2026-DDHS-SEC1/I/29183/2026 · Advertisement Code for OBPPs (29 Dec 2026)",
+          "page": "Annexure XXIC, Page 3, Para 2",
+          "date": "29 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 1: Debt securities ke har ad mein warning zaroori — fixed returns guaranteed returns nahi hain, market, credit aur default risks hain.",
+        "tts": "पहला point. Debt securities के हर ad में warning ज़रूरी. Fixed returns guaranteed returns नहीं हैं. Market, credit और default risks हैं.",
+        "seconds": 10
+      },
+      {
+        "title": "Specific Bond Ad: Key Details",
+        "page": "daily/2026-12-31-am/doc-2.jpg",
+        "box": [
+          0.1858,
+          0.6907,
+          0.7002,
+          0.0507
+        ],
+        "quote": "In case the OBPP is issuing an advertisement providing information of an available security on its platform, the advertisement shall include the following information, as of a specified date, along with the disclaimer given below:",
+        "decoded": "Specific security ke ad mein issuer, tenor, credit rating, YTM, coupon etc. as of a specified date",
+        "proof": {
+          "source": "SEBI Circular HO/17/48/(7)2026-DDHS-SEC1/I/29183/2026 · Advertisement Code for OBPPs (29 Dec 2026)",
+          "page": "Annexure XXIC, Page 3, Para 5",
+          "date": "29 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2: Kisi available bond ka ad ho, to issuer, tenor, credit rating, YTM aur coupon jaisi details as of a specified date deni hongi.",
+        "tts": "दूसरा point. किसी available bond का ad हो, तो issuer, tenor, credit rating, YTM और coupon जैसी details as of a specified date देनी होंगी.",
+        "seconds": 10
+      },
+      {
+        "title": "Return Range: Higher Limit Hype Nahi",
+        "page": "daily/2026-12-31-am/doc-3.jpg",
+        "box": [
+          0.1858,
+          0.4739,
+          0.7001,
+          0.0507
+        ],
+        "quote": "Whenever a range of fixed returns is mentioned in the advertisement, the range shall be presented in the same font size and format, without highlighting or giving undue prominence to the higher limit,",
+        "decoded": "Fixed returns ki range same font size aur format mein; higher limit ko highlight nahi",
+        "proof": {
+          "source": "SEBI Circular HO/17/48/(7)2026-DDHS-SEC1/I/29183/2026 · Advertisement Code for OBPPs (29 Dec 2026)",
+          "page": "Annexure XXIC, Page 4, Para 8",
+          "date": "29 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 3: Fixed returns ki range same font size aur format mein dikhani hogi — higher limit ko highlight ya undue prominence nahi.",
+        "tts": "तीसरा point. Fixed returns की range same font size और format में दिखानी होगी. Higher limit को highlight या undue prominence नहीं.",
+        "seconds": 10
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Naya code 08 April 2027 se lagu",
+        "Bond ad dekho to warning + YTM, coupon, rating check karo",
+        "Ad dekh kar nahi, offer documents padh kar invest karo"
+      ],
+      "prop": "chart",
+      "caption": "Aap par asar: ye code 08 April 2027 se lagu hoga. Bond ad dekho to warning aur rating, YTM, coupon jaisi details check karo, aur offer documents padho. Aap bonds mein invest karte ho? Comment karo!",
+      "tts": "आप पर असर. यह code आठ April दो हज़ार सत्ताईस से लागू होगा. Bond ad देखो तो warning और rating, YTM, coupon जैसी details check करो, और offer documents पढ़ो. आप bonds में invest करते हो? Comment करो!",
+      "seconds": 11,
+      "proof": {
+        "source": "SEBI Circular HO/17/48/(7)2026-DDHS-SEC1/I/29183/2026 · Advertisement Code for OBPPs (29 Dec 2026)",
+        "page": "Page 2, Para 5; Page 3, Para 2, 5",
+        "date": "29 Dec 2026"
+      }
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par. Subscribe Unpaper — Decode What Matters.",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर. Subscribe करो Unpaper — Decode What Matters.",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Aap bonds mein invest karte ho?",
+    "nextTeaser": "Next: ek aur RBI / SEBI document",
+    "commentAt": 37,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Bond Ad Mein 'Fixed Returns'? SEBI Ki Warning Zaroori #shorts",
+    "description": "SEBI circular HO/17/48/(7)2026-DDHS-SEC1/I/29183/2026, 29 Dec 2026: Advertisement Code for Online Bond Platform Providers (OBPPs), in addition to the Common Advertisement Code. Effective April 08, 2027. Para 2: all advertisements related to debt securities shall disclose the standard warning 'Fixed returns are not guaranteed returns. Investments in debt securities are subject to market, credit and default risks. Read all offer related documents carefully.' Para 5: ads for an available security include issuer, tenor, credit rating details, nature of security, price, YTM and coupon as of a specified date. Para 8: a range of fixed returns must be shown in the same font size and format without undue prominence to the higher limit.\nOfficial SEBI circular: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798549832009.pdf\nInstagram: https://www.instagram.com/unpaper.ai\nFacebook: https://www.facebook.com/profile.php?id=61596651637282\nInformation only, not financial or legal advice.\n#SEBI #Bonds #Unpaper",
+    "tags": [
+      "SEBI online bond platform advertisement",
+      "OBPP advertisement code",
+      "fixed returns not guaranteed SEBI",
+      "SEBI circular 29 December 2026",
+      "bond platform ads rule",
+      "online bond investing India",
+      "SEBI bond YTM coupon ad disclosure",
+      "debt securities risk warning",
+      "bond investor protection SEBI",
+      "Fine Print",
+      "Unpaper",
+      "Decode What Matters"
+    ],
+    "caption": "Bond app ka ad: 'Fixed Returns'? 📢 SEBI (29 Dec 2026): debt securities ke ads mein warning zaroori — 'Fixed returns are not guaranteed returns.' Specific bond ke ad mein issuer, tenor, rating, YTM, coupon bhi dikhana hoga.\n\n⚠️ Lagu hoga 08 April 2027 se, abhi nahi.\nSave karo, share karo. Full breakdown YouTube pe: @Unpaper\nOfficial SEBI circular: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798549832009.pdf\n#SEBI #Bonds #OnlineBondPlatform #FixedIncome #Investing #PersonalFinance #InvestorProtection #YTM #Coupon #DebtSecurities #KnowYourRights #FinancialLiteracy #IndianInvestors #Unpaper #DecodeWhatMatters",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Source: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798549832009.pdf | Instagram: https://www.instagram.com/unpaper.ai | Kaunsa document decode karein? Comment karo."
+}

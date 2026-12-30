@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-30",
+  "slot": "pm",
+  "id": "ep-2026-12-30-pm-rbi-cross-border-customer-service",
+  "series": "Rule Badla",
+  "title": "Forex Charges Website Pe? RBI Ka 15 Jan 2027 Rule #shorts",
+  "sourceUrl": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13809&Mode=0",
+  "source": {
+    "title": "Customer Service by Authorised Persons – Cross-border Transactions (RBI/2026-27/350, A.P. (DIR Series) Circular No. 32)",
+    "date": "29 Dec 2026",
+    "issuer": "Reserve Bank of India"
+  },
+  "script": {
+    "hook": {
+      "number": "15 Jan 2027",
+      "line": "Forex Charges Ab Website Par Dikhenge",
+      "caption": "RBI ka 29 Dec 2026 ka circular: Authorised Persons ko 15 January 2027 tak website par disclosures dene honge.",
+      "tts": "RBI का उनतीस December दो हज़ार छब्बीस का circular. Authorised Persons को पंद्रह January दो हज़ार सत्ताईस तक website पर disclosures देने होंगे.",
+      "seconds": 5,
+      "proof": {
+        "source": "RBI/2026-27/350 · A.P. (DIR Series) Circular No. 32 · Cross-border Transactions (29 Dec 2026)",
+        "page": "Para 3",
+        "date": "29 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "RBI: Customer Service – Cross-border Transactions",
+      "issuer": "Reserve Bank of India",
+      "date": "29 Dec 2026",
+      "caption": "Document: RBI ka A.P. (DIR Series) Circular No. 32 — Authorised Persons ke liye cross-border transactions mein customer service.",
+      "tts": "Document है RBI का A.P. DIR Series Circular नंबर बत्तीस. Authorised Persons के लिए cross-border transactions में customer service.",
+      "seconds": 6,
+      "image": "daily/2026-12-30-pm/doc-1.jpg",
+      "proof": {
+        "source": "RBI/2026-27/350 · A.P. (DIR Series) Circular No. 32 · Cross-border Transactions (29 Dec 2026)",
+        "page": "Page 1",
+        "date": "29 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Website Disclosure: 15 Jan 2027",
+        "page": "daily/2026-12-30-pm/doc-1.jpg",
+        "box": [
+          0.0661,
+          0.4496,
+          0.8157,
+          0.0479
+        ],
+        "quote": "On the same lines as above, it has now been decided that all APs shall ensure similar disclosures on their websites by January 15, 2027.",
+        "decoded": "Sabhi Authorised Persons ko 15 January 2027 tak website par similar disclosures ensure karne honge",
+        "proof": {
+          "source": "RBI/2026-27/350 · A.P. (DIR Series) Circular No. 32 · Cross-border Transactions (29 Dec 2026)",
+          "page": "Para 3",
+          "date": "29 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 1: Sabhi Authorised Persons ko 15 January 2027 tak apni website par similar disclosures ensure karne honge.",
+        "tts": "पहला point. सभी Authorised Persons को पंद्रह January दो हज़ार सत्ताईस तक अपनी website पर similar disclosures ensure करने होंगे.",
+        "seconds": 10
+      },
+      {
+        "title": "Timelines + Escalation Matrix",
+        "page": "daily/2026-12-30-pm/doc-2.jpg",
+        "box": [
+          0.0661,
+          0.2638,
+          0.7618,
+          0.0479
+        ],
+        "quote": "Timelines for processing of transactions. Escalation matrix/ grievance redressal mechanism for such matters.",
+        "decoded": "Policies mein documents, approval, charges, timelines aur escalation/grievance mechanism cover honge",
+        "proof": {
+          "source": "RBI/2026-27/350 · A.P. (DIR Series) Circular No. 32 · Cross-border Transactions (29 Dec 2026)",
+          "page": "Para 4(d)-(e)",
+          "date": "29 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 2: Policies mein documentation, approval process, charges, processing timelines aur escalation matrix ya grievance redressal mechanism cover hoga.",
+        "tts": "दूसरा point. Policies में documentation, approval process, charges, processing timelines और escalation matrix या grievance redressal mechanism cover होगा.",
+        "seconds": 10
+      },
+      {
+        "title": "Delay Ka Charge Customer Se Nahi",
+        "page": "daily/2026-12-30-pm/doc-2.jpg",
+        "box": [
+          0.0661,
+          0.3219,
+          0.8455,
+          0.0695
+        ],
+        "quote": "It shall also be ensured that no charges are levied by APs on the customers for delays in adherence to any regulatory guidelines prescribed under FEMA, 1999.",
+        "decoded": "FEMA guidelines mein delay ke liye Authorised Persons customers se charge nahi le sakte",
+        "proof": {
+          "source": "RBI/2026-27/350 · A.P. (DIR Series) Circular No. 32 · Cross-border Transactions (29 Dec 2026)",
+          "page": "Para 4",
+          "date": "29 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 3: FEMA, 1999 ke regulatory guidelines mein delay ho, to Authorised Persons customers se uske liye charge nahi le sakte.",
+        "tts": "तीसरा point. FEMA उन्नीस सौ निन्यानवे के regulatory guidelines में delay हो, तो Authorised Persons customers से उसके लिए charge नहीं ले सकते.",
+        "seconds": 10
+      }
+    ],
+    "asar": {
+      "lines": [
+        "15 Jan 2027 tak website par charges aur timelines",
+        "Forex branch par helpdesk, working days mein",
+        "Delay ke liye charge nahi: Para 4"
+      ],
+      "prop": "chart",
+      "caption": "Aap par asar: forex ya cross-border transaction se pehle apne bank ki website par charges aur timelines dekho. Walk-in customers ke liye helpdesk working days mein available hona chahiye. Aap kaunsa forex service use karte ho? Comment karo!",
+      "tts": "आप पर असर. Forex या cross-border transaction से पहले अपने bank की website पर charges और timelines देखो. Walk-in customers के लिए helpdesk working days में available होना चाहिए. आप कौन सा forex service use करते हो? Comment करो!",
+      "seconds": 11,
+      "proof": {
+        "source": "RBI/2026-27/350 · A.P. (DIR Series) Circular No. 32 · Cross-border Transactions (29 Dec 2026)",
+        "page": "Para 3, 5",
+        "date": "29 Dec 2026"
+      }
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par. Subscribe Unpaper — Decode What Matters.",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर. Subscribe करो Unpaper — Decode What Matters.",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Aap forex ya remittance kaise karte ho?",
+    "nextTeaser": "Next: ek aur RBI / SEBI document",
+    "commentAt": 37,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Forex Charges Website Pe? RBI Ka 15 Jan 2027 Rule #shorts",
+    "description": "RBI circular RBI/2026-27/350 (A.P. (DIR Series) Circular No. 32), 29 Dec 2026: Customer Service by Authorised Persons – Cross-border Transactions. Para 3: all APs shall ensure similar disclosures on their websites by January 15, 2027. Para 4: policies on documentation requirements, approval process, charges, timelines for processing and escalation matrix / grievance redressal; no charges on customers for delays in adherence to regulatory guidelines under FEMA, 1999. Para 5: helpdesks at each branch dealing with forex and cross border services.\nOfficial RBI circular: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13809&Mode=0\nInstagram: https://www.instagram.com/unpaper.ai\nFacebook: https://www.facebook.com/profile.php?id=61596651637282\nInformation only, not financial or legal advice.\n#RBI #Forex #Unpaper",
+    "tags": [
+      "RBI cross-border transactions circular",
+      "RBI Authorised Persons customer service",
+      "forex charges disclosure website",
+      "RBI circular 29 December 2026",
+      "remittance charges transparency",
+      "FEMA customer service RBI",
+      "forex helpdesk branch RBI",
+      "send money abroad charges RBI",
+      "RBI new rule January 2027",
+      "Rule Badla",
+      "Unpaper",
+      "Decode What Matters"
+    ],
+    "caption": "Paisa abroad bhejna ya forex lena? 🌍 RBI (29 Dec 2026): Authorised Persons ko 15 Jan 2027 tak apni website par charges, documents, timelines aur escalation matrix dikhana hoga. FEMA guidelines mein delay ke liye customer se charge nahi.\n\nSave karo, share karo. Full breakdown YouTube pe: @Unpaper\nOfficial RBI circular: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13809&Mode=0\n#RBI #Forex #FEMA #Remittance #CrossBorder #Banking #PersonalFinance #StudyAbroad #NRI #MoneyTransfer #CustomerRights #KnowYourRights #FinancialLiteracy #Unpaper #DecodeWhatMatters",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Source: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13809&Mode=0 | Instagram: https://www.instagram.com/unpaper.ai | Kaunsa document decode karein? Comment karo."
+}
