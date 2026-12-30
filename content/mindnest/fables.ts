@@ -2431,6 +2431,195 @@ const FABLES: Fable[] = [
           }
     }
   }
+  ,{
+    id: "chintu-and-the-changing-colors",
+    skies: [DAY, DAY, DUSK, DAY, DAY], night: [false, false, false, false, false],
+    scenes: [
+      () => [...meadow(), CHINTU(320, 1580)],
+      () => [...meadow(), CHINTU(300, 1580, "proud")],
+      () => [...meadow(), CHINTU(300, 1580, "sad")],
+      () => [...meadow(), CHINTU(300, 1580, "happy")],
+      () => [...meadow(), CHINTU(280, 1600), P("moralCard", 540, 1020, { depth: 0.8, at: 0.3, enter: "pop" }) as StoryLayer]
+    ],
+    text: {
+          "hi": {
+                "title": [
+                      "चिंटू और",
+                      "रंगू गिरगिट"
+                ],
+                "moral": [
+                      "खुद पर गर्व",
+                      "करना सीखो"
+                ],
+                "s": [
+                      "चिंटू ने हरी काई में लोट-पोट होकर सोचा कि काश वह भी रंगू गिरगिट की तरह गायब हो सकता!",
+                      "उसने अपने सारे सुनहरे धब्बों को पत्तों से ढक लिया ताकि छुपन-छुपाई में कोई उसे ढूंढ न सके।",
+                      "लेकिन तभी कुछ अजीब हुआ—एक तेज़ हवा के झोंके ने रंगू की डाली हिला दी और वह काँटों की तरफ गिरने लगा!",
+                      "चिंटू ने अपनी तेज़ रफ़्तार से छलांग लगाकर रंगू को बचा लिया, और समझ गया कि उसकी अपनी पहचान ही उसकी असली ताकत है।"
+                ]
+          },
+          "es": {
+                "title": [
+                      "Chintu y",
+                      "el camaleón"
+                ],
+                "moral": [
+                      "Sé feliz",
+                      "como eres"
+                ],
+                "s": [
+                      "¡Chintu se revolcó en el musgo verde, deseando cambiar de color y desaparecer como el camaleón Rangoo!",
+                      "Se cubrió todas sus manchas doradas con hojas, decidido a volverse invisible para ganar a las escondidas.",
+                      "Pero de pronto, algo extraño ocurrió: ¡un fuerte viento sacudió la rama de Rangoo y lo hizo caer hacia unas espinas!",
+                      "Chintu corrió como el rayo y atrapó a su amigo en el aire, comprendiendo que sus manchas y su rapidez eran únicas."
+                ]
+          },
+          "ar": {
+                "title": [
+                      "شينتو",
+                      "والحرباء"
+                ],
+                "moral": [
+                      "كن فخوراً",
+                      "بنفسك دائماً"
+                ],
+                "s": [
+                      "تدحرج شينتو في الطحالب الخضراء، متمنياً أن يغير لونه ويختفي تماماً مثل الحرباء رانغو!",
+                      "غطى كل بقع فرائه الذهبية بأوراق الشجر، مصمماً على الفوز في لعبة الاختباء دون أن يراه أحد.",
+                      "لكن فجأة حدث أمر غريب، حيث هبت ريح قوية هزت غصن رانغو وجعلته يسقط نحو الأشواك الحادة!",
+                      "قفز شينتو بسرعة البرق والتقط صديقه بأمان، مدركاً أن سرعته وبقعه الذهبية هما سر تميزه الحقيقي."
+                ]
+          },
+          "de": {
+                "title": [
+                      "Chintu und das",
+                      "Chamäleon"
+                ],
+                "moral": [
+                      "Sei stolz auf",
+                      "dich selbst"
+                ],
+                "s": [
+                      "Chintu wälzte sich im grünen Moos und wünschte sich, wie das Chamäleon Rangoo unsichtbar zu werden!",
+                      "Er beklebte alle seine goldenen Punkte mit Blättern, um sich beim Versteckspiel vollkommen aufzulösen.",
+                      "Doch plötzlich geschah etwas Seltsames: Ein heftiger Windstoß riss Rangoos Ast los, und er stürzte Richtung Dornenbusch!",
+                      "Chintu sprintete blitzschnell los und fing seinen Freund sicher auf—jetzt wusste er, wie wertvoll seine eigenen Gaben waren."
+                ]
+          },
+          "ja": {
+                "title": [
+                      "チントゥと",
+                      "カメレオン"
+                ],
+                "moral": [
+                      "じぶんらしさ",
+                      "がいちばん"
+                ],
+                "s": [
+                      "チントゥはみどりのコケをからだにぬり、カメレオンのランゴーのようにきえてみたいとおもいました！",
+                      "かくれんぼでだれにもみつからないよう、じまんのヒョウがらをはっぱでぜんぶかくしてしまいます。",
+                      "しかしそのとき、とつぜんつむじかぜがふきあれ、ランゴーがとげのしげみへとすべりおちそうになりました！",
+                      "チントゥはいなづまのようなはやさでかけぬけてともだちをうけとめ、じぶんのすばやさとからだがたいせつだと気づきました。"
+                ]
+          },
+          "ko": {
+                "title": [
+                      "친투와",
+                      "카멜레온"
+                ],
+                "moral": [
+                      "나다운게",
+                      "최고예요"
+                ],
+                "s": [
+                      "친투는 초록 이끼 위에 뒹굴며 카멜레온 랑구처럼 색을 바꾸어 숨고 싶어 했어요!",
+                      "숨바꼭질에서 완벽하게 숨으려고 황금빛 반점을 전부 커다란 나뭇잎으로 가려버렸지요.",
+                      "하지만 그때 이상한 일이 일어났어요. 거센 바람이 불어 랑구가 가시덤불 위로 뚝 떨어지기 시작한 거예요!",
+                      "친투는 번개처럼 쏜살같이 달려가 랑구를 안전하게 받아냈고, 자신만의 빠르고 멋진 모습이 소중하다는 걸 깨달았어요."
+                ]
+          },
+          "fil": {
+                "title": [
+                      "Si Chintu at",
+                      "ang Hunyango"
+                ],
+                "moral": [
+                      "Ipagmalaki ang",
+                      "iyong sarili"
+                ],
+                "s": [
+                      "Gumulong si Chintu sa berdeng lumot, nagnanais na magbago ng kulay tulad ng hunyangong si Rangoo!",
+                      "Tinakpan niya ng mga dahon ang lahat ng kanyang gintong batik upang tuluyang magtago sa kanilang laro.",
+                      "Ngunit biglang may kakaibang nangyari—isang malakas na hangin ang yumanig sa sanga ni Rangoo at nahulog siya patungo sa matitinik na damo!",
+                      "Mabilis na sumugod si Chintu at nasalo ang kaibigan, napagtantong ang kanyang sariling bilis at gintong balahibo ay sadyang katangi-tangi."
+                ]
+          },
+          "vi": {
+                "title": [
+                      "Chintu và",
+                      "tắc kè hoa"
+                ],
+                "moral": [
+                      "Hãy tự hào",
+                      "về chính mình"
+                ],
+                "s": [
+                      "Chintu lăn mình trên đám rêu xanh, ước gì có thể đổi màu và biến mất như chú tắc kè hoa Rangoo!",
+                      "Chú dán lá cây che kín những đốm vàng trên người, quyết tâm trốn thật kỹ trong trò chơi trốn tìm.",
+                      "Nhưng rồi điều bất ngờ xảy ra—một cơn gió lốc dữ dội làm gãy cành cây khiến Rangoo rơi thẳng xuống bụi gai nhọn!",
+                      "Chintu liền phóng nhanh như chớp và đỡ được bạn an toàn, nhận ra rằng bộ lông đốm và đôi chân nhanh nhẹn của mình mới là điều tuyệt vời nhất."
+                ]
+          },
+          "en": {
+                "title": [
+                      "Chintu and",
+                      "the Chameleon"
+                ],
+                "moral": [
+                      "Be proud of",
+                      "who you are"
+                ],
+                "s": [
+                      "Chintu rolled in thick green moss, wishing he could change colors and vanish just like Rangoo the chameleon!",
+                      "He plastered leafy vines over all his golden spots, determined to disappear completely in their game of hide-and-seek.",
+                      "But right then, something strange happened—a fierce gust shook Rangoo's branch, sending him tumbling toward sharp thorns!",
+                      "Chintu dashed with lightning speed and caught his friend safely, realizing that his swift paws and bright spots were truly special."
+                ]
+          },
+          "pt": {
+                "title": [
+                      "Chintu e o",
+                      "Camaleão"
+                ],
+                "moral": [
+                      "Tenha orgulho",
+                      "de quem é"
+                ],
+                "s": [
+                      "Chintu rolou no musgo verde, desejando mudar de cor e desaparecer assim como o camaleão Rangoo!",
+                      "Ele cobriu cada uma de suas manchas douradas com folhas para ficar totalmente invisível na brincadeira.",
+                      "Mas de repente, algo estranho aconteceu: um vento forte sacudiu o galho de Rangoo, fazendo-o despencar em direção aos espinhos!",
+                      "Chintu correu como um raio e segurou o amigo com cuidado, entendendo que suas manchas e sua agilidade eram dons especiais."
+                ]
+          },
+          "fr": {
+                "title": [
+                      "Chintu et le",
+                      "caméléon"
+                ],
+                "moral": [
+                      "Sois fier de",
+                      "qui tu es"
+                ],
+                "s": [
+                      "Chintu se roula dans la mousse verte, rêvant de changer de couleur pour disparaître comme le caméléon Rangoo !",
+                      "Il recouvrit toutes ses taches dorées de feuilles pour devenir totalement invisible à leur partie de cache-cache.",
+                      "Mais soudain, un événement inattendu survint : une bourrasque secoua la branche de Rangoo, le faisant basculer vers des ronces !",
+                      "Chintu bondit à la vitesse de l'éclair et rattrapa son ami, comprenant que sa propre allure et ses taches dorées étaient un vrai trésor."
+                ]
+          }
+    }
+  }
 ];
 
 const PAL = { paper: "#FFF8EA", ink: "#2A2018", accent: "#E8553A", accent2: "#F6B93B", accent3: "#4BB37A" };
