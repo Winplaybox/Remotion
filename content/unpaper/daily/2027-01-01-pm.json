@@ -1,0 +1,152 @@
+{
+  "date": "2027-01-01",
+  "slot": "pm",
+  "id": "ep-2027-01-01-pm-rbi-sgb-redemption-12354",
+  "series": "Rule Badla",
+  "title": "Gold Bond Mein ₹12,354/Gram? RBI Ka Order #shorts",
+  "sourceUrl": "https://media.rbi.org.in/press-releases/2026-12/sgb-press-release-final-redemption-january-01-2027_1.pdf",
+  "source": {
+    "title": "RBI Press Release: Final redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for final redemption of SGB 2018-19 Series-IV due on January 01, 2027",
+    "date": "31 Dec 2026",
+    "issuer": "Reserve Bank of India"
+  },
+  "script": {
+    "hook": {
+      "number": "₹12,354/g",
+      "line": "Gold Bond Holders Ko Aaj Jackpot?",
+      "caption": "Gold Bond mein ek gram ka ₹12,354! RBI ne 1 January 2027 ka final redemption price fix kar diya hai.",
+      "tts": "Gold Bond में एक ग्राम का बारह हज़ार तीन सौ चौवन रुपये! RBI ने एक January दो हज़ार सत्ताईस का final redemption price fix कर दिया है.",
+      "seconds": 4,
+      "proof": {
+        "source": "RBI Press Release · SGB 2018-19 Series-IV Final Redemption",
+        "page": "Page 1, Para 2",
+        "date": "31 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "RBI: SGB Final Redemption Price",
+      "issuer": "Reserve Bank of India",
+      "date": "31 Dec 2026",
+      "image": "daily/2027-01-01-pm/doc-1.jpg",
+      "caption": "Document: RBI Press Release (31 Dec 2026) — SGB 2018-19 Series-IV ke final redemption ka official order.",
+      "tts": "Document है RBI की Press Release, इकतीस December दो हज़ार छब्बीस. SGB two thousand eighteen nineteen Series four के final redemption का official order.",
+      "seconds": 6,
+      "proof": {
+        "source": "RBI Press Release · SGB 2018-19 Series-IV Final Redemption",
+        "page": "Page 1",
+        "date": "31 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "8-Year Lock-In Khatam",
+        "page": "daily/2027-01-01-pm/doc-1.jpg",
+        "box": [
+          0.1142,
+          0.238,
+          0.7772,
+          0.0722
+        ],
+        "quote": "the Gold Bond shall be repayable on the expiration of eight years from the date of issue of the Gold Bonds. Accordingly, the final redemption date of the above tranche shall be January 01, 2027.",
+        "decoded": "SGB 2018-19 Series-IV (issue 1 Jan 2019) ke 8 saal poore — aaj 1 Jan 2027 final payout",
+        "proof": {
+          "source": "RBI Press Release · SGB 2018-19 Series-IV Final Redemption",
+          "page": "Page 1, Para 1",
+          "date": "31 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 1: 1 Jan 2019 ko issue hua SGB 2018-19 Series-IV aaj 8 saal poore hone par 1 Jan 2027 ko mature ho raha hai — par RBI ne ₹12,354 ka yeh rate kaise nikala?",
+        "tts": "पहला point. एक January दो हज़ार उन्नीस को issue हुआ SGB Series four आज आठ साल पूरे होने पर एक January दो हज़ार सत्ताईस को mature हो रहा है. पर RBI ने बारह हज़ार तीन सौ चौवन का यह rate कैसे निकाला?",
+        "seconds": 9
+      },
+      {
+        "title": "IBJA 999 Purity Formula",
+        "page": "daily/2027-01-01-pm/doc-1.jpg",
+        "box": [
+          0.1142,
+          0.3261,
+          0.7772,
+          0.0722
+        ],
+        "quote": "the redemption price of SGB shall be based on simple average of closing price of gold of 999 purity of previous three business days from the date of redemption, as published by the India Bullion and Jewellers Association Ltd (IBJA).",
+        "decoded": "Twist: Local jeweller rate nahi — IBJA ke pichle 3 business days ki 999-purity average!",
+        "proof": {
+          "source": "RBI Press Release · SGB 2018-19 Series-IV Final Redemption",
+          "page": "Page 1, Para 2",
+          "date": "31 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Yahi sabse bada twist hai! Redemption price local jeweller rate se nahi — pichle 3 business days ki IBJA 999-purity gold closing prices ke simple average se banta hai!",
+        "tts": "यही सबसे बड़ा twist है! Redemption price किसी local jeweller rate से नहीं, बल्कि पिछले तीन business days के IBJA nine nine nine purity gold closing prices के simple average से तय होता है!",
+        "seconds": 10
+      },
+      {
+        "title": "Final Payout: ₹12,354/Unit",
+        "page": "daily/2027-01-01-pm/doc-1.jpg",
+        "box": [
+          0.1142,
+          0.3753,
+          0.7772,
+          0.0729
+        ],
+        "quote": "Accordingly, the redemption price for final redemption due on January 01, 2027, shall be ₹12,354/- (Rupees Twelve Thousand Three Hundred and Fifty-Four only) per unit of SGB",
+        "decoded": "Dec 29, 30 aur 31 ke IBJA average se har 1-gram unit ka payout: exact ₹12,354/-",
+        "proof": {
+          "source": "RBI Press Release · SGB 2018-19 Series-IV Final Redemption",
+          "page": "Page 1, Para 2",
+          "date": "31 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 3: Dec 29, 30 aur 31, 2026 ki IBJA closing prices ke average se 1 January 2027 ka final payout exact ₹12,354/- per unit SGB fix kiya gaya hai.",
+        "tts": "तीसरा point. उनतीस, तीस और इकतीस December की IBJA closing prices के average से एक January दो हज़ार सत्ताईस का final payout exact बारह हज़ार तीन सौ चौवन रुपये प्रति unit तय हुआ है.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "1 Jan 2027: SGB 2018-19 IV matures",
+        "Har 1g unit pe ₹12,354 (IBJA avg)",
+        "Physical gold vs SGB: better kya?"
+      ],
+      "prop": "rupee",
+      "caption": "Aap par asar: agar aapke paas SGB 2018-19 Series-IV hai toh aaj ₹12,354 per gram par maturity hai. Kya aapko physical gold better lagta hai ya Sovereign Gold Bond? Comment karo!",
+      "tts": "आप पर असर. अगर आपके पास SGB two thousand eighteen nineteen Series four है, तो आज बारह हज़ार तीन सौ चौवन रुपये प्रति ग्राम पर maturity है. आपको physical gold बेहतर लगता है या Gold Bond? Comment करो!",
+      "seconds": 9,
+      "proof": {
+        "source": "RBI Press Release · SGB 2018-19 Series-IV Final Redemption",
+        "page": "Page 1, Para 1-2",
+        "date": "31 Dec 2026"
+      }
+    },
+    "outro": {
+      "caption": "Subscribe karo Unpaper aur share karo — kyunki Gold Bond mein ek gram ka...",
+      "tts": "Subscribe करो Unpaper और यह video share करो, क्योंकि Gold Bond में एक ग्राम का...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Physical Gold vs SGB — better kya hai?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: SEBI Special Court ka ₹546 Cr action",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Gold Bond Mein ₹12,354/Gram? RBI Ka Order #shorts",
+    "description": "RBI Press Release (31 Dec 2026): SGB 2018-19 Series-IV (issued Jan 01, 2019) matures after 8 years on January 01, 2027.\nFinal redemption price is fixed at ₹12,354/- per unit based on the simple average of IBJA 999-purity closing gold prices on Dec 29, 30, and 31, 2026.\nOfficial RBI PDF: https://media.rbi.org.in/press-releases/2026-12/sgb-press-release-final-redemption-january-01-2027_1.pdf\n#RBI #SovereignGoldBond #GoldRate #PersonalFinance #Unpaper",
+    "tags": [
+      "SGB redemption price Jan 2027",
+      "RBI Sovereign Gold Bond 12354",
+      "SGB 2018-19 Series IV maturity",
+      "IBJA 999 purity gold average",
+      "gold bond vs physical gold India",
+      "RBI gold bond press release",
+      "Rule Badla",
+      "Unpaper"
+    ],
+    "caption": "Gold Bond mein 1 gram ka ₹12,354! 🪙 RBI (31 Dec 2026): SGB 2018-19 Series-IV ke 8 saal poore — 1 Jan 2027 final payout exact ₹12,354/unit (IBJA 999-purity 3-day average se fix).\nSave + share with SGB holders!\n#RBI #SovereignGoldBond #GoldRate #PersonalFinance #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "WORTH?"
+}

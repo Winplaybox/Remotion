@@ -1,0 +1,152 @@
+{
+  "date": "2027-01-02",
+  "slot": "am",
+  "id": "ep-2027-01-02-am-sebi-avadhut-sathe-prosecution",
+  "series": "Fine Print",
+  "title": "₹546 Cr Impound! Finfluencer Ko 10 Saal Jail? #shorts",
+  "sourceUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796382862222.pdf",
+  "source": {
+    "title": "SEBI Press Release PR No. 80/2026: Initiation of prosecution and cognizance of offence punishable under Section 24(2) of the SEBI Act, 1992 by the Special Court, Mumbai in the matter of SEBI v. Avadhut Sathe Trading Academy Pvt. Ltd. & Anr.",
+    "date": "04 Dec 2026",
+    "issuer": "Securities and Exchange Board of India (SEBI)"
+  },
+  "script": {
+    "hook": {
+      "number": "₹546 Cr",
+      "line": "Trading Academy Pe Criminal Case?",
+      "caption": "₹546 crore impound aur ab 10 saal tak jail ka risk! SEBI Special Court ne ek trading academy ke khilaf criminal case shuru kiya.",
+      "tts": "पाँच सौ छियालीस करोड़ रुपये impound और अब दस साल तक jail का risk! SEBI Special Court ने एक trading academy के खिलाफ़ criminal case शुरू किया.",
+      "seconds": 4,
+      "proof": {
+        "source": "SEBI PR No. 80/2026 · Special Case 1376/2026",
+        "page": "Page 1",
+        "date": "04 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "SEBI v. Avadhut Sathe Academy",
+      "issuer": "SEBI",
+      "date": "04 Dec 2026",
+      "image": "daily/2027-01-02-am/doc-1.jpg",
+      "caption": "Document: SEBI Press Release 80/2026 (04 Dec 2026) — Mumbai Special Court ne Section 24(2) SEBI Act ke tahat cognizance liya.",
+      "tts": "Document है SEBI Press Release अस्सी बटा दो हज़ार छब्बीस, चार December. Mumbai Special Court ने Section twenty four two SEBI Act के तहत cognizance लिया.",
+      "seconds": 6,
+      "proof": {
+        "source": "SEBI PR No. 80/2026 · Special Case 1376/2026",
+        "page": "Page 1",
+        "date": "04 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "₹546.17 Cr Impound Order",
+        "page": "daily/2027-01-02-am/doc-1.jpg",
+        "box": [
+          0.1119,
+          0.7398,
+          0.7747,
+          0.073
+        ],
+        "quote": "SEBI has passed an order dated 04.12.2025, under Sections 11(1), 11(4), 11(4A),11B and 11D of the SEBI Act, 1992, directing, inter-alia, impounding of INR 5,46,16,65,367/-",
+        "decoded": "4 Dec 2025 ko SEBI ne Avadhut Sathe Trading Academy aur director se ₹546.17 Cr impound karne ko kaha",
+        "proof": {
+          "source": "SEBI PR No. 80/2026 · Special Case 1376/2026",
+          "page": "Page 1, Para 2",
+          "date": "04 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 1: 4 Dec 2025 ko SEBI ne Avadhut Sathe Trading Academy aur uske director se INR 546.17 crore impound karne ka order diya — par academy ne SAT aur Supreme Court mein appeal ki, wahan kya hua?",
+        "tts": "पहला point. चार December दो हज़ार पच्चीस को SEBI ने Avadhut Sathe Trading Academy और उसके director से पाँच सौ छियालीस करोड़ रुपये impound करने का order दिया. पर academy ने SAT और Supreme Court में appeal की, वहाँ क्या हुआ?",
+        "seconds": 9
+      },
+      {
+        "title": "SAT ₹100 Cr & SC Dismissal",
+        "page": "daily/2027-01-02-am/doc-2.jpg",
+        "box": [
+          0.1119,
+          0.0876,
+          0.7754,
+          0.073
+        ],
+        "quote": "vide order dated 22.01.2026 upheld the Order by directing them to deposit a sum of INR 1,00,00,00,000/- (Rupees One Hundred Crore)",
+        "decoded": "Twist: SAT ne ₹100 Cr deposit bola, SC ne appeal dismiss ki — phir bhi paisa jama nahi!",
+        "proof": {
+          "source": "SEBI PR No. 80/2026 · Special Case 1376/2026",
+          "page": "Page 2, Para 1",
+          "date": "04 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Yahi sabse bada twist hai! SAT ne 22 Jan 2026 ko ₹100 crore deposit karne kaha aur 16 March 2026 ko Supreme Court ne bhi appeal dismiss kar di — phir bhi amount deposit nahi hua!",
+        "tts": "यही सबसे बड़ा twist है! SAT ने बाईस January को सौ करोड़ रुपये deposit करने को कहा और सोलह March को Supreme Court ने भी appeal dismiss कर दी — फिर भी पैसा deposit नहीं हुआ!",
+        "seconds": 10
+      },
+      {
+        "title": "Sec 24(2): 10 Yrs Jail / ₹25 Cr",
+        "page": "daily/2027-01-02-am/doc-1.jpg",
+        "box": [
+          0.1119,
+          0.5307,
+          0.7751,
+          0.0992
+        ],
+        "quote": "The said offence is punishable under Section 24(2) of the SEBI Act, 1992 with an imprisonment for a term which shall not be less than one month but which may extend to ten years, or with fine, which may extend to twenty-five crore rupees or with both.",
+        "decoded": "19 Nov 2026: Special Court ne Sec 24(2) cognizance liya — 10 saal tak jail ya ₹25 Cr fine",
+        "proof": {
+          "source": "SEBI PR No. 80/2026 · Special Case 1376/2026",
+          "page": "Page 1, Para 1",
+          "date": "04 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 3: 19 Nov 2026 ko Special Court ne Section 24(2) ke tahat cognizance liya — non-compliance par 1 month se 10 years tak jail, ya ₹25 crore tak fine, ya dono!",
+        "tts": "तीसरा point. उन्नीस November दो हज़ार छब्बीस को Special Court ने Section twenty four two के तहत cognizance लिया. Non-compliance पर दस साल तक jail, या पच्चीस करोड़ रुपये तक fine, या दोनों!",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Paid trading courses: registration check karo",
+        "SEBI order todne par criminal prosecution",
+        "Sec 24(2): 10 saal jail / ₹25 Cr fine"
+      ],
+      "prop": "gavel",
+      "caption": "Aap par asar: kisi bhi paid stock course ya tip se pehle SEBI registration check karo. Kya finfluencers aur paid trading academies par yeh strict action sahi hai? Comment karo!",
+      "tts": "आप पर असर. किसी भी paid stock course या tip से पहले SEBI registration check करो. क्या finfluencers और paid trading academies पर यह strict action सही है? Comment करो!",
+      "seconds": 9,
+      "proof": {
+        "source": "SEBI PR No. 80/2026 · Special Case 1376/2026",
+        "page": "Page 1-2",
+        "date": "04 Dec 2026"
+      }
+    },
+    "outro": {
+      "caption": "Subscribe karo Unpaper aur share karo — kyunki bina check kiye kisi bhi course mein...",
+      "tts": "Subscribe करो Unpaper और यह video share करो, क्योंकि बिना check किए किसी भी course में...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Finfluencers par strict action sahi hai?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: SC ₹30L illegal detention order",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "₹546 Cr Impound! Finfluencer Ko 10 Saal Jail? #shorts",
+    "description": "SEBI PR No. 80/2026 (04 Dec 2026): Mumbai SEBI Special Court took cognizance under Section 24(2) against Avadhut Sathe Trading Academy Pvt. Ltd. & its director for failing to comply with SEBI's ₹546.17 crore impoundment order (and SAT's ₹100 crore deposit direction upheld after SC dismissed the appeal).\nSection 24(2) carries 1 month to 10 years imprisonment, or fine up to ₹25 crore, or both.\nOfficial SEBI PDF: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796382862222.pdf\n#SEBI #Finfluencer #StockMarketIndia #InvestorProtection #Unpaper",
+    "tags": [
+      "SEBI Avadhut Sathe Trading Academy",
+      "SEBI 546 crore impound",
+      "SEBI Section 24 2 prosecution",
+      "finfluencer SEBI crackdown India",
+      "Special Case 1376 2026 SEBI",
+      "retail trader protection India",
+      "Fine Print",
+      "Unpaper"
+    ],
+    "caption": "₹546 crore impound aur ab 10 saal tak jail ka risk! ⚖️ SEBI PR 80/2026: Avadhut Sathe Trading Academy par Special Court mein Section 24(2) criminal prosecution — SAT ₹100 Cr order aur SC appeal dismissal ke baad bhi non-compliance.\nSave + share with traders!\n#SEBI #Finfluencer #StockMarketIndia #InvestorProtection #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "FAIR?"
+}

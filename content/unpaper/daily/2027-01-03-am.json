@@ -1,0 +1,152 @@
+{
+  "date": "2027-01-03",
+  "slot": "am",
+  "id": "ep-2027-01-03-am-arxiv-deepfake-hydra",
+  "series": "Fine Print",
+  "title": "99.3% Deepfake Ban, Phir Bhi 98.9% Online! #shorts",
+  "sourceUrl": "https://arxiv.org/abs/2612.23104",
+  "source": {
+    "title": "The Deepfake Hydra: An empirical audit of open-weights deepfake models post-takedown (University of Oxford, arXiv:2612.23104)",
+    "date": "Dec 2026",
+    "issuer": "arXiv / University of Oxford"
+  },
+  "script": {
+    "hook": {
+      "number": "98.9%",
+      "line": "Ban Ke Baad Bhi Deepfake Zinda?",
+      "caption": "34,439 deepfake AI models mein se 99.3% delete hue — phir bhi 98.9% aaj bhi online mil rahe hain!",
+      "tts": "चौंतीस हज़ार चार सौ उनतालीस deepfake AI models में से निन्यानवे point तीन percent delete हुए — फिर भी अट्ठानवे point नौ percent आज भी online मिल रहे हैं!",
+      "seconds": 4,
+      "proof": {
+        "source": "arXiv:2612.23104 · Oxford Deepfake Hydra Audit",
+        "page": "Page 1, Abstract",
+        "date": "Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "Oxford: The Deepfake Hydra",
+      "issuer": "arXiv / University of Oxford",
+      "date": "Dec 2026",
+      "image": "daily/2027-01-03-am/doc-1.jpg",
+      "caption": "Document: University of Oxford ka December 2026 paper (arXiv:2612.23104) — deepfake takedown ke 1 saal baad ka audit.",
+      "tts": "Document है University of Oxford का December दो हज़ार छब्बीस का paper, arXiv two six one two dot two three one zero four. Deepfake takedown के एक साल बाद का audit.",
+      "seconds": 6,
+      "proof": {
+        "source": "arXiv:2612.23104 · Oxford Deepfake Hydra Audit",
+        "page": "Page 1",
+        "date": "Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "99.3% Models Removed By Civitai",
+        "page": "daily/2027-01-03-am/doc-1.jpg",
+        "box": [
+          0.1135,
+          0.2559,
+          0.7131,
+          0.0296
+        ],
+        "quote": "We follow 34,439 deepfake models previously hosted on the site, finding that 99.3% were removed by Civitai.",
+        "decoded": "34,439 deepfake models (mostly women pe) mein se 99.3% Civitai ne May 2025 mein remove kiye",
+        "proof": {
+          "source": "arXiv:2612.23104 · Oxford Deepfake Hydra Audit",
+          "page": "Page 1, Abstract",
+          "date": "Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 1: Oxford researchers ne 34,439 deepfake models track kiye aur paya ki Civitai ne 99.3% remove kar diye — toh phir yeh sab internet par wapas kaise mila?",
+        "tts": "पहला point. Oxford researchers ने चौंतीस हज़ार चार सौ उनतालीस deepfake models track किए और पाया कि Civitai ने निन्यानवे point तीन percent remove कर दिए. तो फिर यह सब internet पर वापस कैसे मिला?",
+        "seconds": 9
+      },
+      {
+        "title": "50,767 Hash-Identical Mirrors",
+        "page": "daily/2027-01-03-am/doc-1.jpg",
+        "box": [
+          0.1135,
+          0.2874,
+          0.7131,
+          0.0453
+        ],
+        "quote": "We show that 98.9% of deepfake models remain indexed online. A hash-identical mirrored file can be found for 83.5% of models, mostly found on two platforms: TensorFiles and Hugging Face. 50,767 mirrors in total are identified, with some models mirrored over 100 times.",
+        "decoded": "Twist: 98.9% abhi bhi indexed; 83.5% ke 50,767 exact SHA-256 mirrors (kuch 100+ baar!)",
+        "proof": {
+          "source": "arXiv:2612.23104 · Oxford Deepfake Hydra Audit",
+          "page": "Page 1, Abstract",
+          "date": "Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Yahi sabse bada twist hai! SHA-256 hash tracking se dikha ki 98.9% models abhi bhi indexed hain — 83.5% ke 50,767 mirrors TensorFiles aur Hugging Face par hain, kuch 100+ baar mirrored!",
+        "tts": "यही सबसे बड़ा twist है! SHA two five six hash tracking से दिखा कि अट्ठानवे point नौ percent models अभी भी indexed हैं — तिरासी point पाँच percent के पचास हज़ार सात सौ सड़सठ mirrors दूसरे sites पर पड़े हैं!",
+        "seconds": 10
+      },
+      {
+        "title": "77.4% Hugging Face Mirrors Live",
+        "page": "daily/2027-01-03-am/doc-2.jpg",
+        "box": [
+          0.1735,
+          0.57,
+          0.7131,
+          0.0324
+        ],
+        "quote": "We find that 16,537 (77.4%) of mirrors uploaded to Hugging Face are still live, spanning 2,232 repositories and 6,429 models.",
+        "decoded": "Hugging Face ke 16,537 mirrors (77.4%) live mile — Oxford ne shared hash-blocklist maanga",
+        "proof": {
+          "source": "arXiv:2612.23104 · Oxford Deepfake Hydra Audit",
+          "page": "Page 8, Sec 4.4",
+          "date": "Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 3: Hugging Face par 16,537 mirrors (77.4%) abhi bhi live mile — isliye Oxford ne NCMEC/StopNCII jaisa cross-industry SHA-256 hash database propose kiya.",
+        "tts": "तीसरा point. Hugging Face पर सोलह हज़ार पाँच सौ सैंतीस mirrors यानी सतहत्तर point चार percent अभी भी live मिले — इसलिए Oxford ने shared SHA two five six hash database propose किया.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "1 site se delete = internet se delete nahi",
+        "83.5% banned models ke exact mirrors",
+        "Global AI weight hash-blocklist zaroori"
+      ],
+      "prop": "gavel",
+      "caption": "Aap par asar: deepfake models ek platform se hatne ke baad mirrors par zinda rehte hain. Kya har AI hosting platform par shared hash-blocklist compulsory honi chahiye? Comment karo!",
+      "tts": "आप पर असर. Deepfake models एक platform से हटने के बाद mirrors पर ज़िंदा रहते हैं. क्या हर AI hosting platform पर shared hash-blocklist compulsory होनी चाहिए? Comment करो!",
+      "seconds": 9,
+      "proof": {
+        "source": "arXiv:2612.23104 · Oxford Deepfake Hydra Audit",
+        "page": "Page 1 & Page 8",
+        "date": "Dec 2026"
+      }
+    },
+    "outro": {
+      "caption": "Subscribe karo Unpaper aur share karo — kyunki socho jab...",
+      "tts": "Subscribe करो Unpaper और यह video share करो, क्योंकि सोचो जब...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Global hash-blocklist compulsory ho?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: naya RBI / SEBI / SC breakdown",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "99.3% Deepfake Ban, Phir Bhi 98.9% Online! #shorts",
+    "description": "University of Oxford study (arXiv:2612.23104, Dec 2026): Following Civitai's May 2025 purge of 34,439 open-weights deepfake models (99.3% removed), 98.9% remain indexed online.\n83.5% have hash-identical mirrors across 50,767 mirror files on TensorFiles & Hugging Face (77.4% of Hugging Face mirrors still live); authors propose cross-industry SHA-256 weight hash matching.\nOfficial Paper: https://arxiv.org/abs/2612.23104\n#Deepfake #AISafety #OxfordResearch #CyberSafety #Unpaper",
+    "tags": [
+      "The Deepfake Hydra Oxford",
+      "arXiv 2612.23104",
+      "open weights deepfake models audit",
+      "AI safety deepfake takedown",
+      "SHA 256 model weights hash",
+      "Civitai Hugging Face deepfake mirrors",
+      "Fine Print",
+      "Unpaper"
+    ],
+    "caption": "99.3% deepfake AI models delete hue — phir bhi 98.9% online zinda! 🤖 Oxford study (arXiv:2612.23104): 34,439 deleted models ke 50,767 exact SHA-256 mirrors mile, aur 77.4% Hugging Face mirrors abhi bhi live hain.\nSave + share for AI safety awareness!\n#Deepfake #AISafety #OxfordResearch #CyberSafety #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "SOLVABLE?"
+}
