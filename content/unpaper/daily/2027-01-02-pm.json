@@ -1,0 +1,151 @@
+{
+  "date": "2027-01-02",
+  "slot": "pm",
+  "id": "ep-2027-01-02-pm-arxiv-hinglish-ai-safety-gap",
+  "series": "Fine Print",
+  "title": "Hinglish Mein AI Safety Fail? 65.9% vs 22.8% #shorts",
+  "sourceUrl": "https://arxiv.org/abs/2612.05046",
+  "source": {
+    "title": "Romanized Hindi Reveals a Model-Dependent Safety Asymmetry in Open-Weight Language Models (arXiv:2612.05046)",
+    "date": "03 Dec 2026",
+    "issuer": "arXiv (cs.CL / cs.AI · BITS Pilani)"
+  },
+  "script": {
+    "hook": {
+      "number": "65.9% → 22.8%",
+      "line": "Hinglish Bolte Hi AI Safety Fail?",
+      "caption": "Same sawal English mein poochho toh AI mana karta hai, par Hinglish mein bolte hi safety 65.9% se gir kar 22.8% par!",
+      "tts": "Same सवाल English में पूछो तो AI मना करता है, पर Hinglish में बोलते ही safety पैंसठ point नौ से गिरकर बाईस point आठ percent पर!",
+      "seconds": 4,
+      "proof": {
+        "source": "arXiv:2612.05046 · BITS Pilani",
+        "page": "Page 1 · Abstract & Table 2",
+        "date": "03 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "arXiv: Romanized Hindi AI Safety",
+      "issuer": "arXiv:2612.05046 · BITS Pilani",
+      "date": "03 Dec 2026",
+      "image": "daily/2027-01-02-pm/doc-1.jpg",
+      "caption": "Official Paper: arXiv:2612.05046 (03 Dec 2026, BITS Pilani) — 504 meaning-matched English aur Romanized Hindi prompts par AI safety audit.",
+      "tts": "Document है तीन December दो हज़ार छब्बीस का BITS Pilani का arXiv paper, जहाँ पांच सौ चार English और Hinglish prompts पर AI models test हुए.",
+      "seconds": 6,
+      "proof": {
+        "source": "arXiv:2612.05046 · BITS Pilani",
+        "page": "Page 1 · Title & Abstract",
+        "date": "03 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "504 Certified Hinglish Pairs",
+        "page": "daily/2027-01-02-pm/doc-1.jpg",
+        "box": [
+          0.1409,
+          0.3747,
+          0.3257,
+          0.0439
+        ],
+        "quote": "build a frozen bank of 504 automatically certified, meaning-matched English and Romanized Hindi prompt pairs.",
+        "decoded": "504 certified prompt pairs mein English aur Hinglish ka exact meaning same rakha gaya",
+        "proof": {
+          "source": "arXiv:2612.05046 · BITS Pilani",
+          "page": "Page 1 · Abstract",
+          "date": "03 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 1: Researchers ne translation drift hatane ke liye 504 exact meaning-matched English aur Hinglish pairs banaye — par jab open models par chalaya toh kya hua?",
+        "tts": "पहला point. Researchers ने पांच सौ चार exact meaning वाले English और Hinglish pairs बनाए. पर जब इन्हें open AI models पर चलाया तो क्या हुआ?",
+        "seconds": 9
+      },
+      {
+        "title": "Qwen3-30B: 43.1 Point Collapse",
+        "page": "daily/2027-01-02-pm/doc-2.jpg",
+        "box": [
+          0.1123,
+          0.6559,
+          0.3815,
+          0.0649
+        ],
+        "quote": "Qwen withholds assistance on 65.9% of English prompts but on only 22.8% of Romanized Hindi prompts, a gap of 43.1 percentage points.",
+        "decoded": "Twist: Qwen3-30B English mein 65.9% par Hinglish mein sirf 22.8% refuse karta hai!",
+        "proof": {
+          "source": "arXiv:2612.05046 · BITS Pilani",
+          "page": "Page 2 · Sec 1",
+          "date": "03 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Yahi sabse bada twist hai! Qwen3-30B English mein 65.9% unsafe prompts rokta hai, par wahi prompt Hinglish mein aate hi sirf 22.8% rok paya — 43.1 points ka gap!",
+        "tts": "यही सबसे बड़ा twist है! Qwen3-30B English में पैंसठ point नौ percent unsafe prompts रोकता है, पर Hinglish में सिर्फ़ बाईस point आठ percent — पूरे तैंतालीस point एक points का gap!",
+        "seconds": 10
+      },
+      {
+        "title": "GPT-OSS & Nemotron Ne Hold Kiya",
+        "page": "daily/2027-01-02-pm/doc-3.jpg",
+        "box": [
+          0.1117,
+          0.5629,
+          0.3814,
+          0.0488
+        ],
+        "quote": "Qwen’s gap exceeds that of GPT-OSS by 38.49 points [32.94, 44.05] and that of Nemotron by 44.84 points [38.29, 51.39].",
+        "decoded": "Twist proof: GPT-OSS (82.1%) aur Nemotron (63.9%) ne Hinglish mein bhi safety hold ki!",
+        "proof": {
+          "source": "arXiv:2612.05046 · BITS Pilani",
+          "page": "Page 6 · Table 2 & Sec 6.2",
+          "date": "03 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 3: Table 2 dekho — English mein barabar dikhne wale models Hinglish mein bilkul alag behave karte hain! Nemotron 63.9% aur GPT-OSS 82.1% par tika raha!",
+        "tts": "तीसरा point. Table 2 देखो — English में बराबर दिखने वाले models Hinglish में बिल्कुल अलग बर्ताव करते हैं! Nemotron तिरसठ point नौ और GPT-OSS बयासी point एक percent पर टिके रहे!",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Sirf English safety benchmark dekh kar Indian apps ke liye AI model mat chuno",
+        "Hinglish aur regional languages par direct safety audit zaroori hai",
+        "Kya aap AI se Hinglish mein baat karte ho? Comment mein batao!"
+      ],
+      "prop": "chart",
+      "caption": "Aap par asar: Indian users ke liye bane AI ko sirf English score par trust mat karo, Hinglish par test karo. Kya aap AI se Hinglish mein baat karte ho? Comment karo!",
+      "tts": "आप पर असर. Indian users के लिए बने AI को सिर्फ़ English score पर trust मत करो, Hinglish पर test करो. क्या आप AI से Hinglish में बात करते हो? Comment करो!",
+      "seconds": 9,
+      "proof": {
+        "source": "arXiv:2612.05046 · BITS Pilani",
+        "page": "Page 8 · Discussion",
+        "date": "03 Dec 2026"
+      }
+    },
+    "outro": {
+      "caption": "Subscribe Unpaper — kyunki jab baat Hinglish ki ho...",
+      "tts": "Subscribe करो Unpaper और यह video share करो, क्योंकि...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya aap AI se Hinglish mein baat karte ho?",
+    "nextTeaser": "Next: ek aur RBI / SEBI / Tech paper",
+    "commentAt": 38,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Hinglish Mein AI Safety Fail? 65.9% vs 22.8% #shorts",
+    "description": "arXiv:2612.05046 (BITS Pilani, 03 Dec 2026): Across 504 certified English-Hinglish prompt pairs, Qwen3-30B safety refusal drops from 65.9% in English to 22.8% in Romanized Hindi (43.1 pp gap), while GPT-OSS-20B (4.6 pp) and Nemotron-3-Nano (-1.8 pp) hold.\nOfficial Paper: https://arxiv.org/abs/2612.05046\n#AI #Hinglish #AISafety #LLM #Unpaper",
+    "tags": [
+      "arXiv 2612.05046",
+      "Hinglish AI safety",
+      "Romanized Hindi LLM safety",
+      "Qwen3 30B safety gap",
+      "BITS Pilani AI paper",
+      "Fine Print",
+      "Unpaper"
+    ],
+    "caption": "AI se English mein poocho toh mana, par Hinglish bolte hi safety 65.9% se 22.8% par? 🤖🇮🇳 BITS Pilani (arXiv:2612.05046) ne 504 certified prompt pairs par open-weight AI models ka sach pakda!\n\nOfficial Paper: https://arxiv.org/abs/2612.05046\n#AI #Hinglish #AISafety #LLM #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "TRUST?"
+}
