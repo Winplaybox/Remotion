@@ -1,0 +1,152 @@
+{
+  "date": "2027-01-02",
+  "slot": "pm",
+  "id": "ep-2027-01-02-pm-sc-devilal-gond-30-lakh",
+  "series": "Fine Print",
+  "title": "Bari Ke 7 Saal Baad Bhi Jail! SC ₹30 Lakh #shorts",
+  "sourceUrl": "https://www.verdictum.in/pdf_upload/2026/11/17/3546320267150575985judgement16-nov-2026watermark-1787836.pdf",
+  "source": {
+    "title": "Supreme Court of India: Devilal Gond v. State of Chhattisgarh & Ors. (2026 INSC 1226)",
+    "date": "16 Nov 2026",
+    "issuer": "Supreme Court of India"
+  },
+  "script": {
+    "hook": {
+      "number": "7 Yrs 3 Mos",
+      "line": "Acquittal Ke Baad Bhi Jail Mein?",
+      "caption": "Court se bari hone ke 7 saal 3 mahine 29 din baad bhi jail! Supreme Court ne ₹2 lakh compensation ko ₹30 lakh kiya.",
+      "tts": "Court से बरी होने के सात साल तीन महीने उनतीस दिन बाद भी jail! Supreme Court ने दो लाख रुपये के compensation को तीस लाख रुपये किया.",
+      "seconds": 4,
+      "proof": {
+        "source": "Supreme Court · 2026 INSC 1226 (Devilal Gond)",
+        "page": "Page 3 & Page 52",
+        "date": "16 Nov 2026"
+      }
+    },
+    "doc": {
+      "name": "SC: Devilal Gond v. Chhattisgarh",
+      "issuer": "Supreme Court of India",
+      "date": "16 Nov 2026",
+      "image": "daily/2027-01-02-pm/doc-1.jpg",
+      "caption": "Document: Supreme Court judgment 2026 INSC 1226 (16 Nov 2026) — Article 21 ke violation par state liability ka faisla.",
+      "tts": "Document है Supreme Court का judgment, सोलह November दो हज़ार छब्बीस. Article twenty one के violation पर state liability का बड़ा फैसला.",
+      "seconds": 6,
+      "proof": {
+        "source": "Supreme Court · 2026 INSC 1226 (Devilal Gond)",
+        "page": "Page 1",
+        "date": "16 Nov 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Bari Hone Ke 7+ Saal Baad Release",
+        "page": "daily/2027-01-02-pm/doc-2.jpg",
+        "box": [
+          0.17,
+          0.3943,
+          0.7247,
+          0.1046
+        ],
+        "quote": "The order of acquittal dated 20.01.2018 was not given effect to and his detention continued for a further period of 7 years 3 months and 29 days till 19.05.2025, when he was finally released.",
+        "decoded": "20 Jan 2018 ko acquittal ke baad bhi 19 May 2025 tak — 7 saal 3 mahine 29 din illegal jail",
+        "proof": {
+          "source": "Supreme Court · 2026 INSC 1226 (Devilal Gond)",
+          "page": "Page 3, Para 6",
+          "date": "16 Nov 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 1: Chhattisgarh High Court ne 20 Jan 2018 ko Devilal Gond ko bari kiya, par order jail tak pahuncha hi nahi — 7 saal 3 mahine 29 din aur jail mein rahe! High Court ne sirf ₹2 lakh diye, par SC ne kya kaha?",
+        "tts": "पहला point. बीस January दो हज़ार अठारह को High Court ने Devilal Gond को बरी किया, पर order jail तक पहुँचा ही नहीं — वे सात साल तीन महीने उनतीस दिन और jail में रहे! High Court ने सिर्फ़ दो लाख दिए, पर Supreme Court ने क्या कहा?",
+        "seconds": 9
+      },
+      {
+        "title": "15x Jump: ₹30,00,000/- Order",
+        "page": "daily/2027-01-02-pm/doc-3.jpg",
+        "box": [
+          0.2876,
+          0.7347,
+          0.6072,
+          0.0845
+        ],
+        "quote": "The impugned order dated 01.05.2026 is modified and the amount of compensation is enhanced to a sum of Rs. 30,00,000/- (Rupees thirty lakhs only)",
+        "decoded": "Twist: Yeh state ki charity nahi — SC ne compensation ₹2 lakh se 15x badha kar ₹30 lakh kiya",
+        "proof": {
+          "source": "Supreme Court · 2026 INSC 1226 (Devilal Gond)",
+          "page": "Page 52, Para 55(i)",
+          "date": "16 Nov 2026"
+        },
+        "prop": "rupee",
+        "caption": "Yahi sabse bada twist hai! Supreme Court ne kaha yeh state ki charity nahi, Article 21 ka bare minimum redress hai — aur compensation ₹2 lakh se 15x badha kar ₹30 lakh kar diya!",
+        "tts": "यही सबसे बड़ा twist है! Supreme Court ने कहा यह state की charity नहीं, Article twenty one का bare minimum redress है — और compensation दो लाख से पंद्रह गुना बढ़ा कर तीस लाख रुपये कर दिया!",
+        "seconds": 10
+      },
+      {
+        "title": "All High Courts: Digital Ecosystem",
+        "page": "daily/2027-01-02-pm/doc-4.jpg",
+        "box": [
+          0.2876,
+          0.7752,
+          0.607,
+          0.0845
+        ],
+        "quote": "also to consider setting up a Criminal Justice Ecosystem akin to the Online Criminal Justice Ecosystem set up by the High Court of Madhya Pradesh.",
+        "decoded": "Sabhi High Courts ko MP model jaisa Online Criminal Justice Ecosystem banane par vichar ka order",
+        "proof": {
+          "source": "Supreme Court · 2026 INSC 1226 (Devilal Gond)",
+          "page": "Page 54, Para 55(xii)",
+          "date": "16 Nov 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 3: 4 weeks mein ₹30 lakh (₹5L bank + ₹25L FD) ke saath SC ne sabhi High Courts ko Online Criminal Justice Ecosystem set up karne par vichar karne ka direction diya!",
+        "tts": "तीसरा point. चार हफ़्ते में तीस लाख देने के साथ Supreme Court ने सभी High Courts को Online Criminal Justice Ecosystem बनाने पर विचार करने का direction दिया!",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Article 21: illegal detention pe state liable",
+        "₹2L se ₹30L (4 weeks mein bank + FD)",
+        "Court-prison digital sync har state mein zaroori"
+      ],
+      "prop": "gavel",
+      "caption": "Aap par asar: kisi citizen ki liberty administrative lapse se chhin jaye toh state accountable hai. Kya 7 saal ki azaadi ke liye ₹30 lakh kaafi hain? Comment karo!",
+      "tts": "आप पर असर. किसी citizen की liberty administrative lapse से छिन जाए तो state accountable है. क्या सात साल की आज़ादी के लिए तीस लाख रुपये काफ़ी हैं? Comment करो!",
+      "seconds": 9,
+      "proof": {
+        "source": "Supreme Court · 2026 INSC 1226 (Devilal Gond)",
+        "page": "Page 52-54",
+        "date": "16 Nov 2026"
+      }
+    },
+    "outro": {
+      "caption": "Subscribe karo Unpaper aur share karo — kyunki socho jab...",
+      "tts": "Subscribe करो Unpaper और यह video share करो, क्योंकि सोचो जब...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "7 saal ke liye ₹30 lakh kaafi hain?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: Oxford AI Deepfake Hydra audit",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Bari Ke 7 Saal Baad Bhi Jail! SC ₹30 Lakh #shorts",
+    "description": "Supreme Court of India (Devilal Gond v. State of Chhattisgarh, 2026 INSC 1226, 16 Nov 2026): Acquitted on 20.01.2018 yet detained for 7 years 3 months 29 days until 19.05.2025 due to communication failure.\nSC enhanced compensation 15x from ₹2 lakh to ₹30 lakh within 4 weeks (₹5L bank + ₹25L FD) and directed all High Courts to consider an Online Criminal Justice Ecosystem.\nOfficial Judgment PDF: https://www.verdictum.in/pdf_upload/2026/11/17/3546320267150575985judgement16-nov-2026watermark-1787836.pdf\n#SupremeCourt #Article21 #IndianLaw #Justice #Unpaper",
+    "tags": [
+      "Devilal Gond Supreme Court",
+      "2026 INSC 1226",
+      "illegal detention 30 lakh compensation",
+      "Article 21 Supreme Court India",
+      "7 years jail after acquittal",
+      "Online Criminal Justice Ecosystem",
+      "Fine Print",
+      "Unpaper"
+    ],
+    "caption": "Court se bari hone ke 7 saal 3 mahine baad tak jail! ⚖️ Supreme Court (2026 INSC 1226): Devilal Gond ka compensation ₹2 lakh se 15x badha kar ₹30 lakh kiya aur sabhi High Courts ko Online Criminal Justice Ecosystem ka direction diya.\nSave + share!\n#SupremeCourt #Article21 #IndianLaw #Justice #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "ENOUGH?"
+}
