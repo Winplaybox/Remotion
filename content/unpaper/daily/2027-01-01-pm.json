@@ -1,0 +1,151 @@
+{
+  "date": "2027-01-01",
+  "slot": "pm",
+  "id": "ep-2027-01-01-pm-sebi-whatsapp-scam-alert",
+  "series": "Fine Print",
+  "title": "WhatsApp Stock Scam Pe SEBI Ka Naya Alert! #shorts",
+  "sourceUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796746467797.pdf",
+  "source": {
+    "title": "SEBI Press Release PR No. 83/2026: SEBI and WhatsApp strengthen collaboration on investment scams awareness; WhatsApp launches Scam Alert",
+    "date": "08 Dec 2026",
+    "issuer": "Securities and Exchange Board of India (SEBI)"
+  },
+  "script": {
+    "hook": {
+      "number": "Scam Alert",
+      "line": "Unknown Stock Tip Message? Chat Pause!",
+      "caption": "Unknown number se fake stock tip ya WhatsApp investment group? SEBI ke saath milkar WhatsApp ne launch kiya naya Scam Alert!",
+      "tts": "Unknown number से fake stock tip या WhatsApp investment group आए, तो अब WhatsApp खुद chat pause करेगा — SEBI के साथ नया Scam Alert!",
+      "seconds": 4,
+      "proof": {
+        "source": "SEBI Press Release PR No. 83/2026",
+        "page": "Page 1–2",
+        "date": "08 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "SEBI & WhatsApp: Scam Alert Launch",
+      "issuer": "Securities and Exchange Board of India",
+      "date": "08 Dec 2026",
+      "image": "daily/2027-01-01-pm/doc-1.jpg",
+      "caption": "Document: SEBI Press Release 83/2026 (08 Dec 2026) — SEBI aur WhatsApp ki investment scam awareness collaboration aur Scam Alert tool.",
+      "tts": "Document है SEBI Press Release तिरासी बटा दो हज़ार छब्बीस, आठ December. SEBI और WhatsApp का नया Scam Alert tool.",
+      "seconds": 6,
+      "proof": {
+        "source": "SEBI Press Release PR No. 83/2026",
+        "page": "Page 1",
+        "date": "08 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Suspicious Chat Hogi Pause",
+        "page": "daily/2027-01-01-pm/doc-1.jpg",
+        "box": [
+          0.1143,
+          0.5689,
+          0.7765,
+          0.0687
+        ],
+        "quote": "Scam Alert will pause the chat and provide additional information, like where the sender is messaging you from, and any groups you have in common",
+        "decoded": "Unknown sender mein scam pattern dikhe toh chat pause + location & common groups show honge",
+        "proof": {
+          "source": "SEBI Press Release PR No. 83/2026",
+          "page": "Page 1, Para 3",
+          "date": "08 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 1: Unknown number se scam pattern dikhte hi Scam Alert chat pause karega aur sender location + common groups dikhayega — par kya WhatsApp aapki chats padhega?",
+        "tts": "पहला point. Unknown number से scam pattern दिखते ही Scam Alert chat pause करेगा और sender की location दिखाएगा. पर क्या WhatsApp आपकी personal chats पढ़ेगा?",
+        "seconds": 9
+      },
+      {
+        "title": "100% On-Device, E2E Encrypted",
+        "page": "daily/2027-01-01-pm/doc-1.jpg",
+        "box": [
+          0.1143,
+          0.7308,
+          0.7766,
+          0.0441
+        ],
+        "quote": "When turned on, Scam Alert runs entirely on your phone and your personal messages stay private and protected with end-to-end encryption.",
+        "decoded": "Twist: Scam Alert sirf aapke phone par chalta hai — personal chats end-to-end encrypted!",
+        "proof": {
+          "source": "SEBI Press Release PR No. 83/2026",
+          "page": "Page 1, Para 4",
+          "date": "08 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Yahi sabse bada twist hai! Scam Alert poori tarah aapke phone par run hota hai — personal messages private aur end-to-end encrypted hi rehte hain!",
+        "tts": "यही सबसे बड़ा twist है! Scam Alert पूरी तरह आपके phone पर चलता है — आपके personal messages private और end-to-end encrypted ही रहते हैं!",
+        "seconds": 10
+      },
+      {
+        "title": "SEBI Ne Diya Real Fraud Data",
+        "page": "daily/2027-01-01-pm/doc-2.jpg",
+        "box": [
+          0.1143,
+          0.4011,
+          0.7767,
+          0.0441
+        ],
+        "quote": "Enable Scam Alert. Be wary of unsolicited investment messages. Technology can alert you. Awareness can protect you. Vigilance must guide you.",
+        "decoded": "SEBI Chairman: Scam Alert ON karo, par technology sirf warning hai — vigilance zaroori!",
+        "proof": {
+          "source": "SEBI Press Release PR No. 83/2026",
+          "page": "Page 2, Para 2",
+          "date": "08 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 3: SEBI ne fake stock tips aur high-return groups ke real patterns share kiye — aur Chairman ne kaha: Scam Alert on karo, par unsolicited tips se savdhan raho!",
+        "tts": "तीसरा point. SEBI ने fake stock tips के real patterns share किए, और Chairman ने कहा: Scam Alert on करो, पर बिना माँगी investment tips से सावधान रहो!",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "WhatsApp Settings mein optional Scam Alert, group-add control & 2FA on karo",
+        "Guaranteed high return ya fake VIP stock group dikhe toh turant block/report karo",
+        "Kya aapko kabhi WhatsApp stock group mein add kiya gaya? Comment karo!"
+      ],
+      "prop": "rupee",
+      "caption": "Aap par asar: WhatsApp par Scam Alert, group-add limit aur two-step verification on rakho. Kya aapko kabhi fake WhatsApp stock group mein add kiya gaya? Comment karo!",
+      "tts": "आप पर असर. WhatsApp पर Scam Alert, group control और two-step verification on रखो. क्या आपको कभी fake stock group में add किया गया? Comment करो!",
+      "seconds": 9,
+      "proof": {
+        "source": "SEBI Press Release PR No. 83/2026",
+        "page": "Page 1–2",
+        "date": "08 Dec 2026"
+      }
+    },
+    "outro": {
+      "caption": "Subscribe Unpaper — kyunki agli baar jab kisi ka...",
+      "tts": "Subscribe करो Unpaper और यह video share करो, क्योंकि...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya aapko kabhi fake WhatsApp stock group mein add kiya gaya?",
+    "nextTeaser": "Next: US stocks & Digi Gold pe SEBI alert",
+    "commentAt": 38,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "WhatsApp Stock Scam Pe SEBI Ka Naya Alert! #shorts",
+    "description": "SEBI PR No. 83/2026 (08 Dec 2026): SEBI and WhatsApp launched an optional on-device Scam Alert that pauses suspicious unknown chats, shows sender context while keeping E2E encryption, and tackles fake stock-tip groups.\nOfficial SEBI Release: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796746467797.pdf\n#SEBI #WhatsApp #ScamAlert #StockMarketIndia #Unpaper",
+    "tags": [
+      "SEBI WhatsApp Scam Alert",
+      "SEBI PR 83 2026",
+      "WhatsApp stock tip scam",
+      "fake investment group WhatsApp",
+      "SEBI scam awareness",
+      "Fine Print",
+      "Unpaper"
+    ],
+    "caption": "Fake stock tips ya unknown investment group WhatsApp pe? 🚨 SEBI & WhatsApp (08 Dec 2026): naya on-device Scam Alert suspicious chat ko pause karta hai — end-to-end encryption ke saath!\n\nOfficial SEBI Release: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796746467797.pdf\n#SEBI #WhatsApp #ScamAlert #StockMarketIndia #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "USEFUL?"
+}
