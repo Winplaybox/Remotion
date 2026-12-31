@@ -1,0 +1,157 @@
+{
+  "date": "2027-01-01",
+  "slot": "am",
+  "id": "ep-2027-01-01-am-rbi-recovery-agent-conduct",
+  "series": "Rule Badla",
+  "title": "Recovery Agent Ka Call: Sirf 8 AM–7 PM? RBI Rule 1 Jan 2027 #shorts",
+  "sourceUrl": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13665&Mode=0",
+  "source": {
+    "title": "Reserve Bank of India (Commercial Banks - Responsible Business Conduct) Fourth Amendment Directions, 2026 (RBI/2026-27/223)",
+    "date": "6 Aug 2026",
+    "issuer": "Reserve Bank of India"
+  },
+  "script": {
+    "hook": {
+      "number": "08:00–19:00",
+      "line": "Recovery Agent Ka Call: Sirf 8 AM Se 7 PM?",
+      "caption": "RBI ke Directions 1 January 2027 se lagu: recovery agent borrower ko sirf 08:00 se 19:00 ke beech contact ya visit kar sakta hai. RBI, 6 Aug 2026.",
+      "tts": "RBI के Directions एक January दो हज़ार सत्ताईस से लागू. Recovery agent borrower को सिर्फ़ सुबह आठ से शाम सात बजे के बीच contact या visit कर सकता है. RBI, छह August दो हज़ार छब्बीस.",
+      "seconds": 6,
+      "proof": {
+        "source": "RBI/2026-27/223 · Commercial Banks – Responsible Business Conduct Fourth Amendment Directions (6 Aug 2026)",
+        "page": "Para 454Y(4)",
+        "date": "6 Aug 2026"
+      }
+    },
+    "doc": {
+      "name": "RBI: Responsible Business Conduct Directions",
+      "issuer": "Reserve Bank of India",
+      "date": "6 Aug 2026",
+      "caption": "Document: RBI ke Commercial Banks ke Responsible Business Conduct Fourth Amendment Directions — loan recovery aur recovery agents ka conduct.",
+      "tts": "Document है RBI के Commercial Banks के Responsible Business Conduct Fourth Amendment Directions. Loan recovery और recovery agents का conduct.",
+      "seconds": 6,
+      "image": "daily/2027-01-01-am/doc-1.jpg",
+      "proof": {
+        "source": "RBI/2026-27/223 · Commercial Banks – Responsible Business Conduct Fourth Amendment Directions (6 Aug 2026)",
+        "page": "Page 1, Para 3(2)",
+        "date": "6 Aug 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Contact Hours: 08:00–19:00",
+        "page": "daily/2027-01-01-am/doc-2.jpg",
+        "box": [
+          0.0661,
+          0.1909,
+          0.762,
+          0.0479
+        ],
+        "quote": "An employee / recovery agent shall contact / visit the borrower / guarantor only between 08:00 hours and 19:00 hours.",
+        "decoded": "Calls/visits sirf 08:00 se 19:00; alag time tabhi jab borrower expressly request ya authorise kare",
+        "proof": {
+          "source": "RBI/2026-27/223 · Commercial Banks – Responsible Business Conduct Fourth Amendment Directions (6 Aug 2026)",
+          "page": "Para 454Y(4)",
+          "date": "6 Aug 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 1: Employee ya recovery agent borrower ya guarantor ko sirf 08:00 se 19:00 ke beech contact ya visit kar sakta hai. Alag time tabhi, jab borrower ne expressly request ya authorise kiya ho.",
+        "tts": "पहला point. Employee या recovery agent borrower या guarantor को सिर्फ़ सुबह आठ बजे से शाम सात बजे यानी उन्नीस hundred hours के बीच contact या visit कर सकता है. अलग time तभी, जब borrower ने expressly request या authorise किया हो.",
+        "seconds": 11
+      },
+      {
+        "title": "Calls Ka Record: 6 Mahine",
+        "page": "daily/2027-01-01-am/doc-3.jpg",
+        "box": [
+          0.0661,
+          0.1909,
+          0.8352,
+          0.0479
+        ],
+        "quote": "The record shall be preserved for a period of six months from the date the call was made, or in cases which are sub judice, till they are disposed of.",
+        "decoded": "Calls ki recording ka record 6 mahine tak (sub judice cases mein disposal tak) preserve",
+        "proof": {
+          "source": "RBI/2026-27/223 · Commercial Banks – Responsible Business Conduct Fourth Amendment Directions (6 Aug 2026)",
+          "page": "Para 454P",
+          "date": "6 Aug 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2: Bank ko recovery calls ka record six months tak preserve karna hoga — sub judice cases mein disposal tak. Borrower ko batana hoga ki conversation record ho rahi hai.",
+        "tts": "दूसरा point. Bank को recovery calls का record छह महीने तक preserve करना होगा. Sub judice cases में disposal तक. Borrower को बताना होगा कि conversation record हो रही है.",
+        "seconds": 11
+      },
+      {
+        "title": "Pehli Visit Se 1 Din Pehle Details",
+        "page": "daily/2027-01-01-am/doc-2.jpg",
+        "box": [
+          0.0661,
+          0.4234,
+          0.8454,
+          0.0479
+        ],
+        "quote": "the bank shall intimate the details of the recovery agency to the borrower / guarantor at least one day prior to the first visit.",
+        "decoded": "In-person recovery visit se pehle recovery agency ki details borrower/guarantor ko kam se kam 1 din pehle",
+        "proof": {
+          "source": "RBI/2026-27/223 · Commercial Banks – Responsible Business Conduct Fourth Amendment Directions (6 Aug 2026)",
+          "page": "Para 454L",
+          "date": "6 Aug 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 3: In-person recovery visit ke liye case agency ko bheja jaye, to bank ko borrower ya guarantor ko agency ki details pehli visit se kam se kam ek din pehle batani hongi.",
+        "tts": "तीसरा point. In person recovery visit के लिए case agency को भेजा जाए, तो bank को borrower या guarantor को agency की details पहली visit से कम से कम एक दिन पहले बतानी होंगी.",
+        "seconds": 11
+      }
+    ],
+    "asar": {
+      "lines": [
+        "1 Jan 2027 se lagu",
+        "Raat/subah ke calls: tabhi, jab aap request karo",
+        "Request: kisi time pe call na ho, toh normally manna hoga"
+      ],
+      "prop": "gavel",
+      "caption": "Aap par asar: 08:00 se 19:00 ke bahar calls ya visits tabhi, jab aapne khud request ya authorise kiya ho; kisi time par call na karne ki request normally maani jayegi. Ye commercial banks ke Directions ka text hai. Aapko kabhi recovery call aaya? Comment karo!",
+      "tts": "आप पर असर. सुबह आठ से शाम सात बजे के बाहर calls या visits तभी, जब आपने खुद request या authorise किया हो. किसी time पर call न करने की request normally मानी जाएगी. आपको कभी recovery call आया? Comment करो!",
+      "seconds": 10,
+      "proof": {
+        "source": "RBI/2026-27/223 · Commercial Banks – Responsible Business Conduct Fourth Amendment Directions (6 Aug 2026)",
+        "page": "Para 3(2), 454Y(4)",
+        "date": "6 Aug 2026"
+      }
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par. Subscribe Unpaper — Decode What Matters.",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर. Subscribe करो Unpaper — Decode What Matters.",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya aapko kabhi recovery call ka experience hua?",
+    "nextTeaser": "Next: ek aur RBI / SEBI document",
+    "commentAt": 38,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Recovery Agent Ka Call: Sirf 8 AM–7 PM? RBI Rule 1 Jan 2027 #shorts",
+    "description": "RBI/2026-27/223, 6 Aug 2026: Reserve Bank of India (Commercial Banks - Responsible Business Conduct) Fourth Amendment Directions, 2026, effective from January 1, 2027. Para 454Y(4): an employee / recovery agent shall contact / visit the borrower / guarantor only between 08:00 hours and 19:00 hours; earlier or later only when the borrower / guarantor has expressly given a request or authorisation. Para 454P: the record of calls shall be preserved for a period of six months from the date the call was made, or in sub judice cases till disposed of. Para 454L: the bank shall intimate the details of the recovery agency to the borrower / guarantor at least one day prior to the first visit.\nOfficial RBI Directions: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13665&Mode=0\nInstagram: https://www.instagram.com/unpaper.ai\nFacebook: https://www.facebook.com/profile.php?id=61596651637282\nInformation only, not legal or financial advice.\n#RBI #LoanRecovery #Unpaper",
+    "tags": [
+      "RBI recovery agent rules 2027",
+      "loan recovery agent calling hours",
+      "RBI responsible business conduct amendment directions",
+      "recovery agent 8 am 7 pm",
+      "loan recovery call recording six months",
+      "RBI Directions 6 August 2026",
+      "borrower rights India",
+      "loan default harassment RBI",
+      "bank recovery agency notice one day",
+      "RBI rule 1 January 2027",
+      "Rule Badla",
+      "Unpaper",
+      "Decode What Matters"
+    ],
+    "caption": "Loan ke recovery calls ka time fix hai? 📞 RBI (6 Aug 2026): commercial banks ke recovery agents borrower ko sirf 08:00 se 19:00 ke beech contact/visit kar sakte hain (jab tak aap khud request ya authorise na karo). Calls ka record 6 mahine, aur pehli visit se 1 din pehle agency ki details.\n\n⚠️ Ye commercial banks ke Directions ka text hai; 1 Jan 2027 se effective.\nSave karo, share karo. Full breakdown YouTube pe: @Unpaper\nOfficial RBI Directions: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13665&Mode=0\n#RBI #LoanRecovery #Borrower #RecoveryAgent #Banking #CreditScore #PersonalLoan #CustomerRights #KnowYourRights #RBIRules #NewRules2027 #PersonalFinance #FinancialLiteracy #Unpaper #DecodeWhatMatters",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Source: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13665&Mode=0 | Instagram: https://www.instagram.com/unpaper.ai | Kaunsa document decode karein? Comment karo."
+}

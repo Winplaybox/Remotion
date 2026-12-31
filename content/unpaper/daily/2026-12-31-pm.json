@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-31",
+  "slot": "pm",
+  "id": "ep-2026-12-31-pm-trai-qos-coverage-maps",
+  "series": "Rule Badla",
+  "title": "Mobile Coverage Map Ab Website Pe? TRAI Ka 1 Jan 2027 Rule #shorts",
+  "sourceUrl": "https://www.trai.gov.in/sites/default/files/2026-12/PR_No167of2026.pdf",
+  "source": {
+    "title": "TRAI releases The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026 (Press Release No. 167/2026)",
+    "date": "1 Dec 2026",
+    "issuer": "Telecom Regulatory Authority of India (TRAI)"
+  },
+  "script": {
+    "hook": {
+      "number": "1 Jan 2027",
+      "line": "Network Coverage Map Ab Website Par Dikhega?",
+      "caption": "TRAI ke naye QoS regulations 1 January 2027 se lagu; kuch provisions 1 April 2027 se. TRAI Press Release No. 167, 1 Dec 2026.",
+      "tts": "TRAI के नए QoS regulations एक January दो हज़ार सत्ताईस से लागू. कुछ provisions एक April दो हज़ार सत्ताईस से. TRAI press release, एक December दो हज़ार छब्बीस.",
+      "seconds": 5,
+      "proof": {
+        "source": "TRAI Press Release No. 167/2026 · QoS Amendment Regulations, 2026 (1 Dec 2026)",
+        "page": "Para 6",
+        "date": "1 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "TRAI: QoS Amendment Regulations, 2026",
+      "issuer": "Telecom Regulatory Authority of India",
+      "date": "1 Dec 2026",
+      "caption": "Document: TRAI ki press release — Access aur Broadband services ke Quality of Service standards ka amendment.",
+      "tts": "Document है TRAI की press release. Access और Broadband services के Quality of Service standards का amendment.",
+      "seconds": 6,
+      "image": "daily/2026-12-31-pm/doc-1.jpg",
+      "proof": {
+        "source": "TRAI Press Release No. 167/2026 · QoS Amendment Regulations, 2026 (1 Dec 2026)",
+        "page": "Page 1",
+        "date": "1 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Website Par Coverage Maps",
+        "page": "daily/2026-12-31-pm/doc-2.jpg",
+        "box": [
+          0.2378,
+          0.1894,
+          0.6618,
+          0.0783
+        ],
+        "quote": "service providers have now been mandated to display on their respective websites technology-wise (2G/3G/4G/5G) geospatial coverage maps",
+        "decoded": "Service providers ko website par 2G/3G/4G/5G wise geospatial coverage maps dikhane honge",
+        "proof": {
+          "source": "TRAI Press Release No. 167/2026 · QoS Amendment Regulations, 2026 (1 Dec 2026)",
+          "page": "Page 2, Para 5(i)",
+          "date": "1 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 1: Service providers ko apni website par 2G, 3G, 4G aur 5G wise geospatial coverage maps dikhane honge — Excellent, Good, Fair ya Limited/No Coverage.",
+        "tts": "पहला point. Service providers को अपनी website पर two G, three G, four G और five G वाइज़ geospatial coverage maps दिखाने होंगे. Excellent, Good, Fair या Limited No Coverage.",
+        "seconds": 11
+      },
+      {
+        "title": "Published Maps: 95% Accuracy",
+        "page": "daily/2026-12-31-pm/doc-2.jpg",
+        "box": [
+          0.2387,
+          0.2686,
+          0.6621,
+          0.0615
+        ],
+        "quote": "The existing QoS parameter has also been revised to prescribe a minimum accuracy of 95% for published coverage maps.",
+        "decoded": "Published coverage maps ki minimum accuracy 95%; maps ke validation ka provision bhi",
+        "proof": {
+          "source": "TRAI Press Release No. 167/2026 · QoS Amendment Regulations, 2026 (1 Dec 2026)",
+          "page": "Page 2, Para 5(i)",
+          "date": "1 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 2: Published coverage maps ke liye minimum accuracy 95% tay ki gayi hai. In maps ke validation ka provision bhi joda gaya hai.",
+        "tts": "दूसरा point. Published coverage maps के लिए minimum accuracy पचानवे percent तय की गई है. इन maps के validation का provision भी जोड़ा गया है.",
+        "seconds": 10
+      },
+      {
+        "title": "Tariff Mein 4G / 5G Speed Alag",
+        "page": "daily/2026-12-31-pm/doc-3.jpg",
+        "box": [
+          0.2399,
+          0.221,
+          0.6616,
+          0.0592
+        ],
+        "quote": "service providers are now required to separately disclose the typical download and upload speeds generally available on 4G and 5G networks in each tariff offering.",
+        "decoded": "Har tariff offering mein 4G aur 5G ki typical download/upload speed alag-alag batani hogi",
+        "proof": {
+          "source": "TRAI Press Release No. 167/2026 · QoS Amendment Regulations, 2026 (1 Dec 2026)",
+          "page": "Page 3, Para 5(v)",
+          "date": "1 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 3: Har tariff offering mein 4G aur 5G networks par typical download aur upload speeds alag-alag disclose karni hongi.",
+        "tts": "तीसरा point. हर tariff offering में four G और five G networks पर typical download और upload speeds अलग अलग disclose करनी होंगी.",
+        "seconds": 10
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Regulations 1 Jan 2027 se lagu",
+        "Kuch provisions 1 April 2027 se",
+        "Plan se pehle coverage map aur 4G/5G speed dekho"
+      ],
+      "prop": "chart",
+      "caption": "Aap par asar: ye regulations 1 January 2027 se lagu hain, kuch provisions 1 April 2027 se. Naya plan lene se pehle apne area ka coverage map aur 4G/5G speed dekhna. Aapka network kaisa chalta hai? Comment karo!",
+      "tts": "आप पर असर. ये regulations एक January दो हज़ार सत्ताईस से लागू हैं, कुछ provisions एक April दो हज़ार सत्ताईस से. नया plan लेने से पहले अपने area का coverage map और speed देखना. आपका network कैसा चलता है? Comment करो!",
+      "seconds": 10,
+      "proof": {
+        "source": "TRAI Press Release No. 167/2026 · QoS Amendment Regulations, 2026 (1 Dec 2026)",
+        "page": "Page 3, Para 6",
+        "date": "1 Dec 2026"
+      }
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par. Subscribe Unpaper — Decode What Matters.",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर. Subscribe करो Unpaper — Decode What Matters.",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Aapka mobile network kaisa chalta hai?",
+    "nextTeaser": "Next: ek aur RBI / SEBI document",
+    "commentAt": 37,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Mobile Coverage Map Ab Website Pe? TRAI Ka 1 Jan 2027 Rule #shorts",
+    "description": "TRAI Press Release No. 167/2026 (1 Dec 2026): The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026. Service providers are mandated to display technology-wise (2G/3G/4G/5G) geospatial coverage maps on their websites, indicating coverage in four levels; the existing QoS parameter is revised to a minimum accuracy of 95% for published coverage maps; each tariff offering must separately disclose typical download and upload speeds on 4G and 5G networks. The regulations come into force on 1 January 2027, except certain provisions which come into force from 1 April 2027.\nOfficial TRAI press release: https://www.trai.gov.in/sites/default/files/2026-12/PR_No167of2026.pdf\nInstagram: https://www.instagram.com/unpaper.ai\nFacebook: https://www.facebook.com/profile.php?id=61596651637282\nInformation only, not legal advice.\n#TRAI #Telecom #Unpaper",
+    "tags": [
+      "TRAI QoS amendment regulations 2026",
+      "TRAI coverage maps website",
+      "mobile network coverage map 95% accuracy",
+      "4G 5G speed disclosure tariff",
+      "TRAI new rule 1 January 2027",
+      "Jio Airtel Vi coverage map",
+      "TRAI press release 167 2026",
+      "telecom consumer rights India",
+      "mobile network quality TRAI",
+      "TRAI QoS regulations",
+      "Rule Badla",
+      "Unpaper",
+      "Decode What Matters"
+    ],
+    "caption": "Plan lene se pehle network check karna hai? 📶 TRAI (1 Dec 2026): service providers ko website par 2G/3G/4G/5G coverage maps dikhane honge, published maps ki minimum accuracy 95%, aur har tariff offering mein 4G aur 5G ki typical speeds alag.\n\n⚠️ Regulations 1 Jan 2027 se, kuch provisions 1 April 2027 se.\nSave karo, share karo. Full breakdown YouTube pe: @Unpaper\nOfficial TRAI press release: https://www.trai.gov.in/sites/default/files/2026-12/PR_No167of2026.pdf\n#TRAI #Telecom #Jio #Airtel #Vi #5G #4G #MobileNetwork #ConsumerRights #NetworkCoverage #PlanTips #PersonalFinance #KnowYourRights #Unpaper #DecodeWhatMatters",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Source: https://www.trai.gov.in/sites/default/files/2026-12/PR_No167of2026.pdf | Instagram: https://www.instagram.com/unpaper.ai | Kaunsa document decode karein? Comment karo."
+}
