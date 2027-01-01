@@ -27,7 +27,7 @@ Unused rows stay available for later. Every fact still needs two reliable source
 | 23 | 14 Jan 2027 | Gaadi | Petrol pump nozzle apne aap band kaise hota hai? |
 | 24 | 15 Jan 2027 | Tech | App ko camera/mic permission: kaun kab sun sakta hai? |
 | 25 | 16 Jan 2027 | Cricket | Non-striker run out: crease chhodna out kyun? |
-| 26 | 17 Jan 2027 | Yojana | Masked Aadhaar kya hai, kab dena chahiye? (uidai.gov.in) |
+| 26 | 17 Jan 2027 | Yojana | Masked Aadhaar kya hai, kab dena chahiye? (uidai.gov.in) (used: post 12, pick another) |
 | 27 | 18 Jan 2027 | Parda | Box office gross vs net: producer ko kitna milta hai? (used: post 7 covers it, pick another) |
 | 28 | 19 Jan 2027 | Gaadi | Tyre mein hawa kam to mileage kyun girta hai? |
 | 29 | 20 Jan 2027 | Cricket | Boundary catch kab six ban jata hai? (used: post 5 covers it, pick another) |

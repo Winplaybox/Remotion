@@ -23,6 +23,9 @@ new scenes per episode; never name a real domain as fake unless two news sources
 | 7 | ticket | King box office collection (gross vs net; not seen on Google Trends itself) |
 | 8 | rollout | oppo coloros 17 december update (phased rollout) |
 | 9 | beamer | india vs sri lanka (33-run over; beamer no-ball rule, free hit) |
+| 10 | - | not made: 1 Jan 2027 had passed before the run, its ChatGPT brief became post 11 |
+| 11 | hybrid | kia seltos hybrid india (how a hybrid charges without a plug) |
+| 12 | masked | यूआईडीएआई (masked Aadhaar) |
 
 ## Topic order
 First the checked ChatGPT brief `queue/brief/trend-kyun-hai/post-NNN.md` (how it is made: `CHATGPT.md`). Without one: Google Trends. `PLAN.md` holds one backup topic per date (series: Tech, Cricket, Yojana, Parda, Gaadi): use the row when no bigger
