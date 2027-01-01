@@ -1,0 +1,151 @@
+{
+  "date": "2027-01-03",
+  "slot": "pm",
+  "id": "ep-2027-01-03-pm-sc-bank-pension-updation",
+  "series": "Rule Badla",
+  "title": "Bank Retirees Ko 7 Saal Ka Arrear! SC Order #shorts",
+  "sourceUrl": "https://api.sci.gov.in/supremecourt/2016/4295/4295_2016_2_1501_77172_Judgement_11-Dec-2026.pdf",
+  "source": {
+    "title": "M.C. Singla & Ors. v. Union of India & Ors. (2026 INSC 1345; Civil Appeal No. 7993 of 2023)",
+    "date": "11 Dec 2026",
+    "issuer": "Supreme Court of India"
+  },
+  "script": {
+    "hook": {
+      "number": "3 Months",
+      "line": "Bank Retirees Ko 2019 Se Arrears!",
+      "caption": "PSU bank retirees ki 30 saal ki ladai jeet: Supreme Court ne 3 mahine mein pension update aur 2019 se arrears ka order diya!",
+      "tts": "PSU bank retirees के लिए तीन महीने का बड़ा order! Supreme Court ने साल दो हज़ार उन्नीस से pension arrears देने को कहा है.",
+      "seconds": 4,
+      "proof": {
+        "source": "Supreme Court · 2026 INSC 1345 (CA 7993/2023)",
+        "page": "Pages 52–53",
+        "date": "11 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "SC: M.C. Singla v. Union of India",
+      "issuer": "Supreme Court of India",
+      "date": "11 Dec 2026",
+      "caption": "Document: Supreme Court judgment 2026 INSC 1345 — M.C. Singla & Ors. v. Union of India & Ors.",
+      "tts": "Document है Supreme Court का reportable judgment दो हज़ार छब्बीस INSC एक हज़ार तीन सौ पैंतालीस, M C Singla versus Union of India.",
+      "seconds": 6,
+      "image": "daily/2027-01-03-pm/doc-1.jpg",
+      "proof": {
+        "source": "Supreme Court · 2026 INSC 1345 (CA 7993/2023)",
+        "page": "Page 1",
+        "date": "11 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Retirees 'Spent Force' Nahi",
+        "page": "daily/2027-01-03-pm/doc-2.jpg",
+        "box": [
+          0.16,
+          0.5141,
+          0.6759,
+          0.0828
+        ],
+        "quote": "Before parting, we wish to add that retired employees cannot be treated as a spent force whose contribution to the institution ceases to matter upon superannuation.",
+        "decoded": "SC ki fatkaar: 1993 settlement ke baad banks retirees ko ignore nahi kar sakte",
+        "proof": {
+          "source": "Supreme Court · 2026 INSC 1345",
+          "page": "Page 48 · Para 41",
+          "date": "11 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 1: SC ne kaha retired employees ko 'spent force' nahi maana ja sakta, aur 1993 Bipartite Settlement banks par binding hai. Par kya ye sirf case karne walon ko milega? Point 2 suno!",
+        "tts": "पहला point. Court ने कहा retired staff को spent force नहीं मान सकते और उन्नीस सौ तिरानवे का settlement binding है. पर क्या यह सिर्फ case करने वालों को मिलेगा? Point two सुनिए!",
+        "seconds": 9
+      },
+      {
+        "title": "Twist: Sabhi IBA Banks Pe Lagu!",
+        "page": "daily/2027-01-03-pm/doc-3.jpg",
+        "box": [
+          0.16,
+          0.6408,
+          0.6758,
+          0.1413
+        ],
+        "quote": "The benefit of pension updation recognised in this judgment, at par with that extended to retirees of the RBI and the Central Government, shall enure to the benefit of eligible retirees of all banks that were members of the Indian Banks’ Association",
+        "decoded": "RBI-parity pension updation 1993 settlement wale SABHI IBA member banks ke eligible retirees ko milegi",
+        "proof": {
+          "source": "Supreme Court · 2026 INSC 1345",
+          "page": "Page 52 · Para 46",
+          "date": "11 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2: Yahi sabse bada twist hai! RBI aur Central Govt ke barabar pension updation sirf petitioners ko nahi, SABHI IBA member banks ke eligible retirees ko milegi!",
+        "tts": "यही सबसे बड़ा twist है! RBI के बराबर pension updation सिर्फ केस लड़ने वालों को नहीं, बल्कि सभी IBA member banks के eligible retirees को मिलेगी!",
+        "seconds": 10
+      },
+      {
+        "title": "1 Mar 2019 Se Arrears, 3 Mahine Mein",
+        "page": "daily/2027-01-03-pm/doc-3.jpg",
+        "box": [
+          0.16,
+          0.397,
+          0.6756,
+          0.112
+        ],
+        "quote": "The revised pension and consequential arrears shall be computed and disbursed to the eligible appellants with effect from 1st March, 2019.",
+        "decoded": "1 March 2019 se revised pension + arrears; banks ko 3 mahine mein poora process khatam karna hoga",
+        "proof": {
+          "source": "Supreme Court · 2026 INSC 1345",
+          "page": "Page 52 · Para 45",
+          "date": "11 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 3: Para 45 mein court ne 1 March 2019 se revised pension aur arrears 3 mahine ke andar disburse karne ka order diya (pehle ke arrears waive kiye gaye).",
+        "tts": "तीसरा point. एक March दो हज़ार उन्नीस से revised pension और arrears तीन महीने के अंदर देने का order है, उससे पहले के arrears waive किए गए थे.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "1993 IBA member banks ke eligible retirees ko fayda",
+        "RBI pension formula par updation + 2019 se arrears",
+        "Banks ko 3 months (11 Mar 2027 tak) ka deadline"
+      ],
+      "prop": "rupee",
+      "caption": "Aap par asar: aapke parents ya parivar mein koi PSU bank retiree hai toh unhe ye zaroor bhejo! Kya retirees ko itna intezaar karwana sahi tha? Comment karo!",
+      "tts": "आप पर असर. आपके परिवार में कोई PSU bank retiree है तो यह video ज़रूर भेजें. क्या retirees को इतना इंतज़ार करवाना सही था? Comment करो!",
+      "seconds": 9,
+      "proof": {
+        "source": "Supreme Court · 2026 INSC 1345",
+        "page": "Para 45–46",
+        "date": "11 Dec 2026"
+      }
+    },
+    "outro": {
+      "caption": "Subscribe karo Unpaper — kyunki agar aapke ghar mein bhi...",
+      "tts": "Subscribe करो Unpaper और यह video share करो, क्योंकि अगर आपके घर में भी...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Aapke ghar mein koi PSU bank retiree hai?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: arXiv study on local AI erasing safety rules",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Bank Retirees Ko 7 Saal Ka Arrear! SC Order #shorts",
+    "description": "In M.C. Singla v. Union of India (2026 INSC 1345, 11 Dec 2026), the Supreme Court held the 1993 Bipartite Settlement binds PSU banks to update pensions on RBI lines.\nThe Court directed banks to complete the exercise within 3 months and disburse revised pensions with arrears from 1 March 2019 across all IBA member banks.\nOfficial SC Judgment (PDF): https://api.sci.gov.in/supremecourt/2016/4295/4295_2016_2_1501_77172_Judgement_11-Dec-2026.pdf\n#SupremeCourt #BankPension #PSUBanks #RuleBadla #Unpaper",
+    "tags": [
+      "MC Singla Supreme Court bank pension",
+      "PSU bank pension updation 2026",
+      "bank retirees arrears 2019",
+      "2026 INSC 1345",
+      "IBA bank pension RBI parity",
+      "Rule Badla",
+      "Unpaper"
+    ],
+    "caption": "PSU Bank Retirees ki 30 saal ki ladai jeet! ⚖️ Supreme Court (11 Dec 2026, 2026 INSC 1345): Sabhi IBA member banks ko 3 mahine mein RBI-parity pension updation aur 1 March 2019 se arrears dene honge!\n\nOfficial SC PDF: https://api.sci.gov.in/supremecourt/2016/4295/4295_2016_2_1501_77172_Judgement_11-Dec-2026.pdf\n#SupremeCourt #BankPension #PSUBanks #Retirees #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "DESERVED?"
+}

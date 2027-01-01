@@ -1,0 +1,151 @@
+{
+  "date": "2027-01-03",
+  "slot": "am",
+  "id": "ep-2027-01-03-am-sebi-amc-salary-disclosure",
+  "series": "Fine Print",
+  "title": "Mutual Fund CEO Ki Salary Chhupayi? SEBI Rule #shorts",
+  "sourceUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797335074571.pdf",
+  "source": {
+    "title": "Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs (HO/24/13/15(6)2026-IMD-POD-1 I/27906/2026)",
+    "date": "15 Dec 2026",
+    "issuer": "Securities and Exchange Board of India (SEBI)"
+  },
+  "script": {
+    "hook": {
+      "number": "Privacy?!",
+      "line": "MF CEO Salary Website Se Gayab?",
+      "caption": "Mutual Fund CEO aur top bosses ki individual salary ab website se hat rahi hai — SEBI ka naya circular!",
+      "tts": "Mutual Fund CEO की salary website से गायब? SEBI ने privacy के नाम पर बड़ा rule बदल दिया है.",
+      "seconds": 4,
+      "proof": {
+        "source": "SEBI · HO/24/13/15(6)2026-IMD-POD-1",
+        "page": "Para 1–3",
+        "date": "15 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "SEBI: AMC Salary Disclosure Rule",
+      "issuer": "SEBI",
+      "date": "15 Dec 2026",
+      "caption": "Document: SEBI Circular dated 15 December 2026 — Rationalisation of executive remuneration disclosures by AMCs.",
+      "tts": "Document है पंद्रह December दो हज़ार छब्बीस का SEBI circular, Mutual Fund AMC executive salary disclosure पर.",
+      "seconds": 6,
+      "image": "daily/2027-01-03-am/doc-1.jpg",
+      "proof": {
+        "source": "SEBI · HO/24/13/15(6)2026-IMD-POD-1",
+        "page": "Page 1",
+        "date": "15 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Industry Ne Privacy Maangi",
+        "page": "daily/2027-01-03-am/doc-1.jpg",
+        "box": [
+          0.1445,
+          0.693,
+          0.7468,
+          0.067
+        ],
+        "quote": "Representations had been received from the industry highlighting issues of privacy, risk of misuse of personal information and data protection and it was requested that the disclosure requirements may be reviewed.",
+        "decoded": "AMCs ne privacy aur data protection ka hawala dekar individual names hatane ki maang ki",
+        "proof": {
+          "source": "SEBI · HO/24/13/15(6)2026-IMD-POD-1",
+          "page": "Page 1 · Para 2",
+          "date": "15 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 1: MF industry ne privacy aur misuse ka risk batakar individual salary names hatane ko kaha. Par kya SEBI ne sab chhupa diya? Point 2 suno!",
+        "tts": "पहला point. Mutual Fund industry ने privacy और data misuse बताकर नाम हटाने को कहा. पर क्या SEBI ने सब कुछ छुपा दिया? Point two देखिए!",
+        "seconds": 9
+      },
+      {
+        "title": "Twist: CEO vs Median Ratio!",
+        "page": "daily/2027-01-03-am/doc-2.jpg",
+        "box": [
+          0.2699,
+          0.5708,
+          0.6214,
+          0.0435
+        ],
+        "quote": "The ratio of CEO’s remuneration to median remuneration of MF/AMC employees.",
+        "decoded": "Website par consolidated CEO/CIO/COO pay aur CEO-to-median salary ratio dikhana zaroori",
+        "proof": {
+          "source": "SEBI · HO/24/13/15(6)2026-IMD-POD-1",
+          "page": "Page 2 · Para 6.13.1(b)",
+          "date": "15 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2: Yahi sabse bada twist hai! Names ke bina bhi AMCs ko CEO/CIO/COO aur top-10 ki consolidated pay, plus CEO-to-median employee pay ratio dikhana hoga!",
+        "tts": "यही सबसे बड़ा twist है! नाम हटाए गए, पर website पर top ten pay और CEO से median employee salary का ratio ज़रूर छापना होगा!",
+        "seconds": 10
+      },
+      {
+        "title": "Apne Scheme Manager Ki Pay",
+        "page": "daily/2027-01-03-am/doc-2.jpg",
+        "box": [
+          0.2126,
+          0.783,
+          0.6785,
+          0.0904
+        ],
+        "quote": "MFs/AMCs shall provide to unitholders on request the consolidated remuneration paid to the fund managers of the schemes in which such unitholders are invested as on the date of the request, in the format specified at Annexure B.",
+        "decoded": "Har investor request karke apne scheme fund managers ki consolidated salary maang sakta hai",
+        "proof": {
+          "source": "SEBI · HO/24/13/15(6)2026-IMD-POD-1",
+          "page": "Page 2 · Para 6.13.3",
+          "date": "15 Dec 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 3: Agar aap kisi scheme mein invested ho, toh AMC ko request karne par aapke scheme fund managers ki consolidated pay deni hogi!",
+        "tts": "तीसरा point. अगर आप किसी scheme के investor हैं, तो आपके माँगने पर AMC को आपके fund managers की consolidated salary बतानी होगी.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Website par ab naam nahi, consolidated data hoga",
+        "CEO vs median staff pay ratio public rahega",
+        "Investors apne scheme manager ki pay maang sakte hain"
+      ],
+      "prop": "rupee",
+      "caption": "Aap par asar: aapke SIP paison se chalne wale fund house ki pay transparency ab bhi aapke haath mein hai! Kya fund manager ki salary public rehni chahiye? Comment karo!",
+      "tts": "आप पर असर. आपके SIP पैसों से चलने वाले fund house की transparency अभी भी आपके हाथ में है. क्या fund manager की salary public रहनी चाहिए? Comment करो!",
+      "seconds": 9,
+      "proof": {
+        "source": "SEBI · HO/24/13/15(6)2026-IMD-POD-1",
+        "page": "Para 6.13 & Annex A-B",
+        "date": "15 Dec 2026"
+      }
+    },
+    "outro": {
+      "caption": "Subscribe karo Unpaper — kyunki agar aap bhi SIP karte ho...",
+      "tts": "Subscribe करो Unpaper और यह video share करो, क्योंकि अगर आपके भी...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Fund manager ki salary public rehni chahiye?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: Supreme Court ka PSU bank pension order",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Mutual Fund CEO Ki Salary Chhupayi? SEBI Rule #shorts",
+    "description": "SEBI circular (15 Dec 2026) removes individual names from public AMC salary disclosures over privacy concerns, replacing them with consolidated CEO/CIO/COO, top-10, and ₹1.02 Cr+ bands.\nHowever, AMCs must still publish the CEO-to-median employee pay ratio and disclose scheme fund managers' pay to unitholders on request.\nOfficial SEBI Circular (PDF): https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797335074571.pdf\n#MutualFunds #SEBI #SIP #FinePrint #Unpaper",
+    "tags": [
+      "SEBI AMC salary disclosure rule",
+      "mutual fund CEO salary SEBI 2026",
+      "fund manager remuneration disclosure",
+      "mutual fund SIP investor rights",
+      "SEBI circular December 2026",
+      "Fine Print",
+      "Unpaper"
+    ],
+    "caption": "Mutual Fund CEO & Fund Managers ki salary website se gayab? 📉 SEBI (15 Dec 2026): Privacy ke baad ab website par consolidated pay + CEO-to-median ratio dikhega — aur aap request karke apne scheme fund managers ki pay maang sakte ho!\n\nOfficial SEBI PDF: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797335074571.pdf\n#MutualFunds #SEBI #SIP #InvestingIndia #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "HIDE?"
+}
