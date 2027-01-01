@@ -101,6 +101,28 @@ S={
 "So cooler air leaks from tiny holes, and wraps them like a blanket.",
 "The gas spins the last wheels. One long shaft turns the fan.",
 "Fire turns the fan. The fan moves you. Window, or aisle?"]),
+'nozzle':('am_michael',1.08,[
+"A gas pump can't see inside your tank. So how does it know when to stop?",
+"The secret is a tiny hole, right at the tip.",
+"Squeeze, and gas rushes through a narrow gap. That makes suction.",
+"The suction sips air through the hole, up a thin tube.",
+"Then the tank fills up, and gas covers the hole.",
+"No more air. So the suction lifts this rubber disc instead.",
+"The disc pulls up a pin, and the lever loses its grip.",
+"A spring slams the valve shut. Click. Even if you're still squeezing.",
+"No computer. Just a straw with its end covered.",
+"Do you stop at the click, or add a little more?"]),
+'diff':('am_michael',1.08,[
+"In every turn, one wheel must outrun the other. But one engine drives both.",
+"On one solid axle, a tire has to skid.",
+"So cars cut the axle in two, and add this. The differential.",
+"The engine turns this big ring, and the ring carries small gears along.",
+"Going straight, those gears don't spin. They just push both sides.",
+"But in a turn, the inside wheel slows down, and the small gears roll.",
+"Whatever speed one wheel loses, the other one gains.",
+"One weakness. Put a wheel on ice, and it takes all the spin.",
+"The other one just sits there. And so do you.",
+"Ever been stuck like that?"]),
 }
 if __name__=='__main__':
     k=Kokoro('kokoro-v1.0.onnx','voices-v1.0.bin')

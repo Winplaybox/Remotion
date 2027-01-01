@@ -11,9 +11,9 @@ Swap the order when results show which kind holds viewers best.
 | 7 (done) | Vending machine: the coil | How it knows your snack dropped |
 | 8 (done) | Toilet flush: the siphon | One bucket and it flushes itself |
 | 9 (done) | Jet engine | Most of the air never touches fire |
-| 10 | Ballpoint pen click | The tiny cam you press every day |
-| 11 | Car differential | In a turn your wheels cannot spin alike |
-| 12 | Gas pump nozzle auto shut-off | It is not a computer, it is air |
+| 10 (done) | Gas pump nozzle auto shut-off | It is not a computer, it is air |
+| 11 (done) | Car differential | In a turn your wheels cannot spin alike |
+| 12 | Ballpoint pen click | The tiny cam you press every day |
 | 13 | Washing machine spin cycle | Why it does not walk away |
 | 14 | Airbag | It fires faster than you blink |
 | 15 | Mechanical watch | Hear the tick: that is a brake |

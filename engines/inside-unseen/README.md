@@ -35,5 +35,9 @@ Real 3D in three.js, filmed frame by frame in headless Chromium. Voice = Kokoro 
 | 7 | vending |
 | 8 | toilet |
 | 9 | jet |
+| 10 | nozzle |
+| 11 | diff |
+
+Posts 10 and 11 run one day later than the formula above (2 and 3 Jan 2027): no reel was ready for 1 Jan. Trust `publishAt` in the meta file.
 
 Next topics: `PLAN.md`.
