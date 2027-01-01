@@ -1,0 +1,151 @@
+{
+  "date": "2027-01-04",
+  "slot": "am",
+  "id": "ep-2027-01-04-am-arxiv-local-llm-cuts-rules",
+  "series": "Fine Print",
+  "title": "Long Prompt Se Local AI Safety Rules Gayab! #shorts",
+  "sourceUrl": "https://arxiv.org/abs/2612.50961",
+  "source": {
+    "title": "Cut without warning: long inputs erase safety rules in local language model programs (arXiv:2612.50961)",
+    "date": "31 Dec 2026",
+    "issuer": "arXiv Computer Science (cs.CR)"
+  },
+  "script": {
+    "hook": {
+      "number": "45% → 93%",
+      "line": "Long Prompt Ne AI Rules Mitaye!",
+      "caption": "Local AI tools mein lamba PDF paste karte hi system prompt ke safety rules chupchaap delete ho jaate hain!",
+      "tts": "Local AI में लंबा document डालते ही safety rules पैंतालीस से तिरानवे percent तक टूट जाते हैं, बिना किसी warning के.",
+      "seconds": 4,
+      "proof": {
+        "source": "arXiv:2612.50961 · Cut without warning",
+        "page": "Page 1 · Abstract",
+        "date": "31 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "arXiv: Long Inputs Erase AI Rules",
+      "issuer": "arXiv (cs.CR)",
+      "date": "31 Dec 2026",
+      "caption": "Document: arXiv 2612.50961 (31 Dec 2026) — 6 local LLM serving programs par safety-rule truncation study.",
+      "tts": "Document है इकतीस December दो हज़ार छब्बीस की arXiv study, जिसमें छह local LLM programs को test किया गया.",
+      "seconds": 6,
+      "image": "daily/2027-01-04-am/doc-1.jpg",
+      "proof": {
+        "source": "arXiv:2612.50961 · Cut without warning",
+        "page": "Page 1",
+        "date": "31 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "System Rules Chupchaap Cut",
+        "page": "daily/2027-01-04-am/doc-1.jpg",
+        "box": [
+          0.1557,
+          0.3679,
+          0.6889,
+          0.0478
+        ],
+        "quote": "With default settings, Ollama 0.40.26 silently removes every system-prompt rule when one message is too long, for models packaged like its library downloads. KoboldCpp 1.127.1 also removes them silently.",
+        "decoded": "Context limit (4,096 default) cross hote hi Ollama aur KoboldCpp system rules silently kaat dete hain",
+        "proof": {
+          "source": "arXiv:2612.50961 · Cut without warning",
+          "page": "Page 1 · Abstract",
+          "date": "31 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 1: Default settings mein Ollama 0.40.26 aur KoboldCpp 1.127.1 long message aate hi system prompt ke saare rules chupchaap hata dete hain. Par user ko pata kyun nahi chalta? Point 2 suno!",
+        "tts": "पहला point. Default settings में Ollama और KoboldCpp लंबा input आते ही system prompt के सारे rules चुपचाप हटा देते हैं. पर किसी को शक क्यों नहीं होता? Point two सुनिए!",
+        "seconds": 9
+      },
+      {
+        "title": "Twist: 96% Normal Answers!",
+        "page": "daily/2027-01-04-am/doc-1.jpg",
+        "box": [
+          0.1557,
+          0.4132,
+          0.6895,
+          0.0478
+        ],
+        "quote": "Across eight chat models (3 to 14 billion parameters), twelve rules and real documents, Ollama’s cut raises the rate of broken rules from 45% to 93%, a rise of 48 points (95% interval 33 to 63).",
+        "decoded": "Broken rules 45% se 93% (+48 pts) badh jaate hain, par harmless replies 96% sahi rehti hain!",
+        "proof": {
+          "source": "arXiv:2612.50961 · Cut without warning",
+          "page": "Page 1 · Abstract",
+          "date": "31 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2: Yahi sabse bada twist hai! Broken rules 45% se 93% ho jaate hain, lekin normal harmless sawal 96% sahi chalte hain — toh sab kuch bilkul normal lagta hai!",
+        "tts": "यही सबसे बड़ा twist है! Broken rules पैंतालीस से तिरानवे percent हो जाते हैं, पर normal सवाल छियानवे percent सही चलते हैं, तो कुछ गलत लगता ही नहीं!",
+        "seconds": 10
+      },
+      {
+        "title": "1-Setting Fix: num_keep",
+        "page": "daily/2027-01-04-am/doc-2.jpg",
+        "box": [
+          0.1111,
+          0.3484,
+          0.7786,
+          0.0478
+        ],
+        "quote": "By default Ollama keeps the first four tokens and the end of the prompt. The rules are lost, while the paragraph that they protect survives. The setting num_keep and a wrapper in the calling program both keep the rules.",
+        "decoded": "Default sirf 4 starting tokens rakhta hai; num_keep set karein ya wrapper se document trim karein",
+        "proof": {
+          "source": "arXiv:2612.50961 · Cut without warning",
+          "page": "Page 2 · Figure 1",
+          "date": "31 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 3: Ollama default sirf pehle 4 tokens rakhta hai! Fix simple hai: num_keep setting on karo ya calling wrapper mein rules ke bajaye document ko trim karo.",
+        "tts": "तीसरा point. Ollama default सिर्फ पहले चार tokens बचाता है. Fix आसान है, num keep setting लगाएं या wrapper में document को छोटा करें.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "70% contracts & 91% transcripts 4,096 tokens se lambe",
+        "Bade PDFs paste karne par policy rules gayab ho sakte hain",
+        "App mein num_keep ya input-trim guard zaroor lagayein"
+      ],
+      "prop": "gavel",
+      "caption": "Aap par asar: agar aap local LLM app banate ho ya lambe PDFs paste karte ho, toh num_keep check zaroor karo! Kya aap local AI use karte ho? Comment karo!",
+      "tts": "आप पर असर. अगर आप local AI apps चलाते हैं या लंबे PDF डालते हैं, तो num keep ज़रूर check करें. क्या आप local AI use करते हैं? Comment करो!",
+      "seconds": 9,
+      "proof": {
+        "source": "arXiv:2612.50961 · Cut without warning",
+        "page": "Pages 1–2",
+        "date": "31 Dec 2026"
+      }
+    },
+    "outro": {
+      "caption": "Subscribe karo Unpaper — kyunki agar aap bhi AI mein lamba...",
+      "tts": "Subscribe करो Unpaper और यह video share करो, क्योंकि अगर आप भी AI में लंबा...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Kya aap Ollama ya local AI use karte ho?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: ek aur RBI / SEBI document",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Long Prompt Se Local AI Safety Rules Gayab! #shorts",
+    "description": "New arXiv study (2612.50961, 31 Dec 2026) finds default Ollama 0.40.26 and KoboldCpp 1.127.1 silently truncate system-prompt rules on overlong inputs.\nRule violations jump from 45% to 93% while harmless answers stay 96% accurate, hiding the failure; setting num_keep or trimming documents fixes it.\nOfficial arXiv Paper: https://arxiv.org/abs/2612.50961\n#LocalAI #Ollama #AISafety #FinePrint #Unpaper",
+    "tags": [
+      "Ollama system prompt bug",
+      "local LLM safety rules truncated",
+      "arXiv 2612.50961",
+      "Ollama num_keep fix",
+      "AI safety context window",
+      "Fine Print",
+      "Unpaper"
+    ],
+    "caption": "Local AI mein lamba PDF paste kiya? 🤖 New arXiv study (2612.50961): Default Ollama 0.40.26 aur KoboldCpp 1.127.1 system-prompt rules chupchaap kaat dete hain — broken rules 45% se 93% pahunch jaate hain, par 96% normal replies se pata hi nahi chalta!\n\nOfficial Paper: https://arxiv.org/abs/2612.50961\n#LocalAI #Ollama #AISafety #LLM #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "SCARY?"
+}

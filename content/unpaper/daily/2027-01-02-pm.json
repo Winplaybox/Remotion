@@ -1,0 +1,151 @@
+{
+  "date": "2027-01-02",
+  "slot": "pm",
+  "id": "ep-2027-01-02-pm-rbi-credit-card-3day-rule",
+  "series": "Rule Badla",
+  "title": "Credit Card Due Date Miss? RBI Ka 3-Day Rule! #shorts",
+  "sourceUrl": "https://m.rbi.org.in/Scripts/NotificationUser.aspx?Id=13388&Mode=0",
+  "source": {
+    "title": "Reserve Bank of India (Commercial Banks – Credit Cards and Debit Cards: Issuance and Conduct) - Amendment Directions, 2026 (RBI/2026-27/29)",
+    "date": "27 Apr 2026 (w.e.f. 1 Apr 2027)",
+    "issuer": "Reserve Bank of India"
+  },
+  "script": {
+    "hook": {
+      "number": "3+ Days",
+      "line": "Due Date Miss? CIBIL Safe!",
+      "caption": "Credit card bill 1 din late hua? RBI ka naya rule kehta hai 3 din se zyada past due par hi reporting aur late fee!",
+      "tts": "Credit card bill एक दिन late हुआ? RBI का नया rule आपके पैसे और CIBIL दोनों बचा सकता है.",
+      "seconds": 4,
+      "proof": {
+        "source": "RBI/2026-27/29 · Credit Cards Amendment Directions",
+        "page": "Para 3 & 4",
+        "date": "27 Apr 2026"
+      }
+    },
+    "doc": {
+      "name": "RBI: Credit Card Late Fee Rule",
+      "issuer": "Reserve Bank of India",
+      "date": "w.e.f. 1 Apr 2027",
+      "caption": "Document: RBI/2026-27/29 — Commercial Banks Credit Cards Amendment Directions, jo 1 April 2027 se lagu hoga.",
+      "tts": "Document है RBI दो हज़ार छब्बीस सत्ताईस का credit card amendment direction, जो एक April दो हज़ार सत्ताईस से लागू होगा.",
+      "seconds": 6,
+      "image": "daily/2027-01-02-pm/doc-1.jpg",
+      "proof": {
+        "source": "RBI/2026-27/29 · Credit Cards Amendment Directions",
+        "page": "Para 1–3",
+        "date": "27 Apr 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "3 Din Se Zyada Past Due",
+        "page": "daily/2027-01-02-pm/doc-1.jpg",
+        "box": [
+          0.0622,
+          0.2443,
+          0.8576,
+          0.061
+        ],
+        "quote": "Card-issuers shall report a credit card account as 'past due' to credit information companies (CICs) or levy penal charges, viz. late payment charges and other related charges, if any, only when a credit card account remains 'past due' for more than three days.",
+        "decoded": "CIC reporting aur late fee sirf tab jab card 3 din se zyada past due rahe",
+        "proof": {
+          "source": "RBI/2026-27/29 · Credit Cards Amendment Directions",
+          "page": "Para 23(5)",
+          "date": "27 Apr 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 1: Bank aapko CIBIL/CIC mein 'past due' report ya late fee sirf tab laga sakta hai jab account 3 din se zyada past due ho. Par kya ye 3 din free grace hai? Point 2 suno!",
+        "tts": "पहला point. Bank आपका credit card तीन दिन से ज़्यादा past due होने पर ही CIBIL में report या late fee लगा सकता है. पर क्या यह तीन दिन free grace है? Point two सुनिए!",
+        "seconds": 9
+      },
+      {
+        "title": "Twist: Due Date Se Ginti!",
+        "page": "daily/2027-01-02-pm/doc-2.jpg",
+        "box": [
+          0.0622,
+          0.1158,
+          0.8679,
+          0.0799
+        ],
+        "quote": "The number of 'days past due' and late payment charges shall, however, be computed from the payment due date mentioned in the credit card statement, as specified under the Reserve Bank of India (Commercial Banks - Asset Classification, Provisioning and Income Recognition) Directions, 2026 amended from time to time.",
+        "decoded": "Day 4 cross hote hi DPD aur late fee original due date se calculate honge!",
+        "proof": {
+          "source": "RBI/2026-27/29 · Credit Cards Amendment Directions",
+          "page": "Para 23(5)",
+          "date": "27 Apr 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2: Yahi sabse bada twist hai! Agar 3 din paar hue, toh days past due aur late charges statement ki original payment due date se hi ginen jayenge!",
+        "tts": "यही सबसे बड़ा twist है! अगर तीन दिन पार हुए, तो days past due और late charges आपकी original statement due date से ही गिने जाएंगे!",
+        "seconds": 10
+      },
+      {
+        "title": "Sirf Baki Balance Pe Fee",
+        "page": "daily/2027-01-02-pm/doc-2.jpg",
+        "box": [
+          0.0622,
+          0.208,
+          0.8452,
+          0.0421
+        ],
+        "quote": "Late payment charges and other related charges shall be levied, only on the outstanding amount after the due date, and not on the total amount due.",
+        "decoded": "Late fee poore bill par nahi, sirf due date ke baad bache unpaid balance par!",
+        "proof": {
+          "source": "RBI/2026-27/29 · Credit Cards Amendment Directions",
+          "page": "Para 23(5) & 4",
+          "date": "w.e.f. 1 Apr 2027"
+        },
+        "prop": "rupee",
+        "caption": "Point 3: Late payment fee poore statement bill par nahi, sirf due date ke baad bache outstanding amount par lagegi — 1 April 2027 se lagu.",
+        "tts": "तीसरा point. Late payment fee पूरे bill पर नहीं, बल्कि due date के बाद बचे unpaid amount पर ही लगेगी, एक April दो हज़ार सत्ताईस से.",
+        "seconds": 9
+      }
+    ],
+    "asar": {
+      "lines": [
+        "1–3 din late par turant CIBIL hit nahi",
+        "Day 4 ke baad due date se ginti hogi",
+        "Penalty sirf bache balance par, full bill par nahi"
+      ],
+      "prop": "rupee",
+      "caption": "Aap par asar: chhoti galti par 3-day shield hai, aur part payment par poore bill ki penalty nahi! Kya aapne kabhi 1 din late par heavy fee bhari hai? Comment karo!",
+      "tts": "आप पर असर. छोटी गलती पर तीन दिन का shield है, और part payment पर पूरे bill की penalty नहीं. क्या आपने कभी एक दिन late होने पर heavy fee भरी है? Comment करो!",
+      "seconds": 9,
+      "proof": {
+        "source": "RBI/2026-27/29 · Credit Cards Amendment Directions",
+        "page": "Para 3 & 4",
+        "date": "w.e.f. 1 Apr 2027"
+      }
+    },
+    "outro": {
+      "caption": "Subscribe karo Unpaper — kyunki agar aapka bhi...",
+      "tts": "Subscribe करो Unpaper और यह video share करो, क्योंकि अगर आपका भी...",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "1 din late hone par heavy penalty bhari hai?",
+    "commentAt": 36,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "nextTeaser": "Next: SEBI Mutual Fund salary disclosure rule",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Credit Card Due Date Miss? RBI Ka 3-Day Rule! #shorts",
+    "description": "RBI/2026-27/29 amends credit card late fee & CIC reporting rules effective April 1, 2027: cards can only be reported past due or charged late fees after >3 days past due.\nCrucial catch: once past 3 days, days past due are computed from the original due date, and late fees apply only on the unpaid balance—not the total bill.\nOfficial RBI Notification: https://m.rbi.org.in/Scripts/NotificationUser.aspx?Id=13388&Mode=0\n#CreditCard #RBI #CIBILScore #RuleBadla #Unpaper",
+    "tags": [
+      "credit card 3 day rule RBI",
+      "RBI credit card late fee rule 2027",
+      "CIBIL score credit card due date",
+      "RBI 2026-27 29",
+      "credit card outstanding amount penalty",
+      "Rule Badla",
+      "Unpaper"
+    ],
+    "caption": "Credit card bill 1-2 din late ho gaya? 💳 RBI/2026-27/29 (w.e.f. 1 Apr 2027): CIBIL 'past due' reporting & late fee sirf >3 din baad — aur sirf bache unpaid balance par, poore bill par nahi! Par day 4 par original due date se ginti hogi.\n\nOfficial RBI Link: https://m.rbi.org.in/Scripts/NotificationUser.aspx?Id=13388&Mode=0\n#CreditCard #RBI #CIBILScore #PersonalFinance #Unpaper",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "FAIR?"
+}
