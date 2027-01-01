@@ -110,5 +110,6 @@ export const SOCIAL_CHANNELS = [
   { id: "kaali-peeli-chase", name: "Kaali Peeli Chase", handle: "@KaaliPeeliChase" },
   { id: "epicbharatsaga", name: "Epic Bharat Saga", handle: "@EpicBharatSaga" },
   { id: "kaun-hoon-main", name: "Digital Immortals", handle: "@DigitalImmortals" },
-  { id: "dimaag-lock", name: "Dimaag Lock", handle: "@DimaagLock" }
+  { id: "dimaag-lock", name: "Dimaag Lock", handle: "@DimaagLock" },
+  { id: "science-ki-seeti", name: "Science Ki Seeti", handle: "@ScienceKiSeeti" }
 ];

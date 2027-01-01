@@ -2,6 +2,12 @@ jest.mock("../scripts/publish/youtube", () => ({ uploadYouTube: jest.fn(async ()
 jest.mock("../scripts/publish/meta", () => ({ publishMeta: jest.fn(async (a: { igUserId?: string }) => { if (a.igUserId) throw new Error("IG token expired"); }) }));
 jest.mock("../scripts/telegram/storage", () => ({ fetchFile: jest.fn(async (_r: string, local: string) => { require("node:fs").writeFileSync(local, "x"); }) }));
 
+// Secrets from the environment; a revoked one ("revoked") falls back to the dashboard connection, as the real lookup does.
+jest.mock("../scripts/publish/social-accounts", () => ({ metaCreds: jest.fn(async (_c: string, cfg: { metaSecretPrefix: string }) => {
+  const e = (k: string) => process.env[`${cfg.metaSecretPrefix}_${k}`];
+  return e("PAGE_TOKEN") === "revoked" ? { pageId: "dashPg", pageToken: "dash", source: "dashboard" } : { pageId: e("PAGE_ID"), igUserId: e("IG_USER_ID"), pageToken: e("PAGE_TOKEN"), source: "secrets" };
+}) }));
+
 import { uploadYouTube } from "../scripts/publish/youtube";
 import { publishMeta } from "../scripts/publish/meta";
 import { publishOne } from "../scripts/telegram/publish-bot";
@@ -21,6 +27,12 @@ describe("bot publishing worker", () => {
     const r = await publishOne({ ...base, platforms: ["youtube", "instagram"], results: { youtube: { ok: true, id: "yt123" } } });
     expect(uploadYouTube).not.toHaveBeenCalled();
     expect(Object.keys(r)).toEqual(["instagram"]);
+  });
+
+  it("a revoked secret uses the dashboard connection", async () => {
+    process.env.META_CHAKRA_PAGE_TOKEN = "revoked";
+    expect((await publishOne({ ...base, platforms: ["facebook"] })).facebook).toEqual({ ok: true, id: "published" });
+    expect((publishMeta as jest.Mock).mock.calls[0][0]).toMatchObject({ pageToken: "dash", pageId: "dashPg" });
   });
 
   it("missing secrets or unknown target fail cleanly without uploading", async () => {

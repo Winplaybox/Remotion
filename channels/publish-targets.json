@@ -3,5 +3,6 @@
   { "id": "kaali-peeli-chase", "name": "Kaali Peeli Chase", "youtubeTokenSecret": "YT_TOKEN_KAALI_PEELI_CHASE", "metaSecretPrefix": "META_KPC" },
   { "id": "epicbharatsaga", "name": "Epic Bharat Saga", "youtubeTokenSecret": "YT_TOKEN_EPICBHARATSAGA", "metaSecretPrefix": "META_EBS" },
   { "id": "kaun-hoon-main", "name": "Digital Immortals — Kaun Hoon Main?", "youtubeTokenSecret": "YT_TOKEN_DIGITAL_IMMORTALS", "metaSecretPrefix": "META_DI" },
-  { "id": "dimaag-lock", "name": "Dimaag Lock", "youtubeTokenSecret": "YT_TOKEN_DIMAAG_LOCK", "metaSecretPrefix": "META_DIMAAG_LOCK" }
+  { "id": "dimaag-lock", "name": "Dimaag Lock", "youtubeTokenSecret": "YT_TOKEN_DIMAAG_LOCK", "metaSecretPrefix": "META_DIMAAG_LOCK" },
+  { "id": "science-ki-seeti", "name": "Science Ki Seeti", "youtubeTokenSecret": "YT_TOKEN_SCIENCE_KI_SEETI", "metaSecretPrefix": "META_SCIENCE_KI_SEETI" }
 ]
