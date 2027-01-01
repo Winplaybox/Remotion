@@ -26,6 +26,8 @@ new scenes per episode; never name a real domain as fake unless two news sources
 | 10 | - | not made: 1 Jan 2027 had passed before the run, its ChatGPT brief became post 11 |
 | 11 | hybrid | kia seltos hybrid india (how a hybrid charges without a plug) |
 | 12 | masked | यूआईडीएआई (masked Aadhaar) |
+| 13 | smsalert | UPI payment rules (no SMS needed up to ₹500 from 1 Jan 2027; seen on a Trends mirror, not on Google Trends itself) |
+| 14 | umpirecall | nathan lyon / India vs Australia Tests (umpire's call; seen on a Trends mirror, not on Google Trends itself) |
 
 ## Topic order
 First the checked ChatGPT brief `queue/brief/trend-kyun-hai/post-NNN.md` (how it is made: `CHATGPT.md`). Without one: Google Trends. `PLAN.md` holds one backup topic per date (series: Tech, Cricket, Yojana, Parda, Gaadi): use the row when no bigger

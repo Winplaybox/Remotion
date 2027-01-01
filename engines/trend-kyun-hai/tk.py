@@ -6,6 +6,13 @@ def frame(g,v,draw,t):
     c=g.c;c.identity_matrix();c.reset_clip();draw(g,v,t);c.identity_matrix();c.reset_clip();v.caption(g,t)
     g.text('@TrendKyunHai',540,215,38,'#ffffff',INK,4,a=.8);g.sf.flush()
 kit.frame=frame
+# cairo runs out of memory when a wide sprite is drawn at the near-zero scale pop() starts from: skip those frames
+_text,_tag=G.text,G.tag
+def _t(g,*a,k=1,**q):
+    if k>.02:_text(g,*a,k=k,**q)
+def _g(g,*a,k=1,**q):
+    if k>.02:_tag(g,*a,k=k,**q)
+G.text,G.tag=_t,_g
 def bg(g,t,a,b,line='#ffffff',mode=0):
     c=g.c;c.rectangle(0,0,W,H);g.grad(a,b);c.fill()
     if mode==0:

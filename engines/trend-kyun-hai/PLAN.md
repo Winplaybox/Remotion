@@ -6,7 +6,7 @@ Unused rows stay available for later. Every fact still needs two reliable source
 | Post | Date | Series | Topic |
 |---|---|---|---|
 | 4 | 26 Dec 2026 | Tech | Phone fast charging: watt ka matlab kya hai? |
-| 5 | 27 Dec 2026 | Cricket | DRS: third umpire faisla kaise leta hai? |
+| 5 | 27 Dec 2026 | Cricket | DRS: third umpire faisla kaise leta hai? (partly used: post 14 covers umpire's call) |
 | 6 | 28 Dec 2026 | Yojana | DBT: sarkari paisa bank khate tak kaise pahunchta hai? (Aadhaar-NPCI mapper) (used: post 6) |
 | 7 | 29 Dec 2026 | Parda | Green screen: hara background gayab kaise hota hai? |
 | 8 | 30 Dec 2026 | Gaadi | Scooter CVT: bina gear badle speed kaise badhti hai? (automatic clutch hota hai, 'clutch nahi' mat bolna) |
