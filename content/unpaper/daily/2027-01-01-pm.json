@@ -1,0 +1,157 @@
+{
+  "date": "2027-01-01",
+  "slot": "pm",
+  "id": "ep-2027-01-01-pm-itr-revised-return-fee-234i",
+  "series": "Rule Badla",
+  "title": "Revised ITR Pe Fee: 1 Jan 2027 Se ₹1,000 ya ₹5,000 #shorts",
+  "sourceUrl": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/file-itr-2-online",
+  "source": {
+    "title": "File ITR-2 Online, FAQ 22: fees under section 234-I (Income Tax Department e-Filing portal; also ITR-1 FAQ 19-21)",
+    "date": "Effective 1 Jan 2027 (AY 2026-27); FAQ page is undated",
+    "issuer": "Income Tax Department"
+  },
+  "script": {
+    "hook": {
+      "number": "₹1,000 / ₹5,000",
+      "line": "Revised ITR Pe Ab Fee? 1 Jan 2027 Se!",
+      "caption": "AY 2026-27 ke liye section 234-I fee 1 Jan 2027 se lagu: ₹1,000 ya ₹5,000. Income Tax Dept FAQ.",
+      "tts": "Revised ITR पर अब fee. Income Tax Department के FAQ के मुताबिक AY दो हज़ार छब्बीस सत्ताईस के लिए, एक January दो हज़ार सत्ताईस से.",
+      "seconds": 6,
+      "proof": {
+        "source": "Income Tax Dept · e-Filing FAQ (ITR-2, Q22; ITR-1, Q19-21)",
+        "page": "ITR-2 FAQ Q22",
+        "date": "1 Jan 2027"
+      }
+    },
+    "doc": {
+      "name": "Income Tax Dept: e-Filing FAQs",
+      "issuer": "Income Tax Department",
+      "date": "1 Jan 2027",
+      "caption": "Document: Income Tax Department ke e-Filing FAQs — section 234-I, revised return ki fee.",
+      "tts": "Document है Income Tax Department के e Filing FAQs. Section दो सौ चौंतीस I, यानी revised return की fee.",
+      "seconds": 6,
+      "image": "daily/2027-01-01-pm/doc-1.jpg",
+      "proof": {
+        "source": "Income Tax Dept · e-Filing FAQ (ITR-2, Q22; ITR-1, Q19-21)",
+        "page": "ITR-2 FAQ Q22",
+        "date": "1 Jan 2027"
+      }
+    },
+    "points": [
+      {
+        "title": "Fee 1 Jan 2027 Se Lagu",
+        "page": "daily/2027-01-01-pm/doc-2.jpg",
+        "box": [
+          0.0661,
+          0.1544,
+          0.8619,
+          0.0695
+        ],
+        "quote": "234I is the additional fees payable on filing the revised return after 31st Dec of the Assessment Year, applicable from AY 2026-27 onwards. For AY 2026-27, it is applicable from 1st Jan 2027.",
+        "decoded": "Revised return 31 Dec ke baad file karo toh 234-I fee; AY 2026-27 ke liye 1 Jan 2027 se",
+        "proof": {
+          "source": "Income Tax Dept · e-Filing FAQ (ITR-2, Q22; ITR-1, Q19-21)",
+          "page": "ITR-2 FAQ Q22",
+          "date": "1 Jan 2027"
+        },
+        "prop": "gavel",
+        "caption": "Point 1: Section 234-I revised return ko 31 December ke baad file karne par extra fee hai. AY 2026-27 ke liye ye 1 January 2027 se lagu hai.",
+        "tts": "पहला point. Section दो सौ चौंतीस I की fee, revised return को इकतीस December के बाद फाइल करने पर लगती है. AY दो हज़ार छब्बीस सत्ताईस के लिए यह एक January दो हज़ार सत्ताईस से लागू है.",
+        "seconds": 11
+      },
+      {
+        "title": "₹1,000 ya ₹5,000",
+        "page": "daily/2027-01-01-pm/doc-2.jpg",
+        "box": [
+          0.0661,
+          0.2707,
+          0.7708,
+          0.0479
+        ],
+        "quote": "Rs. 1000 for Total Income up to Rs.5 Lakh Rs. 5000 for Total Income exceeding Rs.5 Lakh",
+        "decoded": "Total income ₹5 lakh tak: ₹1,000; ₹5 lakh se zyada: ₹5,000",
+        "proof": {
+          "source": "Income Tax Dept · e-Filing FAQ (ITR-2, Q22; ITR-1, Q19-21)",
+          "page": "ITR-2 FAQ Q22",
+          "date": "1 Jan 2027"
+        },
+        "prop": "rupee",
+        "caption": "Point 2: Total income ₹5 lakh tak ho toh fee ₹1,000. Total income ₹5 lakh se zyada ho toh fee ₹5,000.",
+        "tts": "दूसरा point. Total income पाँच lakh तक हो तो fee एक हज़ार रुपये. Total income पाँच lakh से ज़्यादा हो तो fee पाँच हज़ार रुपये.",
+        "seconds": 9
+      },
+      {
+        "title": "Revise Karne Ki Last Date: 31 March",
+        "page": "daily/2027-01-01-pm/doc-3.jpg",
+        "box": [
+          0.0661,
+          0.2707,
+          0.8321,
+          0.0479
+        ],
+        "quote": "From AY 2026-27 onwards, the due date for filing revised return has been extended up to the end of AY i.e., 31st March of the relevant AY.",
+        "decoded": "AY 2026-27 se revised return ka due date AY ke end tak, yaani 31 March",
+        "proof": {
+          "source": "Income Tax Dept · e-Filing FAQ (ITR-2, Q22; ITR-1, Q19-21)",
+          "page": "ITR-1 FAQ Q19",
+          "date": "1 Jan 2027"
+        },
+        "prop": "chart",
+        "caption": "Point 3: AY 2026-27 se revised return ka due date badhkar AY ke end tak, yaani 31 March tak kar diya gaya hai.",
+        "tts": "तीसरा point. AY दो हज़ार छब्बीस सत्ताईस से revised return की due date बढ़ाकर AY के end तक, यानी इकतीस March तक कर दी गई है.",
+        "seconds": 10
+      }
+    ],
+    "asar": {
+      "lines": [
+        "31 Dec ke baad revise = fee lagegi",
+        "Income ₹5 lakh tak: ₹1,000",
+        "Income ₹5 lakh se upar: ₹5,000"
+      ],
+      "prop": "rupee",
+      "caption": "Aap par asar: ITR mein galti sudharni hai? 31 December ke baad revised return par fee lagegi — ₹1,000 ya ₹5,000, aapki total income ke hisaab se. Aapne kabhi ITR revise kiya hai? Comment karo!",
+      "tts": "आप पर असर. ITR में गलती सुधारनी है? इकतीस December के बाद revised return पर fee लगेगी, एक हज़ार या पाँच हज़ार रुपये, आपकी total income के हिसाब से. आपने कभी ITR revise किया है? Comment करो!",
+      "seconds": 11,
+      "proof": {
+        "source": "Income Tax Dept · e-Filing FAQ (ITR-2, Q22; ITR-1, Q19-21)",
+        "page": "ITR-1 FAQ Q20-21",
+        "date": "1 Jan 2027"
+      }
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par. Subscribe Unpaper — Decode What Matters.",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर. Subscribe करो Unpaper — Decode What Matters.",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Aapne kabhi ITR revise kiya hai?",
+    "nextTeaser": "Next: ek aur RBI / SEBI document",
+    "commentAt": 41,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Revised ITR Pe Fee: 1 Jan 2027 Se ₹1,000 ya ₹5,000 #shorts",
+    "description": "Income Tax Department e-Filing FAQs (ITR-2 FAQ 22; ITR-1 FAQ 19-21). Section 234-I: additional fee payable on filing the revised return after 31st Dec of the Assessment Year, applicable from AY 2026-27 onwards; for AY 2026-27 it is applicable from 1st Jan 2027. Fee: Rs. 1000 for total income up to Rs. 5 lakh; Rs. 5000 for total income exceeding Rs. 5 lakh. From AY 2026-27 onwards the due date for filing a revised return is extended up to the end of the AY, i.e. 31st March.\nOfficial Income Tax Department FAQ: https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/file-itr-2-online\nAlso: https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/file-itr-1-sahaj-online\nInstagram: https://www.instagram.com/unpaper.ai\nFacebook: https://www.facebook.com/profile.php?id=61596651637282\nInformation only, not tax or legal advice.\n#IncomeTax #ITR #Unpaper",
+    "tags": [
+      "revised ITR fee 234I",
+      "section 234-I fee revised return",
+      "revised return AY 2026-27",
+      "ITR revised return last date 31 March 2027",
+      "revised ITR fee 1000 5000",
+      "income tax revised return fee 1 January 2027",
+      "ITR correction fee",
+      "income tax department FAQ",
+      "ITR filing tips India",
+      "ITR revise kaise kare",
+      "Rule Badla",
+      "Unpaper",
+      "Decode What Matters"
+    ],
+    "caption": "Revised ITR pe ab fee lagegi? 🧾 Income Tax Dept FAQ: AY 2026-27 ke liye section 234-I fee 1 Jan 2027 se lagu. Total income ₹5 lakh tak: ₹1,000; ₹5 lakh se zyada: ₹5,000. Revised return ka due date AY ke end tak, yaani 31 March.\n\n⚠️ Ye Department ke e-Filing FAQs ka text hai; apne CA/tax portal se confirm karein.\nSave karo, share karo. Full breakdown YouTube pe: @Unpaper\nOfficial FAQ: https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/file-itr-2-online\n#ITR #IncomeTax #RevisedReturn #ITRFiling #TaxTips #Section234I #IncomeTaxIndia #TaxFiling #PersonalFinance #MoneyTips #FinancialLiteracy #Salaried #TaxSeason #Unpaper #DecodeWhatMatters",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Source: https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/file-itr-2-online | Instagram: https://www.instagram.com/unpaper.ai | Kaunsa document decode karein? Comment karo."
+}

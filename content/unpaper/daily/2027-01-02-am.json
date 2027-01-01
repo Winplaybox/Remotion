@@ -1,0 +1,157 @@
+{
+  "date": "2027-01-02",
+  "slot": "am",
+  "id": "ep-2027-01-02-am-rbi-kcc-directions",
+  "series": "Rule Badla",
+  "title": "Kisan Credit Card Naye Rules 1 Jan 2027: 6 Saal, ₹2 Lakh #shorts",
+  "sourceUrl": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/403MDB87EB105BA0A40E18A89C5231E301639.PDF",
+  "source": {
+    "title": "Reserve Bank of India [Small Finance Banks-Kisan Credit Card (KCC) Scheme] Directions, 2026 (RBI/FIDD/2026-27/403)",
+    "date": "19 Jun 2026",
+    "issuer": "Reserve Bank of India"
+  },
+  "script": {
+    "hook": {
+      "number": "1 Jan 2027",
+      "line": "KCC Ke Naye Rules 1 Jan 2027 Se!",
+      "caption": "RBI ke KCC Directions: loans sanctioned 1 January 2027 se naye rules ke tahat. RBI, 19 Jun 2026.",
+      "tts": "Kisan Credit Card के नए rules. RBI के Directions, एक January दो हज़ार सत्ताईस से sanction हुए loans पर. RBI, उन्नीस June दो हज़ार छब्बीस.",
+      "seconds": 6,
+      "proof": {
+        "source": "RBI/FIDD/2026-27/403 · SFB Kisan Credit Card (KCC) Scheme Directions (19 Jun 2026)",
+        "page": "Para 2",
+        "date": "19 Jun 2026"
+      }
+    },
+    "doc": {
+      "name": "RBI: Kisan Credit Card Directions",
+      "issuer": "Reserve Bank of India",
+      "date": "19 Jun 2026",
+      "caption": "Document: RBI ke Kisan Credit Card (KCC) Scheme Directions, 2026 — ye Small Finance Banks wala version hai.",
+      "tts": "Document है RBI के Kisan Credit Card Scheme Directions, दो हज़ार छब्बीस. यह Small Finance Banks वाला version है.",
+      "seconds": 6,
+      "image": "daily/2027-01-02-am/doc-1.jpg",
+      "proof": {
+        "source": "RBI/FIDD/2026-27/403 · SFB Kisan Credit Card (KCC) Scheme Directions (19 Jun 2026)",
+        "page": "Para 1-2",
+        "date": "19 Jun 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "6 Saal Ki Composite Facility",
+        "page": "daily/2027-01-02-am/doc-2.jpg",
+        "box": [
+          0.0661,
+          0.1328,
+          0.8333,
+          0.0695
+        ],
+        "quote": "banks shall extend credit to eligible borrowers for their farming and other needs as indicated below in the form of a composite facility with a tenure of six years:",
+        "decoded": "KCC ek composite facility, tenure 6 saal",
+        "proof": {
+          "source": "RBI/FIDD/2026-27/403 · SFB Kisan Credit Card (KCC) Scheme Directions (19 Jun 2026)",
+          "page": "Para 7",
+          "date": "19 Jun 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 1: Banks KCC ke tahat farming aur doosri zarooraton ke liye credit ek composite facility ke roop mein denge, jiska tenure six years hai.",
+        "tts": "पहला point. Banks KCC के तहत farming और दूसरी ज़रूरतों के लिए credit एक composite facility के रूप में देंगे, जिसका tenure छह साल है.",
+        "seconds": 10
+      },
+      {
+        "title": "₹2 Lakh Tak Collateral Waive",
+        "page": "daily/2027-01-02-am/doc-3.jpg",
+        "box": [
+          0.0661,
+          0.1328,
+          0.7933,
+          0.0695
+        ],
+        "quote": "Banks shall waive collateral security and margin requirements for agricultural loans including loans for allied activities up to ₹2 lakh per borrower.",
+        "decoded": "Agri + allied loans ₹2 lakh per borrower tak: collateral aur margin waive",
+        "proof": {
+          "source": "RBI/FIDD/2026-27/403 · SFB Kisan Credit Card (KCC) Scheme Directions (19 Jun 2026)",
+          "page": "Para 22",
+          "date": "19 Jun 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 2: Agricultural loans, allied activities ke loans samet, ₹2 lakh per borrower tak collateral security aur margin waive karna hoga.",
+        "tts": "दूसरा point. Agricultural loans, allied activities के loans समेत, दो lakh रुपये per borrower तक collateral security और margin waive करना होगा.",
+        "seconds": 10
+      },
+      {
+        "title": "Flexi KCC: ₹10,000–₹50,000",
+        "page": "daily/2027-01-02-am/doc-2.jpg",
+        "box": [
+          0.0661,
+          0.3219,
+          0.8256,
+          0.0695
+        ],
+        "quote": "Marginal farmers shall also be eligible for a flexible credit limit of ₹10,000 to ₹50,000 (as Flexi KCC) as per assessment of the bank without relating it to the value of the land.",
+        "decoded": "Marginal farmers: flexible limit ₹10,000 se ₹50,000, zameen ki value se bina jude",
+        "proof": {
+          "source": "RBI/FIDD/2026-27/403 · SFB Kisan Credit Card (KCC) Scheme Directions (19 Jun 2026)",
+          "page": "Para 12(7)",
+          "date": "19 Jun 2026"
+        },
+        "prop": "house",
+        "caption": "Point 3: Marginal farmers ko ₹10,000 se ₹50,000 ka flexible Flexi KCC limit mil sakta hai, bank ke assessment par, zameen ki value se jude bina.",
+        "tts": "तीसरा point. Marginal farmers को दस हज़ार से पचास हज़ार रुपये का flexible Flexi KCC limit मिल सकता है, bank के assessment पर, ज़मीन की value से जुड़े बिना.",
+        "seconds": 11
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Naye rules: 1 Jan 2027 ke baad sanctioned loans",
+        "Purane loans: maturity / next renewal tak purane rules",
+        "Ye Small Finance Banks ke Directions ka text"
+      ],
+      "prop": "house",
+      "caption": "Aap par asar: naye rules 1 January 2027 ke baad sanction hue KCC loans par hain. Purane loans maturity ya next renewal tak purani guidelines par chalenge. Ye Small Finance Banks ke Directions ka text hai. Aapke ghar mein KCC hai? Comment karo!",
+      "tts": "आप पर असर. नए rules एक January दो हज़ार सत्ताईस के बाद sanction हुए loans पर हैं. पुराने loans maturity या next renewal तक पुरानी guidelines पर चलेंगे. आपके घर में KCC है? Comment करो!",
+      "seconds": 11,
+      "proof": {
+        "source": "RBI/FIDD/2026-27/403 · SFB Kisan Credit Card (KCC) Scheme Directions (19 Jun 2026)",
+        "page": "Para 2",
+        "date": "19 Jun 2026"
+      }
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par. Subscribe Unpaper — Decode What Matters.",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर. Subscribe करो Unpaper — Decode What Matters.",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Aapke ghar mein KCC hai?",
+    "nextTeaser": "Next: ek aur RBI / SEBI document",
+    "commentAt": 41,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Kisan Credit Card Naye Rules 1 Jan 2027: 6 Saal, ₹2 Lakh #shorts",
+    "description": "RBI/FIDD/2026-27/403, 19 Jun 2026: Reserve Bank of India [Small Finance Banks-Kisan Credit Card (KCC) Scheme] Directions, 2026. Para 2: applicable to loans sanctioned under the KCC Scheme with effect from January 01, 2027; loans sanctioned prior to that date continue to be governed by the extant guidelines till maturity / next renewal. Para 7: a composite facility with a tenure of six years. Para 22: banks shall waive collateral security and margin requirements for agricultural loans including loans for allied activities up to Rs 2 lakh per borrower. Para 12(7): marginal farmers eligible for a flexible credit limit of Rs 10,000 to Rs 50,000 (Flexi KCC) without relating it to the value of the land. Other bank categories have their own KCC Directions of the same date.\nOfficial RBI Directions (PDF): https://rbidocs.rbi.org.in/rdocs/notification/PDFs/403MDB87EB105BA0A40E18A89C5231E301639.PDF\nInstagram: https://www.instagram.com/unpaper.ai\nFacebook: https://www.facebook.com/profile.php?id=61596651637282\nInformation only, not financial advice.\n#KisanCreditCard #RBI #Unpaper",
+    "tags": [
+      "Kisan Credit Card new rules 2027",
+      "KCC scheme directions 2026",
+      "KCC six year composite facility",
+      "KCC collateral free 2 lakh",
+      "Flexi KCC 10000 50000",
+      "RBI KCC directions 1 January 2027",
+      "RBI/FIDD/2026-27/403",
+      "kisan credit card limit marginal farmer",
+      "RBI farm loan rules",
+      "kisan loan kaise milega",
+      "Rule Badla",
+      "Unpaper",
+      "Decode What Matters"
+    ],
+    "caption": "Kisan Credit Card ke rules 1 Jan 2027 se badal rahe hain 🌾 RBI Directions (19 Jun 2026): KCC ek 6 saal ki composite facility; ₹2 lakh tak ke agri loans par collateral/margin waive; marginal farmers ko ₹10,000–₹50,000 ka Flexi KCC.\n\n⚠️ Ye RBI ke Small Finance Banks ke KCC Directions ka text hai; loans sanctioned 1 Jan 2027 se. Purane loans maturity/next renewal tak purane rules par.\nSave karo, share karo. Full breakdown YouTube pe: @Unpaper\nOfficial RBI Directions: https://rbidocs.rbi.org.in/rdocs/notification/PDFs/403MDB87EB105BA0A40E18A89C5231E301639.PDF\n#KisanCreditCard #KCC #RBI #FarmerLoan #Agriculture #Kisan #RBIRules #NewRules2027 #FarmersIndia #AgriLoan #Banking #PersonalFinance #KnowYourRights #Unpaper #DecodeWhatMatters",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Source: https://rbidocs.rbi.org.in/rdocs/notification/PDFs/403MDB87EB105BA0A40E18A89C5231E301639.PDF | Instagram: https://www.instagram.com/unpaper.ai | Kaunsa document decode karein? Comment karo."
+}
