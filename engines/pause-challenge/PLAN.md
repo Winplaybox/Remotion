@@ -21,9 +21,9 @@ Check each food or animal "day" once on the web before naming it in a caption; i
 | 23 | 14 Jan | Satisfy the Scene | meatball | top of a spaghetti plate | PASTA TIME! | Can You Land The Perfect Meatball? 🍝 | done (`pasta.py`) |
 | 24 | 15 Jan | Seasonal Switch | bagel | centre of a breakfast plate (National Bagel Day) | BAGEL FIT! | Can You Land The Bagel Perfectly? 🥯 | done (`bagel.py`) |
 | 25 | 16 Jan | Cozy Moments | bookmark | inside an open book | BOOK IT! | Can You Place The Bookmark Just Right? 📖 | done (`bookmark.py`) |
-| 26 | 17 Jan | Perfect Fit | gear | gap in a wind-up toy | CLICK IT! | Can You Fix This Toy? ⚙️ | |
-| 27 | 18 Jan | Tiny Rescue | kindness envelope | slot of a community care box (MLK Day: service only, no portrait, no quote) | SHARE KINDNESS | Can You Deliver This Kind Note? 💌 | |
-| 28 | 19 Jan | Satisfy the Scene | popcorn piece | gap in a popcorn bucket (National Popcorn Day) | POP IT! | Can You Catch The Perfect Popcorn? 🍿 | |
+| 26 | 17 Jan | Perfect Fit | gear | gap in a wind-up toy | CLICK IT! | Can You Fix This Toy? ⚙️ | done (`gear.py`) |
+| 27 | 18 Jan | Tiny Rescue | kindness envelope | slot of a community care box (MLK Day: service only, no portrait, no quote) | SHARE KINDNESS | Can You Deliver This Kind Note? 💌 | done (`envelope.py`) |
+| 28 | 19 Jan | Satisfy the Scene | popcorn piece | gap in a popcorn bucket (National Popcorn Day) | POP IT! | Can You Catch The Perfect Popcorn? 🍿 | done (`popcorn.py`) |
 | 29 | 20 Jan | Seasonal Switch | cheese slice | gap in a sandwich (National Cheese Lover's Day) | CHEESE PLEASE! | Can You Complete This Sandwich? 🧀 | |
 | 30 | 21 Jan | Cozy Moments | acorn | squirrel's paws (Squirrel Appreciation Day) | ACORN DROP! | Can You Give This Squirrel Its Acorn? 🐿️ | |
 
