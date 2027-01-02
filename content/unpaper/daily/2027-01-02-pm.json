@@ -1,0 +1,157 @@
+{
+  "date": "2027-01-02",
+  "slot": "pm",
+  "id": "ep-2027-01-02-pm-sebi-swp-stp-demat-mf",
+  "series": "Rule Badla",
+  "title": "Demat MF Pe SWP/STP: SEBI Ki 31 Jan 2027 Deadline #shorts",
+  "sourceUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/jul-2026/1784285542603.pdf",
+  "source": {
+    "title": "SEBI Circular: Extending facility of creating standing instructions for SWP/STP for Mutual Fund units held in demat form (HO/47/14/13(2)2026-MRD-POD2/I/16590/2026)",
+    "date": "17 Jul 2026",
+    "issuer": "Securities and Exchange Board of India (SEBI)"
+  },
+  "script": {
+    "hook": {
+      "number": "31 Jan 2027",
+      "line": "Demat MF Pe SWP/STP: 31 Jan 2027 Deadline",
+      "caption": "SEBI circular: demat mein rakhe Mutual Fund units par SWP/STP standing instruction ka Phase I 31 January 2027 tak. SEBI, 17 Jul 2026.",
+      "tts": "SEBI का circular. Demat में रखे Mutual Fund units पर SWP और STP standing instruction. Phase I, इकतीस January दो हज़ार सत्ताईस तक. SEBI, सत्रह July दो हज़ार छब्बीस.",
+      "seconds": 6,
+      "proof": {
+        "source": "SEBI Circular HO/47/14/13(2)2026-MRD-POD2/I/16590/2026 · SWP/STP for MF units in demat form (17 Jul 2026)",
+        "page": "Para 5",
+        "date": "17 Jul 2026"
+      }
+    },
+    "doc": {
+      "name": "SEBI Circular: SWP/STP for Demat MF Units",
+      "issuer": "Securities and Exchange Board of India",
+      "date": "17 Jul 2026",
+      "caption": "Document: SEBI ka circular — demat form mein rakhe Mutual Fund units ke liye SWP / STP standing instructions.",
+      "tts": "Document है SEBI का circular. Demat form में रखे Mutual Fund units के लिए SWP और STP standing instructions.",
+      "seconds": 6,
+      "image": "daily/2027-01-02-pm/doc-1.jpg",
+      "proof": {
+        "source": "SEBI Circular HO/47/14/13(2)2026-MRD-POD2/I/16590/2026 · SWP/STP for MF units in demat form (17 Jul 2026)",
+        "page": "Page 1, Subject",
+        "date": "17 Jul 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "SWP = Periodic Redemption",
+        "page": "daily/2027-01-02-pm/doc-2.jpg",
+        "box": [
+          0.1747,
+          0.5308,
+          0.7113,
+          0.0536
+        ],
+        "quote": "Mutual Fund investors can avail the facility of SWP by creating standing instructions with Mutual Fund or its RTA for periodic redemption of specified number of Mutual Fund units or amount.",
+        "decoded": "SWP: standing instruction se units ya amount ka periodic redemption",
+        "proof": {
+          "source": "SEBI Circular HO/47/14/13(2)2026-MRD-POD2/I/16590/2026 · SWP/STP for MF units in demat form (17 Jul 2026)",
+          "page": "Page 1, Para 1",
+          "date": "17 Jul 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 1: SWP mein standing instruction se Mutual Fund units ya amount ka periodic redemption hota hai, Mutual Fund ya uske RTA ke saath.",
+        "tts": "पहला point. SWP में standing instruction से Mutual Fund units या amount का periodic redemption होता है, Mutual Fund या उसके RTA के साथ.",
+        "seconds": 10
+      },
+      {
+        "title": "Demat Units Pe Ye Facility Nahi Thi",
+        "page": "daily/2027-01-02-pm/doc-2.jpg",
+        "box": [
+          0.1747,
+          0.6733,
+          0.711,
+          0.0358
+        ],
+        "quote": "Presently, the facility of creating such standing instructions for SWP / STP mandate is not available for the Mutual Fund units held in demat form.",
+        "decoded": "Circular ke waqt demat units ke liye SWP/STP standing instruction available nahi thi",
+        "proof": {
+          "source": "SEBI Circular HO/47/14/13(2)2026-MRD-POD2/I/16590/2026 · SWP/STP for MF units in demat form (17 Jul 2026)",
+          "page": "Page 1, Para 2",
+          "date": "17 Jul 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 2: Circular ke waqt demat form mein rakhe Mutual Fund units ke liye SWP / STP standing instruction ki facility available nahi thi.",
+        "tts": "दूसरा point. Circular के समय demat form में रखे Mutual Fund units के लिए SWP और STP standing instruction की facility available नहीं थी.",
+        "seconds": 10
+      },
+      {
+        "title": "Phase I: 31 Jan | Phase II: 30 Apr",
+        "page": "daily/2027-01-02-pm/doc-3.jpg",
+        "box": [
+          0.1747,
+          0.2453,
+          0.7114,
+          0.0536
+        ],
+        "quote": "Depositories shall be the nodal facilitator for implementation of this framework and shall ensure the implementation of Phase - I by January 31, 2027 and implementation of Phase - ll by April 30, 2027.",
+        "decoded": "Depositories: Phase I 31 Jan 2027 tak, Phase II 30 Apr 2027 tak",
+        "proof": {
+          "source": "SEBI Circular HO/47/14/13(2)2026-MRD-POD2/I/16590/2026 · SWP/STP for MF units in demat form (17 Jul 2026)",
+          "page": "Page 2, Para 5",
+          "date": "17 Jul 2026"
+        },
+        "prop": "rupee",
+        "caption": "Point 3: Depositories Phase I ko 31 January 2027 tak aur Phase II ko 30 April 2027 tak implement karenge.",
+        "tts": "तीसरा point. Depositories Phase I को इकतीस January दो हज़ार सत्ताईस तक और Phase II को तीस April दो हज़ार सत्ताईस तक implement करेंगे.",
+        "seconds": 11
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Phase I: unit-based (fixed number of units)",
+        "Phase II: amount-based (fixed pay-out amount)",
+        "Depositories nodal facilitator hain"
+      ],
+      "prop": "chart",
+      "caption": "Aap par asar: Phase I unit-based hai, yaani fixed number of units. Phase II amount-based, yaani fixed amount. Depositories nodal facilitator hain. Aapke MF units demat mein hain? Comment karo!",
+      "tts": "आप पर असर. Phase I unit-based है, यानी fixed number of units. Phase II amount-based, यानी fixed amount. Depositories nodal facilitator हैं. आपके MF units demat में हैं? Comment करो!",
+      "seconds": 11,
+      "proof": {
+        "source": "SEBI Circular HO/47/14/13(2)2026-MRD-POD2/I/16590/2026 · SWP/STP for MF units in demat form (17 Jul 2026)",
+        "page": "Page 1-2, Para 4.1, 4.2, 5",
+        "date": "17 Jul 2026"
+      }
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par. Subscribe Unpaper — Decode What Matters.",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर. Subscribe करो Unpaper — Decode What Matters.",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Aapke MF units demat mein hain?",
+    "nextTeaser": "Next: ek aur RBI / SEBI document",
+    "commentAt": 41,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "Demat MF Pe SWP/STP: SEBI Ki 31 Jan 2027 Deadline #shorts",
+    "description": "SEBI circular HO/47/14/13(2)2026-MRD-POD2/I/16590/2026, 17 Jul 2026: Extending facility of creating standing instructions for Systematic Withdrawal Plan (SWP) / Systematic Transfer Plan (STP) for Mutual Fund units held in demat form. Para 2: the facility was not available for Mutual Fund units held in demat form. Para 4: Phase I, unit-based SWP/STP (fixed number of units); Phase II, amount-based SWP/STP (fixed amount). Para 5: depositories are the nodal facilitator and shall ensure Phase I by January 31, 2027 and Phase II by April 30, 2027.\nOfficial SEBI circular (PDF): https://www.sebi.gov.in/sebi_data/attachdocs/jul-2026/1784285542603.pdf\nInstagram: https://www.instagram.com/unpaper.ai\nFacebook: https://www.facebook.com/profile.php?id=61596651637282\nInformation only, not financial advice.\n#SEBI #SWP #Unpaper",
+    "tags": [
+      "SEBI SWP STP demat mutual fund",
+      "SWP demat mutual fund units",
+      "STP demat mutual fund units",
+      "SEBI circular July 2026",
+      "unit based SWP 31 January 2027",
+      "amount based SWP 30 April 2027",
+      "standing instruction SWP demat",
+      "mutual fund demat form SWP",
+      "systematic withdrawal plan demat",
+      "SEBI mutual fund new rule",
+      "Rule Badla",
+      "Unpaper",
+      "Decode What Matters"
+    ],
+    "caption": "Mutual fund units demat mein hain? SWP/STP ab wahan bhi 📄 SEBI circular (17 Jul 2026): demat units ke liye SWP/STP standing instruction — Phase I (unit-based) 31 Jan 2027 tak, Phase II (amount-based) 30 Apr 2027 tak.\n\n⚠️ Deadline depositories ke liye hai; aapka broker/DP kab enable karega, circular mein nahi likha.\nSave karo, share karo. Full breakdown YouTube pe: @Unpaper\nOfficial SEBI circular: https://www.sebi.gov.in/sebi_data/attachdocs/jul-2026/1784285542603.pdf\n#SEBI #MutualFunds #SWP #STP #DematAccount #SIP #Investing #PersonalFinance #MutualFundIndia #SEBICircular #Depository #WealthCreation #KnowYourRights #Unpaper #DecodeWhatMatters",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Source: https://www.sebi.gov.in/sebi_data/attachdocs/jul-2026/1784285542603.pdf | Instagram: https://www.instagram.com/unpaper.ai | Kaunsa document decode karein? Comment karo."
+}

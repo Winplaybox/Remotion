@@ -1,0 +1,157 @@
+{
+  "date": "2027-01-03",
+  "slot": "am",
+  "id": "ep-2027-01-03-am-rbi-draft-nbfc-branch-closure",
+  "series": "Fine Print",
+  "title": "NBFC Branch Band? 2 Mahine Pehle Notice: RBI Draft #shorts",
+  "sourceUrl": "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/DRAFT29122026BEE10DA7E0DD451E89112E0578C26499.PDF",
+  "source": {
+    "title": "Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions, 2026 – Draft for Comments",
+    "date": "29 Dec 2026",
+    "issuer": "Reserve Bank of India"
+  },
+  "script": {
+    "hook": {
+      "number": "2 Months",
+      "line": "NBFC Branch Band? 2 Mahine Pehle Notice (Draft)",
+      "caption": "RBI ka draft: NBFC ko branch band karne se kam se kam two months pehle customers ko notice dena hoga. Draft, 29 Dec 2026.",
+      "tts": "RBI का draft. NBFC को branch बंद करने से कम से कम दो months पहले customers को notice देना होगा. Draft, उनतीस December दो हज़ार छब्बीस.",
+      "seconds": 5,
+      "proof": {
+        "source": "RBI Draft · NBFC Branch Authorisation Second Amendment Directions (29 Dec 2026)",
+        "page": "Para 5(b)",
+        "date": "29 Dec 2026"
+      }
+    },
+    "doc": {
+      "name": "RBI Draft: NBFC Branch Authorisation",
+      "issuer": "Reserve Bank of India",
+      "date": "29 Dec 2026",
+      "caption": "Document: RBI ka draft — NBFC (Branch Authorisation) Second Amendment Directions, 2026, public comments ke liye.",
+      "tts": "Document है RBI का draft. NBFC Branch Authorisation Second Amendment Directions, दो हज़ार छब्बीस, public comments के लिए.",
+      "seconds": 6,
+      "image": "daily/2027-01-03-am/doc-1.jpg",
+      "proof": {
+        "source": "RBI Draft · NBFC Branch Authorisation Second Amendment Directions (29 Dec 2026)",
+        "page": "Page 1, Title, Para 1",
+        "date": "29 Dec 2026"
+      }
+    },
+    "points": [
+      {
+        "title": "Kam Se Kam 2 Months Ka Notice",
+        "page": "daily/2027-01-03-am/doc-2.jpg",
+        "box": [
+          0.0661,
+          0.2342,
+          0.8098,
+          0.0695
+        ],
+        "quote": "NBFCs shall give at least two months’ notice to its customers, including arrangements being made to service the customers, prior to the date of closure of any of its branches/offices through the following modes:",
+        "decoded": "Branch/office band karne se pehle kam se kam 2 months notice + service arrangements",
+        "proof": {
+          "source": "RBI Draft · NBFC Branch Authorisation Second Amendment Directions (29 Dec 2026)",
+          "page": "Page 2, Para 5(b)",
+          "date": "29 Dec 2026"
+        },
+        "prop": "gavel",
+        "caption": "Point 1: NBFC ko branch ya office band karne se kam se kam two months pehle customers ko notice dena hoga, aur service ki arrangements bhi batani hongi.",
+        "tts": "पहला point. NBFC को branch या office बंद करने से कम से कम दो months पहले customers को notice देना होगा, और service की arrangements भी बतानी होंगी.",
+        "seconds": 10
+      },
+      {
+        "title": "SMS / E-mail / Letter Se Notice",
+        "page": "daily/2027-01-03-am/doc-2.jpg",
+        "box": [
+          0.0661,
+          0.314,
+          0.8518,
+          0.0695
+        ],
+        "quote": "(i) Notifications to the customer through electronic modes like SMS, e-mail, or letters where the mobile number or email address of customers is not available.",
+        "decoded": "Notice SMS/e-mail se; mobile/email na ho to letter se",
+        "proof": {
+          "source": "RBI Draft · NBFC Branch Authorisation Second Amendment Directions (29 Dec 2026)",
+          "page": "Page 2, Para 5(b)(i)",
+          "date": "29 Dec 2026"
+        },
+        "prop": "chart",
+        "caption": "Point 2: Notice SMS ya e-mail se jayega, aur jahan mobile number ya email nahi, wahan letter se.",
+        "tts": "दूसरा point. Notice SMS या e-mail से जाएगा, और जहाँ mobile number या email नहीं, वहाँ letter से.",
+        "seconds": 10
+      },
+      {
+        "title": "Website, App Aur Branch Par Bhi",
+        "page": "daily/2027-01-03-am/doc-3.jpg",
+        "box": [
+          0.0661,
+          0.249,
+          0.8267,
+          0.0695
+        ],
+        "quote": "(ii) Notify through their official website and mobile application (wherever applicable), and display notice of proposed closure prominently at the concerned branch/ office throughout the aforesaid period.",
+        "decoded": "Website + mobile app par notice, branch par prominently display, poore notice period tak",
+        "proof": {
+          "source": "RBI Draft · NBFC Branch Authorisation Second Amendment Directions (29 Dec 2026)",
+          "page": "Page 2, Para 5(c)(ii)",
+          "date": "29 Dec 2026"
+        },
+        "prop": "house",
+        "caption": "Point 3: Website aur mobile application par notice, aur concerned branch par bhi prominently display, poore notice period tak.",
+        "tts": "तीसरा point. Website और mobile application पर notice, और concerned branch पर भी prominently display, पूरे notice period तक.",
+        "seconds": 11
+      }
+    ],
+    "asar": {
+      "lines": [
+        "Abhi sirf draft hai, final rule nahi",
+        "Deposit-taking NBFC ke alawa baaki: koi ek mode",
+        "Public comments 19 Jan 2027 tak"
+      ],
+      "prop": "house",
+      "caption": "Aap par asar: ye abhi draft hai, final rule nahi. Note ke mutabik deposit taking NBFCs ke alawa baaki NBFCs upar ke modes mein se koi ek use kar sakte hain. Public comments 19 January 2027 tak. Aapka NBFC loan hai? Comment karo!",
+      "tts": "आप पर असर. यह अभी draft है, final rule नहीं. Note के मुताबिक deposit taking NBFCs के अलावा बाकी NBFCs ऊपर के modes में से कोई एक use कर सकते हैं. Public comments उन्नीस January दो हज़ार सत्ताईस तक. आपका NBFC loan है? Comment करो!",
+      "seconds": 12,
+      "proof": {
+        "source": "RBI Draft · NBFC Branch Authorisation Second Amendment Directions (29 Dec 2026)",
+        "page": "Page 2, Para 5(b) Note; RBI Press Release 2026-2027/1800",
+        "date": "29 Dec 2026"
+      }
+    },
+    "outro": {
+      "caption": "Poora breakdown YouTube par, slides Instagram par. Subscribe Unpaper — Decode What Matters.",
+      "tts": "पूरा breakdown YouTube पर, slides Instagram पर. Subscribe करो Unpaper — Decode What Matters.",
+      "seconds": 5
+    }
+  },
+  "cta": {
+    "comment": "Aapka NBFC loan hai?",
+    "nextTeaser": "Next: ek aur RBI / SEBI document",
+    "commentAt": 41,
+    "question": "Kaunsa document decode karein? Comment karo.",
+    "crossPost": "Poora breakdown YouTube par / slides Instagram par"
+  },
+  "seo": {
+    "title": "NBFC Branch Band? 2 Mahine Pehle Notice: RBI Draft #shorts",
+    "description": "RBI draft (29 Dec 2026): Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions, 2026 – Draft for Comments. Para 5(b): NBFCs shall give at least two months' notice to customers, including arrangements to service them, prior to closure of any branch/office, through SMS, e-mail or letters and a public notice in a national and a local vernacular newspaper; NBFCs other than deposit taking NBFCs may employ any one of the modes. Para 5(c): NBFCs shall publish a state-wise list of branches on their websites, notify the proposed closure on their website and mobile application, and display the notice at the branch throughout the period. This is a DRAFT for comments (last date January 19, 2027, RBI Press Release 2026-2027/1800), not final.\nOfficial RBI draft (PDF): https://rbidocs.rbi.org.in/rdocs/Content/PDFs/DRAFT29122026BEE10DA7E0DD451E89112E0578C26499.PDF\nInstagram: https://www.instagram.com/unpaper.ai\nFacebook: https://www.facebook.com/profile.php?id=61596651637282\nInformation only, not financial advice.\n#RBI #NBFC #Unpaper",
+    "tags": [
+      "RBI NBFC branch closure draft",
+      "NBFC branch closure notice two months",
+      "RBI draft directions December 2026",
+      "NBFC Branch Authorisation Second Amendment Directions 2026",
+      "NBFC branch band hone par customer notice",
+      "RBI draft comments 19 January 2027",
+      "NBFC customers rights",
+      "NBFC branch closure SMS email notice",
+      "deposit taking NBFC branch closure",
+      "RBI new draft rule NBFC",
+      "Fine Print",
+      "Unpaper",
+      "Decode What Matters"
+    ],
+    "caption": "NBFC ka branch band ho raha hai? 🏦 RBI ka DRAFT (29 Dec 2026): branch/office band karne se kam se kam 2 months pehle customers ko notice — SMS/e-mail/letter se, website aur mobile app par bhi, aur branch par display.\n\n⚠️ Ye abhi draft hai, final rule nahi. Public comments 19 Jan 2027 tak.\nSave karo, share karo. Full breakdown YouTube pe: @Unpaper\nOfficial RBI draft: https://rbidocs.rbi.org.in/rdocs/Content/PDFs/DRAFT29122026BEE10DA7E0DD451E89112E0578C26499.PDF\n#RBI #NBFC #RBIDraft #BranchClosure #Loans #Finance #CustomerRights #PersonalFinance #Banking #NBFCLoan #RBIRules #MoneyTips #KnowYourRights #Unpaper #DecodeWhatMatters",
+    "categoryId": "27",
+    "language": "hi"
+  },
+  "pinnedComment": "Source: https://rbidocs.rbi.org.in/rdocs/Content/PDFs/DRAFT29122026BEE10DA7E0DD451E89112E0578C26499.PDF | Instagram: https://www.instagram.com/unpaper.ai | Kaunsa document decode karein? Comment karo."
+}
